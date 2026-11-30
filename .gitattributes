@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.bin binary
+*.ico binary
+*.png binary
+*.jpg binary
+*.webp binary
+# Exported model files keep the exact bytes used by evaluation manifests.
+public/models/** -text

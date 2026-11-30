@@ -6,3 +6,6 @@ dist/
 !.env.example
 *-preview.jpg
 reference-inspired-studio.jpg
+.tmp/
+training/
+__pycache__/

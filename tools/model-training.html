@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>衣序本機訓練</title>
+<style>body{max-width:1000px;margin:32px auto;font:16px system-ui;background:#faf8f4;color:#3b3025}button,a{padding:12px;margin:8px}pre{white-space:pre-wrap}progress{width:100%}</style>
+<h1>清理資料後重新訓練</h1><p>只使用本機資料。固定特徵提取層，重新訓練分類層；依獨立驗證損失選擇最佳權重。</p>
+<button id="start">開始訓練候選模型</button><progress id="progress" value="0" max="1"></progress><p id="status" role="status">尚未開始</p><pre id="log"></pre><a id="download" hidden>下載訓練模型與報告</a>
+<script type="module">
+import * as tf from '@tensorflow/tfjs';
+const status=document.querySelector('#status'),log=document.querySelector('#log'),progress=document.querySelector('#progress');
+const write=x=>{log.textContent+=JSON.stringify(x)+'\n';};
+const config={maxEpochs:80,patience:12,batchSize:32,learningRate:.001,seed:20261201};
+async function imageInput(url,flip=false){const image=new Image();image.src=url;await image.decode();const c=document.createElement('canvas');c.width=c.height=224;const ctx=c.getContext('2d');const scale=224/Math.min(image.naturalWidth,image.naturalHeight),w=Math.ceil(image.naturalWidth*scale),h=Math.ceil(image.naturalHeight*scale);if(flip){ctx.translate(224,0);ctx.scale(-1,1);}ctx.drawImage(image,-Math.trunc((w-224)/2),-Math.trunc((h-224)/2),w,h);return tf.tidy(()=>tf.browser.fromPixels(c).toFloat().div(127).sub(1).expandDims());}
+document.querySelector('#start').onclick=async()=>{document.querySelector('#start').disabled=true;try{
+ await tf.ready();write({backend:tf.getBackend(),config});const manifest=await (await fetch('/training/garment-v3-20261201/manifest.json')).json();
+ const source=await tf.loadLayersModel(manifest.baseModel);const base=source.layers[0];base.trainable=false;
+ const train=[],val=[];
+ for(let i=0;i<manifest.records.length;i++){
+  const r=manifest.records[i];for(const flip of (r.split==='train'?[false,true]:[false])){const input=await imageInput(r.url,flip);const f=base.predict(input);const values=Array.from(await f.data());f.dispose();input.dispose();(r.split==='train'?train:val).push({feature:values,label:r.labelIndex,name:r.name,group:r.group,flip});}
+  status.textContent=`提取特徵 ${i+1}/${manifest.records.length}`;progress.value=(i+1)/manifest.records.length*.5;if(i%10===0)await tf.nextFrame();
+ }
+ const n=manifest.labels.length,size=train[0].feature.length;
+ // Fixed, balanced oversampling of training examples only. Validation is never oversampled.
+ let state=config.seed>>>0;const random=()=>{state=(Math.imul(1664525,state)+1013904223)>>>0;return state/4294967296;};
+ const buckets=Array.from({length:n},(_,i)=>train.filter(r=>r.label===i));const largest=Math.max(...buckets.map(b=>b.length));const balanced=[];
+ for(const b of buckets){const shuffled=[...b].sort(()=>random()-.5);for(let i=0;i<largest;i++)balanced.push(shuffled[i%shuffled.length]);}
+ const x=tf.tensor2d(balanced.map(r=>r.feature));const y=tf.oneHot(tf.tensor1d(balanced.map(r=>r.label),'int32'),n);const vx=tf.tensor2d(val.map(r=>r.feature));const vy=tf.oneHot(tf.tensor1d(val.map(r=>r.label),'int32'),n);
+ const head=tf.sequential({name:'clean_garment_head'});head.add(tf.layers.dense({inputShape:[size],units:100,activation:'relu',kernelInitializer:tf.initializers.glorotUniform({seed:config.seed})}));head.add(tf.layers.dense({units:n,activation:'softmax',kernelInitializer:tf.initializers.glorotUniform({seed:config.seed+1})}));head.compile({optimizer:tf.train.adam(config.learningRate),loss:'categoricalCrossentropy',metrics:['accuracy']});
+ let bestLoss=Infinity,bestWeights,bestEpoch=0,stale=0;const epochs=[];
+ await head.fit(x,y,{epochs:config.maxEpochs,batchSize:config.batchSize,shuffle:true,validationData:[vx,vy],callbacks:{onEpochEnd:async(epoch,m)=>{
+  epochs.push({epoch:epoch+1,...m});write(epochs.at(-1));status.textContent=`訓練第 ${epoch+1} 輪 · 驗證正確率 ${(m.val_acc*100).toFixed(1)}%`;progress.value=.5+(epoch+1)/config.maxEpochs*.5;
+  if(m.val_loss<bestLoss-1e-4){bestLoss=m.val_loss;bestEpoch=epoch+1;bestWeights?.forEach(w=>w.dispose());bestWeights=head.getWeights().map(w=>w.clone());stale=0;}else stale++;
+  if(stale>=config.patience)head.stopTraining=true;await tf.nextFrame();
+ }}});
+ head.setWeights(bestWeights);const pred=head.predict(vx);const probabilities=await pred.array();pred.dispose();const validation=val.map((r,i)=>({name:r.name,group:r.group,expected:manifest.labels[r.label],predicted:manifest.labels[probabilities[i].indexOf(Math.max(...probabilities[i]))],scores:probabilities[i]}));
+ const combined=tf.sequential({name:'clean_garment_v3'});combined.add(base);combined.add(head);let artifacts;await combined.save(tf.io.withSaveHandler(async a=>{artifacts=a;return {modelArtifactsInfo:{dateSaved:new Date(),modelTopologyType:'JSON'}};}));
+ const bytes=new Uint8Array(artifacts.weightData);let binary='';for(let i=0;i<bytes.length;i+=32768)binary+=String.fromCharCode(...bytes.subarray(i,i+32768));
+ const model={format:'layers-model',generatedBy:'TensorFlow.js '+tf.version.tfjs,convertedBy:null,modelTopology:artifacts.modelTopology,weightsManifest:[{paths:['weights.bin'],weights:artifacts.weightSpecs}]};
+ const metadata={tfjsVersion:tf.version.tfjs,modelName:'yixu-clean-garment-v3',timeStamp:new Date().toISOString(),labels:manifest.labels,imageSize:224};
+ const report={config,backend:tf.getBackend(),bestEpoch,bestLoss,epochs,counts:manifest.counts,validationCorrect:validation.filter(r=>r.expected===r.predicted).length,validationCount:validation.length,validation,baseModel:manifest.baseModel,baseFrozen:true,independent63UsedForTraining:false,splitMethod:manifest.splitMethod};
+ const result={model,metadata,weightsBase64:btoa(binary),report};const a=document.querySelector('#download');a.href=URL.createObjectURL(new Blob([JSON.stringify(result)],{type:'application/json'}));a.download='yixu-trained-v3.json';a.hidden=false;progress.value=1;status.textContent=`訓練完成 · 最佳第 ${bestEpoch} 輪 · 驗證 ${report.validationCorrect}/${report.validationCount}`;write({bestEpoch,bestLoss,validationCorrect:report.validationCorrect,validationCount:report.validationCount});
+}catch(e){status.textContent='訓練失敗：'+e.message;write({error:e.stack});document.querySelector('#start').disabled=false;}};
+</script></html>

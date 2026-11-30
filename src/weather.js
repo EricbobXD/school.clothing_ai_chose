@@ -1,3 +1,4 @@
+import {placeQueries} from './placeQueries.js';
 export function weatherLabel(code) {
   if([71,73,75,77,85,86].includes(code)) return '寒冷';
   if(code>=51) return '下雨';
@@ -9,8 +10,13 @@ async function readJSON(url,signal) {
   return response.json();
 }
 export async function searchPlaces(name,signal) {
-  const data=await readJSON('https://geocoding-api.open-meteo.com/v1/search?'+new URLSearchParams({name,count:'5',language:'zh',format:'json'}),signal);
-  return data.results || [];
+  for(const query of placeQueries(name)){
+    signal?.throwIfAborted();
+    const data=await readJSON('https://geocoding-api.open-meteo.com/v1/search?'+new URLSearchParams({...query,count:'5',language:'zh',format:'json'}),signal);
+    const results=(data.results || []).filter(place=>Number.isFinite(place.latitude)&&Number.isFinite(place.longitude));
+    if(results.length)return results;
+  }
+  return [];
 }
 export async function getWeather(latitude,longitude,signal) {
   const data=await readJSON('https://api.open-meteo.com/v1/forecast?'+new URLSearchParams({latitude,longitude,current:'temperature_2m,weather_code',timezone:'auto'}),signal);

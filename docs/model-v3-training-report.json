@@ -1,0 +1,140 @@
+{
+  "version": "garment-v3",
+  "date": "2026-12-01",
+  "cleaning": {
+    "originalFiles": 1105,
+    "exactDuplicateExtras": 121,
+    "quarantineUnique": 30,
+    "clean": 954
+  },
+  "counts": {
+    "Pant.short": {
+      "train": 40,
+      "validation": 10
+    },
+    "Pant.default": {
+      "validation": 46,
+      "train": 185
+    },
+    "Pant.skirt": {
+      "train": 120,
+      "validation": 30
+    },
+    "Shose": {
+      "train": 42,
+      "validation": 10
+    },
+    "Shirt.outside": {
+      "train": 182,
+      "validation": 45
+    },
+    "Shirt.default": {
+      "train": 115,
+      "validation": 29
+    },
+    "Other.decoration": {
+      "train": 80,
+      "validation": 20
+    }
+  },
+  "training": {
+    "config": {
+      "maxEpochs": 80,
+      "patience": 12,
+      "batchSize": 32,
+      "learningRate": 0.001,
+      "seed": 20261201
+    },
+    "backend": "webgl",
+    "bestEpoch": 3,
+    "bestLoss": 0.23443885147571564,
+    "counts": {
+      "Pant.short": {
+        "train": 40,
+        "validation": 10
+      },
+      "Pant.default": {
+        "validation": 46,
+        "train": 185
+      },
+      "Pant.skirt": {
+        "train": 120,
+        "validation": 30
+      },
+      "Shose": {
+        "train": 42,
+        "validation": 10
+      },
+      "Shirt.outside": {
+        "train": 182,
+        "validation": 45
+      },
+      "Shirt.default": {
+        "train": 115,
+        "validation": 29
+      },
+      "Other.decoration": {
+        "train": 80,
+        "validation": 20
+      }
+    },
+    "validationCorrect": 177,
+    "validationCount": 190,
+    "baseModel": "/models/garment-v2/model.json",
+    "baseFrozen": true,
+    "independent63UsedForTraining": false,
+    "splitMethod": "class-stratified SHA256 dedup + within-class pHash distance <=6 connected groups; same-product variants may remain undetected",
+    "sourceArtifact": "Downloads/yixu-trained-v3.json",
+    "trainingManifestSha256": "3ca1e3f89b682031786498766ba60ce811cb225b7ba68a51acb5191a021b0895",
+    "filesSha256": {
+      "model.json": "78bd42e8528292cac6ca9ee4cde1f0af5c3934579d82fcb67e94fd99b292892a",
+      "metadata.json": "104c3f7af57149695441a747c0a891b05577aa2353660bc5e2f66a4ef19d843f",
+      "weights.bin": "ae14922f42ea56d66bfda5129b0f78ad150d4efe67d714f7f880e0b0da09a6b2"
+    }
+  },
+  "independent63": {
+    "model": "garment-v3",
+    "count": 63,
+    "correct": 47,
+    "accuracy": 0.746031746031746,
+    "accepted": 39,
+    "acceptedCorrect": 34,
+    "acceptedAccuracy": 0.8717948717948718,
+    "confusion": {
+      "上衣": {
+        "上衣": 14,
+        "下身": 2,
+        "配件": 3,
+        "外套": 6
+      },
+      "下身": {
+        "下身": 16,
+        "配件": 3,
+        "外套": 1,
+        "上衣": 1
+      },
+      "外套": {
+        "外套": 11
+      },
+      "配件": {
+        "配件": 6
+      }
+    },
+    "missingTestCategories": [
+      "鞋子"
+    ],
+    "bottomSubtypeCorrect": 8,
+    "bottomSubtypeCount": 21
+  },
+  "autoApply": false,
+  "limitations": [
+    "Detected near duplicate groups separated; unidentified same-product views may remain",
+    "63-item set has no shoes and has been evaluated repeatedly",
+    "Bottom subtype performance did not improve"
+  ],
+  "references": [
+    "https://www.tensorflow.org/js/guide/models_and_layers",
+    "https://www.tensorflow.org/js/guide/train_models",
+    "https://www.tensorflow.org/js/guide/save_load"
+  ]
+}

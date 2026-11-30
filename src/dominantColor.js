@@ -38,12 +38,13 @@ export function analyzeColors(pixels, width = 0, height = 0) {
     if(cluster){cluster.weight+=bucket.weight;cluster.r+=bucket.r;cluster.g+=bucket.g;cluster.b+=bucket.b;cluster.edge+=bucket.edge;cluster.center+=bucket.center;}
     else clusters.push({...bucket,seed:color});
   }
-  const colors=clusters.sort((a,b)=>b.weight-a.weight).slice(0,2).map(cluster=>({
+  const allColors=clusters.sort((a,b)=>b.weight-a.weight).map(cluster=>({
     color:'#'+rgb(cluster).map(v=>Math.round(v).toString(16).padStart(2,'0')).join(''),
     share:cluster.weight/total,white:cluster.white,
     edgeShare:edgeWeight ? cluster.edge/edgeWeight : 0,
     centerShare:centerWeight ? cluster.center/centerWeight : 0,
   }));
+  const colors=allColors.slice(0,2);
   let primary=colors[0],reason='largest-color';
   const largestEdgeShare=edgeWeight ? Math.max(...clusters.map(cluster=>cluster.edge/edgeWeight)) : 0;
   const borderSuspected=primary && edgeWeight>0 && centerWeight>0
@@ -55,7 +56,13 @@ export function analyzeColors(pixels, width = 0, height = 0) {
     reason=primary.white ? 'white-border-suspected' : 'border-color-suspected';
     primary=colors[1];
   }
-  return {colors,primary:primary?.color || null,reason:primary?reason:'no-visible-pixels'};
+  const rgbHex=color=>[1,3,5].map(i=>parseInt(color.slice(i,i+2),16));
+  const main=primary?rgbHex(primary.color):[0,0,0];
+  const accents=allColors.filter(sample=>sample!==primary && sample.share>=0.015 && Math.hypot(...rgbHex(sample.color).map((v,i)=>v-main[i]))>=65 && (!edgeWeight || sample.centerShare>=0.015 && sample.centerShare>=sample.edgeShare*0.65));
+  const saturation=sample=>{const rgb=rgbHex(sample.color);return (Math.max(...rgb)-Math.min(...rgb))/255;};
+  accents.sort((a,b)=>(b.share*(1+saturation(b)*5))-(a.share*(1+saturation(a)*5)));
+  const secondary=accents[0]?.color || null;
+  return {colors,secondary,primary:primary?.color || null,reason:primary?reason:'no-visible-pixels'};
 }
 export function dominantColorFromPixels(pixels) { return analyzeColors(pixels).primary; }
 

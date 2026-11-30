@@ -14,7 +14,7 @@ test('模型結果只接受合法欄位，保留可編輯備註',async()=>{
   assert.equal(result.status,'predicted');
   assert.equal(result.fields.notes,'可能是襯衫');
   assert.equal(result.fields.id,undefined);
-  assert.equal(normalizePrediction({category:'上衣',fit:'不合法',color:'invalid'}).fit,undefined);
+  assert.equal(normalizePrediction({category:'上衣',fit:'不合法',color:'invalid'}).fit,'未設定');
 });
 test('模型錯誤或無效分類回報失敗，可保留原圖進行人工處理',async()=>{
   assert.equal((await classifyGarment(new Blob(),async()=>{throw new Error('offline');})).status,'failed');

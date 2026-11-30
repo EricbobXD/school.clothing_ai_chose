@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>衣序模型獨立測試</title><style>body{font:16px system-ui;max-width:1000px;margin:30px auto;padding:20px;background:#f5f1e9;color:#3d3529}button,a{padding:12px}table{border-collapse:collapse;width:100%;margin-top:20px}td,th{border:1px solid #dfd7c9;padding:8px;text-align:left}pre{white-space:pre-wrap}</style><h1>衣物模型獨立測試</h1><p>在此瀏覽器測試備份照片，不修改衣櫥、不上傳照片。此頁只供開發驗證。</p><button id="choose">選擇衣櫥測試備份</button><input type="file" id="backup" accept=".json" hidden><p id="status" role="status">尚未開始</p><pre id="summary"></pre><a id="download" hidden>下載測試報告</a><table><thead><tr><th>照片</th><th>人工標籤</th><th>模型首選</th><th>分數</th><th>建議資格</th></tr></thead><tbody id="rows"></tbody></table><script type="module">
+import {createGarmentPredictor} from '/src/teachableClassifier.js';
+import {parseWardrobeBackup} from '/src/wardrobeBackup.js';
+const requested=new URLSearchParams(location.search).get('model');
+const modelName=['garment-v2','garment-v3','garment-v4','garment-v5'].includes(requested)?requested:'garment-v3';
+const predictGarmentImage=createGarmentPredictor('/models/'+modelName+'/');
+const input=document.querySelector('#backup'),status=document.querySelector('#status');document.querySelector('#choose').onclick=()=>input.click();
+input.onchange=async()=>{try{
+ const items=parseWardrobeBackup(await input.files[0].text()),results=[];let correct=0,accepted=0,acceptedCorrect=0;const confusion={};document.querySelector('#rows').replaceChildren();
+ for(let i=0;i<items.length;i++){
+  status.textContent=`測試中 ${i+1}/${items.length}`;const item=items[i],url=URL.createObjectURL(item.blob),image=new Image();const start=performance.now();let prediction;
+  try{image.src=url;await image.decode();prediction=await predictGarmentImage(image);}finally{URL.revokeObjectURL(url);}
+  const a=prediction.assessment,ok=a.suggestedCategory===item.category;correct+=Number(ok);accepted+=Number(a.accepted);acceptedCorrect+=Number(ok&&a.accepted);confusion[item.category] ||= {};confusion[item.category][a.suggestedCategory]=(confusion[item.category][a.suggestedCategory]||0)+1;
+  results.push({name:item.name,expected:item.category,subtype:item.subtype,predicted:a.suggestedCategory,predictedSubtype:a.suggestedSubtype,subtypeScore:a.subtypeScore,subtypeAccepted:a.subtypeAccepted,score:a.score,margin:a.margin,accepted:a.accepted,correct:ok,ms:Math.round(performance.now()-start),candidates:a.candidates});
+  const tr=document.createElement('tr');for(const value of [item.name,item.category,a.suggestedCategory,(a.score*100).toFixed(1)+'%',a.accepted?'建議資格，待確認':'保留未分類']){const td=document.createElement('td');td.textContent=value;tr.append(td);}document.querySelector('#rows').append(tr);await new Promise(resolve=>requestAnimationFrame(resolve));
+ }
+ const report={model:modelName,count:items.length,correct,accuracy:correct/items.length,accepted,acceptedCorrect,acceptedAccuracy:accepted?acceptedCorrect/accepted:null,confusion,missingTestCategories:['上衣','下身','外套','鞋子','配件'].filter(c=>!items.some(i=>i.category===c)),results};
+ document.querySelector('#summary').textContent=JSON.stringify({...report,results:undefined},null,2);status.textContent='測試完成 '+items.length+' 件';const link=document.querySelector('#download');link.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));link.download='yixu-model-evaluation.json';link.hidden=false;
+}catch(error){status.textContent='測試失敗：'+error.message;status.setAttribute('role','alert');}};
+</script></html>

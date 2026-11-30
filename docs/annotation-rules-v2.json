@@ -1,0 +1,61 @@
+{
+  "version": "2.0.0",
+  "status": "New annotation standard; historical benchmark labels remain separately versioned",
+  "categoryRules": {
+    "Shirt.default": "T恤、襯衫、背心、套頭針織、套頭帽T／大學T；襯衫的前開扣不等同外套。",
+    "Shirt.outside": "夾克、風衣、西裝外套、鋪棉／羽絨、全開襟針織與全拉鍊罩穿外層；全開襟針織統一歸針織外套。",
+    "Pant.short": "有獨立褲襠與兩個褲管，褲腳不超過膝部下緣；及膝／中褲在模型類別仍屬短褲，另填 bottomLength=及膝。",
+    "Pant.default": "有獨立褲襠與兩個褲管，褲腳超過膝部下緣；七分、九分與全長皆屬此類，長度另外標記。",
+    "Pant.skirt": "獨立半身裙，外觀主體是一個連續裙擺；沒有足夠證據確認裙褲結構時不強行標記。",
+    "Shose": "鞋靴、涼鞋與拖鞋；僅腳、鞋底、修鞋局部、多人多雙不同款式拼圖須標記品質問題並覆核。",
+    "Other.decoration": "帽、包、腰帶、圍巾及飾品；不當作不認識衣物或背景照片的預設類別。"
+  },
+  "ambiguousPolicy": "裙褲、連身裙、連身褲、無法辨別褲襠的遮擋圖、多個不同類目標、無單一衣物場景照，進入隔離覆核，不混入七類訓練。",
+  "requiredEvidence": [
+    "source",
+    "sourceProductGroup",
+    "categoryLabel",
+    "reviewStatus",
+    "captureMode",
+    "background",
+    "targetCount",
+    "occlusion"
+  ],
+  "captureModes": [
+    "flat",
+    "hanger",
+    "worn",
+    "mannequin",
+    "unknown"
+  ],
+  "backgrounds": [
+    "plain",
+    "indoor-complex",
+    "outdoor-complex",
+    "unknown"
+  ],
+  "reviewStatus": [
+    "pending",
+    "confirmed",
+    "ambiguous",
+    "exclude"
+  ],
+  "unknownPolicy": "材質、保暖、實際尺寸、鞋底防滑與防水不能從外觀可靠確認時保留未設定。",
+  "splitPolicy": "同一商品、不同角度、不同裁切及壓縮副本屬同一群組；先切分，再只增強訓練資料。",
+  "collectionPlan": {
+    "priority": [
+      "短袖T恤",
+      "無袖背心",
+      "休閒短褲",
+      "短裙與長裙"
+    ],
+    "initialTargetPerType": 40,
+    "independentSourcesPerType": 3,
+    "targetModesPerType": [
+      "flat",
+      "hanger",
+      "worn"
+    ],
+    "note": "數量是下一批收集目標，不是精度保證。新來源保留一部分作全新測試；同商品不跨集合；增強圖不算新增來源。"
+  }
+}
