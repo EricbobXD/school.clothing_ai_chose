@@ -21,7 +21,7 @@ export function normalizeGarment(item){
  return Object.entries(next).every(([key,value])=>item[key]===value)?item:next;
 }
 
-export const occasions=['日常出門','上班通勤','朋友聚會','約會時光','戶外走走','上學','正式會議','婚禮宴會','運動健身','旅行','居家休息','表演派對'];
+export {occasions} from './occasionTaxonomy.js';
 export const layers=['不可套疊','內層','中層','外層'];
 export const occasionsOf=item=>Array.isArray(item.occasions)?item.occasions:item.occasion&&item.occasion!=='不限'?[item.occasion]:[];
 export function canCombine(items){

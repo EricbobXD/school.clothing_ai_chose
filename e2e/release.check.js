@@ -1,7 +1,8 @@
+import {APP_VERSION} from '../src/version.js';
 import {test,expect} from '@playwright/test';import path from 'node:path';
 test('GitHub Pages 子路徑載入實際模型、完整備份與版本',async({page,baseURL})=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));const failures=[];page.on('response',r=>{if(r.status()>=400)failures.push(r.url());});
- await page.goto(baseURL+'#closet');await expect(page.locator('footer').last()).toContainText('1.1.0');
+ await page.goto(baseURL+'#closet');await expect(page.locator('footer').last()).toContainText(APP_VERSION);
  const modelLoaded=page.waitForResponse(r=>r.url().endsWith('/models/garment-v7/model.json')&&r.status()===200);
  await page.getByRole('button',{name:/＋ (新增衣物|加入第一件衣物)/}).click();await page.locator('.add-dialog input[multiple]').setInputFiles(path.resolve('e2e/fixtures/top.png'));
  await modelLoaded;await expect(page.locator('.classification-review-dialog')).toBeVisible({timeout:90000});await page.getByRole('button',{name:'稍後確認',exact:true}).click();

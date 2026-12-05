@@ -3299,13 +3299,13 @@ body {
   }
 }
 @keyframes region-error-shake {
-  0%,100% {
+  0%, 100% {
     transform: translateX(0);
   }
-  10%,30%,50%,70% {
+  10%, 30%, 50%, 70% {
     transform: translateX(-10px);
   }
-  20%,40%,60%,80% {
+  20%, 40%, 60%, 80% {
     transform: translateX(10px);
   }
   90% {
@@ -3313,7 +3313,7 @@ body {
   }
 }
 @keyframes region-error-red {
-  0%,75% {
+  0%, 75% {
     background-color: #fff0ef;
     border-color: #c83f36;
     box-shadow: 0 0 0 2px #c83f3630;

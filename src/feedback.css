@@ -1,0 +1,45 @@
+.info-page.feedback-page { width:100%; max-width:1100px; margin:0 auto; padding:34px 0 48px; }
+.feedback-page .feedback-heading { display:block; max-width:none; padding:0; margin:0 0 22px; border:0; }
+.feedback-heading h1 { margin:0 0 10px; font-size:30px; line-height:1.5; }
+.feedback-heading > p { color:#695c4c; font-size:14px; line-height:1.8; }
+.feedback-page .feedback-heading .eyebrow { font-size:10px; margin-bottom:10px; }
+.feedback-steps { display:flex; gap:24px; padding:0 0 22px; margin:0 0 24px; list-style:none; border-bottom:1px solid #ded4c4; }
+.feedback-steps li { display:flex; align-items:center; gap:8px; font-size:13px; color:#716351; }
+.feedback-steps li span { display:grid; place-items:center; width:26px; height:26px; border-radius:50%; background:#eee6d8; flex-shrink:0; }
+.feedback-steps li[aria-current] { color:#473724; font-weight:600; }
+.feedback-steps li[aria-current] span { background:#796143; color:white; }
+.feedback-layout { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(230px,1fr); gap:28px; align-items:start; }
+.feedback-page .feedback-form { max-width:none; width:100%; padding:28px; margin:0; background:#fff; border:1px solid #e5dccf; border-radius:22px; }
+.feedback-page .feedback-form > label { margin:20px 0 8px; font-size:14px; font-weight:500; }
+.feedback-form > label > span { font-size:11px; color:#695c4c; margin-left:6px; }
+.feedback-page .feedback-form input:not([type=radio]), .feedback-page .feedback-form textarea { margin:0; width:100%; font:inherit; font-size:14px; line-height:1.7; background:#fff; border:1px solid #d7cbb9; border-radius:10px; padding:12px; box-sizing:border-box; }
+.feedback-page .feedback-form textarea { min-height:170px; resize:vertical; }
+.feedback-types { border:0; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+.feedback-types legend { margin-bottom:10px; font-size:14px; }
+.feedback-types label { display:flex; align-items:center; gap:7px; margin:0; padding:9px 11px; border:1px solid #dfd4c3; border-radius:10px; min-height:44px; cursor:pointer; }
+.feedback-types input { accent-color:#796143; width:16px; min-height:0; margin:0; padding:0; }
+.feedback-types label span { margin:0; font-size:13px; color:#594832; }
+.feedback-types .is-selected { background:#f0e6d5; border-color:#a88a62; }
+.feedback-field-hint, .feedback-body-meta p { font-size:12px; color:#695c4c; line-height:1.7; margin:6px 0 0; }
+.feedback-body-meta { display:flex; align-items:start; gap:12px; justify-content:space-between; margin-bottom:18px; }
+.feedback-body-meta span { font-size:11px; color:#695c4c; white-space:nowrap; margin-top:6px; }
+.feedback-privacy { font-size:12px; line-height:1.8; color:#695c4c; padding:12px 14px; border-radius:10px; background:#f7f3ed; margin:18px 0; }
+.feedback-guide { padding:22px 0; color:#695c4c; }
+.feedback-guide h2 { font:600 17px 'Noto Sans TC',sans-serif; letter-spacing:0; color:#473724; }
+.feedback-guide p, .feedback-guide li { font-size:13px; line-height:1.9; }
+.feedback-guide > p { margin:14px 0 6px; }
+.feedback-guide ul { padding-left:20px; margin:0 0 24px; }
+.feedback-guide-note { border-top:1px solid #dcd0bc; padding-top:20px; }
+.feedback-guide-note strong { font-size:14px; }
+.feedback-guide-note p { margin:8px 0; }
+.feedback-preview { margin-top:26px; padding-top:22px; border-top:1px solid #ded4c4; }
+.feedback-preview h2 { font:600 18px 'Noto Sans TC',sans-serif; margin-bottom:16px; letter-spacing:0; }
+.feedback-preview h3 { font-size:15px; overflow-wrap:anywhere; }
+.feedback-preview pre { white-space:pre-wrap; overflow-wrap:anywhere; font:14px/1.8 'Noto Sans TC',sans-serif; color:#473724; padding:14px; background:#f7f3ed; border-radius:10px; }
+.feedback-preview p { font-size:12px; line-height:1.8; color:#695c4c; }
+.feedback-preview-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+.feedback-preview-actions > * { min-height:44px; white-space:normal; font-size:13px; }
+.feedback-error { color:#a52b23; font-size:13px; line-height:1.7; }
+@media(max-width:700px) { .feedback-layout { grid-template-columns:1fr; gap:12px; } .feedback-guide { padding:10px 6px; } .feedback-page .feedback-form { padding:20px; border-radius:18px; } .feedback-steps { gap:10px; justify-content:space-between; } .feedback-steps li { font-size:11px; gap:5px; } .feedback-steps li span { width:22px; height:22px; } .feedback-heading h1 { font-size:27px; } .feedback-page .feedback-form input:not([type=radio]), .feedback-page .feedback-form textarea { font-size:16px; } }
+
+.feedback-page .feedback-form [aria-invalid=true] { border-color:#a52b23; }

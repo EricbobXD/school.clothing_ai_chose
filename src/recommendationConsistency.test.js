@@ -28,9 +28,9 @@ test('配件依情境選用，不自動加入未知配件或日常圍巾；指�
  assert.ok(buildRecommendation({...data,environment:'戶外活動'},[],0,[...basics,hat]).items.some(x=>x.id==='hat'));
  const pinned=buildRecommendation(data,[scarf],0,[...basics,scarf]);assert.ok(pinned.items.some(x=>x.id==='scarf'));assert.ok(pinned.warnings.some(x=>/指定或替換的配件/.test(x)));
 });
-test('受限範圍無相符下身不能解鎖比例，預設與翻牌解析一致',()=>{
+test('受限範圍不足只改變可用性，不重設比例偏好',()=>{
  const wardrobe=[item('female-high','下身',{styleCategory:'女款',waist:'高腰'}),item('male-straight','下身',{styleCategory:'男款',silhouette:'直筒'})];
- assert.deepEqual(availableProportions(wardrobe,'偏男款'),['自然','平衡肩線']);assert.equal(resolveProportion('拉長比例',wardrobe,'偏男款'),'自然');assert.ok(availableProportions(wardrobe,'偏女款').includes('凸顯腰線'));
+ assert.deepEqual(availableProportions(wardrobe,'偏男款'),['自然','平衡肩線']);assert.equal(resolveProportion('拉長比例',wardrobe,'偏男款'),'拉長比例');assert.ok(availableProportions(wardrobe,'偏女款').includes('凸顯腰線'));
 });
 test('第二套有合適替代才更換一至兩件，固定單品不動',()=>{
  const wardrobe=[...basics,item('top2','上衣'),item('bottom2','下身')];

@@ -15,7 +15,7 @@ export function validHistoryEntry(e){
   if(!record(e)||![undefined,1,2].includes(e.version)||!text(e.id,128)||!e.id||!text(e.createdAt,50)||!Number.isFinite(Date.parse(e.createdAt))||e.updatedAt!=null&&(!text(e.updatedAt,50)||!Number.isFinite(Date.parse(e.updatedAt))))return false;
   const r=e.result,d=r?.data;
   if(!record(d)||Object.values(d).some(v=>!text(v,1000))||!['晴朗','陰天','下雨','寒冷'].includes(d.weather)||d.temperature===''||!Number.isFinite(Number(d.temperature))||Number(d.temperature)<-30||Number(d.temperature)>50)return false;
-  if(!['日常出門','上班通勤','朋友聚會','約會時光','戶外走走'].includes(d.occasion)||!['放鬆自在','俐落自信','溫柔沉靜','活力亮眼'].includes(d.mood)||!['一般情境','室內冷氣','戶外活動'].includes(d.environment))return false;
+  if(!occasions.includes(d.occasion)||!['放鬆自在','俐落自信','溫柔沉靜','活力亮眼'].includes(d.mood)||!['一般情境','室內冷氣','戶外活動'].includes(d.environment))return false;
   if(d.mode!=null&&!['wardrobe','explore'].includes(d.mode)||['customActivity','customStyle'].some(k=>d[k]!=null&&!text(d[k],200)))return false;
   if(d.mode==='explore'&&(r.fixed?.length!==0||r.proposals?.some(p=>p.items?.length!==0||p.pieces?.length<2||p.pieces?.some(x=>x.item!=null))))return false;
   const profile=normalizeProfile(d);if(Object.keys(profile).some(k=>d[k]!==profile[k]))return false;

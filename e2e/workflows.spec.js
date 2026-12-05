@@ -109,3 +109,43 @@ test('完整備份跨全新儲存區還原衣物、偏好與紀錄',async({page,
  await target.goto(new URL('/e2e/harness.html#outfits',page.url()).href);await expect(target.locator('.outfit').first()).toContainText('top.png');await target.getByRole('button',{name:'套用這次設定',exact:true}).click();await expect(target.locator('[name="height"]')).toHaveValue('175');await expect(target.locator('[name="customActivity"]')).toHaveValue('復古主題聚會');await expect(target.locator('[name="temperature"]')).toHaveValue('');
  }finally{await isolated.close();}
 });
+
+test('情境範本先預覽、可改寫，保留天氣與個人偏好並完整存回歷史',async({page})=>{
+ await page.setViewportSize({width:390,height:844});await page.goto('/e2e/harness.html#studio');
+ await page.locator('[name="mode"]').selectOption('explore');await page.locator('[name="height"]').fill('175');await page.locator('[name="customActivity"]').fill('我的原活動');
+ await page.getByRole('button',{name:'改用手動設定',exact:true}).click();await page.getByRole('spinbutton',{name:'氣溫 °C',exact:true}).fill('25');await page.getByRole('button',{name:'套用天氣',exact:true}).click();
+ const before=await page.evaluate(()=>localStorage.getItem('yixu-personal-settings-v1'));
+ await page.locator('.occasion-templates > summary').click();await page.getByRole('button',{name:'戶外散步',exact:true}).click();await expect(page.locator('[name="customActivity"]')).toHaveValue('我的原活動');
+ await expect(page.locator('.occasion-template-preview')).toContainText('防曬');await expect(page.locator('.occasion-templates')).toHaveScreenshot('occasion-template-mobile.png',{animations:'disabled'});await page.getByRole('button',{name:'套用這個範本',exact:true}).click();
+ await expect(page.locator('[name="occasion"]')).toHaveValue('戶外走走');await expect(page.locator('[name="environment"]:checked')).toHaveValue('戶外活動');await expect(page.locator('[name="height"]')).toHaveValue('175');await expect(page.locator('[name="temperature"]')).toHaveValue('25');expect(await page.evaluate(()=>localStorage.getItem('yixu-personal-settings-v1'))).toBe(before);
+ const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(result.violations.map(x=>x.id)).toEqual([]);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await page.getByRole('button',{name:/^產生風格靈感/}).click();await expect(page.locator('.outfit').first()).toContainText('情境小練習');const saved=(await history(page))[0];await page.reload();await page.getByRole('button',{name:'套用這次設定',exact:true}).click();for(const key of ['occasion','mood','customActivity','customStyle'])await expect(page.locator('[name="'+key+'"]')).toHaveValue(saved.result.data[key]);await expect(page.locator('[name="temperature"]')).toHaveValue('');
+ await page.locator('[name="customActivity"]').fill('自訂活動');await expect(page.locator('[name="customActivity"]')).toHaveValue('自訂活動');
+});
+
+for(const width of [1280,390])test('回饋頁預覽、修改、長內容與無障礙 '+width,async({page})=>{
+ await page.setViewportSize({width,height:900});await page.goto('/e2e/harness.html#feedback');
+ await expect(page.locator('.feedback-page')).toHaveScreenshot('feedback-'+width+'.png',{animations:'disabled'});
+ await page.getByLabel('主旨 必填',{exact:true}).fill('   ');await page.getByLabel('回饋內容 必填',{exact:true}).fill('內容');await page.getByRole('button',{name:'預覽回饋',exact:false}).click();await expect(page.getByRole('alert')).toContainText('不能只有空白');await expect(page.locator('#feedback-subject')).toBeFocused();
+ await page.getByRole('radio',{name:'功能建議',exact:true}).check();await page.locator('#feedback-subject').fill('旅行範本');await page.locator('#feedback-body').fill('希望能依天數安排衣物。');await page.getByRole('button',{name:'預覽回饋',exact:false}).click();await expect(page.locator('#feedback-preview-title')).toBeFocused();
+ const link=page.getByRole('link',{name:'前往 GitHub 確認送出 ↗',exact:true});const url=new URL(await link.getAttribute('href'));expect(url.searchParams.get('title')).toBe('[功能建議] 旅行範本');expect(url.searchParams.get('body')).toContain('希望能依天數安排衣物。');
+ const result=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(result.violations.map(x=>({id:x.id,nodes:x.nodes.map(n=>n.target)}))).toEqual([]);
+ await page.locator('#feedback-body').fill('衣'.repeat(4000));await expect(page.locator('.feedback-preview')).toHaveCount(0);await page.getByRole('button',{name:'預覽回饋',exact:false}).click();await expect(page.locator('.feedback-long-note')).toBeVisible();const longUrl=new URL(await page.getByRole('link',{name:'開啟 GitHub 並貼上內容 ↗',exact:true}).getAttribute('href'));expect(longUrl.searchParams.has('body')).toBe(false);await expect(page.locator('.feedback-preview pre')).toContainText('衣'.repeat(4000));await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async()=>{throw Error('denied');}}}));await page.getByRole('button',{name:'複製回饋內容',exact:true}).click();await expect(page.locator('.feedback-preview [role="status"]')).toContainText('手動複製');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
+
+test('意圖解析與上學範本對齊，新的場合可以保存回看',async({page})=>{
+ await page.goto('/e2e/harness.html#studio');await page.locator('[name="mode"]').selectOption('explore');
+ await page.locator('[name="customStyle"]').fill('非正式休閒');await expect(page.locator('.brief-preview [role=status]')).toContainText('柔和簡約');
+ await page.locator('[name="customStyle"]').fill('不要暗黑但想復古');await expect(page.locator('.brief-preview [role=status]')).toContainText('文字規則參考：復古');
+ await page.locator('.occasion-templates > summary').click();await page.getByRole('button',{name:'日常上課',exact:true}).click();await page.getByRole('button',{name:'套用這個範本',exact:true}).click();await expect(page.locator('[name="occasion"]')).toHaveValue('上學');
+ await page.getByRole('button',{name:'改用手動設定',exact:true}).click();await page.getByRole('spinbutton',{name:'氣溫 °C',exact:true}).fill('25');await page.getByRole('button',{name:'套用天氣',exact:true}).click();await page.getByRole('button',{name:/^產生風格靈感/}).click();await page.reload();await expect(page.locator('.history-parameters')).toContainText('場合：上學');await page.getByRole('button',{name:'套用這次設定',exact:true}).click();await expect(page.locator('[name="occasion"]')).toHaveValue('上學');
+});
+test('比例偏好跨範圍、刪衣與刷新保留；中性探索保留裙款',async({page})=>{
+ await page.goto(start);await upload(page);await page.getByRole('button',{name:'編輯衣物 bottom.png',exact:true}).click();
+ await page.locator('.garment-fields label').filter({hasText:'腰位'}).locator('select').selectOption('高腰');await page.locator('.garment-fields label').filter({hasText:'衣物款式'}).locator('select').selectOption('女款');await page.getByRole('button',{name:'確認衣物資料',exact:true}).click();
+ await page.goto('/e2e/harness.html#studio');const flip=page.getByRole('button',{name:/^切換比例/});await flip.click();await flip.click();await expect(page.locator('[name="shape"]')).toHaveValue('凸顯腰線');await expect(page.locator('.proportion-availability')).toContainText('1');
+ await page.locator('[name="styleRange"]').selectOption('中性');await expect(page.locator('.proportion-availability')).toContainText('偏好已保留');await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('yixu-personal-settings-v1')).shape)).toBe('凸顯腰線');
+ await page.goto(start);await page.getByRole('button',{name:'編輯衣物 bottom.png',exact:true}).click();await page.getByRole('button',{name:'移除此衣物',exact:true}).click();await page.goto('/e2e/harness.html#studio');await page.reload();await expect(page.locator('[name="shape"]')).toHaveValue('凸顯腰線');await expect(page.locator('.proportion-availability')).toContainText('偏好已保留');
+ await page.locator('[name="mode"]').selectOption('explore');await expect(page.locator('.proportion-availability')).toContainText('不要求已有衣物');await page.locator('[name="customStyle"]').fill('復古');
+ await page.getByRole('button',{name:'改用手動設定',exact:true}).click();await page.getByRole('spinbutton',{name:'氣溫 °C',exact:true}).fill('25');await page.getByRole('button',{name:'套用天氣',exact:true}).click();await page.getByRole('button',{name:/^產生風格靈感/}).click();await page.locator('.alternative > summary').click();await expect(page.locator('.alternative .inspiration-pieces')).toContainText('A 字裙');const saved=(await history(page))[0];expect(saved.result.data.shape).toBe('凸顯腰線');expect(saved.result.data.styleRange).toBe('中性');
+});

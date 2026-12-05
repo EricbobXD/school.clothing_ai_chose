@@ -122,3 +122,16 @@
     padding: 12px;
   }
 }
+
+.occasion-templates { margin-bottom: 18px; border: 1px solid #e3d7c6; border-radius: 14px; padding: 12px 14px; background: #faf7f1; }
+.occasion-templates > summary { cursor: pointer; font-size: 14px; font-weight: 600; line-height: 1.6; min-height: 30px; }
+.occasion-templates p, .occasion-templates li { font-size: 13px; line-height: 1.8; color: #62513b; overflow-wrap: anywhere; }
+.occasion-templates > p { margin: 10px 0; }
+.occasion-template-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+.occasion-template-grid button { min-height: 44px; padding: 8px; white-space: normal; font-size: 13px; }
+.occasion-template-grid button[aria-pressed=true] { background: #e9dcc4; color: #463723; border-color: #ab8c61; }
+.occasion-template-preview h4 { margin: 16px 0 8px; font-size: 14px; }
+.occasion-template-preview ul { margin: 0 0 12px; padding-left: 20px; }
+.occasion-template-preview p { margin: 10px 0; }
+.occasion-template-preview > button { min-height: 44px; }
+@media(max-width:600px) { .occasion-template-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }

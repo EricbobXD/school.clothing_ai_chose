@@ -1,3 +1,4 @@
+import {matchesOccasion,isFormalOccasion,isActiveOccasion} from './occasionTaxonomy.js';
 import {briefScore} from './stylingBrief.js';
 import {comfortPlan,matchesWear} from './comfortPreferences.js';
 import {matchesPreference} from './profilePreferences.js';
@@ -22,10 +23,10 @@ export function accessoryRelevant(item,data){
  if(item.category!=='配件')return false;
  switch(item.subtype){
   case '包袋':return true;
-  case '帽子':return data.weather==='晴朗'&&(data.environment==='戶外活動'||data.occasion==='戶外走走');
+  case '帽子':return data.weather==='晴朗'&&(data.environment==='戶外活動'||isActiveOccasion(data.occasion));
   case '圍巾':return comfortPlan(data).actualCold;
   case '腰帶':return data.shape==='凸顯腰線';
-  case '首飾':return ['朋友聚會','約會時光'].includes(data.occasion)||data.mood==='活力亮眼';
+  case '首飾':return ['朋友聚會','約會時光','表演派對','婚禮宴會'].includes(data.occasion)||data.mood==='活力亮眼';
   default:return false;
  }
 }
@@ -34,7 +35,7 @@ const distance=(a,b)=>Math.hypot(...rgb(a).map((v,i)=>v-rgb(b)[i]));
 function itemScore(item,data,palette){
  const comfort=comfortPlan(data);let score=briefScore(item,data)-Math.min(...palette.map(color=>distance(item.color,color)))/100;
  if(item.thickness===comfort.targetThickness)score+=6;
- if(occasionsOf(item).includes(data.occasion))score+=5;
+ if(matchesOccasion(occasionsOf(item),data.occasion))score+=5;
  if(!occasionsOf(item).length)score+=1;
  if(matchesPreference(item,data.shape))score+=3;
  if(matchesWear(item,data.wear))score+=3;
@@ -42,8 +43,8 @@ function itemScore(item,data,palette){
  if(data.shape==='拉長比例'&&item.category==='下身'&&['九分','全長'].includes(item.bottomLength))score+=1;
  if(data.environment==='戶外活動'&&['自然','寬鬆'].includes(item.fit))score+=2;
  if(item.category==='鞋子'){
-  if(data.environment==='戶外活動'||data.occasion==='戶外走走')score+=item.subtype==='運動鞋'?6:item.subtype==='休閒鞋'?4:0;
-  if(data.occasion==='上班通勤'&&item.subtype==='皮鞋')score+=3;
+  if(data.environment==='戶外活動'||isActiveOccasion(data.occasion))score+=item.subtype==='運動鞋'?6:item.subtype==='休閒鞋'?4:0;
+  if(isFormalOccasion(data.occasion)&&item.subtype==='皮鞋')score+=3;
  }
  return score;
 }

@@ -1,3 +1,5 @@
+import {occasionNotes,isFormalOccasion} from './occasionTaxonomy.js';
+import {templateGuidance} from './occasionTemplates.js';
 import {interpretBrief} from './stylingBrief.js';
 import {selectConsistentItems,outerwearPlan,accessoryRelevant} from './recommendationPolicy.js';
 import {comfortPlan,matchesWear,comfortExplanation} from './comfortPreferences.js';
@@ -15,7 +17,7 @@ export function buildRecommendation(data, fixed, variant, wardrobe = [],options=
   const temperature = Number(data.temperature);
   const cold = comfortPlan(data).actualCold;
   const warm = temperature >= 28 && !cold;
-  const formal = data.occasion === '上班通勤';
+  const formal = isFormalOccasion(data.occasion);
   const fixedItems=Array.isArray(fixed)?fixed:fixed?[fixed]:[];
   if(fixedItems.some(item=>!matchesStyleRange(item,data.styleRange)))throw new Error('指定衣物不符合目前穿著範圍，請修改款式標籤或調整範圍。');
   wardrobe=wardrobe.filter(item=>matchesStyleRange(item,data.styleRange));
@@ -30,7 +32,7 @@ export function buildRecommendation(data, fixed, variant, wardrobe = [],options=
   const heightNote = data.height ? heightGuidance(data.height) : '';
   const weatherNote = cold ? '以可增減的保暖層次為主，注意頸部與腳部保暖。' : warm ? '優先選擇輕薄透氣的布料，外出留意防曬。' : '使用輕量層次，方便因應室內外溫差。';
   const rainNote = data.weather === '下雨' ? '雨天搭配防滑鞋底與方便收納的雨具，避免拖地褲長。' : data.weather === '晴朗' ? '戶外可加帽子或其他防曬配件。' : '';
-  const occasionNote = {'日常出門':'以好走的鞋款與輕便包袋完成日常造型。','上班通勤':'用整齊領口、俐落褲線與簡單包袋，增加正式感。','朋友聚會':'以一件特色配件增加造型記憶點。','約會時光':'利用柔和層次與細節配件，保留舒適也多一點精緻。','戶外走走':'選擇活動空間充足的版型、好走的鞋與輕便背包。'}[data.occasion];
+  const occasionNote = occasionNotes[data.occasion];
   const moodNote = {'放鬆自在':'以低彩度自然色和柔軟材質營造自在感。','俐落自信':'以深淺對比與簡潔線條增加俐落感。','溫柔沉靜':'以柔和色階和細緻層次呈現沉靜氣氛。','活力亮眼':'選一個亮色作重點，其餘單品保持簡潔。'}[data.mood];
   const categories = ['上衣','下身','外套','鞋子','配件'].filter(category=>['上衣','下身'].includes(category)||items.some(item=>item.category===category)||(category==='外套'&&outerwearPlan(data).critical));
   const defaults = {上衣:top,下身:bottom,外套:outer};
@@ -60,7 +62,7 @@ export function buildRecommendation(data, fixed, variant, wardrobe = [],options=
   const fitEvidence=data.shape && data.shape!=='自然' ? fitMatches.length
     ? `本套已選用符合「${data.shape}」的衣物：${fitMatches.map(item=>item.name).join('、')}。`
     : fixedBottom ? `本套保留你指定的「${fixedBottom.name}」，其版型未符合「${data.shape}」標籤。` : wardrobeMatches.length ? `衣櫥有符合「${data.shape}」的版型；本套綜合天氣、場合與提案變化，選用了其他單品。` : `衣櫥目前沒有符合「${data.shape}」的已標記版型；本套先依天氣與場合挑選，以上版型方向供試穿參考。` : '';
-  return {rulesVersion:'rules-v2',items,pieces,palette,warnings,limitations:recommendationLimitations(items,wardrobe,data),title:variant ? '提案 02 / 換個角度的日常' : '提案 01 / 剛剛好的你',description:pieces.map(piece => piece.item?piece.label:'建議補充：'+piece.label).join(' ＋ '),fit:fit+' '+heightNote+' '+fitEvidence+(data.shape==='拉長比例'?' 衣長依已填標籤排序；未填部分與色彩延續仍為穿法建議。':''),weather:weatherNote+rainNote+" "+comfortExplanation(data,items,wardrobe),context:occasionNote+moodNote+(brief.summary?" "+brief.summary+" "+brief.notice:""),missing,searches};
+  return {rulesVersion:'rules-v2',items,pieces,palette,warnings,limitations:recommendationLimitations(items,wardrobe,data),title:variant ? '提案 02 / 換個角度的日常' : '提案 01 / 剛剛好的你',description:pieces.map(piece => piece.item?piece.label:'建議補充：'+piece.label).join(' ＋ '),fit:fit+' '+heightNote+' '+fitEvidence+(data.shape==='拉長比例'?' 衣長依已填標籤排序；未填部分與色彩延續仍為穿法建議。':''),weather:weatherNote+rainNote+" "+comfortExplanation(data,items,wardrobe),context:occasionNote+moodNote+templateGuidance(data)+(brief.summary?" "+brief.summary+" "+brief.notice:""),missing,searches};
 }
 export function replaceRecommendationItem(data,current,targetId,replacementId,wardrobe,fixedIds=[]){
  if(fixedIds.includes(targetId))throw new Error('這件是指定單品，請先解除指定再更換。');
