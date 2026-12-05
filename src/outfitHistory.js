@@ -1,5 +1,6 @@
 import {categories,dimensions,fitsFor,subtypesFor,occasions,layers} from './garmentSchema.js';
 import {normalizeProfile} from './profileStore.js';
+export const HISTORY_LIMIT=10;
 export const HISTORY_KEY='yixu-outfit-history-v1';
 const text=(v,max=4000)=>typeof v==='string'&&v.length<=max;
 const record=v=>v&&typeof v==='object'&&!Array.isArray(v);
@@ -13,6 +14,7 @@ const item=v=>record(v)&&text(v.id,128)&&v.id.length>0&&text(v.name,500)&&catego
 export function validHistoryEntry(e){
  try{
   if(!record(e)||![undefined,1,2].includes(e.version)||!text(e.id,128)||!e.id||!text(e.createdAt,50)||!Number.isFinite(Date.parse(e.createdAt))||e.updatedAt!=null&&(!text(e.updatedAt,50)||!Number.isFinite(Date.parse(e.updatedAt))))return false;
+  if(e.revision!=null&&(!Number.isSafeInteger(e.revision)||e.revision<1))return false;
   const r=e.result,d=r?.data;
   if(!record(d)||Object.values(d).some(v=>!text(v,1000))||!['晴朗','陰天','下雨','寒冷'].includes(d.weather)||d.temperature===''||!Number.isFinite(Number(d.temperature))||Number(d.temperature)<-30||Number(d.temperature)>50)return false;
   if(!occasions.includes(d.occasion)||!['放鬆自在','俐落自信','溫柔沉靜','活力亮眼'].includes(d.mood)||!['一般情境','室內冷氣','戶外活動'].includes(d.environment))return false;
@@ -25,11 +27,11 @@ export function validHistoryEntry(e){
  }catch{return false;}
 }
 export function readOutfitHistory(storage){
- try{storage??=globalThis.localStorage;const entries=JSON.parse(storage.getItem(HISTORY_KEY)||'[]');return Array.isArray(entries)?entries.filter(validHistoryEntry).slice(0,5).map(e=>({...e,version:2})):[];}catch{return [];}
+ try{storage??=globalThis.localStorage;const entries=JSON.parse(storage.getItem(HISTORY_KEY)||'[]');return Array.isArray(entries)?entries.filter(validHistoryEntry).slice(0,HISTORY_LIMIT).map(e=>({...e,version:2})):[];}catch{return [];}
 }
 export function packOutfit(result,context,previous){
  const now=new Date().toISOString();
- const entry={version:2,id:previous?.id||crypto.randomUUID(),createdAt:previous?.createdAt||now,updatedAt:now,context:{...context},result:JSON.parse(JSON.stringify(result,(key,value)=>['blob','url','thumbnail','thumbnailUrl','changed','unavailable'].includes(key)?undefined:value))};
+ const entry={version:2,revision:(previous?.revision||0)+1,id:previous?.id||crypto.randomUUID(),createdAt:previous?.createdAt||now,updatedAt:now,context:{...context},result:JSON.parse(JSON.stringify(result,(key,value)=>['blob','url','thumbnail','thumbnailUrl','changed','unavailable'].includes(key)?undefined:value))};
  if(!validHistoryEntry(entry))throw Error('穿搭紀錄格式不完整，無法儲存。');return entry;
 }
 export function restoreOutfit(entry,wardrobe){

@@ -26,7 +26,7 @@ export const deleteItem = id => transaction('readwrite',store=>store.delete(id))
 export const clearWardrobe = () => transaction('readwrite',store=>store.clear());
 
 // Read and merge inside one transaction, including across browser tabs.
-export async function patchItem(id,patch){
+export async function patchItem(id,patch,{expected}={}){
   const db=await openDatabase();
   return new Promise((resolve,reject)=>{
     const tx=db.transaction('items','readwrite'),store=tx.objectStore('items');
@@ -35,6 +35,7 @@ export async function patchItem(id,patch){
     request.onsuccess=()=>{
       const current=request.result;
       if(!current){error=new Error('衣物已在其他分頁移除。');tx.abort();return;}
+      if(expected){const changed=Object.keys(expected).filter(key=>JSON.stringify(current[key])!==JSON.stringify(expected[key]));if(changed.length){error=Error('其他分頁已修改相同欄位，這次修改尚未保存。');error.code='FIELD_CONFLICT';error.fields=changed;error.current=current;tx.abort();return;}}
       if(patch.reviewed===true&&(patch.category??current.category)==='未分類'){error=new Error('請先選擇分類。');tx.abort();return;}
       const {url,thumbnailUrl,blob,id:ignored,occasionToggle,...fields}=patch;
       if('name' in fields){try{fields.name=renamePatch(fields.name).name;}catch(cause){error=cause;tx.abort();return;}}
@@ -86,4 +87,15 @@ export async function patchItemsBatch(expected,draft){
 // Thumbnail caching is derived data: merge against the latest item without changing edit revisions.
 export async function cacheThumbnail(id,thumbnail){
  const db=await openDatabase();return new Promise((resolve,reject)=>{const tx=db.transaction('items','readwrite'),store=tx.objectStore('items');let cached=false;const r=store.get(id);r.onsuccess=()=>{if(r.result&&!r.result.thumbnail){try{store.put({...r.result,thumbnail});cached=true;}catch{tx.abort();}}};tx.oncomplete=()=>{db.close();resolve(cached);};tx.onabort=tx.onerror=()=>{db.close();reject(tx.error);};});
+}
+
+// Review is an all-or-nothing write against the versions displayed in the review dialog.
+export async function saveReviewedItems(records,expected){
+ if(!records.length||new Set(records.map(x=>x.id)).size!==records.length)throw Error('請選擇不重複的衣物。');
+ const snapshots=new Map(expected.map(x=>[x.id,x.revision||0])),db=await openDatabase();
+ return new Promise((resolve,reject)=>{const tx=db.transaction('items','readwrite'),store=tx.objectStore('items'),saved=[];let error;
+ for(const record of records){const request=store.get(record.id);request.onsuccess=()=>{try{const current=request.result;if(!current||!snapshots.has(record.id)||(current.revision||0)!==snapshots.get(record.id)){error=Error('衣物已在其他分頁修改，請關閉確認畫面後重新檢查。');error.code='FIELD_CONFLICT';tx.abort();return;}
+ const {url,thumbnailUrl,blob,thumbnail,...fields}=record;const next={...current,...fields,revision:(current.revision||0)+1,updatedAt:new Date().toISOString()};store.put(next);saved.push(next);
+ }catch(cause){error=cause;tx.abort();}};}
+ tx.oncomplete=()=>{db.close();resolve(saved);};tx.onabort=tx.onerror=()=>{db.close();reject(error||tx.error||Error('分類確認未儲存'));};});
 }

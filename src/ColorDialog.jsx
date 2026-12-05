@@ -3,7 +3,7 @@ import {extractColorAnalysis} from './dominantColor.js';
 import {pulseError} from './errorFeedback.js';
 import CropColorDialog from './CropColorDialog.jsx';
 
-export default function ColorDialog({item,onUpdate,disabled,onClose}) {
+export default function ColorDialog({item,onUpdate,disabled,onClose,conflict,onReload}) {
   const dialog=useRef(null);
   const [draft,setDraft]=useState(()=>({color:item.color,secondaryColor:Object.hasOwn(item,'secondaryColor')?item.secondaryColor:item.colorAnalysis?.secondary || null,colorAnalysis:item.colorAnalysis,colorSource:item.colorSource,colorCrop:item.colorCrop}));
   const [busy,setBusy]=useState(false),[error,setError]=useState(''),[cropping,setCropping]=useState(false);
@@ -27,7 +27,7 @@ export default function ColorDialog({item,onUpdate,disabled,onClose}) {
   }
   return <><dialog ref={dialog} className={"color-dialog color-editor"+(tool?" has-tool-panel":"")} aria-labelledby="color-title" onClose={onClose} onCancel={event=>{event.preventDefault();if(!locked)onClose();}}>
     <div className="color-editor-heading"><div><h2 id="color-title">調整衣物顏色</h2><p>{item.name}</p></div><button type="button" className="quiet" aria-label="關閉顏色編輯" disabled={locked} onClick={onClose}>×</button></div>
-    <div className="color-editor-body"><div className="color-photo-preview"><img src={item.url} alt={item.name+'，顏色對照照片'} /></div><div className="color-editor-controls">
+    <div className="color-editor-body">{conflict&&<div role="alert" className="field-conflict"><p>{conflict.message}</p><button type="button" className="quiet" onClick={onReload}>載入其他分頁版本（捨棄本次草稿）</button></div>}<div className="color-photo-preview"><img src={item.url} alt={item.name+'，顏色對照照片'} /></div><div className="color-editor-controls">
       <div className="color-pair">{[['color','主色'],['secondaryColor','輔色']].map(([field,label])=><div className="color-slot" key={field}><label className="color-picker-label"><span>{label}</span><span className={'large-color-swatch'+(!draft[field]?' no-color':'')} style={draft[field]?{background:draft[field]}:undefined}><input type="color" aria-label={'修改'+label} disabled={locked} value={draft[field] || draft.color} onChange={event=>patch({[field]:event.target.value,colorSource:'manual'})}/></span><span className="color-hex">{draft[field]?.toUpperCase() || '無輔色'}</span></label>{field==='secondaryColor'&&<button type="button" className="color-text-action" disabled={locked||!draft.secondaryColor} onClick={()=>patch({secondaryColor:null})}>移除輔色</button>}</div>)}</div>
       <button type="button" className="quiet color-swap" disabled={locked||!draft.secondaryColor} onClick={()=>patch({color:draft.secondaryColor,secondaryColor:draft.color,colorSource:'manual'})}>⇄ 交換主輔色</button>
       <p className="color-edit-hint">點擊色球修改，儲存後才會更新衣物。</p>

@@ -1,3 +1,4 @@
+import {saveReviewedItems} from './wardrobeStore.js';
 import 'fake-indexeddb/auto';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -95,4 +96,10 @@ test('逐張加入的同步儲存錯誤會中止交易，後續重試仍可正�
  try{IDBObjectStore.prototype.put=function(){throw new DOMException('quota','QuotaExceededError');};await assert.rejects(saveItems([{id:'photo-retry',name:'a.png',blob:new Blob(['original'])}]));}
  finally{IDBObjectStore.prototype.put=original;}
  assert.equal((await loadWardrobe()).length,0);await saveItems([{id:'photo-retry',name:'a.png',blob:new Blob(['original'])}]);assert.equal((await loadWardrobe())[0].id,'photo-retry');
+});
+
+test('同欄位舊快照拒絕覆寫，不同欄位保留原子合併',async()=>{await clearWardrobe();await saveItems([{id:'conflict',name:'上衣',category:'上衣',notes:'',thickness:'未設定'}]);await patchItem('conflict',{notes:'第一頁'},{expected:{notes:''}});await assert.rejects(patchItem('conflict',{notes:'第二頁'},{expected:{notes:''}}),e=>e.code==='FIELD_CONFLICT'&&e.current.notes==='第一頁');await patchItem('conflict',{thickness:'輕薄'},{expected:{thickness:'未設定'}});const saved=(await loadWardrobe())[0];assert.equal(saved.notes,'第一頁');assert.equal(saved.thickness,'輕薄');});
+
+test('分類確認遇到其他分頁變更時整批拒絕，不覆寫新資料',async()=>{
+ await clearWardrobe();await saveItems([{id:'review-a',name:'A',category:'上衣',reviewed:false,notes:''},{id:'review-b',name:'B',category:'下身',reviewed:false,notes:''}]);const old=await loadWardrobe();await patchItem('review-a',{notes:'遠端新資料'});await assert.rejects(saveReviewedItems(old.map(x=>({...x,reviewed:true})),old),e=>e.code==='FIELD_CONFLICT');const current=await loadWardrobe();assert.equal(current.find(x=>x.id==='review-a').notes,'遠端新資料');assert.ok(current.every(x=>!x.reviewed));const saved=await saveReviewedItems(current.map(x=>({...x,reviewed:true})),current);assert.ok(saved.every(x=>x.reviewed));
 });

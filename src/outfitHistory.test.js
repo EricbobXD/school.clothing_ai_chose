@@ -8,7 +8,7 @@ const result=()=>({data,fixed:[],proposals:[0,1].map(v=>buildRecommendation(data
 const entry=()=>packOutfit(result(),{weather:'晴朗',temperature:'25',location:'台北',time:'2026-12-05T12:00'});
 test('版本化紀錄保存兩套結果及參數，去除 Blob 與暫存網址',()=>{
  const e=entry();assert.equal(e.version,2);assert.equal(e.result.proposals[0].items[0].url,undefined);assert.equal(e.result.proposals[0].items[0].blob,undefined);
- const list=readOutfitHistory({getItem:()=>JSON.stringify(Array(7).fill(e))});assert.equal(list.length,5);assert.deepEqual(list[0].result.data,data);
+ const list=readOutfitHistory({getItem:()=>JSON.stringify(Array(12).fill(e))});assert.equal(list.length,10);assert.deepEqual(list[0].result.data,data);
  const hydrated=restoreOutfit(e,wardrobe.map(i=>({...i,url:'blob:new'})));assert.equal(hydrated.proposals[0].items[0].url,'blob:new');
 });
 test('完整驗證阻擋結構、版本、欄位與設定損壞，略過壞紀錄',()=>{

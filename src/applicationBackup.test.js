@@ -21,9 +21,9 @@ test('完整備份含照片、偏好與最近紀錄，可在另一儲存區選�
 test('完整備份整包驗證拒絕壞設定、壞紀錄與不支援版本',async()=>{
  const text=await exportApplication([item],storage());for(const mutate of [b=>b.application.profile.height='bad',b=>b.application.history=[{}],b=>b.version=99]){const b=JSON.parse(text);mutate(b);assert.throws(()=>parseApplication(JSON.stringify(b)));}
 });
-test('選擇還原紀錄會去重合併並保留最近五次；偏好不勾選不變',()=>{
- const target=storage();target.setItem('yixu-personal-settings-v1',JSON.stringify(PROFILE_DEFAULTS));const history=Array.from({length:5},makeHistory);target.setItem(HISTORY_KEY,JSON.stringify(history));
- const application={profile,history:[history[0],makeHistory()]};const result=restoreApplicationSettings(application,{history:true},target);assert.equal(result.history.length,5);assert.equal(new Set(result.history.map(x=>x.id)).size,5);assert.equal(result.profile.height,'');
+test('選擇還原紀錄會去重合併並保留最近十次；偏好不勾選不變',()=>{
+ const target=storage();target.setItem('yixu-personal-settings-v1',JSON.stringify(PROFILE_DEFAULTS));const history=Array.from({length:10},makeHistory);target.setItem(HISTORY_KEY,JSON.stringify(history));
+ const application={profile,history:[history[0],makeHistory()]};const result=restoreApplicationSettings(application,{history:true},target);assert.equal(result.history.length,10);assert.equal(new Set(result.history.map(x=>x.id)).size,10);assert.equal(result.profile.height,'');
 });
 test('設定儲存失敗會回復已寫入的鍵值，不假裝完整成功',()=>{
  const target=storage(),initial=JSON.stringify(PROFILE_DEFAULTS);target.setItem('yixu-personal-settings-v1',initial);const set=target.setItem;let fail=true;target.setItem=(k,v)=>{if(k===HISTORY_KEY&&fail){fail=false;throw Error('quota');}set(k,v);};
