@@ -84,7 +84,7 @@
     "baseFrozen": true,
     "independent63UsedForTraining": false,
     "splitMethod": "class-stratified SHA256 dedup + within-class pHash distance <=6 connected groups; same-product variants may remain undetected",
-    "sourceArtifact": "~/Downloads\\yixu-trained-v3.json",
+    "sourceArtifact": "C:\\Users\\eric1\\Downloads\\yixu-trained-v3.json",
     "trainingManifestSha256": "3ca1e3f89b682031786498766ba60ce811cb225b7ba68a51acb5191a021b0895",
     "filesSha256": {
       "model.json": "78bd42e8528292cac6ca9ee4cde1f0af5c3934579d82fcb67e94fd99b292892a",

@@ -1,0 +1,178 @@
+{
+  "generatedAt": "2026-12-05T16:26:59.894Z",
+  "model": "garment-v7",
+  "validation": {
+    "count": 257,
+    "correct": 240,
+    "accuracy": 0.933852140077821,
+    "macroF1": 0.9297771471684515,
+    "balancedAccuracy": 0.9321951639598698,
+    "perClass": [
+      {
+        "label": "Bottom",
+        "support": 117,
+        "correct": 109,
+        "predicted": 113,
+        "precision": 0.9646017699115044,
+        "recall": 0.9316239316239316,
+        "f1": 0.9478260869565217
+      },
+      {
+        "label": "Shoes",
+        "support": 14,
+        "correct": 13,
+        "predicted": 13,
+        "precision": 1,
+        "recall": 0.9285714285714286,
+        "f1": 0.962962962962963
+      },
+      {
+        "label": "Outer",
+        "support": 34,
+        "correct": 30,
+        "predicted": 35,
+        "precision": 0.8571428571428571,
+        "recall": 0.8823529411764706,
+        "f1": 0.8695652173913043
+      },
+      {
+        "label": "Top",
+        "support": 37,
+        "correct": 36,
+        "predicted": 41,
+        "precision": 0.8780487804878049,
+        "recall": 0.972972972972973,
+        "f1": 0.923076923076923
+      },
+      {
+        "label": "Accessory",
+        "support": 55,
+        "correct": 52,
+        "predicted": 55,
+        "precision": 0.9454545454545454,
+        "recall": 0.9454545454545454,
+        "f1": 0.9454545454545454
+      }
+    ],
+    "missingClasses": []
+  },
+  "regression": {
+    "count": 101,
+    "correct": 79,
+    "perClass": [
+      {
+        "label": "Bottom",
+        "support": 21,
+        "correct": 18,
+        "predicted": 20,
+        "precision": 0.9,
+        "recall": 0.8571428571428571,
+        "f1": 0.8780487804878048
+      },
+      {
+        "label": "Shoes",
+        "support": 38,
+        "correct": 32,
+        "predicted": 32,
+        "precision": 1,
+        "recall": 0.8421052631578947,
+        "f1": 0.9142857142857143
+      },
+      {
+        "label": "Outer",
+        "support": 14,
+        "correct": 11,
+        "predicted": 14,
+        "precision": 0.7857142857142857,
+        "recall": 0.7857142857142857,
+        "f1": 0.7857142857142857
+      },
+      {
+        "label": "Top",
+        "support": 22,
+        "correct": 12,
+        "predicted": 15,
+        "precision": 0.8,
+        "recall": 0.5454545454545454,
+        "f1": 0.6486486486486486
+      },
+      {
+        "label": "Accessory",
+        "support": 6,
+        "correct": 6,
+        "predicted": 20,
+        "precision": 0.3,
+        "recall": 1,
+        "f1": 0.4615384615384615
+      }
+    ],
+    "confusion": {
+      "Top → Top": 12,
+      "Top → Accessory": 7,
+      "Top → Outer": 3,
+      "Outer → Top": 1,
+      "Outer → Accessory": 1,
+      "Outer → Outer": 11,
+      "Accessory → Accessory": 6,
+      "Outer → Bottom": 1,
+      "Bottom → Accessory": 2,
+      "Bottom → Bottom": 18,
+      "Bottom → Top": 1,
+      "Shoes → Shoes": 32,
+      "Shoes → Bottom": 1,
+      "Shoes → Accessory": 4,
+      "Shoes → Top": 1
+    }
+  },
+  "inventory": {
+    "train": {
+      "images": 1977,
+      "previouslySeen": 1977,
+      "unseenHash": 0,
+      "byFolder": {
+        "上衣": 314,
+        "外套": 272,
+        "帽子": 64,
+        "服飾配件": 100,
+        "眼鏡": 30,
+        "短袖T恤": 15,
+        "短褲": 275,
+        "背心": 15,
+        "腰飾": 54,
+        "裙子": 279,
+        "褲子": 231,
+        "鞋子": 116,
+        "頭飾": 50,
+        "頸飾": 64,
+        "首飾": 98
+      }
+    },
+    "test": {
+      "images": 101,
+      "previouslySeen": 101,
+      "unseenHash": 0,
+      "byFolder": {
+        "上衣": 10,
+        "外套": 9,
+        "帽子": 6,
+        "毛衣": 17,
+        "裙子": 10,
+        "褲子": 11,
+        "鞋子": 38
+      }
+    }
+  },
+  "limits": [
+    "既有外部測試已重複使用，屬回歸測試而非新盲測。",
+    "新 hash 不等於新商品或獨立來源，需要人工核對分組。",
+    "現有五類模型沒有非衣物／多件照的獨立拒判驗證集，不新增虛假的拒判可靠度。"
+  ],
+  "recommendation": {
+    "wardrobeCount": 101,
+    "generated": 24,
+    "blocked": 72,
+    "identicalAlternatives": 0,
+    "failures": [],
+    "note": "結構與規則一致性檢查，非人工美感評分。"
+  }
+}

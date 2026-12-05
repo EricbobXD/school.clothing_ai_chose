@@ -1,8 +1,8 @@
 import {subtypes,subtypesFor,occasions,layers,dimensions,normalizeGarment} from './garmentSchema.js';
 export const MAX_BACKUP_BYTES=200*1024*1024;
 const MAX_IMAGE_BYTES=5*1024*1024,MAX_TOTAL_BYTES=100*1024*1024;
-const choices={category:['未分類','上衣','下身','外套','鞋子','配件'],fit:['未設定','自然','合身','寬鬆','直筒','高腰','低腰','A字','喇叭'],thickness:['未設定','適中','輕薄','保暖'],occasion:['不限',...occasions]};
-const defaults={category:'未分類',fit:'未設定',thickness:'未設定',occasion:'不限'};
+const choices={styleCategory:['未設定','男款','女款','中性'],category:['未分類','上衣','下身','外套','鞋子','配件'],fit:['未設定','自然','合身','寬鬆','直筒','高腰','低腰','A字','喇叭'],thickness:['未設定','適中','輕薄','保暖'],occasion:['不限',...occasions]};
+const defaults={styleCategory:'未設定',category:'未分類',fit:'未設定',thickness:'未設定',occasion:'不限'};
 function metadata(item){
   if(typeof item.id!=='string'||!item.id||item.id.length>128||typeof item.name!=='string'||!item.name||item.name.length>500)throw new Error('備份含有無效的衣物名稱或識別碼。');
   if(!/^#[0-9a-f]{6}$/i.test(item.color))throw new Error('備份含有無效的主色。');

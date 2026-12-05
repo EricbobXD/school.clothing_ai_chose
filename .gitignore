@@ -9,3 +9,8 @@ reference-inspired-studio.jpg
 .tmp/
 training/
 __pycache__/
+
+playwright-report/
+test-results/
+
+release-test-results/

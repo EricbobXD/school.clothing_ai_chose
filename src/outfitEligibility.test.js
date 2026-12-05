@@ -13,12 +13,13 @@ test('至少上衣加下身；不強制鞋子配件',()=>{
 test('尚未取得氣溫時不當作零度而要求外套',()=>{
   assert.deepEqual(outfitEligibility([], {...data,temperature:''}).required,['上衣','下身']);
 });
-test('寒冷、低溫與雨天都需要外套',()=>{
-  for(const context of [{...data,weather:'寒冷'},{...data,temperature:'15'},{...data,weather:'下雨'}]){
-    assert.deepEqual(outfitEligibility(basics,context).missing,['外套']);
-    assert.equal(outfitEligibility([...basics,{category:'外套'}],context).canGenerate,true);
-  }
+test('雨天或低溫缺外套不阻擋基本生成，低溫缺件提供明確提醒',()=>{
+ for(const context of [{...data,weather:'寒冷'},{...data,temperature:'15'},{...data,weather:'下雨'}]){
+  const result=outfitEligibility(basics,context);assert.deepEqual(result.missing,[]);assert.equal(result.canGenerate,true);assert.ok(result.advisories.length>0);
+ }
+ const hotRain=outfitEligibility(basics,{...data,temperature:'28',weather:'下雨'});assert.equal(hotRain.canGenerate,true);assert.deepEqual(hotRain.advisories,[]);
 });
+
 test('指定不存在或未分類的衣物也會阻擋',()=>{
   assert.equal(outfitEligibility(basics,data,'missing').canGenerate,false);
   assert.equal(outfitEligibility([...basics,{id:'unknown',category:'未分類'}],data,'unknown').canGenerate,false);

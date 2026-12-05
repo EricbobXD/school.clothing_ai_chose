@@ -10,6 +10,7 @@ export function dimensionFields(category){return category==='下身'?['silhouett
 export const dimensionLabels={silhouette:'下身輪廓',waist:'腰位',topLength:'衣長',sleeveLength:'袖長',bottomLength:'下身長度',hood:'有無連帽'};
 export function normalizeGarment(item){
  const next={...item};
+ next.styleCategory=['未設定','男款','女款','中性'].includes(item.styleCategory)?item.styleCategory:'未設定';
  for(const field of Object.keys(dimensions))next[field]=dimensionFields(item.category).includes(field)&&dimensions[field].includes(item[field])?item[field]:'未設定';
  if(item.category==='下身'){
   if(['高腰','低腰'].includes(item.fit)&&next.waist==='未設定')next.waist=item.fit;

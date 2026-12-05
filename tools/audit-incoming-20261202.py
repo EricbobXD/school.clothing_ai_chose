@@ -4,7 +4,7 @@ from pathlib import Path
 from collections import Counter,defaultdict
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageOps
-ROOT=Path(__file__).resolve().parents[1];source=(Path.home()/'Downloads');out=ROOT/'training/incoming-20261202'
+ROOT=Path(__file__).resolve().parents[1];source=Path('C:/Users/eric1/Downloads');out=ROOT/'training/incoming-20261202'
 if out.exists():raise SystemExit('Audit batch exists; refusing to overwrite')
 out.mkdir(parents=True)
 old=json.loads((ROOT/'.tmp/training-audit/inventory.json').read_text(encoding='utf8'))['items'];oldHashes={r['sha256'] for r in old if 'sha256' in r}

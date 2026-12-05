@@ -1,5 +1,6 @@
 export function comfortPlan(data){
- const temperature=Number(data.temperature),actualCold=temperature<18||data.weather==='寒冷';
+ const hasTemperature=data.temperature!==''&&data.temperature!=null&&Number.isFinite(Number(data.temperature));
+ const temperature=hasTemperature?Number(data.temperature):22,actualCold=hasTemperature&&temperature<18||data.weather==='寒冷';
  const adjustment=(data.thermal==='怕冷'?-3:data.thermal==='怕熱'?3:0)+(data.environment==='室內冷氣'?-2:0);
  const target=temperature+adjustment;
  return {actualCold,targetThickness:actualCold||target<18?'保暖':target>=25?'輕薄':'適中',layer:actualCold||data.environment==='室內冷氣'||data.thermal==='怕冷'&&temperature<26};

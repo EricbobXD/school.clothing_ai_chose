@@ -1,0 +1,37 @@
+/* Shared interaction guarantees; component layout remains component-owned. */
+:root {
+  --control-focus: #785b35;
+  --control-target: 44px;
+}
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--control-focus);
+  outline-offset: 3px;
+}
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media(max-width:767px) {
+  html {
+    scroll-padding-top: 90px;
+    scroll-padding-bottom: 130px;
+  }
+  input, textarea, select {
+    scroll-margin-top: 100px;
+    scroll-margin-bottom: 130px;
+  }
+  dialog.garment-detail {
+    height: 100dvh;
+    max-height: 100dvh;
+  }
+  .garment-detail-body {
+    overscroll-behavior: contain;
+  }
+  nav.mobile-tab-bar {
+    max-width: calc(100% - 32px);
+  }
+}

@@ -1,0 +1,1257 @@
+/* Photos lead; glass belongs to navigation and floating controls. */
+.dashboard .panel, .dashboard .profile-settings, .closet-grid>.wardrobe-card {
+  background: #fff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.closet-page .eyebrow, .studio-heading .eyebrow {
+  display: none;
+}
+.closet-grid>.wardrobe-card {
+  padding: 10px;
+  position: relative;
+  overflow: hidden;
+}
+.wardrobe-card .garment-open {
+  display: block;
+  position: static;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  border-radius: 14px;
+  box-shadow: none;
+  font: inherit;
+}
+.garment-image {
+  display: flex;
+  aspect-ratio: 4/5;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  background: #f4f1ec;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.garment-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.garment-name {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 2px 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.garment-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  justify-content: space-between;
+  padding: 0 2px;
+  font-size: 12px;
+  color: #706355;
+}
+.garment-state {
+  font-size: 11px;
+  border-radius: 6px;
+  background: #f0e5d3;
+  padding: 3px 6px;
+  color: #71562e;
+}
+.garment-state.confirmed {
+  background: #eeeae3;
+  color: #544c42;
+}
+.wardrobe-card .garment-colors {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  margin: 10px 0 0;
+  padding: 6px;
+  border: 1px solid #e4dbce;
+  border-radius: 10px;
+  background: #fff;
+  color: #6e5d48;
+  font-size: 11px;
+}
+.garment-colors .color-swatches {
+  position: static;
+}
+.garment-colors span {
+  pointer-events: none;
+}
+dialog.garment-detail {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(520px,48vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: 100dvh;
+  padding: 0;
+  border-radius: 24px 0 0 24px;
+  overflow: hidden;
+  background: #fff;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-sizing: border-box;
+}
+dialog.garment-detail[open] {
+  display: flex;
+  flex-direction: column;
+  animation: garment-enter .25s ease-out;
+}
+.garment-detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e6ded3;
+  flex-shrink: 0;
+}
+.garment-detail-header h2 {
+  font-size: 20px;
+  margin: 0;
+}
+.garment-detail-header p {
+  font-size: 12px;
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+.garment-detail-body {
+  padding: 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  flex: 1;
+  min-height: 0;
+}
+.garment-detail-photo {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  background: #f5f2ed;
+  border-radius: 14px;
+}
+.garment-detail-status {
+  font-size: 12px;
+  color: #756551;
+}
+.garment-fields {
+  margin-top: 20px;
+}
+.garment-fields>fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.garment-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  min-width: 0;
+}
+.garment-fields select, .garment-fields textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+.garment-fields .occasion-options, .garment-fields label:has(textarea) {
+  grid-column: 1/-1;
+}
+.garment-fields .occasion-options label {
+  display: inline-flex;
+  flex-direction: row;
+  margin: 8px 12px 0 0;
+}
+.garment-detail .model-assessment {
+  font-size: 13px;
+  padding: 12px;
+  background: #f5eddf;
+  border-radius: 12px;
+}
+.garment-detail .model-assessment span {
+  display: block;
+  font-size: 12px;
+}
+.garment-detail-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 24px calc(16px + env(safe-area-inset-bottom,0px));
+  border-top: 1px solid #e6ded3;
+  background: #faf7f0;
+  flex-shrink: 0;
+}
+.wardrobe-card .garment-detail button {
+  position: static;
+  width: auto;
+  height: auto;
+  min-height: 42px;
+  padding: 9px 14px;
+  border-radius: 11px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.wardrobe-card .garment-detail-header {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  box-sizing: border-box;
+  text-align: left;
+}
+.wardrobe-card .garment-detail-photo {
+  height: 230px;
+  width: 100%;
+  object-fit: contain;
+}
+.wardrobe-card .garment-detail-footer {
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+@keyframes garment-enter {
+  from {
+    transform: translateX(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@media(max-width:767px) {
+  dialog.garment-detail {
+    width: 100%;
+    border-radius: 0;
+  }
+  .garment-detail-header {
+    padding: 16px;
+  }
+  .garment-detail-footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .garment-fields>fieldset {
+    gap: 14px;
+  }
+  .garment-name {
+    font-size: 13px;
+  }
+  .garment-summary {
+    display: block;
+  }
+  .garment-state {
+    display: inline-block;
+    margin-top: 6px;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  dialog.garment-detail[open] {
+    animation: none;
+  }
+}
+/* Daily context and persistent preferences share a balanced desktop row. */
+.profile-settings .comfort-segments>label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  min-width: 0;
+}
+.profile-settings .comfort-segments>label select {
+  width: 100%;
+  box-sizing: border-box;
+}
+@media(min-width:1100px) {
+  .dashboard #styling-form {
+    grid-template-columns: minmax(0, .9fr) minmax(0,1.1fr);
+    align-items: stretch;
+  }
+  .dashboard #styling-form>.daily-panel, .dashboard #styling-form>.profile-settings {
+    align-self: stretch;
+    height: auto;
+  }
+  .dashboard #styling-form>.profile-settings {
+    display: flex;
+    flex-direction: column;
+  }
+  .dashboard .profile-content {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    gap: 18px 22px;
+    flex: 1;
+    align-content: start;
+  }
+  .dashboard .profile-settings .comfort-segments {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .dashboard .profile-settings .comfort-segments .segment-field {
+    margin: 0;
+  }
+  .dashboard .profile-content .profile-effects {
+    min-width: 0;
+  }
+  .dashboard .profile-content .profile-live, .dashboard .profile-content .profile-actions {
+    grid-column: 1/-1;
+  }
+  .dashboard .profile-content .profile-actions {
+    align-self: end;
+    margin-top: auto;
+  }
+  .dashboard .profile-settings .flip-card-inner {
+    padding: 14px;
+  }
+}
+@media(max-width:1099px) {
+  .profile-settings .comfort-segments>label {
+    grid-column: 1/-1;
+    margin-top: 12px;
+  }
+}
+.profile-settings .proportion-preview {
+  margin: 12px 0;
+  background: #f8f5ef;
+  border: 1px solid #ebe2d4;
+  border-radius: 16px;
+  padding: 10px 12px;
+  text-align: center;
+}
+.proportion-preview svg {
+  display: block;
+  width: 100%;
+  height: 165px;
+  margin: auto;
+}
+.proportion-preview figcaption {
+  font-size: 12px;
+  color: #564633;
+  font-weight: 600;
+}
+.proportion-preview small {
+  display: block;
+  font-size: 11px;
+  color: #62513b;
+  margin-top: 4px;
+}
+.profile-settings .locked-proportions {
+  display: block;
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid #e7ded0;
+  font-size: 11px;
+  line-height: 1.7;
+}
+.profile-settings .locked-proportions p {
+  margin: 0 0 4px;
+  color: #786955;
+}
+.profile-settings .proportion-availability {
+  font-size: 12px;
+  margin: 6px 0;
+}
+.profile-settings .profile-height-row {
+  padding-top: 12px;
+  border-top: 1px solid #e7ded0;
+}
+.profile-settings .profile-live {
+  margin: 0;
+}
+.profile-settings .preference-impact {
+  margin: 0;
+  background: transparent;
+  padding: 0;
+  font-size: 12px;
+  color: #786955;
+}
+.profile-settings .profile-actions {
+  padding-top: 12px;
+  margin-top: 0;
+}
+.profile-settings .comfort-segments>label .small {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #817260;
+}
+@media(min-width:1100px) {
+  .dashboard .profile-content {
+    gap: 14px 24px;
+  }
+  .dashboard .profile-settings .comfort-segments {
+    gap: 22px;
+  }
+  .dashboard .profile-content .profile-live {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+  }
+  .dashboard .profile-content .profile-actions {
+    grid-column: 1/-1;
+  }
+}
+dialog.sidebar-dialog {
+  inset: 16px auto 16px 16px;
+  height: calc(100dvh - 32px);
+  max-height: calc(100dvh - 32px);
+  width: 320px;
+  border-radius: 24px;
+  padding: 24px;
+  background: #fcfaf6ed;
+  border: 1px solid #fff;
+  box-sizing: border-box;
+}
+.sidebar-dialog .sidebar-top {
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e6dccd;
+  margin-bottom: 20px;
+}
+.sidebar-dialog .sidebar-top h2 {
+  font-size: 25px;
+  color: #4e3c2a;
+  margin: 0;
+}
+.sidebar-dialog nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sidebar-dialog nav a {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 12px 16px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  font-size: 14px;
+  color: #66523c;
+  text-decoration: none;
+  transition: background .2s,transform .2s;
+}
+.sidebar-dialog nav a:hover {
+  background: #eee3d2;
+  transform: translateX(3px);
+}
+.sidebar-dialog nav a[aria-current=page] {
+  background: #e8dac2;
+  border-color: #d6c1a0;
+  color: #4c3923;
+  font-weight: 600;
+}
+.sidebar-dialog nav a:nth-child(3) {
+  margin-top: 18px;
+}
+.sidebar-dialog>p.small {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid #e6dccd;
+  font-size: 12px;
+  line-height: 1.8;
+}
+@media(max-width:767px) {
+  dialog.sidebar-dialog {
+    inset: auto 0 0;
+    width: 100%;
+    height: auto;
+    max-height: 85dvh;
+    border-radius: 24px 24px 0 0;
+    padding: 22px 24px calc(22px + env(safe-area-inset-bottom,0px));
+  }
+  .proportion-preview svg {
+    height: 155px;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .sidebar-dialog nav a {
+    transition: none;
+  }
+  .sidebar-dialog nav a:hover {
+    transform: none;
+  }
+}
+/* Keep long-term preferences compact without hiding the selected illustration. */
+.profile-settings .proportion-preview {
+  display: grid;
+  grid-template-columns: 104px minmax(0,1fr);
+  grid-template-rows: 1fr auto;
+  align-items: center;
+  column-gap: 12px;
+  padding: 10px;
+  margin: 10px 0;
+}
+.profile-settings .proportion-preview svg {
+  grid-column: 1;
+  grid-row: 1/3;
+  height: 126px;
+  width: 104px;
+}
+.profile-settings .proportion-preview figcaption {
+  grid-column: 2;
+  align-self: end;
+  text-align: left;
+  line-height: 1.6;
+}
+.profile-settings .proportion-preview small {
+  grid-column: 2;
+  align-self: start;
+  text-align: left;
+  line-height: 1.6;
+  margin-top: 7px;
+}
+.profile-settings .comfort-segments .profile-height-row {
+  margin-top: 0;
+  padding-top: 12px;
+}
+@media(min-width:1100px) {
+  .dashboard .profile-content {
+    flex: 0;
+    gap: 14px 22px;
+  }
+  .dashboard .profile-settings .comfort-segments {
+    gap: 16px;
+  }
+  .dashboard .profile-settings .profile-heading {
+    margin-bottom: 18px;
+  }
+  .dashboard .profile-content .profile-actions {
+    margin-top: 0;
+  }
+  .dashboard .profile-content .profile-live {
+    grid-row: auto;
+  }
+  .dashboard .profile-content .profile-effects {
+    padding-left: 18px;
+    border-left: 1px solid #eee7dd;
+  }
+  .profile-settings .comfort-segments .profile-height {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .profile-settings .comfort-segments .profile-height input {
+    width: 116px;
+    margin: 0;
+  }
+}
+@media(max-width:380px) {
+  .profile-settings .proportion-preview {
+    grid-template-columns: 90px minmax(0,1fr);
+  }
+  .profile-settings .proportion-preview svg {
+    width: 90px;
+    height: 120px;
+  }
+}
+/* Compact profile basics and a consistent left drawer on every device. */
+.profile-settings .profile-basics-row {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 130px;
+  gap: 14px;
+  align-items: start;
+  grid-column: 1/-1;
+}
+.profile-settings .profile-basics-row>label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  min-width: 0;
+  margin: 0;
+}
+.profile-settings .profile-basics-row select {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+.profile-settings .profile-basics-row .profile-height-row {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.profile-settings .profile-basics-row .profile-height {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  position: relative;
+  gap: 7px;
+  margin: 0;
+  font-size: 13px;
+}
+.profile-settings .profile-basics-row .profile-height>span {
+  position: absolute;
+  top: 0;
+  left: 34px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.profile-settings .profile-basics-row input {
+  width: 100%;
+  max-width: none;
+  min-height: 42px;
+  margin: 0;
+  box-sizing: border-box;
+}
+.profile-settings .comfort-segments>.small {
+  grid-column: 1/-1;
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: -6px;
+}
+@media(max-width:767px) {
+  dialog.sidebar-dialog {
+    inset: 0 auto 0 0;
+    margin: 0;
+    width: min(340px,86vw);
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0 24px 24px 0;
+    padding: 24px 22px calc(24px + env(safe-area-inset-bottom,0px));
+  }
+  .mobile-tab-bar {
+    left: 50%;
+    right: auto;
+    bottom: calc(12px + env(safe-area-inset-bottom,0px));
+    transform: translateX(-50%);
+    width: min(420px,calc(100% - 32px));
+    box-sizing: border-box;
+    padding: 6px 10px;
+    border: 1px solid #ffffffed;
+    border-radius: 999px;
+    background: linear-gradient(135deg,#fffdf5cf,#f1e6d6ba);
+    box-shadow: 0 12px 36px #59453024,0 1px 0 #fff inset;
+    backdrop-filter: blur(24px) saturate(140%);
+    -webkit-backdrop-filter: blur(24px) saturate(140%);
+    gap: 5px;
+  }
+  .mobile-tab-bar a, .mobile-tab-bar button {
+    border-radius: 999px;
+    min-height: 52px;
+    padding: 4px 8px;
+  }
+  .mobile-tab-bar [aria-current=page] {
+    background: #dfccaa9c;
+    box-shadow: 0 1px 0 #fff9 inset;
+  }
+}
+@media(max-width:380px) {
+  .profile-settings .profile-basics-row {
+    grid-template-columns: minmax(0,1fr) 104px;
+    gap: 10px;
+  }
+}
+/* Restore full-height photo cards; old .item button rules must not crop them. */
+.closet-grid>.wardrobe-card {
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+  padding: 12px;
+  border-radius: 16px;
+}
+.closet-grid .wardrobe-card .garment-open {
+  position: static;
+  display: block;
+  height: auto;
+  min-height: 0;
+  width: 100%;
+  overflow: visible;
+  text-align: left;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 12px;
+}
+.wardrobe-card .garment-image {
+  display: flex;
+  aspect-ratio: 1/1;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.wardrobe-card .garment-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.wardrobe-card .garment-name {
+  padding-top: 12px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+.closet-grid .wardrobe-card .garment-colors {
+  position: absolute;
+  top: auto;
+  right: auto;
+  left: 20px;
+  bottom: auto;
+  margin: 0;
+  padding: 3px;
+  background: #fff9;
+  transform: translateY(-104px);
+  border: 0;
+  border-radius: 24px;
+  width: auto;
+  height: auto;
+}
+.wardrobe-card .garment-summary {
+  min-height: 30px;
+  gap: 5px;
+  display: flex;
+  align-items: center;
+}
+.wardrobe-card .garment-colors .garment-swatches {
+  display: flex;
+  position: static;
+}
+.wardrobe-card .garment-detail .garment-fields>fieldset {
+  gap: 12px 16px;
+  margin: 0;
+}
+.wardrobe-card .garment-detail .garment-fields label {
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  gap: 7px;
+}
+.wardrobe-card .garment-detail .garment-fields select {
+  margin: 0;
+  min-height: 42px;
+  padding: 9px 10px;
+  font-size: 13px;
+}
+.wardrobe-card .garment-detail .garment-field-heading {
+  grid-column: 1/-1;
+  font-size: 14px;
+  margin: 8px 0 0;
+  padding: 12px 0 5px;
+  border-top: 1px solid #ebe3d8;
+  color: #68523b;
+}
+.wardrobe-card .garment-detail .occasion-options {
+  padding: 14px;
+  margin: 10px 0 0;
+  border: 1px solid #e7dfd3;
+  border-radius: 12px;
+}
+.wardrobe-card .garment-detail .occasion-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 12px 0 0;
+  font-size: 12px;
+}
+.wardrobe-card .garment-detail .occasion-options input {
+  margin: 0;
+}
+.wardrobe-card .garment-detail .garment-detail-footer .primary {
+  background: linear-gradient(135deg,#8b7257,#66513d);
+  color: #fff;
+  border: 1px solid #786047;
+  flex: 1;
+  max-width: 220px;
+}
+.wardrobe-card .garment-detail .garment-detail-footer .quiet {
+  background: transparent;
+  color: #806651;
+  border: 1px solid #ded1c0;
+}
+@media(max-width:900px) {
+  .closet-page .closet-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .wardrobe-card .garment-summary {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .wardrobe-card .garment-state {
+    margin-top: 0;
+  }
+}
+@media(max-width:767px) {
+  .wardrobe-card .garment-detail-photo {
+    height: 160px;
+  }
+  .garment-detail-body {
+    padding: 16px;
+  }
+  .wardrobe-card .garment-detail .garment-detail-header {
+    padding: 14px 16px;
+  }
+  .garment-detail-header h2 {
+    font-size: 18px;
+  }
+}
+.closet-grid .wardrobe-card .garment-colors {
+  position: static;
+  transform: none;
+  margin-top: 8px;
+  background: #f5f0e7;
+  border: 1px solid #e4dacb;
+  padding: 4px;
+  width: fit-content;
+}
+.mobile-header-title {
+  display: none;
+}
+.outfit-history-page {
+  padding: 28px 0;
+}
+.outfit-history-list {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 8px 2px 18px;
+}
+.outfit-history-list button {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 170px;
+  text-align: left;
+  padding: 14px;
+}
+.outfit-history-list button[aria-pressed=true] {
+  background: #e8dac2;
+  border-color: #a68a63;
+}
+.outfit-history-list span {
+  font-size: 12px;
+}
+.history-parameters {
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e8dfd2;
+  border-radius: 18px;
+  margin: 8px 0 24px;
+}
+.history-parameters h2 {
+  font-size: 17px;
+}
+.history-parameters p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 13px;
+}
+.outfit-history-page>.outfit {
+  margin-top: 20px;
+}
+@media(max-width:767px) {
+  .app-header .brand-name {
+    display: inline !important;
+    font-size: 20px;
+  }
+  .mobile-header-title {
+    display: block;
+    font-size: 13px;
+    color: #75634f;
+    margin-right: auto;
+  }
+  .app-header {
+    gap: 10px;
+  }
+  .app-header .brand {
+    gap: 7px;
+  }
+  .app-header #reset {
+    font-size: 0;
+  }
+  .app-header #reset::before {
+    content: "↺";
+    font-size: 18px;
+  }
+  .outfit-history-page h1 {
+    font-size: 26px;
+  }
+}
+.temporary-profile-notice {
+  padding: 12px;
+  background: #f5eddf;
+  border: 1px solid #dfcbaa;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  font-size: 12px;
+}
+.temporary-profile-notice p {
+  margin: 0 0 10px;
+}
+.temporary-profile-notice button {
+  margin: 4px 8px 0 0;
+}
+.missing-outfit-photo {
+  display: grid;
+  place-items: center;
+  min-height: 130px;
+  background: #eee7dd;
+  border: 1px dashed #ab9476;
+  border-radius: 14px;
+  color: #725c42;
+}
+.snapshot-note {
+  font-size: 11px;
+  color: #81684b;
+}
+.garment-detail-status[role=alert] {
+  color: #a33b2c;
+}
+@media(max-width:767px) {
+  body:has(input:focus,textarea:focus) .mobile-tab-bar {
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+.undo-removal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  margin: 18px 0;
+  background: #efe4d1;
+  border: 1px solid #d6c09e;
+  border-radius: 14px;
+  font-size: 13px;
+}
+.undo-removal button:last-child {
+  margin-left: auto;
+}
+.recovery-controls {
+  padding: 18px 20px;
+  margin: 24px 0;
+  border: 1px solid #e4dacb;
+  border-radius: 16px;
+  background: #fff;
+}
+.recovery-controls summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+.recovery-controls ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+.recovery-controls li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-top: 1px solid #eee6da;
+}
+.recovery-controls li div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.recovery-controls li span {
+  display: block;
+  font-size: 12px;
+  color: #7a6955;
+}
+.restore-options {
+  border: 1px solid #dfd1bc;
+  border-radius: 12px;
+  margin: 16px 0;
+  padding: 14px;
+}
+.restore-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+  font-size: 13px;
+}
+.restore-options input {
+  width: auto;
+  margin: 0;
+}
+.backup-controls p {
+  max-width: 680px;
+}
+.preparation-secondary .preparation-advisory {
+  flex-basis: 100%;
+  margin: 0 0 8px;
+  font-size: 12px;
+  color: #775c37;
+  line-height: 1.7;
+}
+.closet-organization {
+  background: #fff;
+  border: 1px solid #e4dacb;
+  border-radius: 18px;
+  padding: 18px;
+  margin: 18px 0 26px;
+}
+.closet-search-row {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 190px auto;
+  gap: 14px;
+  align-items: end;
+}
+.closet-search-row label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  margin: 0;
+}
+.closet-search-row input, .closet-search-row select {
+  margin: 0;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 44px;
+}
+.closet-result-count {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  color: #7b6954;
+  margin-top: 10px;
+}
+.closet-bulk-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid #e9dfd0;
+  padding-top: 14px;
+  margin-top: 14px;
+  font-size: 13px;
+}
+.closet-bulk-bar .primary {
+  margin-left: auto;
+}
+.closet-grid>.wardrobe-card.is-selected {
+  outline: 2px solid #967653;
+  outline-offset: 2px;
+}
+.wardrobe-card .garment-selection {
+  position: absolute;
+  z-index: 2;
+  top: 18px;
+  left: 18px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #fffdf4ed;
+  border: 1px solid #b59a75;
+  border-radius: 10px;
+  padding: 7px;
+  font-size: 12px;
+  box-shadow: 0 2px 8px #59432b22;
+}
+.garment-selection input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: #806346;
+}
+.wardrobe-card .garment-completeness {
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 7px 2px 0;
+  color: #7b6954;
+}
+.garment-name-edit {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  margin: 14px 0 8px;
+}
+.garment-name-edit input {
+  width: 100%;
+  box-sizing: border-box;
+}
+.garment-detail-completeness {
+  padding: 10px;
+  background: #f5efe5;
+  border-radius: 10px;
+  font-size: 12px !important;
+}
+.closet-no-results {
+  padding: 28px;
+  background: #fff;
+  border: 1px dashed #cfbfa8;
+  border-radius: 16px;
+  margin: 20px 0;
+}
+.closet-no-results h2 {
+  font-size: 18px;
+}
+dialog.bulk-garment-dialog {
+  padding: 0;
+  width: min(720px,calc(100vw - 32px));
+  max-height: 90dvh;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+}
+dialog.bulk-garment-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+.bulk-garment-dialog>header {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 20px 24px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #e8decf;
+  text-align: left;
+  display: block;
+  flex-shrink: 0;
+}
+.bulk-garment-dialog h2 {
+  font-size: 20px;
+  margin: 0;
+}
+.bulk-garment-dialog header p {
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 8px 0 0;
+  color: #79664f;
+}
+.bulk-dialog-body {
+  padding: 20px 24px;
+  overflow: auto;
+  min-height: 0;
+}
+.bulk-edit-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.bulk-edit-fields>label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  margin: 0;
+}
+.bulk-edit-fields select {
+  margin: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+.bulk-occasions, .bulk-occasion-options {
+  grid-column: 1/-1;
+}
+.bulk-occasion-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.bulk-occasion-options label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 0;
+  font-size: 12px;
+}
+.bulk-occasion-options input {
+  margin: 0;
+  width: auto;
+}
+.bulk-preview {
+  margin-top: 22px;
+}
+.bulk-preview h3 {
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+.bulk-preview ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.bulk-preview li {
+  padding: 12px 0;
+  border-top: 1px solid #eee6db;
+}
+.bulk-preview strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.bulk-preview p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 12px;
+  margin: 6px 0 0;
+  color: #78634c;
+}
+.bulk-garment-dialog>footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 24px calc(16px + env(safe-area-inset-bottom,0px));
+  border-top: 1px solid #e8decf;
+  background: #faf6ee;
+  flex-shrink: 0;
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+@media(max-width:767px) {
+  .closet-search-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .closet-search-row label:first-child {
+    grid-column: 1/-1;
+  }
+  .closet-bulk-bar .primary {
+    margin-left: 0;
+  }
+  .garment-selection span {
+    display: none;
+  }
+  .wardrobe-card .garment-selection {
+    top: 14px;
+    left: 14px;
+    padding: 6px;
+  }
+  .closet-organization {
+    padding: 14px;
+  }
+  .bulk-garment-dialog>header {
+    padding: 16px;
+  }
+  .bulk-dialog-body {
+    padding: 16px;
+  }
+  .bulk-garment-dialog>footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .bulk-edit-fields {
+    gap: 12px;
+  }
+}

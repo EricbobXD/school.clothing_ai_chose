@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'training/review-20261205';OUT
 u=np.arange(8)[:,None];x=np.arange(32)[None,:];dct=np.cos(math.pi*(2*x+1)*u/64)
 records=[]
 for split in ['train','test']:
- base=(Path.home()/'Downloads')/split
+ base=Path('C:/Users/eric1/Downloads')/split
  for p in sorted(base.rglob('*')):
   if not p.is_file():continue
   raw=p.read_bytes();r={'split':split,'folder':p.relative_to(base).parts[0],'name':p.name,'path':str(p),'sha256':hashlib.sha256(raw).hexdigest()}
