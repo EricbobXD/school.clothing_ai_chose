@@ -1,0 +1,27 @@
+{
+  "version": "2",
+  "topSweatshirts": [
+    "帽T",
+    "大學T"
+  ],
+  "hood": {
+    "field": "hood",
+    "values": [
+      "未設定",
+      "有帽",
+      "無帽"
+    ],
+    "appliesTo": [
+      "上衣",
+      "外套"
+    ],
+    "independent": true
+  },
+  "rules": {
+    "帽T": "有連帽的套頭衛衣；照片無法確認帽子是否屬於主體時不強填",
+    "大學T": "無連帽的套頭衛衣，包含可確認為衛衣的半開襟款",
+    "全開襟款": "依服裝結構標為外套；不可只按連帽與否決定大類"
+  },
+  "legacy": "帽T／大學T remains readable only for existing records; never automatically infer split subtype or hood from it",
+  "uncertain": "區分長袖T恤、衛衣或針織衫的證據不足時保留未設定"
+}

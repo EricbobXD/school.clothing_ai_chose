@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>v7 網站辨識整合檢查</title><button id="start">驗證網站模型與備份</button><pre id="result">尚未開始</pre><script type="module">
+import {predictGarmentImage} from '/src/teachableClassifier.js';
+import {classifyGarment} from '/src/classification.js';
+import {exportWardrobe,parseWardrobeBackup} from '/src/wardrobeBackup.js';
+document.querySelector('#start').onclick=async()=>{try{
+ const m=await (await fetch('/training/garment-v7-20261205/manifest.json')).json();const results=[];
+ for(const label of m.labels){
+  const r=m.external.find(x=>x.label===label),image=new Image();image.src=r.url;await image.decode();const prediction=await predictGarmentImage(image);
+  if(prediction.assessment.modelVersion!=='yixu-garment-v7'||prediction.assessment.candidates.length!==5)throw Error('Wrong active model');
+  const classified=await classifyGarment(new Blob(),async()=>prediction);if(Object.keys(classified.fields).length)throw Error('Unexpected auto-filled labels');
+  const canvas=document.createElement('canvas');canvas.width=64;canvas.height=64;canvas.getContext('2d').drawImage(image,0,0,64,64);const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+  const text=await exportWardrobe([{id:label,name:r.name,color:'#eeeeee',category:'未分類',blob,modelAssessment:prediction.assessment}]);const restored=parseWardrobeBackup(text);
+  if(restored[0].modelAssessment.confidenceReason!=='candidate-requires-confirmation'||restored[0].category!=='未分類')throw Error('Backup mismatch');
+  results.push({expected:r.category,predicted:prediction.assessment.suggestedCategory,score:prediction.assessment.score,model:prediction.assessment.modelVersion,backupRoundtrip:true,noAutoOverwrite:true});
+ }
+ document.querySelector('#result').textContent=JSON.stringify({passed:true,results},null,2);
+}catch(e){document.querySelector('#result').textContent='FAILED '+e.stack;}};
+</script>

@@ -2,7 +2,7 @@
 import {createGarmentPredictor} from '/src/teachableClassifier.js';
 import {parseWardrobeBackup} from '/src/wardrobeBackup.js';
 const requested=new URLSearchParams(location.search).get('model');
-const modelName=['garment-v2','garment-v3','garment-v4','garment-v5'].includes(requested)?requested:'garment-v3';
+const modelName=['garment-v2','garment-v3','garment-v4','garment-v5','garment-v6','garment-v7'].includes(requested)?requested:'garment-v7';
 const predictGarmentImage=createGarmentPredictor('/models/'+modelName+'/');
 const input=document.querySelector('#backup'),status=document.querySelector('#status');document.querySelector('#choose').onclick=()=>input.click();
 input.onchange=async()=>{try{

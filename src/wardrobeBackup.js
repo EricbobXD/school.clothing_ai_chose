@@ -1,4 +1,4 @@
-import {subtypes,occasions,layers,dimensions,normalizeGarment} from './garmentSchema.js';
+import {subtypes,subtypesFor,occasions,layers,dimensions,normalizeGarment} from './garmentSchema.js';
 export const MAX_BACKUP_BYTES=200*1024*1024;
 const MAX_IMAGE_BYTES=5*1024*1024,MAX_TOTAL_BYTES=100*1024*1024;
 const choices={category:['未分類','上衣','下身','外套','鞋子','配件'],fit:['未設定','自然','合身','寬鬆','直筒','高腰','低腰','A字','喇叭'],thickness:['未設定','適中','輕薄','保暖'],occasion:['不限',...occasions]};
@@ -16,7 +16,7 @@ function metadata(item){
   result.secondaryColor=item.secondaryColor || null;
   if(item.occasions!=null&&(!Array.isArray(item.occasions)||item.occasions.some(value=>!occasions.includes(value))))throw new Error('備份含有無效場合。');
   result.occasions=[...new Set(item.occasions || (result.occasion==='不限'?[]:[result.occasion]))];
-  if(item.subtype&&item.subtype!=='未設定'&&!(subtypes[result.category] || []).includes(item.subtype))throw new Error('備份含有無效細分類。');
+  if(item.subtype&&item.subtype!=='未設定'&&!subtypesFor(result.category,item.subtype).includes(item.subtype))throw new Error('備份含有無效細分類。');
   result.subtype=item.subtype || '未設定';
   if(item.layering&&!layers.includes(item.layering))throw new Error('備份含有無效套疊角色。');
   result.layering=item.layering || '不可套疊';
@@ -25,7 +25,7 @@ function metadata(item){
     if(!choices.category.includes(a.suggestedCategory)||a.suggestedCategory==='未分類'||!Number.isFinite(a.score)||a.score<0||a.score>1||!Number.isFinite(a.margin)||a.margin<0||a.margin>1||typeof a.accepted!=='boolean'||typeof a.modelVersion!=='string')throw new Error('備份含有無效辨識資訊。');
     result.modelAssessment={suggestedCategory:a.suggestedCategory,score:a.score,margin:a.margin,accepted:a.accepted,modelVersion:a.modelVersion.slice(0,200)};
     if(a.calibrated!=null){if(typeof a.calibrated!=='boolean')throw new Error('備份含有無效校準資訊。');result.modelAssessment.calibrated=a.calibrated;}
-    if(a.confidenceReason!=null){if(!['insufficient-calibration-samples','calibration-target-met','no-reliable-threshold'].includes(a.confidenceReason))throw new Error('備份含有無效信心門檻資訊。');result.modelAssessment.confidenceReason=a.confidenceReason;}
+    if(a.confidenceReason!=null){if(!['insufficient-calibration-samples','calibration-target-met','no-reliable-threshold','candidate-requires-confirmation'].includes(a.confidenceReason))throw new Error('備份含有無效信心門檻資訊。');result.modelAssessment.confidenceReason=a.confidenceReason;}
     if(a.suggestedSubtype!=null){if(!(subtypes[a.suggestedCategory]||[]).includes(a.suggestedSubtype)||!Number.isFinite(a.subtypeScore)||a.subtypeScore<0||a.subtypeScore>1||typeof a.subtypeAccepted!=='boolean')throw new Error('備份含有無效細分類辨識資訊。');Object.assign(result.modelAssessment,{suggestedSubtype:a.suggestedSubtype,subtypeScore:a.subtypeScore,subtypeAccepted:a.subtypeAccepted});}
   }
   const analysis=item.colorAnalysis;

@@ -3,6 +3,11 @@ import assert from 'node:assert/strict';
 import {exportWardrobe,parseWardrobeBackup,planWardrobeImport} from './wardrobeBackup.js';
 const image='iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jr1kAAAAASUVORK5CYII=';
 const item={id:'sample',name:'白色上衣.png',color:'#ffffff',category:'上衣',fit:'寬鬆',thickness:'輕薄',occasion:'日常出門',notes:'測試備註',reviewed:true,colorSource:'crop',colorCrop:{x:10,y:10,width:70,height:70},colorAnalysis:{colors:[{color:'#ffffff',share:0.9,white:true}],reason:'user-crop'},blob:new Blob([Uint8Array.from(atob(image),c=>c.charCodeAt(0))],{type:'image/png'}),url:'blob:temporary'};
+test('備份保留拆分細類與獨立連帽欄位，舊合併標籤不被猜測轉換',async()=>{
+ for(const [subtype,hood] of [['帽T','有帽'],['大學T','無帽'],['帽T／大學T','未設定']]){
+  const [restored]=parseWardrobeBackup(await exportWardrobe([{...item,subtype,hood}]));assert.equal(restored.subtype,subtype);assert.equal(restored.hood,hood);
+ }
+});
 test('備份可還原照片、中文標籤、主色、候選色與框選位置',async()=>{
   const text=await exportWardrobe([item]);
   assert.equal(text.includes('blob:temporary'),false);

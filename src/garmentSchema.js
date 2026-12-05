@@ -1,10 +1,13 @@
 export const categories=['未分類','上衣','下身','外套','鞋子','配件'];
-export const subtypes={上衣:['T恤','襯衫','背心','針織衫','帽T／大學T','其他上衣'],下身:['長褲','短褲','裙子','其他下身'],外套:['襯衫外套','針織外套','西裝外套','風衣','羽絨／鋪棉','其他外套'],鞋子:['休閒鞋','運動鞋','皮鞋','靴子','涼鞋','其他鞋款'],配件:['包袋','帽子','圍巾','腰帶','首飾','其他配件']};
+export const LEGACY_SWEATSHIRT_SUBTYPE='帽T／大學T';
+export const subtypes={上衣:['T恤','襯衫','背心','針織衫','帽T','大學T','其他上衣'],下身:['長褲','短褲','裙子','其他下身'],外套:['襯衫外套','針織外套','西裝外套','風衣','羽絨／鋪棉','其他外套'],鞋子:['休閒鞋','運動鞋','皮鞋','靴子','涼鞋','其他鞋款'],配件:['包袋','帽子','圍巾','腰帶','首飾','其他配件']};
+// Keep historical combined labels readable without offering them for new records.
+export const subtypesFor=(category,current)=>[...(subtypes[category]||[]),...(category==='上衣'&&current===LEGACY_SWEATSHIRT_SUBTYPE?[LEGACY_SWEATSHIRT_SUBTYPE]:[])];
 // Separate ease, silhouette and waist position; never infer missing dimensions.
 export const fitsFor=category=>['未設定','自然',...(['上衣','外套','下身'].includes(category)?['合身','寬鬆']:[])];
-export const dimensions={silhouette:['未設定','直筒','A字','喇叭'],waist:['未設定','一般腰','高腰','低腰'],topLength:['未設定','短版','一般長度','長版'],sleeveLength:['未設定','無袖','短袖','五分袖','七分袖','長袖'],bottomLength:['未設定','短款','及膝','中長','九分','全長']};
-export function dimensionFields(category){return category==='下身'?['silhouette','waist','bottomLength']:['上衣','外套'].includes(category)?['topLength','sleeveLength']:[];}
-export const dimensionLabels={silhouette:'下身輪廓',waist:'腰位',topLength:'衣長',sleeveLength:'袖長',bottomLength:'下身長度'};
+export const dimensions={silhouette:['未設定','直筒','A字','喇叭'],waist:['未設定','一般腰','高腰','低腰'],topLength:['未設定','短版','一般長度','長版'],sleeveLength:['未設定','無袖','短袖','五分袖','七分袖','長袖'],bottomLength:['未設定','短款','及膝','中長','九分','全長'],hood:['未設定','有帽','無帽']};
+export function dimensionFields(category){return category==='下身'?['silhouette','waist','bottomLength']:['上衣','外套'].includes(category)?['topLength','sleeveLength','hood']:[];}
+export const dimensionLabels={silhouette:'下身輪廓',waist:'腰位',topLength:'衣長',sleeveLength:'袖長',bottomLength:'下身長度',hood:'有無連帽'};
 export function normalizeGarment(item){
  const next={...item};
  for(const field of Object.keys(dimensions))next[field]=dimensionFields(item.category).includes(field)&&dimensions[field].includes(item[field])?item[field]:'未設定';

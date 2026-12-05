@@ -11,51 +11,17 @@
     "Other.decoration": "帽、包、腰帶、圍巾及飾品；不當作不認識衣物或背景照片的預設類別。"
   },
   "ambiguousPolicy": "裙褲、連身裙、連身褲、無法辨別褲襠的遮擋圖、多個不同類目標、無單一衣物場景照，進入隔離覆核，不混入七類訓練。",
-  "requiredEvidence": [
-    "source",
-    "sourceProductGroup",
-    "categoryLabel",
-    "reviewStatus",
-    "captureMode",
-    "background",
-    "targetCount",
-    "occlusion"
-  ],
-  "captureModes": [
-    "flat",
-    "hanger",
-    "worn",
-    "mannequin",
-    "unknown"
-  ],
-  "backgrounds": [
-    "plain",
-    "indoor-complex",
-    "outdoor-complex",
-    "unknown"
-  ],
-  "reviewStatus": [
-    "pending",
-    "confirmed",
-    "ambiguous",
-    "exclude"
-  ],
+  "requiredEvidence": ["source", "sourceProductGroup", "categoryLabel", "reviewStatus", "captureMode", "background", "targetCount", "occlusion"],
+  "captureModes": ["flat", "hanger", "worn", "mannequin", "unknown"],
+  "backgrounds": ["plain", "indoor-complex", "outdoor-complex", "unknown"],
+  "reviewStatus": ["pending", "confirmed", "ambiguous", "exclude"],
   "unknownPolicy": "材質、保暖、實際尺寸、鞋底防滑與防水不能從外觀可靠確認時保留未設定。",
   "splitPolicy": "同一商品、不同角度、不同裁切及壓縮副本屬同一群組；先切分，再只增強訓練資料。",
   "collectionPlan": {
-    "priority": [
-      "短袖T恤",
-      "無袖背心",
-      "休閒短褲",
-      "短裙與長裙"
-    ],
+    "priority": ["短袖T恤", "無袖背心", "休閒短褲", "短裙與長裙"],
     "initialTargetPerType": 40,
     "independentSourcesPerType": 3,
-    "targetModesPerType": [
-      "flat",
-      "hanger",
-      "worn"
-    ],
+    "targetModesPerType": ["flat", "hanger", "worn"],
     "note": "數量是下一批收集目標，不是精度保證。新來源保留一部分作全新測試；同商品不跨集合；增強圖不算新增來源。"
   }
 }

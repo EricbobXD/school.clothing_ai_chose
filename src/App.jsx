@@ -1,4 +1,6 @@
 import ProportionFlip from './ProportionFlip.jsx';
+import ClassificationReviewDialog from './ClassificationReviewDialog.jsx';
+import {confirmedClassificationBatch} from './classificationReview.js';
 import {resolveProportion} from './proportionOptions.js';
 import {installErrorFeedback,pulseError} from './errorFeedback.js';
 import {preparationAction} from './preparationAction.js';
@@ -6,7 +8,7 @@ import {readProfile,writeProfile,PROFILE_DEFAULTS,profileImpact} from './profile
 import ColorSwatches from './ColorSwatches.jsx';
 import {fillMissingAccent} from './garmentColors.js';
 import ColorDialog from './ColorDialog.jsx';
-import {categories,subtypes,fitsFor,occasions,occasionsOf,layers,categoryPatch,normalizeGarment,dimensions,dimensionFields,dimensionLabels} from './garmentSchema.js';
+import {categories,subtypes,subtypesFor,fitsFor,occasions,occasionsOf,layers,categoryPatch,normalizeGarment,dimensions,dimensionFields,dimensionLabels} from './garmentSchema.js';
 import { useEffect, useRef, useState } from 'react';
 import { buildRecommendation,replaceRecommendationItem } from './recommendations.js';
 import ReplacementDialog from './ReplacementDialog.jsx';
@@ -27,7 +29,7 @@ const routeFromHash=()=>({ '#closet':'closet','#about':'about','#feedback':'feed
 function ItemEditor({item,onUpdate,onRemove,disabled}) {
   const [colorOpen,setColorOpen]=useState(false);
   const [notes,setNotes]=useState(item.notes || "");
-  return <div className="item"><div className="item-photo"><img src={item.url} alt={item.name} /><button type="button" className="card-color-button" aria-label={"查看或修改主輔色 "+item.name} title="查看／修改主輔色" onClick={()=>setColorOpen(true)}><ColorSwatches item={item}/></button></div><button type="button" disabled={disabled} onClick={()=>onRemove(item.id)} aria-label={'移除 '+item.name}>×</button><p>{item.name}</p><div className="item-hashtags">{[["category",item.category],["fit",item.fit],...dimensionFields(item.category).map(field=>[field,item[field]]),["thickness",item.thickness],["subtype",item.subtype],["layering",item.layering],...occasionsOf(item).map(value=>["occasion",value])].filter(([,value])=>value && !["未設定","不限","不可套疊"].includes(value)).map(([field,value])=><span className={"item-badge tag-"+field} key={field+value}>#{value}</span>)}</div><p className="small">{item.reviewed?"已人工調整":item.processing?.classification==="suggested"?"模型建議 · 待你確認分類":item.processing?.classification==="predicted"?"模型預填大分類 · 請確認":item.processing?.classification==="uncertain"?"模型不確定 · 請手動分類":item.processing?.classification==="failed"?"辨識失敗 · 可手動補充":item.modelAssessment?"模型建議 · 待你確認分類":"尚未辨識 · 可手動補充"}</p>{!item.reviewed&&item.modelAssessment&&<p className="model-assessment">模型建議：{item.modelAssessment.suggestedCategory}{item.modelAssessment.subtypeAccepted?"／"+item.modelAssessment.suggestedSubtype:""} · {item.modelAssessment.calibrated?"校準分數":"分數"} {Math.round(item.modelAssessment.score*100)}%<span>分數不代表準確率；分類與衣物特徵請確認；未辨識欄位可手動補充。{item.modelAssessment.confidenceReason==="insufficient-calibration-samples"&&" 此類校準樣本不足，請手動確認。"}</span>{item.modelAssessment.accepted&&item.category==="未分類"&&<button type="button" className="quiet accept-model-category" disabled={disabled} onClick={()=>onUpdate(item.id,{...categoryPatch(item.modelAssessment.suggestedCategory),...(item.modelAssessment.subtypeAccepted&&subtypes[item.modelAssessment.suggestedCategory]?.includes(item.modelAssessment.suggestedSubtype)?{subtype:item.modelAssessment.suggestedSubtype}:{})})}>採用建議分類</button>}</p>}<AnimatedDisclosure title="確認／調整衣物資料"><fieldset disabled={disabled}>{[['category','分類',categories],['subtype','細分類',['未設定',...(subtypes[item.category] || [])]],['fit','鬆緊',fitsFor(item.category)],...dimensionFields(item.category).map(field=>[field,dimensionLabels[field],dimensions[field]]),['thickness','厚薄',['未設定','適中','輕薄','保暖']]].map(([field,label,options])=><label key={field}>{label}<select value={options.includes(item[field])?item[field]:'未設定'} onChange={event=>onUpdate(item.id,field==='category'?categoryPatch(event.target.value):{[field]:event.target.value})}>{options.map(value=><option key={value}>{value}</option>)}</select></label>)}{['上衣','外套'].includes(item.category)&&<label>套疊角色<select value={item.layering || '不可套疊'} onChange={event=>onUpdate(item.id,{layering:event.target.value})}>{layers.map(value=><option key={value}>{value}</option>)}</select><span className="small">內層貼身、中層疊穿、外層罩穿。同分類不同層可組合；仍需確認尺寸。</span></label>}<fieldset className="occasion-options"><legend>適用場合（可複選）</legend><p className="small">不勾選表示不限；其他需求可填備註。</p>{occasions.map(value=><label key={value}><input type="checkbox" checked={occasionsOf(item).includes(value)} onChange={event=>onUpdate(item.id,{occasions:event.target.checked?[...occasionsOf(item),value]:occasionsOf(item).filter(option=>option!==value),occasion:'不限'})} />{value}</label>)}</fieldset><label>備註<textarea rows={3} maxLength={1000} value={notes} placeholder="例如：容易皺、適合搭哪件衣物…" onChange={event=>setNotes(event.target.value)} onBlur={()=>{if(notes!==(item.notes || ""))onUpdate(item.id,{notes});}} /></label></fieldset></AnimatedDisclosure>{colorOpen && <ColorDialog item={item} onUpdate={onUpdate} disabled={disabled} onClose={()=>setColorOpen(false)} />}</div>;
+  return <div className="item"><div className="item-photo"><img src={item.url} alt={item.name} /><button type="button" className="card-color-button" aria-label={"查看或修改主輔色 "+item.name} title="查看／修改主輔色" onClick={()=>setColorOpen(true)}><ColorSwatches item={item}/></button></div><button type="button" disabled={disabled} onClick={()=>onRemove(item.id)} aria-label={'移除 '+item.name}>×</button><p>{item.name}</p><div className="item-hashtags">{[["category",item.category],["fit",item.fit],...dimensionFields(item.category).map(field=>[field,item[field]]),["thickness",item.thickness],["subtype",item.subtype],["layering",item.layering],...occasionsOf(item).map(value=>["occasion",value])].filter(([,value])=>value && !["未設定","不限","不可套疊"].includes(value)).map(([field,value])=><span className={"item-badge tag-"+field} key={field+value}>#{value}</span>)}</div><p className="small">{item.reviewed?"已人工調整":item.processing?.classification==="suggested"?"模型建議 · 待你確認分類":item.processing?.classification==="predicted"?"模型預填大分類 · 請確認":item.processing?.classification==="uncertain"?"模型不確定 · 請手動分類":item.processing?.classification==="failed"?"辨識失敗 · 可手動補充":item.modelAssessment?"模型建議 · 待你確認分類":"尚未辨識 · 可手動補充"}</p>{!item.reviewed&&item.modelAssessment&&<p className="model-assessment">分類候選：{item.modelAssessment.suggestedCategory}{item.modelAssessment.subtypeAccepted?"／"+item.modelAssessment.suggestedSubtype:""} · {item.modelAssessment.calibrated?"校準分數":"分數"} {Math.round(item.modelAssessment.score*100)}%<span>分數不代表準確率；請確認主體與分類，其他欄位可手動補充。{item.modelAssessment.confidenceReason==="insufficient-calibration-samples"&&" 此類校準樣本不足，請手動確認。"}</span>{item.modelAssessment.accepted&&item.category==="未分類"&&<button type="button" className="quiet accept-model-category" disabled={disabled} onClick={()=>onUpdate(item.id,{...categoryPatch(item.modelAssessment.suggestedCategory),...(item.modelAssessment.subtypeAccepted&&subtypes[item.modelAssessment.suggestedCategory]?.includes(item.modelAssessment.suggestedSubtype)?{subtype:item.modelAssessment.suggestedSubtype}:{})})}>確認此分類</button>}</p>}<AnimatedDisclosure title="確認／調整衣物資料"><fieldset disabled={disabled}>{[['category','分類',categories],['subtype','細分類',['未設定',...subtypesFor(item.category,item.subtype)]],['fit','鬆緊',fitsFor(item.category)],...dimensionFields(item.category).map(field=>[field,dimensionLabels[field],dimensions[field]]),['thickness','厚薄',['未設定','適中','輕薄','保暖']]].map(([field,label,options])=><label key={field}>{label}<select value={options.includes(item[field])?item[field]:'未設定'} onChange={event=>onUpdate(item.id,field==='category'?categoryPatch(event.target.value):{[field]:event.target.value})}>{options.map(value=><option key={value}>{value}</option>)}</select></label>)}{['上衣','外套'].includes(item.category)&&<label>套疊角色<select value={item.layering || '不可套疊'} onChange={event=>onUpdate(item.id,{layering:event.target.value})}>{layers.map(value=><option key={value}>{value}</option>)}</select><span className="small">內層貼身、中層疊穿、外層罩穿。同分類不同層可組合；仍需確認尺寸。</span></label>}<fieldset className="occasion-options"><legend>適用場合（可複選）</legend><p className="small">不勾選表示不限；其他需求可填備註。</p>{occasions.map(value=><label key={value}><input type="checkbox" checked={occasionsOf(item).includes(value)} onChange={event=>onUpdate(item.id,{occasions:event.target.checked?[...occasionsOf(item),value]:occasionsOf(item).filter(option=>option!==value),occasion:'不限'})} />{value}</label>)}</fieldset><label>備註<textarea rows={3} maxLength={1000} value={notes} placeholder="例如：容易皺、適合搭哪件衣物…" onChange={event=>setNotes(event.target.value)} onBlur={()=>{if(notes!==(item.notes || ""))onUpdate(item.id,{notes});}} /></label></fieldset></AnimatedDisclosure>{colorOpen && <ColorDialog item={item} onUpdate={onUpdate} disabled={disabled} onClose={()=>setColorOpen(false)} />}</div>;
 }
 
 function Outfit({ proposal: p,onReplace,fixedIds=[] }) {
@@ -62,6 +64,7 @@ export default function App({ classifier } = {}) {
   const [replacementTarget,setReplacementTarget]=useState(null);
   const [context,setContext]=useState({weather:"晴朗",temperature:""});
   const [adding,setAdding]=useState(false);
+  const [reviewIds,setReviewIds]=useState([]);
   const [profileStored,setProfileStored]=useState(true),[profileJustSaved,setProfileJustSaved]=useState(false);
   const previousProfile=useRef(JSON.stringify(initialProfile));
   const personal={height,thermal,wear,shape};
@@ -117,6 +120,7 @@ export default function App({ classifier } = {}) {
       await saveItems(added);
       const records=added.map(item=>{const url=URL.createObjectURL(item.blob);urlsRef.current.add(url);return {...item,url};});
       setWardrobe(current=>[...current,...records]);invalidate();
+      if(records.length)setReviewIds(records.map(item=>item.id));
       setStatus(errors.join(' ') || '已儲存至本機衣櫥；可展開單件衣物調整資料。');
     } catch {setStatus('衣物未儲存成功，可能儲存空間不足或瀏覽器禁止儲存。請重試。');}
     finally {setUploading(false);input.value='';}
@@ -125,6 +129,18 @@ export default function App({ classifier } = {}) {
     setSaving(true);
     try {await deleteItem(id);const item=wardrobe.find(item=>item.id===id);if(item)release(item.url);setWardrobe(current=>current.filter(item=>item.id!==id));setAnchor(current=>current.filter(value=>value!==id));invalidate();}
     catch {setStatus('刪除失敗，衣物仍保留，請重試。');} finally {setSaving(false);}
+  }
+  async function confirmClassifications(drafts){
+    const items=wardrobe.filter(item=>reviewIds.includes(item.id));
+    setSaving(true);
+    try{
+      const confirmed=confirmedClassificationBatch(items,drafts);
+      await saveItems(confirmed);
+      const byId=new Map(confirmed.map(item=>[item.id,item]));
+      setWardrobe(current=>current.map(item=>byId.get(item.id)||item));
+      setReviewIds([]);invalidate();setStatus('已確認分類並儲存至本機衣櫥。');return true;
+    }catch{setStatus('分類確認未儲存成功，請重試。');return false;}
+    finally{setSaving(false);}
   }
   async function updateItem(id,patch) {
     const item=wardrobe.find(item=>item.id===id);if(!item)return;
@@ -175,9 +191,11 @@ export default function App({ classifier } = {}) {
 return (<>
 {result&&replacementTarget&&<ReplacementDialog target={replacementTarget} selected={result.proposals[0].items} wardrobe={wardrobe} onClose={()=>setReplacementTarget(null)} onSelect={id=>{try{const proposal=replaceRecommendationItem(result.data,result.proposals[0].items,replacementTarget.id,id,wardrobe,result.fixed.map(item=>item.id));setResult({...result,proposals:[proposal,result.proposals[1]]});setReplacementTarget(null);}catch(error){setStatus("無法更換："+error.message);}}} />}
 {adding && <AddGarmentsDialog onFiles={addFiles} onClose={()=>setAdding(false)} />}
+{reviewIds.length>0&&<ClassificationReviewDialog items={wardrobe.filter(item=>reviewIds.includes(item.id))} onConfirm={confirmClassifications} onClose={()=>{if(!saving)setReviewIds([]);}} />}
 {picking && <WardrobePicker items={wardrobe} selected={anchor} onConfirm={ids=>{setAnchor(ids);invalidate();}} onUpdate={updateItem} disabled={saving} onClose={()=>setPicking(false)} />}
 <header className="app-header"><button type="button" className="brand brand-toggle" aria-label="衣序，開啟側邊選單" aria-haspopup="dialog" onClick={()=>sidebarRef.current.showModal()}>☰ <span className="brand-name">衣序</span></button><nav className="header-tabs" aria-label="頁面導覽"><a href="#studio" aria-current={page==="studio"?"page":undefined}>穿搭建議</a><a href="#closet" aria-current={page==="closet"?"page":undefined}>我的衣櫥</a></nav><button hidden={page!=="studio"} className="quiet" id="reset" onClick={()=>{setClearMode(false);dialogRef.current.showModal();}} disabled={uploading || saving || loading} title="重設天氣、場合、心情、當天情境及指定單品；保留個人設定與衣櫥">↺ 重設搭配條件</button></header><dialog className="sidebar-dialog" ref={sidebarRef} aria-labelledby="sidebar-title" onClick={event=>{if(event.target===sidebarRef.current)sidebarRef.current.close();}}><div className="sidebar-top"><h2 id="sidebar-title">衣序</h2><button type="button" className="quiet" aria-label="關閉選單" onClick={()=>sidebarRef.current.close()}>×</button></div><nav aria-label="主要導覽"><a href="#studio" onClick={()=>sidebarRef.current.close()}>穿搭工作室 ↗</a><a href="#closet" aria-current={page==="closet"?"page":undefined} onClick={()=>sidebarRef.current.close()}>我的衣櫥 ↗</a><a href="#about" onClick={()=>sidebarRef.current.close()}>關於我們 ↗</a><a href="#feedback" onClick={()=>sidebarRef.current.close()}>回饋 ↗</a></nav><p className="small">從你的衣櫥，找到今天的搭配。</p></dialog>
 <main>
+{!loading&&wardrobe.some(item=>!item.reviewed&&(item.modelAssessment||item.processing))&&<aside className="classification-pending"><span>有 {wardrobe.filter(item=>!item.reviewed&&(item.modelAssessment||item.processing)).length} 件衣物尚未確認分類</span><button type="button" className="quiet" disabled={busy} onClick={()=>setReviewIds(wardrobe.filter(item=>!item.reviewed&&(item.modelAssessment||item.processing)).map(item=>item.id))}>檢查分類</button></aside>}
 <div hidden={page!=="studio"}>
 
 <div className="workspace dashboard" id="studio"><form id="styling-form" ref={formRef} onSubmit={generate} onChange={changeForm}>

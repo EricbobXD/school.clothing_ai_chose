@@ -40,3 +40,4 @@ export default function ColorDialog({item,onUpdate,disabled,onClose}) {
     <div className="color-editor-actions"><button type="button" className="quiet" disabled={locked} onClick={onClose}>取消</button><button type="button" className="primary" disabled={locked} onClick={save}>{busy?'處理中…':'儲存顏色'}</button></div>
   </dialog>{cropping&&<CropColorDialog item={{...item,...draft}} onSave={async(id,value)=>{patch(value);return true;}} onClose={()=>setCropping(false)}/>}</>;
 }
+

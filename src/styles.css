@@ -75,3 +75,25 @@ dialog::backdrop{background:#342a1b66}.crop-selection{border-color:#947548}.back
 .profile-settings .profile-height-row .profile-height{width:100%;max-width:none;flex-direction:row}.profile-settings .profile-height-row{width:100%}
 .item .model-assessment{font-size:12px;line-height:1.7;color:#695335;background:#f6f0e5;border-radius:6px;padding:8px;margin:8px 0}.item .model-assessment span{display:block;font-size:11px;color:var(--muted);margin:3px 0 0}
 .item .model-assessment .accept-model-category{position:static;width:auto;height:auto;border:1px solid #99805b;border-radius:5px;padding:7px 10px;margin-top:8px;background:#ede3d0;color:#4c3d28;font-size:12px}
+
+/* Full-screen review after automatic category assignment. */
+dialog.classification-review-dialog{position:fixed;inset:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;border:0;border-radius:0;padding:0;background:#faf8f4;color:#3d3025;box-sizing:border-box}
+dialog.classification-review-dialog[open]{display:flex;flex-direction:column}
+body:has(dialog.classification-review-dialog[open]){overflow:hidden}
+.classification-review-dialog>header,.classification-review-dialog>footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px clamp(16px,4vw,56px);background:white;flex-shrink:0}
+.classification-review-dialog>header{border-bottom:1px solid #dfd5c5}.classification-review-dialog>footer{border-top:1px solid #dfd5c5}
+.classification-review-dialog h2{margin:4px 0;font-size:clamp(20px,3vw,28px)}.classification-review-dialog p{margin:6px 0}
+.classification-review-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;padding:24px clamp(16px,4vw,56px);overflow:auto;min-height:0;flex:1;align-content:start}
+.classification-review-grid article{border:1px solid #dfd5c5;border-radius:12px;padding:16px;background:white;min-width:0}
+.classification-review-grid img{width:100%;height:220px;object-fit:contain;background:#f3efe7;border-radius:8px}.classification-review-grid h3{font-size:14px;overflow-wrap:anywhere;margin:10px 0}
+.classification-review-grid label{font-size:13px;overflow-wrap:anywhere}.classification-review-grid select{width:100%;margin-top:8px;font-size:16px}
+.classification-pending{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;margin-bottom:18px;background:#eee4d0;border:1px solid #d6c3a1;border-radius:10px}
+@media(max-width:600px){.classification-review-dialog>header{align-items:flex-start;padding:16px}.classification-review-dialog>footer{align-items:stretch;flex-direction:column;gap:8px;padding:12px 16px}.classification-review-grid{grid-template-columns:1fr;padding:16px}.classification-review-grid img{height:210px}.classification-review-dialog>header button{flex-shrink:0}}
+
+.classification-review-dialog>header,.classification-review-dialog>footer{width:100%;max-width:none;margin:0;box-sizing:border-box}
+
+.classification-review-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border:0;padding:0;margin:12px 0 0;min-width:0}
+.classification-review-fields>label{display:flex;flex-direction:column;gap:4px;min-width:0}.classification-review-fields select{margin:0;font-size:14px;min-width:0}
+.classification-review-fields .review-occasions{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;border:1px solid #dfd5c5;padding:12px;min-width:0}
+.review-occasions label{display:flex;align-items:center;gap:6px}.review-occasions input{width:auto;margin:0}.classification-review-fields .review-notes{grid-column:1/-1}.review-notes textarea{width:100%;box-sizing:border-box}
+.classification-review-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}.classification-review-grid article{align-self:start}
