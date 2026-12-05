@@ -16,7 +16,7 @@ npm run audit:quality
 - 正式路徑測試另外建置 `/school.clothing_ai_chose/` 並使用 4192：真實 TFJS/v7 載入及推論，檢查五個候選與仍待確認的狀態，再驗證備份匯出／匯入、重複略過、版本與網路錯誤。
 - 視覺基準使用 Windows Chromium。套件鎖檔固定 Playwright／瀏覽器版本；作業系統字型變化可能造成差異，需檢視 diff，不能未查看便更新基準。已目視確認衣物卡與詳情面板基準。
 - `npm run test:e2e:update` 只供確認過的視覺變更更新基準。Playwright HTML 報告與失敗 trace 在本機產生並排除版控。
-- GitHub 驗收 workflow 採 Windows runner；部署 workflow 等待驗收 job 成功後才建置。這批尚未推送，遠端 Actions 尚未實際執行。
+- GitHub 驗收 workflow 採 Windows runner；部署 workflow 等待驗收 job 成功後才建置。推送後由 GitHub Actions 執行；遠端結果以該次 workflow 為準。
 
 ## 範圍
 
@@ -34,7 +34,7 @@ npm run audit:quality
 - 目前沒有已確認的非衣物／多件照拒判資料集；先準備含來源／同款群組／主要目標的標註，保留獨立盲測，再比較拒判門檻。尚未換模型或重新訓練。
 - 推薦結構回歸：24 組可生成，72 組因指定款式範圍無足夠標記而阻擋；可生成組合未出現不相容套疊，兩案均有差異。這不是穿搭美感或適用活動的人工評分。
 - 真實 iOS／Android 鍵盤、安全區、螢幕閱讀器與所有彈窗仍需實機檢查；自動化 axe 通過不代表全面無障礙認證。
-- GitHub Pages 本次是在本機以正式 base 預覽驗證；尚未推送／部署，不能宣稱線上版本已更新。
+- GitHub Pages 本次是在本機以正式 base 預覽驗證；線上是否已更新，以 Pages 部署結果與頁尾版本核對為準。
 
 ## CSS 與發布收尾
 
