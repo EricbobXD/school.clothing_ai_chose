@@ -75,36 +75,6 @@ main {
   min-height: 40px;
   color: #62564a;
 }
-.studio-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 24px;
-  padding: 32px 2px 24px;
-}
-.studio-heading .eyebrow {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: .22em;
-  margin: 0 0 8px;
-  color: #8b7560;
-}
-.studio-heading h1 {
-  font-family: 'Noto Sans TC',sans-serif;
-  font-size: clamp(24px,2.7vw,36px);
-  font-weight: 600;
-  line-height: 1.35;
-  letter-spacing: -.045em;
-  margin: 0;
-  color: #39312a;
-}
-.studio-heading>p {
-  font-size: 13px;
-  color: #766a60;
-  max-width: 290px;
-  line-height: 1.8;
-  margin: 0 0 2px;
-}
 .workspace.dashboard {
   padding-top: 0;
 }
@@ -198,7 +168,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-
   padding: 18px;
   box-shadow: 0 1px 0 #fff inset;
 }
-.primary, .generate, .preparation-card .primary, .closet-add {
+.primary, .generate, .closet-add {
   background: linear-gradient(135deg,#8b7257,#66513d);
   color: #fff;
   border-radius: 13px;
@@ -223,21 +193,6 @@ input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-
 .quiet:hover:not(:disabled) {
   background: #fff;
   border-color: #b9a286;
-}
-.dashboard #styling-form>.preparation-card {
-  background: linear-gradient(125deg,#e8d7bcbf,#fffdf3c4);
-  border: 1px solid #fff7e5;
-  border-radius: 24px;
-  box-shadow: 0 14px 36px -26px #70533350,0 1px 0 #fff inset;
-  padding: 24px 26px;
-}
-.preparation-card .missing-step {
-  background: #ffffff9e;
-  border-color: #d5bea0;
-  border-radius: 11px;
-}
-.preparation-card .small {
-  color: #6c5b49;
 }
 .profile-settings .flip-card {
   background: linear-gradient(130deg,#f9f3e5d9,#fff9);
@@ -462,13 +417,6 @@ dialog.classification-review-dialog {
   .header-tabs a {
     padding: 9px 14px;
   }
-  .studio-heading {
-    padding: 26px 0 20px;
-  }
-  .studio-heading>p {
-    max-width: 220px;
-    font-size: 12px;
-  }
   .dashboard .daily-panel {
     padding: 22px;
   }
@@ -516,27 +464,8 @@ dialog.classification-review-dialog {
     content: "↺";
     font-size: 18px;
   }
-  .studio-heading {
-    display: block;
-    padding: 24px 2px 18px;
-  }
-  .studio-heading h1 {
-    font-size: 25px;
-  }
-  .studio-heading>p {
-    max-width: none;
-    margin-top: 10px;
-    font-size: 12px;
-  }
-  .studio-heading .eyebrow {
-    font-size: 9px;
-  }
   .dashboard .daily-panel, .dashboard .profile-settings {
     padding: 19px !important;
-    border-radius: 21px;
-  }
-  .dashboard #styling-form>.preparation-card {
-    padding: 20px;
     border-radius: 21px;
   }
   .closet-grid {

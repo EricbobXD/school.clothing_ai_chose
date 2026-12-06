@@ -52,11 +52,13 @@ export async function patchItem(id,patch,{expected}={}){
 }
 
 export async function loadTrash(){const db=await openDatabase();return new Promise((resolve,reject)=>{const tx=db.transaction('trash','readonly'),r=tx.objectStore('trash').getAll();tx.oncomplete=()=>{db.close();resolve(r.result);};tx.onabort=tx.onerror=()=>{db.close();reject(tx.error);};});}
+export const TRASH_LIMIT=100;
+export async function deleteTrash(id){const db=await openDatabase();return new Promise((resolve,reject)=>{const tx=db.transaction('trash','readwrite');tx.objectStore('trash').delete(id);tx.oncomplete=()=>{db.close();resolve();};tx.onabort=tx.onerror=()=>{db.close();reject(tx.error||Error('永久刪除失敗'));};});}
 export async function moveToTrash(ids){
  const db=await openDatabase();return new Promise((resolve,reject)=>{
-  const tx=db.transaction(['items','trash'],'readwrite'),items=tx.objectStore('items'),trash=tx.objectStore('trash');let moved=[];
-  const r=items.getAll();r.onsuccess=()=>{for(const item of r.result){if(ids&&!ids.includes(item.id))continue;const record={...item,deletedAt:new Date().toISOString()};trash.put(record);items.delete(item.id);moved.push(record);}};
-  tx.oncomplete=()=>{db.close();resolve(moved);};tx.onabort=tx.onerror=()=>{db.close();reject(tx.error||Error('移至回收區失敗'));};
+  const tx=db.transaction(['items','trash'],'readwrite'),items=tx.objectStore('items'),trash=tx.objectStore('trash');let moved=[],error;
+  const r=items.getAll();r.onsuccess=()=>{const candidates=r.result.filter(item=>!ids||ids.includes(item.id));const existing=trash.getAllKeys();existing.onsuccess=()=>{const keys=new Set(existing.result);if(keys.size+candidates.filter(x=>!keys.has(x.id)).length>TRASH_LIMIT){error=Error('回收區最多 100 件，請先復原或永久刪除部分衣物；這次未移除任何衣物。');error.code='TRASH_FULL';tx.abort();return;}try{for(const item of candidates){const record={...item,deletedAt:new Date().toISOString()};trash.put(record);items.delete(item.id);moved.push(record);}}catch(cause){error=cause;tx.abort();}};};
+  tx.oncomplete=()=>{db.close();resolve(moved);};tx.onabort=tx.onerror=()=>{db.close();reject(error||tx.error||Error('移至回收區失敗'));};
  });
 }
 export async function restoreTrash(id){

@@ -8,3 +8,6 @@
 @import './batch-import.css';
 @import './feedback.css';
 @import './navigation-results.css';
+
+@import './controls.css';
+@import './compact-layout.css';

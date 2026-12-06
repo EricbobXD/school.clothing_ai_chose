@@ -2026,21 +2026,6 @@ body {
 .dashboard .result.ready {
   margin-top: 20px;
 }
-.closet-utilities {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-  margin-bottom: 18px;
-}
-.closet-utilities>span {
-  font-size: 11px;
-  color: var(--muted);
-}
-.closet-utilities button {
-  font-size: 10px;
-  padding: 7px 10px;
-}
 .closet-grid>.item {
   border-radius: 11px;
   background: #fff;
@@ -2280,10 +2265,6 @@ body {
   font-size: 13px;
   line-height: 1.9;
   margin: 15px 0;
-}
-.closet-start {
-  font-size: 11px;
-  display: inline-block;
 }
 .site-footer nav {
   gap: 20px;
@@ -2894,28 +2875,6 @@ body {
 .manual-weather-fields>.weather-text-button {
   margin-bottom: 12px;
 }
-.missing-actions {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  margin-left: 10px;
-}
-.missing-step {
-  border: 1px solid #dfd1ba;
-  background: #fcf8ef;
-  border-radius: 6px;
-  padding: 7px 10px;
-  font-size: 12px;
-  color: #7c603c;
-  cursor: pointer;
-}
-.missing-step span {
-  margin-left: 8px;
-}
-.missing-step:focus-visible {
-  outline: 2px solid var(--green);
-  outline-offset: 2px;
-}
 .readiness strong {
   line-height: 1.8;
 }
@@ -2940,12 +2899,6 @@ body {
 }
 .manual-weather-fields .manual-fallback {
   margin-left: 0;
-}
-@media(max-width:620px) {
-  .missing-actions {
-    margin: 8px 0 0;
-    display: flex;
-  }
 }
 .dashboard #styling-form {
   display: flex;
@@ -3107,77 +3060,6 @@ body {
 .profile-effects .profile-height-row .profile-height {
   flex-basis: 140px;
 }
-.dashboard #styling-form>.preparation-card {
-  width: 100%;
-  box-sizing: border-box;
-  background: #f3efe7;
-  border-color: #e3dcd0;
-  padding: 22px 24px;
-}
-.preparation-main {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-.preparation-info {
-  min-width: 0;
-}
-.preparation-heading {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-.preparation-heading h3 {
-  font-size: 16px;
-  margin: 0;
-  font-weight: 600;
-}
-.preparation-info #eligibility>strong {
-  font-size: 12px;
-  font-weight: 500;
-}
-.preparation-card .missing-actions {
-  margin-left: 8px;
-}
-.preparation-card .missing-step {
-  background: #fff9;
-  border-color: #dcd5c8;
-  color: #61543e;
-}
-.preparation-primary {
-  flex-shrink: 0;
-  min-width: 180px;
-  padding: 14px 22px;
-  border-radius: 8px;
-  font-size: 13px;
-}
-.preparation-secondary {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px 14px;
-  border-top: 1px solid #e3dcd0;
-  padding-top: 12px;
-  margin-top: 16px;
-  color: var(--muted);
-  font-size: 11px;
-}
-.preparation-secondary .text-button, .preparation-secondary a {
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: var(--green);
-  text-decoration: underline;
-  cursor: pointer;
-  font-size: 11px;
-}
-.preparation-secondary .selected-names {
-  width: 100%;
-  margin: 0;
-  overflow-wrap: anywhere;
-}
 .dashboard .profile-settings {
   background: white;
   border: 1px solid var(--line);
@@ -3189,19 +3071,6 @@ body {
   }
   .profile-content .comfort-segments, .profile-content .profile-effects {
     max-width: 400px;
-  }
-  .preparation-main {
-    align-items: stretch;
-    flex-direction: column;
-    gap: 18px;
-  }
-  .preparation-primary {
-    width: 100%;
-    min-width: 0;
-  }
-  .preparation-card .missing-actions {
-    margin: 8px 0 0;
-    display: flex;
   }
   .profile-content .profile-live, .profile-content .profile-actions {
     grid-column: auto;
@@ -3391,10 +3260,6 @@ input[aria-invalid=true] {
     align-self: start;
     padding: 22px;
   }
-  .dashboard #styling-form>.preparation-card {
-    grid-column: 1 / -1;
-    grid-row: 2;
-  }
   .dashboard .profile-settings summary span {
     flex-basis: 100%;
     margin-left: 25px;
@@ -3427,9 +3292,6 @@ input[aria-invalid=true] {
   }
   .dashboard .profile-content {
     grid-template-columns: minmax(0,1fr);
-  }
-  .dashboard .preparation-main {
-    gap: 16px;
   }
   .dashboard .daily-panel, .dashboard .profile-settings {
     min-width: 0;
@@ -3536,18 +3398,6 @@ body {
 }
 .weather-state.applied {
   color: #695335;
-}
-.dashboard #styling-form>.preparation-card {
-  background: #eee4d2;
-  border-color: #d8c8aa;
-}
-.preparation-secondary {
-  border-color: #d8c8aa;
-}
-.preparation-card .missing-step {
-  background: #fffaf2;
-  color: #695335;
-  border-color: #cdbc9f;
 }
 .primary, .add-garment-button {
   background: #776344;

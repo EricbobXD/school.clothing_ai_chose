@@ -1,0 +1,3 @@
+/* Isolate component snapshots; full-page interaction tests retain these surfaces. */
+.command-header,.mobile-tab-bar,.trash-trigger,.minecraft-toast { visibility:hidden!important; }
+::view-transition { display:none!important; }
