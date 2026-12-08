@@ -1,0 +1,19 @@
+{
+  "baseJsonSha256": "23cd03718528b53775126d810c105733f123521370c22c70fedd298e26eb4286",
+  "modifiedIds": [
+    "commons-74232130",
+    "commons-8293761",
+    "commons-16572977",
+    "commons-41765969",
+    "commons-111602651"
+  ],
+  "modifiedCount": 5,
+  "unchangedComparedWithPreviousBatch": 58,
+  "previousBatchItemsPreserved": 5,
+  "remainingOriginalItemsPreserved": 53,
+  "cumulativeSourceEvidenceProgress": 10,
+  "records": 63,
+  "allIdsShaLabelsAndSourceConstraintsPreserved": true,
+  "inputJsonUnchanged": true,
+  "modelsImportedOrExecuted": false
+}
