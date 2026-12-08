@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 3874,
-    "sha256": "bb0b6a48e3b7bc051fd1f59946761e346abd50b049f1983ad906b99f131dccf0"
+    "bytes": 3937,
+    "sha256": "c4e7ce2b5329f4e7e705033e0c5f49884456208f4c7a3efe53b0672792ed6aa1"
   },
   {
     "path": "questions.html",
@@ -16,8 +16,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 4144,
-    "sha256": "e4ec2e1e82e00ce8a7d929a551d2480acb1843d488d9d0f0285ee68617098530"
+    "bytes": 4202,
+    "sha256": "687a714e3a2773d3dafb40692954502894672d5a3558ac855902144c4941686a"
   },
   {
     "path": "questions/commons-146246564.jpg",
@@ -63,6 +63,11 @@
     "path": "evidence/docs/annotation-rules-v2.json",
     "bytes": 2331,
     "sha256": "1bf4746cc1faf3c42433e03e84d8d52dc0e25679111ba2dcb9202ce2a3b4e7c0"
+  },
+  {
+    "path": "evidence/docs/body-camera.md",
+    "bytes": 3424,
+    "sha256": "d32868a486cb2b7d9367ccbb95ce57400f4d9237cb1019a17469332fd44035d8"
   },
   {
     "path": "evidence/docs/detail-taxonomy.json",
@@ -185,6 +190,16 @@
     "sha256": "572bf5ce593cda893520dad12e0f5a55e76319a0666072b698aebdd548c019f8"
   },
   {
+    "path": "evidence/docs/verification/body-camera-20261209.md",
+    "bytes": 1649,
+    "sha256": "448d6c5661b9105e60da6564faa84d569f80ce5bb9c06ae8a65285fdecee7770"
+  },
+  {
+    "path": "evidence/docs/verification/browser-camera-20261209.md",
+    "bytes": 1632,
+    "sha256": "ed0384e7103d9cdb3f0da3f5448e8ac8eae6ee1c3b2caa1997c19462183cd08f"
+  },
+  {
     "path": "evidence/docs/verification/compact-ui-acceptance.md",
     "bytes": 6096,
     "sha256": "bb95fe32242bf2f856859ca16e81961caac8e438844536304032363e92c5d542"
@@ -213,6 +228,11 @@
     "path": "evidence/docs/verification/input-suitability-next-20261207.md",
     "bytes": 5755,
     "sha256": "dda2c203779a66a353d51a6c82549defbb215bd8720e1d91dad563f9a2f89191"
+  },
+  {
+    "path": "evidence/docs/verification/issue-3-import-20261209.md",
+    "bytes": 1041,
+    "sha256": "7f120c17943d93b634d9b553f74d6d5dec89c5ea2c349e2f3bf87313e0f2520a"
   },
   {
     "path": "evidence/docs/verification/known-exposure-hashes.json",
@@ -843,6 +863,36 @@
     "path": "evidence/training/input-suitability-labelled-5f5d01808ac2/summary.json",
     "bytes": 435,
     "sha256": "f15d2cb23b6f50db720626dad37228010bcacc58aa1ada2a876bfb5ce359436b"
+  },
+  {
+    "path": "evidence/training/input-suitability-labelled-78022c6a25bb/catalogue.json",
+    "bytes": 141959,
+    "sha256": "c7a2cd16be5172b0ac0c8f7c95db5ccfe511e3feca72d91e73ad512ecbfa9623"
+  },
+  {
+    "path": "evidence/training/input-suitability-labelled-78022c6a25bb/changes.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "evidence/training/input-suitability-labelled-78022c6a25bb/excluded.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "evidence/training/input-suitability-labelled-78022c6a25bb/original-review.json",
+    "bytes": 5765,
+    "sha256": "78022c6a25bbb32fd2fdeba0082d921161e7cab11637343f8f86574743c89ae8"
+  },
+  {
+    "path": "evidence/training/input-suitability-labelled-78022c6a25bb/pending-evidence.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "evidence/training/input-suitability-labelled-78022c6a25bb/summary.json",
+    "bytes": 435,
+    "sha256": "40ddc33bf4e545188513dba659ee85f8a7460d188d943bc6892e68a56d4409d1"
   },
   {
     "path": "evidence/training/input-suitability-labelled-9f15e96c9d2f/catalogue.json",

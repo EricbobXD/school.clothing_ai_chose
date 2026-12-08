@@ -1,0 +1,14 @@
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const root='public/body-camera',pkg='node_modules/@mediapipe/tasks-vision';
+const metadata=JSON.parse(fs.readFileSync(pkg+'/package.json','utf8'));
+if(metadata.version!=='0.10.35')throw Error('Unexpected SDK version');
+for(const dir of ['vendor/wasm','models'])fs.mkdirSync(root+'/'+dir,{recursive:true});
+const files=[['vision_bundle.mjs','vendor/vision_bundle.mjs'],...fs.readdirSync(pkg+'/wasm').map(f=>['wasm/'+f,'vendor/wasm/'+f])];
+for(const [source,target] of files)fs.copyFileSync(pkg+'/'+source,root+'/'+target);
+const model=root+'/models/pose_landmarker_lite.task';
+if(!fs.existsSync(model))fs.copyFileSync('.tmp/body-camera-models/pose_landmarker_lite.task',model);
+if(hash(fs.readFileSync(model))!=='59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a')throw Error('Model checksum mismatch');
+const manifest={sdk:{name:metadata.name,version:metadata.version,license:metadata.license,source:'https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.35'},model:{source:'https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task',license:'Apache-2.0',modelCard:'https://storage.googleapis.com/mediapipe-assets/Model%20Card%20BlazePose%20GHUM%203D.pdf'},files:[...files.map(([,f])=>f),'models/pose_landmarker_lite.task'].map(file=>{const raw=fs.readFileSync(path.join(root,file));return {file,bytes:raw.length,sha256:hash(raw)};})};
+fs.writeFileSync(root+'/assets-manifest.json',JSON.stringify(manifest,null,2)+'\n');
+console.log(`Verified ${manifest.files.length} fixed browser model assets.`);

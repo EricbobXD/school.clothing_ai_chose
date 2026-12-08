@@ -1,17 +1,10 @@
 <!doctype html>
 <html lang="zh-Hant">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>鏡頭比例參考｜衣序</title><link rel="stylesheet" href="camera.css"><script src="camera.js" defer></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>鏡頭比例參考｜衣序</title><link rel="stylesheet" href="camera.css"><script type="module" src="camera.js"></script></head>
 <body>
-<header><a href="../" class="brand">衣序 <span>比例參考</span></a><span class="local-badge">本機 Python · 試驗版</span></header>
+<header><a href="../" class="brand">衣序 <span>比例參考</span></a><span class="local-badge">瀏覽器模型 · 試驗版</span></header>
 <main>
- <section id="setup" class="setup" hidden aria-labelledby="setup-title"><h1 id="setup-title">先啟動本機工具</h1><p>GitHub Pages 無法執行 Python。下載專案後，在自己的電腦執行以下指令，再開啟本機頁面。</p><pre><code>python -m venv .venv-body
-# Windows
-.venv-body\Scripts\activate
-# macOS / Linux：source .venv-body/bin/activate
-python -m pip install -r tools/body-camera-requirements.txt
-python tools/body_camera.py --download-model
-python tools/body_camera.py</code></pre><a class="text-link" href="https://github.com/EricbobXD/school.clothing_ai_chose/archive/refs/heads/main.zip">下載專案 ZIP</a><a class="button" href="http://127.0.0.1:8765">開啟本機工具 ↗</a><a class="text-link" href="https://github.com/EricbobXD/school.clothing_ai_chose/blob/main/docs/body-camera.md">完整操作與限制</a><p class="muted">鏡頭只會在本機頁按下「開始檢查」後開啟。相片不會傳到 GitHub 或加入訓練。</p></section>
- <div class="heading"><div><p class="eyebrow">輪廓與穿搭</p><h1>先站好，再找穿法。</h1></div><p>看得清楚才給建議。只估計可見輪廓，不量測真實身體尺寸。</p></div>
+<div class="heading"><div><p class="eyebrow">輪廓與穿搭</p><h1>鏡頭比例參考</h1></div><p>看得清楚才給建議。只估計可見輪廓，不量測真實身體尺寸。</p></div>
  <div class="workspace">
   <section class="camera-panel" aria-label="鏡頭預覽"><div class="stage"><video id="video" muted playsinline aria-label="本機鏡頭畫面"></video><canvas id="overlay" aria-hidden="true"></canvas><div id="guide" class="guide"><span>頭頂、雙手與鞋底都要入鏡</span><div class="frame-guide"></div><small>正面站直 · 鏡頭約腰高 · 手臂稍離身體</small></div></div><div class="camera-foot"><span id="camera-state">鏡頭尚未開啟</span><button id="stop" class="quiet" disabled>關閉鏡頭</button></div></section>
   <section class="controls" aria-labelledby="check-title"><h2 id="check-title">拍攝檢查</h2><fieldset><legend>目前衣物能看出身體輪廓嗎？</legend><div class="choices"><label><input type="radio" name="clothing" value="close">合身衣褲</label><label><input type="radio" name="clothing" value="loose">寬鬆／長裙</label><label><input type="radio" name="clothing" value="unknown" checked>不確定</label></div></fieldset><p class="muted">鬆緊無法只靠骨架可靠辨識，需你確認；偵測到輪廓疑慮仍會停止分析。不需要脫衣。</p>
@@ -22,6 +15,6 @@ python tools/body_camera.py</code></pre><a class="text-link" href="https://githu
    <section id="result" class="result" hidden aria-labelledby="result-title"><span class="eyebrow">本次參考</span><h2 id="result-title"></h2><ul id="tips"></ul><p id="preference"></p><p id="basis" class="muted"></p><button id="download" class="quiet">下載文字建議</button></section>
    <details><summary>怎樣拍比較清楚？</summary><ul><li>只留一人，完整露出頭頂與鞋底，身體約佔畫面六至九成。</li><li>鏡頭保持水平、約腰部高度；正面站直，雙手稍微離開腰側。</li><li>穿可見輪廓的合身衣褲，避免寬鬆外套、飄動衣物與長裙。</li><li>避免背光，與背景保持對比。無法辨識時可直接手動選擇穿搭偏好。</li></ul></details>
   </section>
- </div><p class="privacy">影像僅送至此電腦的 Python 程序即時處理，不保存、不回傳網站。建議由實驗規則產生，不推測性別、體重或健康。</p>
+ </div><p class="privacy">免安裝。影像僅在此瀏覽器即時處理，不保存、不上傳；首次使用會下載模型。建議由實驗規則產生，不推測性別、體重或健康。</p>
 </main><footer>衣序 · 自己決定想呈現的樣子 <a href="https://github.com/EricbobXD/school.clothing_ai_chose/blob/main/docs/body-camera.md">操作說明</a></footer>
 </body></html>

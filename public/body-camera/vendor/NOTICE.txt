@@ -1,0 +1,17 @@
+MediaPipe Tasks Vision 0.10.35
+Google LLC and MediaPipe contributors
+https://github.com/google-ai-edge/mediapipe
+https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.35
+
+The SDK and WebAssembly files in this directory are unmodified copies of the
+specified npm package. They retain the Apache License, Version 2.0.
+Full license: ../../../licenses/Apache-2.0.txt (repository)
+https://www.apache.org/licenses/LICENSE-2.0
+
+The separate Pose Landmarker Lite float16 version 1 model is provided by Google.
+Model card and authors:
+https://storage.googleapis.com/mediapipe-assets/Model%20Card%20BlazePose%20GHUM%203D.pdf
+Valentin Bazarevsky, Ivan Grishchenko, Eduard Gabriel Bazavan (Google).
+BlazePose: On-device Real-time Body Pose Tracking (2020).
+https://arxiv.org/abs/2006.10204
+See assets-manifest.json and THIRD_PARTY_NOTICES.md for provenance and checksums.

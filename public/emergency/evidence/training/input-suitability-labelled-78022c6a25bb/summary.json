@@ -1,0 +1,22 @@
+{
+  "input": 11,
+  "userRetained": 11,
+  "previousConfirmedUsable": 52,
+  "confirmedUsable": 63,
+  "excluded": 0,
+  "pendingEvidence": 0,
+  "counts": {
+    "SingleGarment": 23,
+    "MultiGarment": 20,
+    "NonGarment": 20
+  },
+  "modifiedLabels": 0,
+  "pilotDeficits": {
+    "SingleGarment": 0,
+    "MultiGarment": 0,
+    "NonGarment": 0
+  },
+  "approvedForTraining": false,
+  "modelInferencePerformed": false,
+  "websiteModel": "v7"
+}

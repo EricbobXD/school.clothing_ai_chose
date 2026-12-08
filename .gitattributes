@@ -7,4 +7,8 @@
 # Exported model files keep the exact bytes used by evaluation manifests.
 public/models/** -text
 # Review source hashes refer to original bytes; never normalize archived evidence.
-public/emergency/** -text
+public/emergency/** -text -whitespace
+*.wasm binary
+*.task binary
+public/body-camera/vendor/** -text -whitespace
+collaboration/submissions/** -text -whitespace

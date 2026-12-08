@@ -109,7 +109,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.allowed():return self.reply(403,{'message':'Local host required.'})
         if self.path=='/api/health':return self.reply(200,{'ready':True,'token':self.server.token,'version':VERSION})
-        routes={'/':('index.html','text/html; charset=utf-8'),'/index.html':('index.html','text/html; charset=utf-8'),'/camera.css':('camera.css','text/css; charset=utf-8'),'/camera.js':('camera.js','text/javascript; charset=utf-8')}
+        routes={'/':('legacy-index.html','text/html; charset=utf-8'),'/index.html':('legacy-index.html','text/html; charset=utf-8'),'/camera.css':('camera.css','text/css; charset=utf-8'),'/camera.js':('legacy-camera.js','text/javascript; charset=utf-8')}
         route=routes.get(self.path)
         if not route:return self.reply(404,{'message':'Not found.'})
         return self.reply(200,(WEB/route[0]).read_bytes(),route[1])
