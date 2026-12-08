@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "preparedDateTaipei": "2026-12-09",
+  "status": "draft-evidence-not-training-ready",
+  "catalogueSha256": "c7a2cd16be5172b0ac0c8f7c95db5ccfe511e3feca72d91e73ad512ecbfa9623",
+  "counts": {
+    "MultiGarment": 20,
+    "SingleGarment": 23,
+    "NonGarment": 20
+  },
+  "items": 63,
+  "adjudications": 2,
+  "knownSourceConstraintGroups": 60,
+  "multiImageSourceGroups": 2,
+  "confirmedCrossImageSameProductLinks": 0,
+  "phashCandidateThreshold": 12,
+  "phashCandidatePairs": 0,
+  "limitations": [
+    "pHash僅以既有數值作篩查，無候選不代表無同款。",
+    "PG是暫存桶，不是已確認的獨立商品。",
+    "SG只約束已知來源，仍可能因別名或轉載而合併。",
+    "非衣物依同物件／場景處理，不應硬稱為衣物同款。"
+  ],
+  "approvedForTraining": false,
+  "splitsAssigned": false,
+  "modelExecuted": false,
+  "frozenDataModified": false
+}

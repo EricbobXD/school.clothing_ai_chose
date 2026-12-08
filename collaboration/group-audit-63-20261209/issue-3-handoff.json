@@ -1,0 +1,8 @@
+{
+  "id": 7527748575,
+  "body": "## T04 交接：匯入這批 T01 覆核\n\n已比對現有清單：單件 23、多件 9、非衣物 20，共 52 張，全部尚未切分。這則 Issue 附件的 11 個照片 ID 尚未出現在公開清單。用專案的匯入程式實跑後，T01 清單與照片已通過前段驗證，但程式在讀取舊清單的第一張原圖 `commons-118281867.jpg` 時回報 `ENOENT`。公開 GitHub 和協作頁有舊 `catalogue.json`，缺少用來驗證雜湊的舊照片資料夾。\n\n請在保有原始資料的專案 checkout 接續：\n\n1. 下載本 Issue 的 `input-suitability-clear11-human-review.json` 附件。確認專案根目錄下有 `training/input-suitability-clear11-v1/` 的 manifest 與照片、`training/input-suitability-labelled-5f5d01808ac2/` 的 `catalogue.json` 與原始 `photos/`，以及 `docs/verification/blind-reserve-registry.json`。\n2. 從專案根目錄執行 `node tools/import-suitability-review.mjs /path/to/input-suitability-clear11-human-review.json`。若仍缺舊圖，請從保有原始資料的 checkout 或備份補回相符檔案。保留 SHA-256 檢查。\n3. 檢查輸出的 `summary.json`、`pending-evidence.json`、`excluded.json` 和新版 `catalogue.json`。用輸出結算實際保留、排除及待裁決的張數。\n4. 以新版清單重查來源與商品群組、804 筆封存來源及各類配額。舊清單已有 2 個跨多張的來源群組 `author-5d63400f1c3dac4b` 和 `author-9fb1e4081c35a218`，切分時各群組放在同一組。舊清單對封存登錄表的 ID、作者名稱、網址及雜湊未發現完全相符，作者別名和近似影像仍需確認。保留 `approvedForTraining: false`，待分組與配額確認後回報新版清單連結。",
+  "html_url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7527748575",
+  "created_at": "2026-12-08T18:58:50Z",
+  "updated_at": "2026-12-08T18:58:50Z",
+  "author": "peterlee96928"
+}

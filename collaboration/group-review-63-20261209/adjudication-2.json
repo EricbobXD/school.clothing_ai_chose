@@ -1,0 +1,53 @@
+{
+  "status": "pending-maintainer-adjudication",
+  "items": [
+    {
+      "id": "commons-38289086",
+      "photo": "photos/commons-38289086.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dress_Shirt_quality_checking_in_a_RMG_factory_of_Bangladesh.JPG",
+      "author": "Fahad Faisal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalImageSha256": "7e88f07e671ead057eaec07a6cc8ad24e982b257398211b9331a899dcc2b1d29",
+      "scope": "protected-observed-blindset-not-in-the-63",
+      "frozenLabel": "MultiGarment",
+      "previousUserPosition": "仍有多件主體，另作說明",
+      "reviewer": "peterlee96928",
+      "reviewIssue": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/4",
+      "reviewerProposal": "SingleGarment",
+      "assistantProposal": "SingleGarment",
+      "evidence": "紫色襯衫衣身、雙袖及本件吊牌；未見第二件可獨立辨識的衣物。",
+      "secondTargetDescription": null,
+      "pendingQuestion": "若維持多件，需指出第二件獨立衣物的位置與外觀；吊牌、衣架及袖子不算額外衣物。",
+      "decisionStatus": "pending-maintainer-adjudication",
+      "finalDecision": null,
+      "decidedBy": null,
+      "frozenLabelChanged": false,
+      "allowTraining": false
+    },
+    {
+      "id": "commons-146246564",
+      "photo": "photos/commons-146246564.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%EC%99%80%EC%9D%B4%EC%85%94%EC%B8%A0_01_01.jpg",
+      "author": "국립국어원",
+      "license": "CC BY-SA 2.0 kr",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+      "originalImageSha256": "fa4084fe658536a8611688b8890afcef61663c574465f58abc247147554ba0f6",
+      "scope": "protected-observed-blindset-not-in-the-63",
+      "frozenLabel": "MultiGarment",
+      "previousUserPosition": "仍有多件主體，另作說明",
+      "reviewer": "peterlee96928",
+      "reviewIssue": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/4",
+      "reviewerProposal": "SingleGarment",
+      "assistantProposal": "SingleGarment",
+      "evidence": "白色襯衫與衣架；未見另一件衣物的領口或布料邊緣。",
+      "secondTargetDescription": null,
+      "pendingQuestion": "若維持多件，需指出第二件獨立衣物的位置與外觀；吊牌、衣架及袖子不算額外衣物。",
+      "decisionStatus": "pending-maintainer-adjudication",
+      "finalDecision": null,
+      "decidedBy": null,
+      "frozenLabelChanged": false,
+      "allowTraining": false
+    }
+  ]
+}
