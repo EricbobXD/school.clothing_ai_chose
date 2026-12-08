@@ -1,0 +1,1123 @@
+{
+  "conflicts": [],
+  "pending": [
+    {
+      "id": "ov-22acf373-ae21-4c46-bef9-f073040b6795",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-e73b769c23cc",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-0e86bae5-13df-4c3a-83f5-7f4f40d3de4b",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-85bcec0741e9",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-ee103b34-b00f-416e-ad00-0d03465675cb",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-56f36b707e94",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-b97eb5af-3f16-469e-80f1-928300bb30f5",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-0e1a4367872c",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-195869b3-7025-4342-8a86-13727c4b80de",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-a832d3804b08",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-7bb9851c-8fcc-4b0f-b702-03e7298f78f4",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-d113adf53ebe",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-d6f52e5b-5250-4a90-85f1-909457ce171d",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-53d64cebd512",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-fc7a5a2b-f095-4c11-8930-c8eedfdb21c8",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-eb6f13107bbd",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-7677ab07-e5d5-492c-b9ae-125700d7e87e",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-3a392d98a9e6",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-bd060309-d7b8-4d20-a2f4-854d20f6a9a2",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-eabf5d9bc440",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-81ad2c7a-9ac5-4abf-8dd4-9921a0c3fd91",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-c740385f7868",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-118281867",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-4fc95e102914",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-29879327",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-015dfc997663",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-96179437",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-ae7a6fb5be37",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-10701367",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-7a0bc96e1ee5",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-137580162",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-4e8102e06303",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-12605017",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-248e5be683e9",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-11943401",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-3ef2fc51443c",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-29332775",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-66928669688e",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-190813222",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-1c1d9ae51fb8",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-60732162",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-7474945c3b57",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-81691638",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-46310d259bd3",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-12215988",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-d8d3b95566e4",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-24979262",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-dc337803264f",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "同作者的兩件軍用上衣；拉鍊領口與肩部設計可辨。尚無同一實物證據；共用來源仍不得跨區。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-24979268",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-dc337803264f",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "同作者的兩件軍用上衣；拉鍊領口與肩部設計可辨。尚無同一實物證據；共用來源仍不得跨區。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-158137607",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-80d63272ffd2",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-186166041",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-52ebf3165dc9",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-22412779",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-d63c6014115d",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-123185329",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-f484e2f62152",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-8a0458509d34",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "同一Flickr帳號的三件不同圖案上衣；圖案差異不等於已查清連拍或其他同款關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-8a0458509d34",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "同一Flickr帳號的三件不同圖案上衣；圖案差異不等於已查清連拍或其他同款關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-8a0458509d34",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "同一Flickr帳號的三件不同圖案上衣；圖案差異不等於已查清連拍或其他同款關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-4986767",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-54220f7ad60b",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "community-73724d60-78b2-4bdd-84b0-a25d8c772beb",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-39e5b08ed734",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "community-b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-16cd26ab454e",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-83604066",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-1e70b4b31f83",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-53578481",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-82a3956a2df7",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-41747029",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-580d75e3c07d",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-79087369",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-578c794011d6",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-93642798",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-3f11a1018bfc",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-35193947",
+      "label": "SingleGarment",
+      "sourceConstraintGroup": "SG-ac0180ca76ab",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-115130406",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-2482fa610ac5",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-126307732",
+      "label": "MultiGarment",
+      "sourceConstraintGroup": "SG-a755bd9741ca",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-74232130",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-4c9aff5a4552",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-8293761",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-3d128d1d2f5c",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-16572977",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-2399e6229be9",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-41765969",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-d0b1dde28587",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-111602651",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-eb0fa33e797e",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-15882317",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-46b6951b1c21",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-10261493",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-a45893a1d2b6",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-143642683",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-9dd48dda37bc",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-133735278",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-fb88ebb4b4e1",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-114062975",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-a017d8ac4fb0",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-268478",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-a9abbc5b7b08",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-34163363",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-2ecd63210777",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-97855635",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-38cc241938cb",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-57752833",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-bd00e0e1c168",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-160536971",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-c8fad6b1021e",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-158858832",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-055d64eca298",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-142120234",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-07828ab45e82",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-74576930",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-42fb96ca25d2",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-97692673",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-fc20afb6049d",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    },
+    {
+      "id": "commons-41906483",
+      "label": "NonGarment",
+      "sourceConstraintGroup": "SG-cf2625019dae",
+      "reasons": [
+        "author-alias",
+        "burst-or-series",
+        "content-group-unresolved",
+        "cross-account-repost",
+        "group-review-not-signed-off",
+        "relationship-evidence-missing",
+        "reviewer-not-recorded",
+        "same-item-other-angle"
+      ],
+      "existingObservation": "逐張及接觸表初篩，未確認與清單內其他照片為同一實物；不代表已排除關聯。",
+      "requiredEvidence": "作者別名、同款角度、轉載與連拍的核對來源／理由；不確定時保留待查。"
+    }
+  ],
+  "perClass": {
+    "SingleGarment": {
+      "labelConfirmedImages": 23,
+      "knownSourceConstraintGroupsProvisional": 20,
+      "groupReviewedImages": 0,
+      "fullyReviewedConstraintGroups": 0,
+      "optimisticImagesRemainingForTrainAndValidationAfter10Calibration": 13
+    },
+    "MultiGarment": {
+      "labelConfirmedImages": 20,
+      "knownSourceConstraintGroupsProvisional": 20,
+      "groupReviewedImages": 0,
+      "fullyReviewedConstraintGroups": 0,
+      "optimisticImagesRemainingForTrainAndValidationAfter10Calibration": 10
+    },
+    "NonGarment": {
+      "labelConfirmedImages": 20,
+      "knownSourceConstraintGroupsProvisional": 20,
+      "groupReviewedImages": 0,
+      "fullyReviewedConstraintGroups": 0,
+      "optimisticImagesRemainingForTrainAndValidationAfter10Calibration": 10
+    }
+  },
+  "counts": {
+    "records": 63,
+    "structuralConflicts": 0,
+    "pendingItems": 63,
+    "knownSourceConstraintGroupsProvisional": 60,
+    "effectiveConstraintComponentsProvisional": 60,
+    "fullyReviewedConstraintGroups": 0
+  },
+  "groupReviewComplete": false,
+  "readyForFormalSplit": false,
+  "formalSplitReason": "Planning only: no split may be written; group sign-off and sample sufficiency require a separate decision.",
+  "calibrationPlanningAssumptionPerClass": 10,
+  "validationMinimumPredeclared": false,
+  "approvedForTraining": false,
+  "splitsWritten": false,
+  "modelExecuted": false,
+  "input": {
+    "path": "D:\\Coding_area\\html\\Clothing\\collaboration\\submissions\\codex-source-review\\group5-20261209\\requested-review-63-partial-5.json",
+    "sha256": "23cd03718528b53775126d810c105733f123521370c22c70fedd298e26eb4286",
+    "role": "explicitly-provided-json",
+    "completedReturnedSubmissionFound": null
+  },
+  "localOriginals": {
+    "checked": 63,
+    "missingOrMismatched": []
+  },
+  "externalPendingAdjudications": {
+    "count": 2,
+    "includedIn63Records": false,
+    "ids": [
+      "commons-38289086",
+      "commons-146246564"
+    ]
+  }
+}
