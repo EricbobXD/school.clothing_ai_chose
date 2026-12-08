@@ -1,5 +1,11 @@
 # 衣序 YIXU
 
+## 緊急協作專區（2026-12-09）
+
+- [線上接手入口](https://ericbobxd.github.io/school.clothing_ai_chose/emergency/)
+- [完整待辦、分工與交回方式](public/emergency/README.md)
+- 最新 11 張待覆核照片、2 張封存疑義、52 張已確認清單，以及研究／驗收報告均已分區；先領取任務，再提交獨立結果檔。不要直接修改封存答案或恢復舊排除照片。
+
 依原有穿搭生成器與設計草圖重新製作的繁體中文 React＋Vite 網站。
 
 ## 1.4.0 更新

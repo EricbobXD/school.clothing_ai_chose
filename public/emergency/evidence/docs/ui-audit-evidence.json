@@ -1,0 +1,1078 @@
+{
+  "detailPasses": 5,
+  "overallPasses": 3,
+  "records": [
+    {
+      "pass": 1,
+      "route": "studio",
+      "metrics": {
+        "headings": [
+          "今天怎麼穿",
+          "個人設定",
+          "準備搭配"
+        ],
+        "ink": "rgb(61, 53, 41)",
+        "mainWidth": 1265,
+        "mainX": 0,
+        "pageBg": "rgb(245, 241, 233)",
+        "scrollWidth": 1265,
+        "unnamedButtons": 0,
+        "viewport": 1265
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n  - button \"↺ 重設搭配條件\"\n- main:\n  - generic: \"01\"\n  - heading \"今天怎麼穿\" [level=3]\n  - paragraph: 選擇場合、風格與地點\n  - text: 活動場合\n  - combobox \"活動場合\":\n    - option \"日常出門\" [selected]\n    - option \"上班通勤\"\n    - option \"朋友聚會\"\n    - option \"約會時光\"\n    - option \"戶外走走\"\n  - text: 今天想穿的風格\n  - combobox \"今天想穿的風格\":\n    - option \"輕鬆\" [selected]\n    - option \"俐落\"\n    - option \"柔和\"\n    - option \"亮眼\"\n  - group \"當天情境\":\n    - generic: 當天情境\n    - radio \"一般\" [checked]\n    - generic: 一般\n    - radio \"室內冷氣\"\n    - generic: 室內冷氣\n    - radio \"戶外活動\"\n    - generic: 戶外活動\n  - paragraph: 尚未設定天氣\n  - text: 目的地城市\n  - textbox \"目的地城市\":\n    - /placeholder: 例如：台北、Tokyo、서울\n  - button \"查詢城市天氣\"\n  - button \"⌖ 使用目前位置\"\n  - button \"改用手動設定\"\n  - paragraph:\n    - text: 目前天氣 ·\n    - link \"Open-Meteo\":\n      - /url: https://open-meteo.com/\n  - region \"個人設定\":\n    - heading \"個人設定\" [level=3]\n    - generic: 自動記住偏好\n    - group \"體感偏好\":\n      - generic: 體感偏好\n      - radio \"怕冷\"\n      - generic: 怕冷\n      - radio \"一般\" [checked]\n      - generic: 一般\n      - radio \"怕熱\"\n      - generic: 怕熱\n    - group \"穿著偏好\":\n      - generic: 穿著偏好\n      - radio \"合身\"\n      - generic: 合身\n      - radio \"不限\" [checked]\n      - generic: 不限\n      - radio \"寬鬆\"\n      - generic: 寬鬆\n    - group \"想呈現的比例\":\n      - generic: 想呈現的比例\n      - button \"切換比例，目前：不特別指定，尚無其他可用選項\" [disabled]:\n        - generic: STYLE PROPORTION\n        - generic: ↻\n        - strong: 不特別指定\n        - generic: 依場合與穿著偏好，自在搭配。\n        - generic: 添衣並標記版型後解鎖\n        - generic: 1 / 1\n      - paragraph:\n        - text: 未解鎖：平衡肩線、凸顯腰線、拉長比例\n        - link \"添衣／標記版型 ↗\":\n          - /url: \"#closet\"\n    - text: 身高 cm · 選填\n    - spinbutton \"身高 cm · 選填\"\n    - status: 僅存本機\n    - button \"恢復個人預設\" [disabled]\n  - region \"準備搭配\":\n    - generic: \"02\"\n    - heading \"準備搭配\" [level=3]\n    - strong: 還差：\n    - button \"上衣\": 上衣 ＋\n    - button \"下身\": 下身 ＋\n    - button \"天氣\": 天氣 →\n    - button \"前往衣櫥添衣\":\n      - text: 前往衣櫥添衣\n      - generic: →\n    - generic: 到衣櫥加入並分類上衣、下身各一件，即可開始。\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 1,
+      "route": "closet",
+      "metrics": {
+        "headings": [
+          "我的衣櫥",
+          "從第一件喜歡的衣服開始"
+        ],
+        "ink": "rgb(61, 53, 41)",
+        "mainWidth": 1265,
+        "mainX": 0,
+        "pageBg": "rgb(245, 241, 233)",
+        "scrollWidth": 1265,
+        "unnamedButtons": 0,
+        "viewport": 1265
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: YOUR WARDROBE\n  - heading \"我的衣櫥\" [level=1]\n  - paragraph: 0 件衣物 · 還需加入並分類：上衣、下身\n  - heading \"從第一件喜歡的衣服開始\" [level=2]\n  - paragraph: 先加入上衣與下身各一件，即可開始搭配。\n  - button \"＋ 加入第一件衣物\"\n  - generic: 從相簿批量加入，或直接拍照\n  - region \"衣櫥備份\":\n    - strong: 帶著衣櫥走\n    - paragraph: 備份包含照片與標籤，可在其他裝置或正式網站匯入。\n    - button \"↓ 匯出備份\" [disabled]\n    - button \"↑ 匯入備份\"\n    - button \"選擇衣櫥備份檔\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 1,
+      "route": "about",
+      "metrics": {
+        "headings": [
+          "關於衣序",
+          "我們在做什麼",
+          "資料由你掌握"
+        ],
+        "ink": "rgb(61, 53, 41)",
+        "mainWidth": 1280,
+        "mainX": 0,
+        "pageBg": "rgb(245, 241, 233)",
+        "scrollWidth": 1280,
+        "unnamedButtons": 0,
+        "viewport": 1280
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: ABOUT YIXU\n  - heading \"關於衣序\" [level=1]\n  - paragraph: 從自己的衣櫥出發，把每一天穿得更自在。\n  - article:\n    - heading \"我們在做什麼\" [level=2]\n    - paragraph: 衣序是一個持續開發中的穿搭專案，結合天氣、場合、心情與版型偏好，協助你重新發現既有衣物的搭配方式。\n  - article:\n    - heading \"資料由你掌握\" [level=2]\n    - paragraph: 照片與衣物資料保存在此瀏覽器，不會同步到其他裝置。清除網站資料會移除衣櫥；模型辨識與去背目前尚未啟用。\n  - link \"分享你的建議 ↗\":\n    - /url: \"#feedback\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 1,
+      "route": "feedback",
+      "metrics": {
+        "headings": [
+          "讓衣序更好用"
+        ],
+        "ink": "rgb(61, 53, 41)",
+        "mainWidth": 1265,
+        "mainX": 0,
+        "pageBg": "rgb(245, 241, 233)",
+        "scrollWidth": 1265,
+        "unnamedButtons": 0,
+        "viewport": 1265
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: FEEDBACK\n  - heading \"讓衣序更好用\" [level=1]\n  - paragraph: 遇到問題或有新想法？先整理內容，再由你到 GitHub 確認送出。\n  - text: 主旨\n  - textbox \"主旨\":\n    - /placeholder: 例如：衣物分類建議\n  - text: 回饋內容\n  - textbox \"回饋內容\":\n    - /placeholder: 發生什麼情況？你希望如何改善？\n  - paragraph: 送出後內容會公開，請勿加入個人資料或私密照片。這裡不會自動傳送內容。\n  - button \"準備回饋\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 2,
+      "route": "studio",
+      "checks": {
+        "cityError": "請輸入至少兩個字的城市名稱。",
+        "tempError": "請填寫 -30 至 50°C 的氣溫。",
+        "heightError": "請填寫 80–250 cm 的身高",
+        "lockedFlip": false
+      }
+    },
+    {
+      "pass": 2,
+      "route": "feedback",
+      "checks": {
+        "requiredTitle": "true",
+        "preparedLink": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/new?title=%E6%B8%AC%E8%A9%A6%E5%9B%9E%E9%A5%8B%EF%BC%8C%E4%B8%8D%E9%80%81%E5%87%BA&body=%E4%BB%8B%E9%9D%A2%E6%B5%81%E7%A8%8B%E6%AA%A2%E6%9F%A5%EF%BC%8C%E4%B8%8D%E6%9C%83%E9%80%81%E5%87%BA%E3%80%82"
+      }
+    },
+    {
+      "pass": 2,
+      "route": "closet",
+      "checks": {
+        "importError": "不支援的備份格式或版本。",
+        "emptyAdd": true
+      }
+    },
+    {
+      "pass": 2,
+      "route": "about",
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: ABOUT YIXU\n  - heading \"關於衣序\" [level=1]\n  - paragraph: 從自己的衣櫥出發，把每一天穿得更自在。\n  - article:\n    - heading \"我們在做什麼\" [level=2]\n    - paragraph: 衣序是一個持續開發中的穿搭專案，結合天氣、場合、心情與版型偏好，協助你重新發現既有衣物的搭配方式。\n  - article:\n    - heading \"資料由你掌握\" [level=2]\n    - paragraph: 照片與衣物資料保存在此瀏覽器，不會同步到其他裝置。清除網站資料會移除衣櫥；模型辨識與去背目前尚未啟用。\n  - link \"分享你的建議 ↗\":\n    - /url: \"#feedback\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 3,
+      "width": 390,
+      "route": "studio",
+      "metrics": {
+        "cardWidth": 305.3333435058594,
+        "profileAlwaysVisible": "SECTION",
+        "scrollWidth": 375,
+        "sideScroll": [],
+        "viewport": 375
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n  - button \"↺ 重設搭配條件\"\n- main:\n  - generic: \"01\"\n  - heading \"今天怎麼穿\" [level=3]\n  - paragraph: 選擇場合、風格與地點\n  - text: 活動場合\n  - combobox \"活動場合\":\n    - option \"日常出門\" [selected]\n    - option \"上班通勤\"\n    - option \"朋友聚會\"\n    - option \"約會時光\"\n    - option \"戶外走走\"\n  - text: 今天想穿的風格\n  - combobox \"今天想穿的風格\":\n    - option \"輕鬆\" [selected]\n    - option \"俐落\"\n    - option \"柔和\"\n    - option \"亮眼\"\n  - group \"當天情境\":\n    - generic: 當天情境\n    - radio \"一般\" [checked]\n    - generic: 一般\n    - radio \"室內冷氣\"\n    - generic: 室內冷氣\n    - radio \"戶外活動\"\n    - generic: 戶外活動\n  - generic: ✓ 已套用天氣\n  - strong: 手動設定 · 晴朗 · 25°C\n  - button \"修改天氣\"\n  - generic: 資料來源：手動輸入\n  - region \"個人設定\":\n    - heading \"個人設定\" [level=3]\n    - generic: 自動記住偏好\n    - group \"體感偏好\":\n      - generic: 體感偏好\n      - radio \"怕冷\"\n      - generic: 怕冷\n      - radio \"一般\" [checked]\n      - generic: 一般\n      - radio \"怕熱\"\n      - generic: 怕熱\n    - group \"穿著偏好\":\n      - generic: 穿著偏好\n      - radio \"合身\"\n      - generic: 合身\n      - radio \"不限\" [checked]\n      - generic: 不限\n      - radio \"寬鬆\"\n      - generic: 寬鬆\n    - group \"想呈現的比例\":\n      - generic: 想呈現的比例\n      - button \"切換比例，目前：不特別指定，尚無其他可用選項\" [disabled]:\n        - generic: STYLE PROPORTION\n        - generic: ↻\n        - strong: 不特別指定\n        - generic: 依場合與穿著偏好，自在搭配。\n        - generic: 添衣並標記版型後解鎖\n        - generic: 1 / 1\n      - paragraph:\n        - text: 未解鎖：平衡肩線、凸顯腰線、拉長比例\n        - link \"添衣／標記版型 ↗\":\n          - /url: \"#closet\"\n    - text: 身高 cm · 選填\n    - spinbutton \"身高 cm · 選填\"\n    - status: 僅存本機\n    - button \"恢復個人預設\" [disabled]\n  - region \"準備搭配\":\n    - generic: \"02\"\n    - heading \"準備搭配\" [level=3]\n    - strong: 還差：\n    - button \"上衣\": 上衣 ＋\n    - button \"下身\": 下身 ＋\n    - button \"前往衣櫥添衣\":\n      - text: 前往衣櫥添衣\n      - generic: →\n    - generic: 到衣櫥加入並分類上衣、下身各一件，即可開始。\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 3,
+      "width": 390,
+      "route": "closet",
+      "metrics": {
+        "cardWidth": 0,
+        "profileAlwaysVisible": "SECTION",
+        "scrollWidth": 375,
+        "sideScroll": [],
+        "viewport": 375
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: YOUR WARDROBE\n  - heading \"我的衣櫥\" [level=1]\n  - paragraph: 0 件衣物 · 還需加入並分類：上衣、下身\n  - heading \"從第一件喜歡的衣服開始\" [level=2]\n  - paragraph: 先加入上衣與下身各一件，即可開始搭配。\n  - button \"＋ 加入第一件衣物\"\n  - generic: 從相簿批量加入，或直接拍照\n  - region \"衣櫥備份\":\n    - strong: 帶著衣櫥走\n    - paragraph: 備份包含照片與標籤，可在其他裝置或正式網站匯入。\n    - button \"↓ 匯出備份\" [disabled]\n    - button \"↑ 匯入備份\"\n    - button \"選擇衣櫥備份檔\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 3,
+      "width": 390,
+      "route": "about",
+      "metrics": {
+        "cardWidth": 0,
+        "profileAlwaysVisible": "SECTION",
+        "scrollWidth": 375,
+        "sideScroll": [],
+        "viewport": 375
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: ABOUT YIXU\n  - heading \"關於衣序\" [level=1]\n  - paragraph: 從自己的衣櫥出發，把每一天穿得更自在。\n  - article:\n    - heading \"我們在做什麼\" [level=2]\n    - paragraph: 衣序是一個持續開發中的穿搭專案，結合天氣、場合、心情與版型偏好，協助你重新發現既有衣物的搭配方式。\n  - article:\n    - heading \"資料由你掌握\" [level=2]\n    - paragraph: 照片與衣物資料保存在此瀏覽器，不會同步到其他裝置。清除網站資料會移除衣櫥；模型辨識與去背目前尚未啟用。\n  - link \"分享你的建議 ↗\":\n    - /url: \"#feedback\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 3,
+      "width": 390,
+      "route": "feedback",
+      "metrics": {
+        "cardWidth": 0,
+        "profileAlwaysVisible": "SECTION",
+        "scrollWidth": 375,
+        "sideScroll": [],
+        "viewport": 375
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: FEEDBACK\n  - heading \"讓衣序更好用\" [level=1]\n  - paragraph: 遇到問題或有新想法？先整理內容，再由你到 GitHub 確認送出。\n  - text: 主旨\n  - textbox \"主旨\":\n    - /placeholder: 例如：衣物分類建議\n  - text: 回饋內容\n  - textbox \"回饋內容\":\n    - /placeholder: 發生什麼情況？你希望如何改善？\n  - paragraph: 送出後內容會公開，請勿加入個人資料或私密照片。這裡不會自動傳送內容。\n  - button \"準備回饋\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 3,
+      "width": 1024,
+      "route": "studio",
+      "metrics": {
+        "cardWidth": 919.3333740234376,
+        "profileAlwaysVisible": "SECTION",
+        "scrollWidth": 1009,
+        "sideScroll": [],
+        "viewport": 1009
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n  - button \"↺ 重設搭配條件\"\n- main:\n  - generic: \"01\"\n  - heading \"今天怎麼穿\" [level=3]\n  - paragraph: 選擇場合、風格與地點\n  - text: 活動場合\n  - combobox \"活動場合\":\n    - option \"日常出門\" [selected]\n    - option \"上班通勤\"\n    - option \"朋友聚會\"\n    - option \"約會時光\"\n    - option \"戶外走走\"\n  - text: 今天想穿的風格\n  - combobox \"今天想穿的風格\":\n    - option \"輕鬆\" [selected]\n    - option \"俐落\"\n    - option \"柔和\"\n    - option \"亮眼\"\n  - group \"當天情境\":\n    - generic: 當天情境\n    - radio \"一般\" [checked]\n    - generic: 一般\n    - radio \"室內冷氣\"\n    - generic: 室內冷氣\n    - radio \"戶外活動\"\n    - generic: 戶外活動\n  - generic: ✓ 已套用天氣\n  - strong: 手動設定 · 晴朗 · 25°C\n  - button \"修改天氣\"\n  - generic: 資料來源：手動輸入\n  - region \"個人設定\":\n    - heading \"個人設定\" [level=3]\n    - generic: 自動記住偏好\n    - group \"體感偏好\":\n      - generic: 體感偏好\n      - radio \"怕冷\"\n      - generic: 怕冷\n      - radio \"一般\" [checked]\n      - generic: 一般\n      - radio \"怕熱\"\n      - generic: 怕熱\n    - group \"穿著偏好\":\n      - generic: 穿著偏好\n      - radio \"合身\"\n      - generic: 合身\n      - radio \"不限\" [checked]\n      - generic: 不限\n      - radio \"寬鬆\"\n      - generic: 寬鬆\n    - group \"想呈現的比例\":\n      - generic: 想呈現的比例\n      - button \"切換比例，目前：不特別指定，尚無其他可用選項\" [disabled]:\n        - generic: STYLE PROPORTION\n        - generic: ↻\n        - strong: 不特別指定\n        - generic: 依場合與穿著偏好，自在搭配。\n        - generic: 添衣並標記版型後解鎖\n        - generic: 1 / 1\n      - paragraph:\n        - text: 未解鎖：平衡肩線、凸顯腰線、拉長比例\n        - link \"添衣／標記版型 ↗\":\n          - /url: \"#closet\"\n    - text: 身高 cm · 選填\n    - spinbutton \"身高 cm · 選填\"\n    - status: 僅存本機\n    - button \"恢復個人預設\" [disabled]\n  - region \"準備搭配\":\n    - generic: \"02\"\n    - heading \"準備搭配\" [level=3]\n    - strong: 還差：\n    - button \"上衣\": 上衣 ＋\n    - button \"下身\": 下身 ＋\n    - button \"前往衣櫥添衣\":\n      - text: 前往衣櫥添衣\n      - generic: →\n    - generic: 到衣櫥加入並分類上衣、下身各一件，即可開始。\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 3,
+      "width": 1024,
+      "route": "closet",
+      "metrics": {
+        "cardWidth": 0,
+        "profileAlwaysVisible": "SECTION",
+        "scrollWidth": 1009,
+        "sideScroll": [],
+        "viewport": 1009
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: YOUR WARDROBE\n  - heading \"我的衣櫥\" [level=1]\n  - paragraph: 0 件衣物 · 還需加入並分類：上衣、下身\n  - heading \"從第一件喜歡的衣服開始\" [level=2]\n  - paragraph: 先加入上衣與下身各一件，即可開始搭配。\n  - button \"＋ 加入第一件衣物\"\n  - generic: 從相簿批量加入，或直接拍照\n  - region \"衣櫥備份\":\n    - strong: 帶著衣櫥走\n    - paragraph: 備份包含照片與標籤，可在其他裝置或正式網站匯入。\n    - button \"↓ 匯出備份\" [disabled]\n    - button \"↑ 匯入備份\"\n    - button \"選擇衣櫥備份檔\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 3,
+      "width": 1024,
+      "route": "about",
+      "metrics": {
+        "cardWidth": 0,
+        "profileAlwaysVisible": "SECTION",
+        "scrollWidth": 1024,
+        "sideScroll": [],
+        "viewport": 1024
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: ABOUT YIXU\n  - heading \"關於衣序\" [level=1]\n  - paragraph: 從自己的衣櫥出發，把每一天穿得更自在。\n  - article:\n    - heading \"我們在做什麼\" [level=2]\n    - paragraph: 衣序是一個持續開發中的穿搭專案，結合天氣、場合、心情與版型偏好，協助你重新發現既有衣物的搭配方式。\n  - article:\n    - heading \"資料由你掌握\" [level=2]\n    - paragraph: 照片與衣物資料保存在此瀏覽器，不會同步到其他裝置。清除網站資料會移除衣櫥；模型辨識與去背目前尚未啟用。\n  - link \"分享你的建議 ↗\":\n    - /url: \"#feedback\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 3,
+      "width": 1024,
+      "route": "feedback",
+      "metrics": {
+        "cardWidth": 0,
+        "profileAlwaysVisible": "SECTION",
+        "scrollWidth": 1009,
+        "sideScroll": [],
+        "viewport": 1009
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: FEEDBACK\n  - heading \"讓衣序更好用\" [level=1]\n  - paragraph: 遇到問題或有新想法？先整理內容，再由你到 GitHub 確認送出。\n  - text: 主旨\n  - textbox \"主旨\":\n    - /placeholder: 例如：衣物分類建議\n  - text: 回饋內容\n  - textbox \"回饋內容\":\n    - /placeholder: 發生什麼情況？你希望如何改善？\n  - paragraph: 送出後內容會公開，請勿加入個人資料或私密照片。這裡不會自動傳送內容。\n  - button \"準備回饋\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 4,
+      "route": "studio",
+      "checks": {
+        "unlocked": "高腰下身解鎖凸顯腰線與拉長比例，平衡肩線仍鎖定",
+        "keyboard": "Enter 可循環到下一個可用選項",
+        "noMatchReset": "想呈現的比例\nSTYLE PROPORTION\n↻\n不特別指定\n依場合與穿著偏好，自在搭配。\n添衣並標記版型後解鎖\n1 / 1\n\n未解鎖：平衡肩線、凸顯腰線、拉長比例 添衣／標記版型 ↗\n\n衣櫥沒有對應衣物，已恢復不特別指定。"
+      }
+    },
+    {
+      "pass": 4,
+      "route": "result",
+      "checks": {
+        "replacedTop": true,
+        "bottomRetained": true,
+        "highWaistEvidence": true
+      }
+    },
+    {
+      "pass": 4,
+      "route": "closet",
+      "checks": {
+        "exported": true,
+        "duplicateImport": "已加入 0 件，略過 3 件已存在衣物。",
+        "originalImagesPreserved": 3
+      }
+    },
+    {
+      "pass": 4,
+      "route": "studio",
+      "metrics": {
+        "flipAnimation": "none",
+        "pageWidth": 1316,
+        "profileSummaryCount": 0,
+        "profileTag": "SECTION",
+        "smallTargets": [
+          {
+            "height": 1,
+            "text": "environment",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "environment",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "environment",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "thermal",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "thermal",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "thermal",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "wear",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "wear",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "wear",
+            "width": 1
+          }
+        ],
+        "viewport": 1316,
+        "visibleControls": 18,
+        "visibleGreenStructures": [
+          "rgba(237, 227, 208, 0.01)",
+          "rgb(255, 255, 255)",
+          "rgb(242, 237, 228)",
+          "rgb(250, 248, 243)",
+          "rgb(255, 255, 255)",
+          "rgb(242, 237, 228)",
+          "rgb(242, 237, 228)",
+          "rgb(238, 228, 210)"
+        ]
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n  - button \"↺ 重設搭配條件\"\n- main:\n  - generic: \"01\"\n  - heading \"今天怎麼穿\" [level=3]\n  - paragraph: 選擇場合、風格與地點\n  - text: 活動場合\n  - combobox \"活動場合\":\n    - option \"日常出門\" [selected]\n    - option \"上班通勤\"\n    - option \"朋友聚會\"\n    - option \"約會時光\"\n    - option \"戶外走走\"\n  - text: 今天想穿的風格\n  - combobox \"今天想穿的風格\":\n    - option \"輕鬆\" [selected]\n    - option \"俐落\"\n    - option \"柔和\"\n    - option \"亮眼\"\n  - group \"當天情境\":\n    - generic: 當天情境\n    - radio \"一般\" [checked]\n    - generic: 一般\n    - radio \"室內冷氣\"\n    - generic: 室內冷氣\n    - radio \"戶外活動\"\n    - generic: 戶外活動\n  - generic: ✓ 已套用天氣\n  - strong: 手動設定 · 晴朗 · 25°C\n  - button \"修改天氣\"\n  - generic: 資料來源：手動輸入\n  - region \"個人設定\":\n    - heading \"個人設定\" [level=3]\n    - generic: 自動記住偏好\n    - group \"體感偏好\":\n      - generic: 體感偏好\n      - radio \"怕冷\"\n      - generic: 怕冷\n      - radio \"一般\" [checked]\n      - generic: 一般\n      - radio \"怕熱\"\n      - generic: 怕熱\n    - group \"穿著偏好\":\n      - generic: 穿著偏好\n      - radio \"合身\"\n      - generic: 合身\n      - radio \"不限\" [checked]\n      - generic: 不限\n      - radio \"寬鬆\"\n      - generic: 寬鬆\n    - group \"想呈現的比例\":\n      - generic: 想呈現的比例\n      - button \"切換比例，目前：不特別指定，尚無其他可用選項\" [disabled]:\n        - generic: STYLE PROPORTION\n        - generic: ↻\n        - strong: 不特別指定\n        - generic: 依場合與穿著偏好，自在搭配。\n        - generic: 添衣並標記版型後解鎖\n        - generic: 1 / 1\n      - paragraph:\n        - text: 未解鎖：平衡肩線、凸顯腰線、拉長比例\n        - link \"添衣／標記版型 ↗\":\n          - /url: \"#closet\"\n    - text: 身高 cm · 選填\n    - spinbutton \"身高 cm · 選填\"\n    - status: 僅存本機\n    - button \"恢復個人預設\" [disabled]\n  - region \"準備搭配\":\n    - generic: \"02\"\n    - heading \"準備搭配\" [level=3]\n    - strong: 還差：\n    - button \"上衣\": 上衣 ＋\n    - button \"下身\": 下身 ＋\n    - button \"前往衣櫥添衣\":\n      - text: 前往衣櫥添衣\n      - generic: →\n    - generic: 到衣櫥加入並分類上衣、下身各一件，即可開始。\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 4,
+      "route": "closet",
+      "metrics": {
+        "flipAnimation": "none",
+        "pageWidth": 1316,
+        "profileSummaryCount": 0,
+        "profileTag": "SECTION",
+        "smallTargets": [
+          {
+            "height": 1,
+            "text": "",
+            "width": 1
+          }
+        ],
+        "viewport": 1316,
+        "visibleControls": 4,
+        "visibleGreenStructures": [
+          "rgba(237, 227, 208, 0.12)"
+        ]
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: YOUR WARDROBE\n  - heading \"我的衣櫥\" [level=1]\n  - paragraph: 0 件衣物 · 還需加入並分類：上衣、下身\n  - heading \"從第一件喜歡的衣服開始\" [level=2]\n  - paragraph: 先加入上衣與下身各一件，即可開始搭配。\n  - button \"＋ 加入第一件衣物\"\n  - generic: 從相簿批量加入，或直接拍照\n  - region \"衣櫥備份\":\n    - strong: 帶著衣櫥走\n    - paragraph: 備份包含照片與標籤，可在其他裝置或正式網站匯入。\n    - button \"↓ 匯出備份\" [disabled]\n    - button \"↑ 匯入備份\"\n    - button \"選擇衣櫥備份檔\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 4,
+      "route": "about",
+      "metrics": {
+        "flipAnimation": "none",
+        "pageWidth": 1331,
+        "profileSummaryCount": 0,
+        "profileTag": "SECTION",
+        "smallTargets": [],
+        "viewport": 1331,
+        "visibleControls": 0,
+        "visibleGreenStructures": [
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 255)"
+        ]
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: ABOUT YIXU\n  - heading \"關於衣序\" [level=1]\n  - paragraph: 從自己的衣櫥出發，把每一天穿得更自在。\n  - article:\n    - heading \"我們在做什麼\" [level=2]\n    - paragraph: 衣序是一個持續開發中的穿搭專案，結合天氣、場合、心情與版型偏好，協助你重新發現既有衣物的搭配方式。\n  - article:\n    - heading \"資料由你掌握\" [level=2]\n    - paragraph: 照片與衣物資料保存在此瀏覽器，不會同步到其他裝置。清除網站資料會移除衣櫥；模型辨識與去背目前尚未啟用。\n  - link \"分享你的建議 ↗\":\n    - /url: \"#feedback\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 4,
+      "route": "feedback",
+      "metrics": {
+        "flipAnimation": "none",
+        "pageWidth": 1316,
+        "profileSummaryCount": 0,
+        "profileTag": "SECTION",
+        "smallTargets": [],
+        "viewport": 1316,
+        "visibleControls": 3,
+        "visibleGreenStructures": [
+          "rgb(255, 255, 255)"
+        ]
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: FEEDBACK\n  - heading \"讓衣序更好用\" [level=1]\n  - paragraph: 遇到問題或有新想法？先整理內容，再由你到 GitHub 確認送出。\n  - text: 主旨\n  - textbox \"主旨\":\n    - /placeholder: 例如：衣物分類建議\n  - text: 回饋內容\n  - textbox \"回饋內容\":\n    - /placeholder: 發生什麼情況？你希望如何改善？\n  - paragraph: 送出後內容會公開，請勿加入個人資料或私密照片。這裡不會自動傳送內容。\n  - button \"準備回饋\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 5,
+      "route": "studio",
+      "metrics": {
+        "flipAnimation": "none",
+        "pageWidth": 1316,
+        "profileSummaryCount": 0,
+        "profileTag": "SECTION",
+        "smallTargets": [
+          {
+            "height": 1,
+            "text": "environment",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "environment",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "environment",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "thermal",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "thermal",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "thermal",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "wear",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "wear",
+            "width": 1
+          },
+          {
+            "height": 1,
+            "text": "wear",
+            "width": 1
+          }
+        ],
+        "viewport": 1316,
+        "visibleControls": 18,
+        "visibleGreenStructures": [
+          "rgba(237, 227, 208, 0.082)",
+          "rgb(255, 255, 255)",
+          "rgb(242, 237, 228)",
+          "rgb(250, 248, 243)",
+          "rgb(255, 255, 255)",
+          "rgb(242, 237, 228)",
+          "rgb(242, 237, 228)",
+          "rgb(238, 228, 210)"
+        ]
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n  - button \"↺ 重設搭配條件\"\n- main:\n  - generic: \"01\"\n  - heading \"今天怎麼穿\" [level=3]\n  - paragraph: 選擇場合、風格與地點\n  - text: 活動場合\n  - combobox \"活動場合\":\n    - option \"日常出門\" [selected]\n    - option \"上班通勤\"\n    - option \"朋友聚會\"\n    - option \"約會時光\"\n    - option \"戶外走走\"\n  - text: 今天想穿的風格\n  - combobox \"今天想穿的風格\":\n    - option \"輕鬆\" [selected]\n    - option \"俐落\"\n    - option \"柔和\"\n    - option \"亮眼\"\n  - group \"當天情境\":\n    - generic: 當天情境\n    - radio \"一般\" [checked]\n    - generic: 一般\n    - radio \"室內冷氣\"\n    - generic: 室內冷氣\n    - radio \"戶外活動\"\n    - generic: 戶外活動\n  - generic: ✓ 已套用天氣\n  - strong: 手動設定 · 晴朗 · 25°C\n  - button \"修改天氣\"\n  - generic: 資料來源：手動輸入\n  - region \"個人設定\":\n    - heading \"個人設定\" [level=3]\n    - generic: 自動記住偏好\n    - group \"體感偏好\":\n      - generic: 體感偏好\n      - radio \"怕冷\"\n      - generic: 怕冷\n      - radio \"一般\" [checked]\n      - generic: 一般\n      - radio \"怕熱\"\n      - generic: 怕熱\n    - group \"穿著偏好\":\n      - generic: 穿著偏好\n      - radio \"合身\"\n      - generic: 合身\n      - radio \"不限\" [checked]\n      - generic: 不限\n      - radio \"寬鬆\"\n      - generic: 寬鬆\n    - group \"想呈現的比例\":\n      - generic: 想呈現的比例\n      - button \"切換比例，目前：不特別指定，尚無其他可用選項\" [disabled]:\n        - generic: STYLE PROPORTION\n        - generic: ↻\n        - strong: 不特別指定\n        - generic: 依場合與穿著偏好，自在搭配。\n        - generic: 添衣並標記版型後解鎖\n        - generic: 1 / 1\n      - paragraph:\n        - text: 未解鎖：平衡肩線、凸顯腰線、拉長比例\n        - link \"添衣／標記版型 ↗\":\n          - /url: \"#closet\"\n    - text: 身高 cm · 選填\n    - spinbutton \"身高 cm · 選填\"\n    - status: 僅存本機\n    - button \"恢復個人預設\" [disabled]\n  - region \"準備搭配\":\n    - generic: \"02\"\n    - heading \"準備搭配\" [level=3]\n    - strong: 還差：\n    - button \"上衣\": 上衣 ＋\n    - button \"下身\": 下身 ＋\n    - button \"前往衣櫥添衣\":\n      - text: 前往衣櫥添衣\n      - generic: →\n    - generic: 到衣櫥加入並分類上衣、下身各一件，即可開始。\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 5,
+      "route": "closet",
+      "metrics": {
+        "flipAnimation": "none",
+        "pageWidth": 1316,
+        "profileSummaryCount": 0,
+        "profileTag": "SECTION",
+        "smallTargets": [
+          {
+            "height": 1,
+            "text": "",
+            "width": 1
+          }
+        ],
+        "viewport": 1316,
+        "visibleControls": 4,
+        "visibleGreenStructures": [
+          "rgba(237, 227, 208, 0.055)"
+        ]
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: YOUR WARDROBE\n  - heading \"我的衣櫥\" [level=1]\n  - paragraph: 0 件衣物 · 還需加入並分類：上衣、下身\n  - heading \"從第一件喜歡的衣服開始\" [level=2]\n  - paragraph: 先加入上衣與下身各一件，即可開始搭配。\n  - button \"＋ 加入第一件衣物\"\n  - generic: 從相簿批量加入，或直接拍照\n  - region \"衣櫥備份\":\n    - strong: 帶著衣櫥走\n    - paragraph: 備份包含照片與標籤，可在其他裝置或正式網站匯入。\n    - button \"↓ 匯出備份\" [disabled]\n    - button \"↑ 匯入備份\"\n    - button \"選擇衣櫥備份檔\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 5,
+      "route": "about",
+      "metrics": {
+        "flipAnimation": "none",
+        "pageWidth": 1331,
+        "profileSummaryCount": 0,
+        "profileTag": "SECTION",
+        "smallTargets": [],
+        "viewport": 1331,
+        "visibleControls": 0,
+        "visibleGreenStructures": [
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 255)"
+        ]
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: ABOUT YIXU\n  - heading \"關於衣序\" [level=1]\n  - paragraph: 從自己的衣櫥出發，把每一天穿得更自在。\n  - article:\n    - heading \"我們在做什麼\" [level=2]\n    - paragraph: 衣序是一個持續開發中的穿搭專案，結合天氣、場合、心情與版型偏好，協助你重新發現既有衣物的搭配方式。\n  - article:\n    - heading \"資料由你掌握\" [level=2]\n    - paragraph: 照片與衣物資料保存在此瀏覽器，不會同步到其他裝置。清除網站資料會移除衣櫥；模型辨識與去背目前尚未啟用。\n  - link \"分享你的建議 ↗\":\n    - /url: \"#feedback\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 5,
+      "route": "feedback",
+      "metrics": {
+        "flipAnimation": "none",
+        "pageWidth": 1316,
+        "profileSummaryCount": 0,
+        "profileTag": "SECTION",
+        "smallTargets": [],
+        "viewport": 1316,
+        "visibleControls": 3,
+        "visibleGreenStructures": [
+          "rgb(255, 255, 255)"
+        ]
+      },
+      "snapshot": "- banner:\n  - button \"衣序，開啟側邊選單\":\n    - text: ☰\n    - generic: 衣序\n  - navigation \"頁面導覽\":\n    - link \"穿搭建議\":\n      - /url: \"#studio\"\n    - link \"我的衣櫥\":\n      - /url: \"#closet\"\n- main:\n  - paragraph: FEEDBACK\n  - heading \"讓衣序更好用\" [level=1]\n  - paragraph: 遇到問題或有新想法？先整理內容，再由你到 GitHub 確認送出。\n  - text: 主旨\n  - textbox \"主旨\":\n    - /placeholder: 例如：衣物分類建議\n  - text: 回饋內容\n  - textbox \"回饋內容\":\n    - /placeholder: 發生什麼情況？你希望如何改善？\n  - paragraph: 送出後內容會公開，請勿加入個人資料或私密照片。這裡不會自動傳送內容。\n  - button \"準備回饋\"\n- contentinfo:\n  - link \"衣序 YIXU\":\n    - /url: \"#studio\"\n    - text: 衣序\n    - generic: YIXU\n  - paragraph: 穿得舒服，也穿得像自己。\n  - navigation \"頁尾導覽\":\n    - link \"關於我們\":\n      - /url: \"#about\"\n    - link \"回饋\":\n      - /url: \"#feedback\"\n    - link \"衣櫥備份\":\n      - /url: \"#closet\"\n  - generic: 資料僅存在此瀏覽器，建議定期備份\n  - generic: © 2026 YIXU"
+    },
+    {
+      "pass": 1,
+      "route": "closet-populated",
+      "metrics": {
+        "fields": [
+          {
+            "disabled": false,
+            "name": "分類未分類上衣下身外套鞋子配件",
+            "tag": "SELECT",
+            "value": "下身"
+          },
+          {
+            "disabled": false,
+            "name": "細分類未設定長褲短褲裙子其他下身",
+            "tag": "SELECT",
+            "value": "長褲"
+          },
+          {
+            "disabled": false,
+            "name": "版型未設定自然合身寬鬆直筒高腰低腰A字喇叭",
+            "tag": "SELECT",
+            "value": "高腰"
+          },
+          {
+            "disabled": false,
+            "name": "厚薄未設定適中輕薄保暖",
+            "tag": "SELECT",
+            "value": "適中"
+          },
+          {
+            "disabled": false,
+            "name": "日常出門",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "上班通勤",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "朋友聚會",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "約會時光",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "戶外走走",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "上學",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "正式會議",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "婚禮宴會",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "運動健身",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "旅行",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "居家休息",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "表演派對",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "備註",
+            "tag": "TEXTAREA",
+            "value": ""
+          }
+        ],
+        "pageWidth": 1316,
+        "text": "×\n\ntest-bottom.png\n\n#下身\n#高腰\n#適中\n#長褲\n#日常出門\n#上班通勤\n\n已人工調整\n\n›\n確認／調整衣物資料\n分類\n未分類\n上衣\n下身\n外套\n鞋子\n配件\n細分類\n未設定\n長褲\n短褲\n裙子\n其他下身\n版型\n未設定\n自然\n合身\n寬鬆\n直筒\n高腰\n低腰\nA字\n喇叭\n厚薄\n未設定\n適中\n輕薄\n保暖\n適用場合（可複選）\n\n不勾選表示不限；其他需求可填備註。\n\n日常出門\n上班通勤\n朋友聚會\n約會時光\n戶外走走\n上學\n正式會議\n婚禮宴會\n運動健身\n旅行\n居家休息\n表演派對\n備註",
+        "viewport": 1316,
+        "width": 300
+      }
+    },
+    {
+      "pass": 2,
+      "route": "closet-populated",
+      "metrics": {
+        "fields": [
+          {
+            "disabled": false,
+            "name": "分類未分類上衣下身外套鞋子配件",
+            "tag": "SELECT",
+            "value": "下身"
+          },
+          {
+            "disabled": false,
+            "name": "細分類未設定長褲短褲裙子其他下身",
+            "tag": "SELECT",
+            "value": "長褲"
+          },
+          {
+            "disabled": false,
+            "name": "版型未設定自然合身寬鬆直筒高腰低腰A字喇叭",
+            "tag": "SELECT",
+            "value": "高腰"
+          },
+          {
+            "disabled": false,
+            "name": "厚薄未設定適中輕薄保暖",
+            "tag": "SELECT",
+            "value": "適中"
+          },
+          {
+            "disabled": false,
+            "name": "日常出門",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "上班通勤",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "朋友聚會",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "約會時光",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "戶外走走",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "上學",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "正式會議",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "婚禮宴會",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "運動健身",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "旅行",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "居家休息",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "表演派對",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "備註",
+            "tag": "TEXTAREA",
+            "value": ""
+          }
+        ],
+        "pageWidth": 1316,
+        "text": "×\n\ntest-bottom.png\n\n#下身\n#高腰\n#適中\n#長褲\n#日常出門\n#上班通勤\n\n已人工調整\n\n›\n確認／調整衣物資料\n分類\n未分類\n上衣\n下身\n外套\n鞋子\n配件\n細分類\n未設定\n長褲\n短褲\n裙子\n其他下身\n版型\n未設定\n自然\n合身\n寬鬆\n直筒\n高腰\n低腰\nA字\n喇叭\n厚薄\n未設定\n適中\n輕薄\n保暖\n適用場合（可複選）\n\n不勾選表示不限；其他需求可填備註。\n\n日常出門\n上班通勤\n朋友聚會\n約會時光\n戶外走走\n上學\n正式會議\n婚禮宴會\n運動健身\n旅行\n居家休息\n表演派對\n備註",
+        "viewport": 1316,
+        "width": 300
+      }
+    },
+    {
+      "pass": 3,
+      "route": "closet-populated",
+      "metrics": {
+        "fields": [
+          {
+            "disabled": false,
+            "name": "分類未分類上衣下身外套鞋子配件",
+            "tag": "SELECT",
+            "value": "下身"
+          },
+          {
+            "disabled": false,
+            "name": "細分類未設定長褲短褲裙子其他下身",
+            "tag": "SELECT",
+            "value": "長褲"
+          },
+          {
+            "disabled": false,
+            "name": "版型未設定自然合身寬鬆直筒高腰低腰A字喇叭",
+            "tag": "SELECT",
+            "value": "直筒"
+          },
+          {
+            "disabled": false,
+            "name": "厚薄未設定適中輕薄保暖",
+            "tag": "SELECT",
+            "value": "適中"
+          },
+          {
+            "disabled": false,
+            "name": "日常出門",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "上班通勤",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "朋友聚會",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "約會時光",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "戶外走走",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "上學",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "正式會議",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "婚禮宴會",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "運動健身",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "旅行",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "居家休息",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "表演派對",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "備註",
+            "tag": "TEXTAREA",
+            "value": ""
+          }
+        ],
+        "pageWidth": 1316,
+        "text": "×\n\ntest-bottom.png\n\n#下身\n#直筒\n#適中\n#長褲\n#日常出門\n#上班通勤\n\n已人工調整\n\n›\n確認／調整衣物資料\n分類\n未分類\n上衣\n下身\n外套\n鞋子\n配件\n細分類\n未設定\n長褲\n短褲\n裙子\n其他下身\n版型\n未設定\n自然\n合身\n寬鬆\n直筒\n高腰\n低腰\nA字\n喇叭\n厚薄\n未設定\n適中\n輕薄\n保暖\n適用場合（可複選）\n\n不勾選表示不限；其他需求可填備註。\n\n日常出門\n上班通勤\n朋友聚會\n約會時光\n戶外走走\n上學\n正式會議\n婚禮宴會\n運動健身\n旅行\n居家休息\n表演派對\n備註",
+        "viewport": 1316,
+        "width": 300
+      }
+    },
+    {
+      "pass": 4,
+      "route": "closet-populated",
+      "metrics": {
+        "fields": [
+          {
+            "disabled": false,
+            "name": "分類未分類上衣下身外套鞋子配件",
+            "tag": "SELECT",
+            "value": "下身"
+          },
+          {
+            "disabled": false,
+            "name": "細分類未設定長褲短褲裙子其他下身",
+            "tag": "SELECT",
+            "value": "長褲"
+          },
+          {
+            "disabled": false,
+            "name": "版型未設定自然合身寬鬆直筒高腰低腰A字喇叭",
+            "tag": "SELECT",
+            "value": "直筒"
+          },
+          {
+            "disabled": false,
+            "name": "厚薄未設定適中輕薄保暖",
+            "tag": "SELECT",
+            "value": "適中"
+          },
+          {
+            "disabled": false,
+            "name": "日常出門",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "上班通勤",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "朋友聚會",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "約會時光",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "戶外走走",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "上學",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "正式會議",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "婚禮宴會",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "運動健身",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "旅行",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "居家休息",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "表演派對",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "備註",
+            "tag": "TEXTAREA",
+            "value": ""
+          }
+        ],
+        "pageWidth": 375,
+        "text": "×\n\ntest-bottom.png\n\n#下身\n#直筒\n#適中\n#長褲\n#日常出門\n#上班通勤\n\n已人工調整\n\n›\n確認／調整衣物資料\n分類\n未分類\n上衣\n下身\n外套\n鞋子\n配件\n細分類\n未設定\n長褲\n短褲\n裙子\n其他下身\n版型\n未設定\n自然\n合身\n寬鬆\n直筒\n高腰\n低腰\nA字\n喇叭\n厚薄\n未設定\n適中\n輕薄\n保暖\n適用場合（可複選）\n\n不勾選表示不限；其他需求可填備註。\n\n日常出門\n上班通勤\n朋友聚會\n約會時光\n戶外走走\n上學\n正式會議\n婚禮宴會\n運動健身\n旅行\n居家休息\n表演派對\n備註",
+        "viewport": 375,
+        "width": 166.33334350585938
+      }
+    },
+    {
+      "pass": 5,
+      "route": "closet-populated",
+      "metrics": {
+        "fields": [
+          {
+            "disabled": false,
+            "name": "分類未分類上衣下身外套鞋子配件",
+            "tag": "SELECT",
+            "value": "下身"
+          },
+          {
+            "disabled": false,
+            "name": "細分類未設定長褲短褲裙子其他下身",
+            "tag": "SELECT",
+            "value": "長褲"
+          },
+          {
+            "disabled": false,
+            "name": "版型未設定自然合身寬鬆直筒高腰低腰A字喇叭",
+            "tag": "SELECT",
+            "value": "直筒"
+          },
+          {
+            "disabled": false,
+            "name": "厚薄未設定適中輕薄保暖",
+            "tag": "SELECT",
+            "value": "適中"
+          },
+          {
+            "disabled": false,
+            "name": "日常出門",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "上班通勤",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "朋友聚會",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "約會時光",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "戶外走走",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "上學",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "正式會議",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "婚禮宴會",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "運動健身",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "旅行",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "居家休息",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "表演派對",
+            "tag": "INPUT",
+            "value": "on"
+          },
+          {
+            "disabled": false,
+            "name": "備註",
+            "tag": "TEXTAREA",
+            "value": ""
+          }
+        ],
+        "pageWidth": 1316,
+        "text": "×\n\ntest-bottom.png\n\n#下身\n#直筒\n#適中\n#長褲\n#日常出門\n#上班通勤\n\n已人工調整\n\n›\n確認／調整衣物資料\n分類\n未分類\n上衣\n下身\n外套\n鞋子\n配件\n細分類\n未設定\n長褲\n短褲\n裙子\n其他下身\n版型\n未設定\n自然\n合身\n寬鬆\n直筒\n高腰\n低腰\nA字\n喇叭\n厚薄\n未設定\n適中\n輕薄\n保暖\n適用場合（可複選）\n\n不勾選表示不限；其他需求可填備註。\n\n日常出門\n上班通勤\n朋友聚會\n約會時光\n戶外走走\n上學\n正式會議\n婚禮宴會\n運動健身\n旅行\n居家休息\n表演派對\n備註",
+        "viewport": 1316,
+        "width": 300
+      }
+    },
+    {
+      "pass": 5,
+      "route": "final-studio",
+      "metrics": {
+        "flipDisabled": true,
+        "mainPadding": "28px",
+        "overflow": false,
+        "profileTag": "SECTION",
+        "summaryCount": 0
+      }
+    }
+  ]
+}

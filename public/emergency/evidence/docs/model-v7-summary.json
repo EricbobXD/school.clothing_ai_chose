@@ -1,0 +1,134 @@
+{
+  "activeModel": "garment-v7",
+  "train": 1199,
+  "validation": 257,
+  "calibration": 257,
+  "testPolicy": "101-image reused regression set, three documented rule-v2 overrides; no tuning on test",
+  "external": {
+    "count": 101,
+    "correct": 79,
+    "accuracy": 0.7821782178217822,
+    "macroF1": 0.7376471781349829,
+    "balancedAccuracy": 0.8060833902939166,
+    "perClass": [
+      {
+        "label": "Bottom",
+        "support": 21,
+        "correct": 18,
+        "predicted": 20,
+        "precision": 0.9,
+        "recall": 0.8571428571428571,
+        "f1": 0.8780487804878048
+      },
+      {
+        "label": "Shoes",
+        "support": 38,
+        "correct": 32,
+        "predicted": 32,
+        "precision": 1,
+        "recall": 0.8421052631578947,
+        "f1": 0.9142857142857143
+      },
+      {
+        "label": "Outer",
+        "support": 14,
+        "correct": 11,
+        "predicted": 14,
+        "precision": 0.7857142857142857,
+        "recall": 0.7857142857142857,
+        "f1": 0.7857142857142857
+      },
+      {
+        "label": "Top",
+        "support": 22,
+        "correct": 12,
+        "predicted": 15,
+        "precision": 0.8,
+        "recall": 0.5454545454545454,
+        "f1": 0.6486486486486486
+      },
+      {
+        "label": "Accessory",
+        "support": 6,
+        "correct": 6,
+        "predicted": 20,
+        "precision": 0.3,
+        "recall": 1,
+        "f1": 0.4615384615384615
+      }
+    ],
+    "missingClasses": []
+  },
+  "baselineV3": {
+    "count": 101,
+    "correct": 74,
+    "accuracy": 0.7326732673267327,
+    "macroF1": 0.6927450104688911,
+    "balancedAccuracy": 0.771246297562087,
+    "perClass": [
+      {
+        "label": "Bottom",
+        "support": 21,
+        "correct": 16,
+        "predicted": 21,
+        "precision": 0.7619047619047619,
+        "recall": 0.7619047619047619,
+        "f1": 0.7619047619047619
+      },
+      {
+        "label": "Shoes",
+        "support": 38,
+        "correct": 29,
+        "predicted": 29,
+        "precision": 1,
+        "recall": 0.7631578947368421,
+        "f1": 0.8656716417910448
+      },
+      {
+        "label": "Outer",
+        "support": 14,
+        "correct": 11,
+        "predicted": 18,
+        "precision": 0.6111111111111112,
+        "recall": 0.7857142857142857,
+        "f1": 0.6875000000000001
+      },
+      {
+        "label": "Top",
+        "support": 22,
+        "correct": 12,
+        "predicted": 15,
+        "precision": 0.8,
+        "recall": 0.5454545454545454,
+        "f1": 0.6486486486486486
+      },
+      {
+        "label": "Accessory",
+        "support": 6,
+        "correct": 6,
+        "predicted": 18,
+        "precision": 0.3333333333333333,
+        "recall": 1,
+        "f1": 0.5
+      }
+    ],
+    "missingClasses": []
+  },
+  "temperatureFit": {
+    "temperature": 1.4756046133331928,
+    "count": 257,
+    "beforeNll": 0.2746297474712351,
+    "afterNll": 0.24993012570600517
+  },
+  "limitations": [
+    "Folder-derived major labels, not all new files manually confirmed",
+    "Perceptual/manual groups reduce leakage but cannot prove product/source independence",
+    "101-image test is previously reused regression set",
+    "Three documented cardigan labels migrated before any new predictions"
+  ],
+  "verification": {
+    "automatedTests": 90,
+    "productionBuild": true,
+    "fiveClassInferenceAndBackupRoundtrip": true
+  }
+}

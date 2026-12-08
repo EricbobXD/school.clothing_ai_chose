@@ -1,0 +1,960 @@
+{
+  "manifestHash": "2ffe5fd3822700f2849e3c7fd49c035ed9bb132da806242347dbf74a5b78aff0",
+  "baseHash": "72c162da756d28e28464bc109526084ac7eb72f4c2ab0b484127eaeb13f760d0",
+  "selected": "flat-seven-class",
+  "featureCacheHits": 1472,
+  "trainCount": 664,
+  "validationCount": 71,
+  "calibrationCount": 73,
+  "flat": {
+    "config": {
+      "name": "flat-seven-class",
+      "preprocessing": "tm-center-crop",
+      "units": 100,
+      "dropout": 0,
+      "l2": 0,
+      "learningRate": 0.001,
+      "maxEpochs": 40,
+      "patience": 8,
+      "seed": 20261203
+    },
+    "bestEpoch": 4,
+    "bestLoss": 0.10755210369825363,
+    "validationMetrics": {
+      "count": 71,
+      "correct": 70,
+      "accuracy": 0.9859154929577465,
+      "macroF1": 0.9894598155467721,
+      "balancedAccuracy": 0.9915966386554622,
+      "perClass": [
+        {
+          "label": "Pant.short",
+          "support": 4,
+          "correct": 4,
+          "predicted": 4,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "Pant.default",
+          "support": 17,
+          "correct": 16,
+          "predicted": 16,
+          "precision": 1,
+          "recall": 0.9411764705882353,
+          "f1": 0.9696969696969697
+        },
+        {
+          "label": "Pant.skirt",
+          "support": 11,
+          "correct": 11,
+          "predicted": 12,
+          "precision": 0.9166666666666666,
+          "recall": 1,
+          "f1": 0.9565217391304348
+        },
+        {
+          "label": "Shose",
+          "support": 4,
+          "correct": 4,
+          "predicted": 4,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "Shirt.outside",
+          "support": 17,
+          "correct": 17,
+          "predicted": 17,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "Shirt.default",
+          "support": 11,
+          "correct": 11,
+          "predicted": 11,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "Other.decoration",
+          "support": 7,
+          "correct": 7,
+          "predicted": 7,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "missingClasses": []
+    }
+  },
+  "categoryStage": {
+    "config": {
+      "name": "stage-one-category",
+      "preprocessing": "tm-center-crop",
+      "units": 100,
+      "dropout": 0,
+      "l2": 0,
+      "learningRate": 0.001,
+      "maxEpochs": 40,
+      "patience": 8,
+      "seed": 20261203
+    },
+    "bestEpoch": 9,
+    "bestLoss": 0.03496972471475601,
+    "validationMetrics": {
+      "count": 71,
+      "correct": 71,
+      "accuracy": 1,
+      "macroF1": 1,
+      "balancedAccuracy": 1,
+      "perClass": [
+        {
+          "label": "下身",
+          "support": 32,
+          "correct": 32,
+          "predicted": 32,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "鞋子",
+          "support": 4,
+          "correct": 4,
+          "predicted": 4,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "外套",
+          "support": 17,
+          "correct": 17,
+          "predicted": 17,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "上衣",
+          "support": 11,
+          "correct": 11,
+          "predicted": 11,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "配件",
+          "support": 7,
+          "correct": 7,
+          "predicted": 7,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "missingClasses": []
+    }
+  },
+  "bottomStage": {
+    "config": {
+      "name": "stage-two-bottom",
+      "preprocessing": "tm-center-crop",
+      "units": 100,
+      "dropout": 0,
+      "l2": 0,
+      "learningRate": 0.001,
+      "maxEpochs": 40,
+      "patience": 8,
+      "seed": 20261203
+    },
+    "bestEpoch": 29,
+    "bestLoss": 0.13640262186527252,
+    "validationMetrics": {
+      "count": 32,
+      "correct": 31,
+      "accuracy": 0.96875,
+      "macroF1": 0.9528619528619529,
+      "balancedAccuracy": 0.9803921568627452,
+      "perClass": [
+        {
+          "label": "Pant.short",
+          "support": 4,
+          "correct": 4,
+          "predicted": 5,
+          "precision": 0.8,
+          "recall": 1,
+          "f1": 0.888888888888889
+        },
+        {
+          "label": "Pant.default",
+          "support": 17,
+          "correct": 16,
+          "predicted": 16,
+          "precision": 1,
+          "recall": 0.9411764705882353,
+          "f1": 0.9696969696969697
+        },
+        {
+          "label": "Pant.skirt",
+          "support": 11,
+          "correct": 11,
+          "predicted": 11,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "missingClasses": []
+    }
+  },
+  "hierarchicalValidation": {
+    "count": 71,
+    "correct": 70,
+    "accuracy": 0.9859154929577465,
+    "macroF1": 0.9797979797979798,
+    "balancedAccuracy": 0.9915966386554622,
+    "perClass": [
+      {
+        "label": "Pant.short",
+        "support": 4,
+        "correct": 4,
+        "predicted": 5,
+        "precision": 0.8,
+        "recall": 1,
+        "f1": 0.888888888888889
+      },
+      {
+        "label": "Pant.default",
+        "support": 17,
+        "correct": 16,
+        "predicted": 16,
+        "precision": 1,
+        "recall": 0.9411764705882353,
+        "f1": 0.9696969696969697
+      },
+      {
+        "label": "Pant.skirt",
+        "support": 11,
+        "correct": 11,
+        "predicted": 11,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "label": "Shose",
+        "support": 4,
+        "correct": 4,
+        "predicted": 4,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "label": "Shirt.outside",
+        "support": 17,
+        "correct": 17,
+        "predicted": 17,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "label": "Shirt.default",
+        "support": 11,
+        "correct": 11,
+        "predicted": 11,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "label": "Other.decoration",
+        "support": 7,
+        "correct": 7,
+        "predicted": 7,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      }
+    ],
+    "missingClasses": []
+  },
+  "calibration": {
+    "version": 1,
+    "categoryTemperature": 1.8576761454858626,
+    "bottomTemperature": 0.5,
+    "categoryFit": {
+      "temperature": 1.8576761454858626,
+      "count": 73,
+      "beforeNll": 0.44312432471147734,
+      "afterNll": 0.3601077188324783
+    },
+    "bottomFit": {
+      "temperature": 0.5,
+      "count": 33,
+      "beforeNll": 0.005439048156799947,
+      "afterNll": 0.00013689064226988067
+    },
+    "suggestionPolicy": {
+      "minScore": 0.9,
+      "minMargin": 0.2,
+      "categoryRules": {
+        "下身": {
+          "manualOnly": false,
+          "support": 33,
+          "minScore": 0.75,
+          "minMargin": 0.1,
+          "accepted": 30,
+          "correct": 30,
+          "precision": 1,
+          "reason": "calibration-target-met"
+        },
+        "鞋子": {
+          "manualOnly": true,
+          "support": 4,
+          "minScore": 1,
+          "minMargin": 1,
+          "accepted": 0,
+          "correct": 0,
+          "precision": null,
+          "reason": "insufficient-calibration-samples"
+        },
+        "外套": {
+          "manualOnly": false,
+          "support": 17,
+          "minScore": 0.75,
+          "minMargin": 0.1,
+          "accepted": 16,
+          "correct": 16,
+          "precision": 1,
+          "reason": "calibration-target-met"
+        },
+        "上衣": {
+          "manualOnly": false,
+          "support": 11,
+          "minScore": 0.75,
+          "minMargin": 0.1,
+          "accepted": 8,
+          "correct": 8,
+          "precision": 1,
+          "reason": "calibration-target-met"
+        },
+        "配件": {
+          "manualOnly": true,
+          "support": 8,
+          "minScore": 1,
+          "minMargin": 1,
+          "accepted": 0,
+          "correct": 0,
+          "precision": null,
+          "reason": "insufficient-calibration-samples"
+        }
+      },
+      "subtypeRules": {
+        "短褲": {
+          "manualOnly": true,
+          "support": 4,
+          "minScore": 1,
+          "minMargin": 1,
+          "accepted": 0,
+          "correct": 0,
+          "precision": null,
+          "reason": "insufficient-calibration-samples"
+        },
+        "長褲": {
+          "manualOnly": false,
+          "support": 18,
+          "minScore": 0.75,
+          "minMargin": 0.1,
+          "accepted": 18,
+          "correct": 18,
+          "precision": 1,
+          "reason": "calibration-target-met"
+        },
+        "裙子": {
+          "manualOnly": false,
+          "support": 11,
+          "minScore": 0.75,
+          "minMargin": 0.1,
+          "accepted": 11,
+          "correct": 11,
+          "precision": 1,
+          "reason": "calibration-target-met"
+        }
+      },
+      "subtypeConditional": true
+    },
+    "targetPrecision": 0.9,
+    "minClassSupport": 10,
+    "minAccepted": 6,
+    "source": "held-out-calibration-only",
+    "note": "Threshold precision is in-sample calibration evidence, not guaranteed accuracy under a different image source."
+  },
+  "rawHeldout": {
+    "count": 144,
+    "correct": 133,
+    "accuracy": 0.9236111111111112,
+    "macroF1": 0.9147910227920956,
+    "balancedAccuracy": 0.9096893302775656,
+    "perClass": [
+      {
+        "label": "Pant.short",
+        "support": 8,
+        "correct": 6,
+        "predicted": 6,
+        "precision": 1,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      },
+      {
+        "label": "Pant.default",
+        "support": 35,
+        "correct": 35,
+        "predicted": 35,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "label": "Pant.skirt",
+        "support": 22,
+        "correct": 22,
+        "predicted": 25,
+        "precision": 0.88,
+        "recall": 1,
+        "f1": 0.9361702127659575
+      },
+      {
+        "label": "Shose",
+        "support": 8,
+        "correct": 8,
+        "predicted": 9,
+        "precision": 0.8888888888888888,
+        "recall": 1,
+        "f1": 0.9411764705882353
+      },
+      {
+        "label": "Shirt.outside",
+        "support": 34,
+        "correct": 31,
+        "predicted": 36,
+        "precision": 0.8611111111111112,
+        "recall": 0.9117647058823529,
+        "f1": 0.8857142857142858
+      },
+      {
+        "label": "Shirt.default",
+        "support": 22,
+        "correct": 17,
+        "predicted": 18,
+        "precision": 0.9444444444444444,
+        "recall": 0.7727272727272727,
+        "f1": 0.85
+      },
+      {
+        "label": "Other.decoration",
+        "support": 15,
+        "correct": 14,
+        "predicted": 15,
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1": 0.9333333333333333
+      }
+    ],
+    "missingClasses": [],
+    "categoryCorrect": 135,
+    "categoryAccuracy": 0.9375,
+    "accepted": 129,
+    "acceptedCategoryCorrect": 126,
+    "cohorts": {
+      "source-holdout": {
+        "count": 144,
+        "correct": 133,
+        "accuracy": 0.9236111111111112,
+        "macroF1": 0.9147910227920956,
+        "balancedAccuracy": 0.9096893302775656,
+        "perClass": [
+          {
+            "label": "Pant.short",
+            "support": 8,
+            "correct": 6,
+            "predicted": 6,
+            "precision": 1,
+            "recall": 0.75,
+            "f1": 0.8571428571428571
+          },
+          {
+            "label": "Pant.default",
+            "support": 35,
+            "correct": 35,
+            "predicted": 35,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          {
+            "label": "Pant.skirt",
+            "support": 22,
+            "correct": 22,
+            "predicted": 25,
+            "precision": 0.88,
+            "recall": 1,
+            "f1": 0.9361702127659575
+          },
+          {
+            "label": "Shose",
+            "support": 8,
+            "correct": 8,
+            "predicted": 9,
+            "precision": 0.8888888888888888,
+            "recall": 1,
+            "f1": 0.9411764705882353
+          },
+          {
+            "label": "Shirt.outside",
+            "support": 34,
+            "correct": 31,
+            "predicted": 36,
+            "precision": 0.8611111111111112,
+            "recall": 0.9117647058823529,
+            "f1": 0.8857142857142858
+          },
+          {
+            "label": "Shirt.default",
+            "support": 22,
+            "correct": 17,
+            "predicted": 18,
+            "precision": 0.9444444444444444,
+            "recall": 0.7727272727272727,
+            "f1": 0.85
+          },
+          {
+            "label": "Other.decoration",
+            "support": 15,
+            "correct": 14,
+            "predicted": 15,
+            "precision": 0.9333333333333333,
+            "recall": 0.9333333333333333,
+            "f1": 0.9333333333333333
+          }
+        ],
+        "missingClasses": [],
+        "categoryCorrect": 135
+      }
+    }
+  },
+  "heldout": {
+    "count": 144,
+    "correct": 133,
+    "accuracy": 0.9236111111111112,
+    "macroF1": 0.9147910227920956,
+    "balancedAccuracy": 0.9096893302775656,
+    "perClass": [
+      {
+        "label": "Pant.short",
+        "support": 8,
+        "correct": 6,
+        "predicted": 6,
+        "precision": 1,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      },
+      {
+        "label": "Pant.default",
+        "support": 35,
+        "correct": 35,
+        "predicted": 35,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      {
+        "label": "Pant.skirt",
+        "support": 22,
+        "correct": 22,
+        "predicted": 25,
+        "precision": 0.88,
+        "recall": 1,
+        "f1": 0.9361702127659575
+      },
+      {
+        "label": "Shose",
+        "support": 8,
+        "correct": 8,
+        "predicted": 9,
+        "precision": 0.8888888888888888,
+        "recall": 1,
+        "f1": 0.9411764705882353
+      },
+      {
+        "label": "Shirt.outside",
+        "support": 34,
+        "correct": 31,
+        "predicted": 36,
+        "precision": 0.8611111111111112,
+        "recall": 0.9117647058823529,
+        "f1": 0.8857142857142858
+      },
+      {
+        "label": "Shirt.default",
+        "support": 22,
+        "correct": 17,
+        "predicted": 18,
+        "precision": 0.9444444444444444,
+        "recall": 0.7727272727272727,
+        "f1": 0.85
+      },
+      {
+        "label": "Other.decoration",
+        "support": 15,
+        "correct": 14,
+        "predicted": 15,
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1": 0.9333333333333333
+      }
+    ],
+    "missingClasses": [],
+    "categoryCorrect": 135,
+    "accepted": 107,
+    "acceptedCategoryCorrect": 106,
+    "ece": 0.0510259373659378
+  },
+  "rawExternal": {
+    "count": 101,
+    "correct": 65,
+    "accuracy": 0.6435643564356436,
+    "macroF1": 0.5826241350323764,
+    "balancedAccuracy": 0.6520300751879698,
+    "perClass": [
+      {
+        "label": "Pant.short",
+        "support": 5,
+        "correct": 2,
+        "predicted": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "f1": 0.5
+      },
+      {
+        "label": "Pant.default",
+        "support": 6,
+        "correct": 3,
+        "predicted": 6,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      {
+        "label": "Pant.skirt",
+        "support": 10,
+        "correct": 5,
+        "predicted": 13,
+        "precision": 0.38461538461538464,
+        "recall": 0.5,
+        "f1": 0.4347826086956522
+      },
+      {
+        "label": "Shose",
+        "support": 38,
+        "correct": 26,
+        "predicted": 26,
+        "precision": 1,
+        "recall": 0.6842105263157895,
+        "f1": 0.8125000000000001
+      },
+      {
+        "label": "Shirt.outside",
+        "support": 11,
+        "correct": 11,
+        "predicted": 17,
+        "precision": 0.6470588235294118,
+        "recall": 1,
+        "f1": 0.7857142857142858
+      },
+      {
+        "label": "Shirt.default",
+        "support": 25,
+        "correct": 12,
+        "predicted": 13,
+        "precision": 0.9230769230769231,
+        "recall": 0.48,
+        "f1": 0.631578947368421
+      },
+      {
+        "label": "Other.decoration",
+        "support": 6,
+        "correct": 6,
+        "predicted": 23,
+        "precision": 0.2608695652173913,
+        "recall": 1,
+        "f1": 0.41379310344827586
+      }
+    ],
+    "missingClasses": [],
+    "categoryCorrect": 71,
+    "categoryAccuracy": 0.7029702970297029,
+    "accepted": 64,
+    "acceptedCategoryCorrect": 54,
+    "cohorts": {
+      "legacy-63": {
+        "count": 63,
+        "correct": 39,
+        "accuracy": 0.6190476190476191,
+        "macroF1": 0.5862155388471179,
+        "balancedAccuracy": 0.6466666666666666,
+        "perClass": [
+          {
+            "label": "Pant.short",
+            "support": 5,
+            "correct": 2,
+            "predicted": 3,
+            "precision": 0.6666666666666666,
+            "recall": 0.4,
+            "f1": 0.5
+          },
+          {
+            "label": "Pant.default",
+            "support": 6,
+            "correct": 3,
+            "predicted": 6,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          {
+            "label": "Pant.skirt",
+            "support": 10,
+            "correct": 5,
+            "predicted": 10,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          {
+            "label": "Shose",
+            "support": 0,
+            "correct": 0,
+            "predicted": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          {
+            "label": "Shirt.outside",
+            "support": 11,
+            "correct": 11,
+            "predicted": 17,
+            "precision": 0.6470588235294118,
+            "recall": 1,
+            "f1": 0.7857142857142858
+          },
+          {
+            "label": "Shirt.default",
+            "support": 25,
+            "correct": 12,
+            "predicted": 13,
+            "precision": 0.9230769230769231,
+            "recall": 0.48,
+            "f1": 0.631578947368421
+          },
+          {
+            "label": "Other.decoration",
+            "support": 6,
+            "correct": 6,
+            "predicted": 14,
+            "precision": 0.42857142857142855,
+            "recall": 1,
+            "f1": 0.6
+          }
+        ],
+        "missingClasses": [
+          "Shose"
+        ],
+        "categoryCorrect": 45
+      },
+      "new-shoes-38": {
+        "count": 38,
+        "correct": 26,
+        "accuracy": 0.6842105263157895,
+        "macroF1": 0.8125000000000001,
+        "balancedAccuracy": 0.6842105263157895,
+        "perClass": [
+          {
+            "label": "Pant.short",
+            "support": 0,
+            "correct": 0,
+            "predicted": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          {
+            "label": "Pant.default",
+            "support": 0,
+            "correct": 0,
+            "predicted": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          {
+            "label": "Pant.skirt",
+            "support": 0,
+            "correct": 0,
+            "predicted": 3,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          {
+            "label": "Shose",
+            "support": 38,
+            "correct": 26,
+            "predicted": 26,
+            "precision": 1,
+            "recall": 0.6842105263157895,
+            "f1": 0.8125000000000001
+          },
+          {
+            "label": "Shirt.outside",
+            "support": 0,
+            "correct": 0,
+            "predicted": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          {
+            "label": "Shirt.default",
+            "support": 0,
+            "correct": 0,
+            "predicted": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          {
+            "label": "Other.decoration",
+            "support": 0,
+            "correct": 0,
+            "predicted": 9,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          }
+        ],
+        "missingClasses": [
+          "Pant.short",
+          "Pant.default",
+          "Pant.skirt",
+          "Shirt.outside",
+          "Shirt.default",
+          "Other.decoration"
+        ],
+        "categoryCorrect": 26
+      }
+    }
+  },
+  "external": {
+    "count": 101,
+    "correct": 65,
+    "accuracy": 0.6435643564356436,
+    "macroF1": 0.5826241350323764,
+    "balancedAccuracy": 0.6520300751879698,
+    "perClass": [
+      {
+        "label": "Pant.short",
+        "support": 5,
+        "correct": 2,
+        "predicted": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "f1": 0.5
+      },
+      {
+        "label": "Pant.default",
+        "support": 6,
+        "correct": 3,
+        "predicted": 6,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      {
+        "label": "Pant.skirt",
+        "support": 10,
+        "correct": 5,
+        "predicted": 13,
+        "precision": 0.38461538461538464,
+        "recall": 0.5,
+        "f1": 0.4347826086956522
+      },
+      {
+        "label": "Shose",
+        "support": 38,
+        "correct": 26,
+        "predicted": 26,
+        "precision": 1,
+        "recall": 0.6842105263157895,
+        "f1": 0.8125000000000001
+      },
+      {
+        "label": "Shirt.outside",
+        "support": 11,
+        "correct": 11,
+        "predicted": 17,
+        "precision": 0.6470588235294118,
+        "recall": 1,
+        "f1": 0.7857142857142858
+      },
+      {
+        "label": "Shirt.default",
+        "support": 25,
+        "correct": 12,
+        "predicted": 13,
+        "precision": 0.9230769230769231,
+        "recall": 0.48,
+        "f1": 0.631578947368421
+      },
+      {
+        "label": "Other.decoration",
+        "support": 6,
+        "correct": 6,
+        "predicted": 23,
+        "precision": 0.2608695652173913,
+        "recall": 1,
+        "f1": 0.41379310344827586
+      }
+    ],
+    "missingClasses": [],
+    "categoryCorrect": 71,
+    "accepted": 25,
+    "acceptedCategoryCorrect": 24,
+    "ece": 0.07771256842277909
+  },
+  "rawExternalEce": 0.1899646822312972,
+  "rawHeldoutEce": 0.028132491662470595,
+  "testUsedForSelectionOrCalibration": false,
+  "annotationStatus": "Existing frozen benchmark labels kept for comparability; rule-v2 conflicts tracked separately, not silently relabeled",
+  "limitations": [
+    "Unidentified same-product views can remain",
+    "Supplemental source holdout has historical exposure to v3; compare new models on this split only",
+    "Only new external cohort is 38 shoes; original 63 are a repeatedly used regression set"
+  ],
+  "activationDecision": {
+    "promoted": false,
+    "active": "garment-v3",
+    "reason": "Candidate 71/101 category correct vs active v3 76/101; calibration improves confidence at lower coverage."
+  }
+}

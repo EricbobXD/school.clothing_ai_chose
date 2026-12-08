@@ -58,6 +58,16 @@ function measure(items,data,palette){
 }
 const rank=(a,b)=>a.risk-b.risk||a.pending-b.pending||b.score-a.score||a.key.localeCompare(b.key);
 const order=items=>[...items].sort((a,b)=>['上衣','下身','外套','鞋子','配件'].indexOf(a.category)-['上衣','下身','外套','鞋子','配件'].indexOf(b.category)||['內層','中層','外層'].indexOf(a.layering)-['內層','中層','外層'].indexOf(b.layering));
+// Unknown labels are never counted as evidence of a different silhouette.
+export function outfitDifference(first,next,pinnedIds=[]){
+ const a=first.filter(x=>!pinnedIds.includes(x.id)),b=next.filter(x=>!pinnedIds.includes(x.id));
+ let colors=0,shapes=0;const changed=b.filter(x=>!a.some(y=>y.id===x.id)).length;
+ for(const item of b){const peer=a.find(x=>x.category===item.category&&x.layering===item.layering)||a.find(x=>x.category===item.category);if(!peer)continue;
+ if(/^#[0-9a-f]{6}$/i.test(item.color||'')&&/^#[0-9a-f]{6}$/i.test(peer.color||''))colors+=Math.min(distance(item.color,peer.color)/180,1);
+ const fields=['fit','silhouette','subtype','topLength','bottomLength'];shapes+=fields.some(key=>item[key]&&peer[key]&&item[key]!=='未設定'&&peer[key]!=='未設定'&&item[key]!==peer[key])?1:0;
+ }
+ const count=Math.max(a.length,b.length,1);return {changed,color:colors/count,shape:shapes/count,score:changed*1.4+colors/count*3+shapes/count*3};
+}
 export function selectConsistentItems(wardrobe,fixed,variant,data,palette){
  const pinned=Array.isArray(fixed)?fixed:fixed?[fixed]:[];
  if(!canCombine(pinned))throw Error('指定衣物的分類或套疊層次互相衝突，請重新選擇。');
@@ -66,7 +76,9 @@ export function selectConsistentItems(wardrobe,fixed,variant,data,palette){
  for(const category of ['上衣','下身','外套','鞋子','配件']){
   if(pinned.some(x=>x.category===category)||category==='外套'&&!outer.recommended)continue;
   const pool=wardrobe.filter(x=>x.category===category&&(category!=='配件'||accessoryRelevant(x,data))&&!(category==='外套'&&!comfortPlan(data).actualCold&&Number(data.temperature)>=28&&x.thickness==='保暖'));
-  const candidates=pool.map(x=>measure([x],data,palette)).sort(rank).slice(0,8).map(x=>x.items[0]);
+  const ranked=pool.map(x=>measure([x],data,palette)).sort(rank),lead=ranked[0];
+  const diverse=lead?ranked.filter(x=>x.risk===lead.risk&&x.pending<=lead.pending&&x.score>=lead.score-8).sort((a,b)=>outfitDifference(lead.items,b.items).score-outfitDifference(lead.items,a.items).score||rank(a,b)):[];
+  const candidates=[...new Map([...ranked.slice(0,4),...diverse.slice(0,4),...ranked].map(x=>[x.key,x])).values()].slice(0,8).map(x=>x.items[0]);
   if(!candidates.length)continue;
   const expanded=[];
   for(const state of beam){const compatible=candidates.filter(x=>canCombine([...state.items,x]));if(!compatible.length)expanded.push(state);else for(const x of compatible)expanded.push(measure([...state.items,x],data,palette));}
@@ -80,8 +92,7 @@ export function selectConsistentItems(wardrobe,fixed,variant,data,palette){
  }
  const unique=[...new Map(beam.map(x=>[x.key,x])).values()].sort(rank),best=unique[0]||measure(pinned,data,palette);
  if(!variant)return order(best.items);
- const changed=candidate=>candidate.items.filter(x=>!best.items.some(y=>y.id===x.id)).length;
  const alternatives=unique.filter(x=>x.key!==best.key&&x.risk===best.risk&&x.pending<=best.pending&&x.score>=best.score-8);
- alternatives.sort((a,b)=>{const benefit=x=>x.score+Math.min(changed(x),2)*2-(changed(x)>2?4:0);return benefit(b)-benefit(a)||rank(a,b);});
+ alternatives.sort((a,b)=>{const benefit=x=>x.score+outfitDifference(best.items,x.items,pinned.map(y=>y.id)).score;return benefit(b)-benefit(a)||rank(a,b);});
  return order((alternatives[0]||best).items);
 }

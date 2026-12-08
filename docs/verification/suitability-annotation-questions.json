@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "status": "awaiting-second-target-evidence",
+  "preserveFrozenManifestAndScores": true,
+  "userResponse": "仍有多件主體，另作說明",
+  "questions": [
+    {
+      "id": "commons-38289086",
+      "frozenLabel": "MultiGarment",
+      "assistantProposal": "SingleGarment / Top",
+      "userMaintainsMultiGarment": true,
+      "secondTargetDescription": null,
+      "photo": "training/blindset-human-v1-20261207/photos/commons-38289086.jpg"
+    },
+    {
+      "id": "commons-146246564",
+      "frozenLabel": "MultiGarment",
+      "assistantProposal": "SingleGarment / Top",
+      "userMaintainsMultiGarment": true,
+      "secondTargetDescription": null,
+      "photo": "training/blindset-human-v1-20261207/photos/commons-146246564.jpg"
+    }
+  ],
+  "note": "No annotation override or score recomputation. Await the user's description of the second independent garment in each photo. Protected photos never enter gate training."
+}

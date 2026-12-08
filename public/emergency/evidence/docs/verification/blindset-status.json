@@ -1,0 +1,33 @@
+{
+  "createdAt": "2026-12-06T16:48:48.989Z",
+  "inventory": {
+    "train": {
+      "images": 1977,
+      "previouslyExposed": 1977,
+      "unknownHash": 0
+    },
+    "test": {
+      "images": 101,
+      "previouslyExposed": 101,
+      "unknownHash": 0
+    }
+  },
+  "knownHashCount": 1819,
+  "provenanceManifests": [
+    "training/detail-pilot-run-1/manifest.json",
+    "training/detail-pilot-run-2/manifest.json",
+    "training/garment-v3-20261201/manifest.json",
+    "training/garment-v4-20261201/manifest.json",
+    "training/garment-v5-20261201/manifest.json",
+    "training/garment-v6-20261202/manifest.json",
+    "training/garment-v7-20261205/manifest.json"
+  ],
+  "newBlindsetImages": 0,
+  "status": "awaiting-new-photos",
+  "metrics": null,
+  "limitations": [
+    "Unknown hashes do not establish independent sources.",
+    "No new photos have been supplied; train/test remain existing regression/development data.",
+    "No OOD rejection reliability is claimed."
+  ]
+}

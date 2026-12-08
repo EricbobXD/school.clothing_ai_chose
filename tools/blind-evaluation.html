@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>離線盲測執行器</title><p id="status">初始化</p><script type="module">
+import {createGarmentPredictor} from '/training/frozen-garment-v7/runtime/teachableClassifier.js';
+import {GARMENT_LABELS} from './blind-metrics.js';
+const names={Bottom:'下身',Shoes:'鞋子',Outer:'外套',Top:'上衣',Accessory:'配件'};
+const config=await (await fetch(new URLSearchParams(location.search).get('config'))).json();
+const predict=createGarmentPredictor(config.modelBase),rows=[];
+try{
+ for(const item of config.items){const image=new Image();image.src=item.url;await image.decode();const start=performance.now(),result=await predict(image),a=result.assessment;
+ rows.push({...item,scores:GARMENT_LABELS.map(label=>a.candidates.find(c=>c.category===names[label]).score),accepted:a.accepted,ms:performance.now()-start});document.querySelector('#status').textContent=`${rows.length}/${config.items.length}`;}
+ const tf=await import('@tensorflow/tfjs');window.blindResult={predictions:rows,tfjsVersion:tf.version.tfjs};
+}catch(error){window.blindError=error.message;document.querySelector('#status').textContent='失敗：'+error.message;}
+</script></html>

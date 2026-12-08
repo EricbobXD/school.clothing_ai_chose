@@ -5,7 +5,7 @@ import {garmentStyles} from './stylePreferences.js';
 import ColorSwatches from './ColorSwatches.jsx';
 import ColorDialog from './ColorDialog.jsx';
 const conflictLabels={name:'名稱',notes:'備註',color:'主色',secondaryColor:'輔色',category:'分類',styleCategory:'款式',subtype:'細分類',fit:'鬆緊',thickness:'厚薄',layering:'套疊',reviewed:'確認狀態',...dimensionLabels};
-export default function ItemEditor({item,onUpdate:writeItem,onRemove,disabled,selectionMode,selected,onSelect,onEditStart,onEditEnd}) {
+export default function ItemEditor({item,onUpdate:writeItem,onRemove,onStyle,disabled,selectionMode,selected,onSelect,onEditStart,onEditEnd}) {
   const baseline=useRef({...item}),conflictRef=useRef(null);
   const [conflict,setConflict]=useState(null);
   function beginEdit(){baseline.current={...item};conflictRef.current=null;setConflict(null);onEditStart();}
@@ -39,6 +39,7 @@ export default function ItemEditor({item,onUpdate:writeItem,onRemove,disabled,se
       <span className="garment-summary"><span>{item.category}{item.subtype&&item.subtype!=='未設定'?' · '+item.subtype:''}</span><span className={'garment-state'+(item.reviewed?' confirmed':'')}>{stateLabel}</span></span>
     </button>
     <p className="garment-completeness" title={completeness.missing.length?'建議補充：'+completeness.missing.join('、'):'建議欄位均已填寫，仍需核對正確性'}>{completeness.missing.length?'建議欄位 '+completeness.filled+'/'+completeness.total+' · 缺'+completeness.missing.slice(0,2).join('、')+(completeness.missing.length>2?'等':''):'建議欄位已填齊'}</p>
+    <button type="button" className="style-from-item" disabled={disabled||item.category==='未分類'} title={item.category==='未分類'?'請先確認衣物分類':'固定這件，前往搭配設定'} onClick={()=>onStyle(item)}>以這件搭配</button>
     <button type="button" className="garment-colors" aria-label={'修改主輔色 '+item.name} onClick={()=>{beginEdit();setColorOpen(true);}}><ColorSwatches item={item}/></button>
     {editing&&<dialog className="garment-detail" ref={editorRef} aria-label={'衣物詳情 '+item.name} onCancel={event=>{event.preventDefault();closeEditor();}} onClose={()=>{setEditing(false);onEditEnd();}}>
       <header className="garment-detail-header"><div><h2>衣物詳情</h2><p>{item.name}</p></div><button type="button" className="quiet" onClick={closeEditor} aria-label="返回衣櫥">← 返回衣櫥</button></header>

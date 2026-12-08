@@ -1,0 +1,26 @@
+[
+  {
+    "id": "commons-38289086",
+    "frozenLabel": "MultiGarment",
+    "assistantProposal": "SingleGarment / Top",
+    "userMaintainsMultiGarment": true,
+    "secondTargetDescription": null,
+    "photo": "questions/commons-38289086.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dress_Shirt_quality_checking_in_a_RMG_factory_of_Bangladesh.JPG",
+    "artist": "Fahad Faisal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "id": "commons-146246564",
+    "frozenLabel": "MultiGarment",
+    "assistantProposal": "SingleGarment / Top",
+    "userMaintainsMultiGarment": true,
+    "secondTargetDescription": null,
+    "photo": "questions/commons-146246564.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%EC%99%80%EC%9D%B4%EC%85%94%EC%B8%A0_01_01.jpg",
+    "artist": "국립국어원",
+    "license": "CC BY-SA 2.0 kr",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en"
+  }
+]

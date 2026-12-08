@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "task": "input-suitability",
+  "status": "development-contract-only; no trained gate",
+  "labels": {
+    "SingleGarment": "One clear independently identifiable garment target, including one footwear pair. A close view worn by a person is allowed when the garment target is unambiguous.",
+    "MultiGarment": "At least two distinct independent garment targets; record a description for each of at least two visible targets.",
+    "NonGarment": "No garment target. May contain multiple non-garment objects. These are intentional rejection negatives."
+  },
+  "needsReview": "If no clear target or the intended crop is ambiguous, record pending review outside training; do not guess a label.",
+  "targetEvidence": "Buttons, tags, sleeves, hangers and mannequins are not additional independent garments. A front-opening cardigan can still be one garment; suitability is separate from Top/Outer category.",
+  "wornPhotoRule": "One visible wearer is not automatically a single target. An entire equally prominent outfit can contain multiple independent targets; a cropped close-up with one designated garment may be single. Ambiguous cases remain pending.",
+  "sourcePolicy": "Whole known author/source/shot and product linkage must stay in one partition. Old blind candidates and their known authors are prohibited from development and fresh blind; diagnostic regression use is separate.",
+  "inferenceProposal": "Future gate inspects the complete image before category center crop. Only validated SingleGarment predictions may proceed; multiple, non-garment and uncertain inputs should request target selection/manual review. Not deployed."
+}

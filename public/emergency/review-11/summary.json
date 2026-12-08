@@ -1,0 +1,15 @@
+{
+  "reviewCount": 11,
+  "confirmedBefore": 52,
+  "ifAllAccepted": {
+    "total": 63,
+    "SingleGarment": 23,
+    "MultiGarment": 20,
+    "NonGarment": 20
+  },
+  "knownAuthorGroups": 11,
+  "originalSourceLicensesVerified": 11,
+  "knownReservedPriorExactAuthorNearOverlap": 0,
+  "trained": false,
+  "humanReviewed": false
+}

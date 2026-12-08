@@ -1,0 +1,53 @@
+{
+  "tasks": {
+    "subtype": {
+      "counts": {
+        "train": 47,
+        "validation": 17,
+        "test": 17
+      },
+      "testCorrect": 5,
+      "testCount": 17,
+      "macroF1": 0.2380952380952381,
+      "sameLegacySubset": {
+        "correct": 2,
+        "count": 9,
+        "previousCorrect": 5
+      },
+      "excluded": {
+        "上衣::其他上衣": 2,
+        "外套::針織外套": 1,
+        "上衣::帽T": 2
+      },
+      "weightsSha256": "6509034dacdc8ba038dfa750819f2f4bc1a17e82094c38771d669814e8226a1f"
+    },
+    "sleeveLength": {
+      "counts": {
+        "train": 48,
+        "validation": 15,
+        "test": 15
+      },
+      "testCorrect": 12,
+      "testCount": 15,
+      "macroF1": 0.7563131313131314,
+      "sameLegacySubset": {
+        "correct": 3,
+        "count": 6,
+        "previousCorrect": 4
+      },
+      "excluded": {},
+      "weightsSha256": "d5a3586ed2f6c3c6f0fbf1040e6dd7da285cb2156f6c5c5028e1c2620ee19ceb"
+    }
+  },
+  "reviewedPhotos": 98,
+  "siteModelChanged": false,
+  "hoodTrained": false,
+  "limitations": [
+    "98 reviewed photos remain a small pilot; class support is very uneven",
+    "Legacy pilot test is a reused regression subset; expanded test adds first-evaluated groups but source identity is not independent",
+    "Hoodies (2), knitted outerwear (1), other tops (2) lack train/validation/test coverage and are excluded from subtype outputs",
+    "Hood field has only two positive examples; no hood classifier is trained",
+    "Original combined sweatshirt labels in frozen 50 are not silently converted",
+    "Other-outerwear remains one generic class, not a full outerwear subtype taxonomy"
+  ]
+}

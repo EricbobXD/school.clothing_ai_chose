@@ -54,6 +54,6 @@ test('單件替換會檢查整套範圍，保留其他單品並重新產生天�
  assert.throws(()=>replaceRecommendationItem(restricted,changed,'bottom','new',[...changed,item('new','下身',{styleCategory:'男款'})]),/穿著範圍/);
 });
 test('推薦版本與第二套說明能保存及還原，舊提案不被重新計算',()=>{
- const proposals=[0,1].map(v=>buildRecommendation(data,[],v,basics));const entry=packOutfit({data,fixed:[],proposals},{weather:'晴朗',temperature:'25'});const restored=restoreOutfit(entry,basics);assert.equal(restored.proposals[0].rulesVersion,'rules-v2');assert.deepEqual(restored.proposals[1].warnings,proposals[1].warnings);
+ const proposals=[0,1].map(v=>buildRecommendation(data,[],v,basics));const entry=packOutfit({data,fixed:[],proposals},{weather:'晴朗',temperature:'25'});const restored=restoreOutfit(entry,basics);assert.equal(restored.proposals[0].rulesVersion,'rules-v3');assert.deepEqual(restored.proposals[1].warnings,proposals[1].warnings);
 });
 test('缺溫度不當成零度推導外套提醒',()=>{assert.deepEqual(outfitEligibility(basics,{...data,temperature:''}).advisories,[]);});

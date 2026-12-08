@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "model": "garment-v7",
+  "createdAt": "2026-12-06T15:42:42.737Z",
+  "files": [
+    {
+      "source": "public/models/garment-v7/model.json",
+      "snapshot": "model/model.json",
+      "sha256": "fd5be059e9b4dd189c11eb6f0b1bf7c1dc94827820b17156c35ace21f702891b",
+      "bytes": 91952
+    },
+    {
+      "source": "public/models/garment-v7/metadata.json",
+      "snapshot": "model/metadata.json",
+      "sha256": "6e29c1f0431c112af528008aa4cd48f435afb7aae5872fec8be829509481063e",
+      "bytes": 267
+    },
+    {
+      "source": "public/models/garment-v7/weights.bin",
+      "snapshot": "model/weights.bin",
+      "sha256": "1e40d6369762706513e2c556b4dfef66c0211ed5e28a30ba094833e887df9a4c",
+      "bytes": 2155252
+    },
+    {
+      "source": "src/teachableClassifier.js",
+      "snapshot": "runtime/teachableClassifier.js",
+      "sha256": "86f06d613db69987285fadbf2f07f2ac496c7211a285f0462300a37bd9f4a357",
+      "bytes": 3090
+    },
+    {
+      "source": "src/teachablePolicy.js",
+      "snapshot": "runtime/teachablePolicy.js",
+      "sha256": "cf4fa11e4b17ef47cd377b0d43ef5e2a840cafa737be60ae621eb86b6375b945",
+      "bytes": 2411
+    },
+    {
+      "source": "src/imagePreprocessing.js",
+      "snapshot": "runtime/imagePreprocessing.js",
+      "sha256": "c0c58a54b16b52bbd01eacce0cc44d94d56e3de98a6fcab3e2a2fdad28d8833e",
+      "bytes": 1183
+    },
+    {
+      "source": "src/confidenceCalibration.js",
+      "snapshot": "runtime/confidenceCalibration.js",
+      "sha256": "98267ea7e33498e18efe1c2a147f3b0bde2f0e74e0bd8a3fd667478f24fbfb80",
+      "bytes": 4698
+    },
+    {
+      "source": "src/majorCategoryPolicy.js",
+      "snapshot": "runtime/majorCategoryPolicy.js",
+      "sha256": "8132ce01b93860d128dd005f3a83f17c064de5500382254556480b9a53b6efcd",
+      "bytes": 1407
+    },
+    {
+      "source": "package-lock.json",
+      "snapshot": "package-lock.json",
+      "sha256": "f220e6c8c7e4807bf49988c30754b944b3425bf76e878a43c545825ede54737b",
+      "bytes": 92956
+    }
+  ],
+  "pipelineDigest": "011f85800dd4e73f355a669296e6319b4904f39c848c0ce9fd72e6e7b5a26097",
+  "modelDigest": "ab52a16d568537afd1e8eb152d75545e5449c5acd32c9c0339f080980b56f613",
+  "decisionMeaning": "v7 always offers a major-category candidate for manual confirmation; no OOD rejection has been validated."
+}

@@ -1,7 +1,7 @@
 import {occasionNotes,isFormalOccasion} from './occasionTaxonomy.js';
 import {templateGuidance} from './occasionTemplates.js';
 import {interpretBrief} from './stylingBrief.js';
-import {selectConsistentItems,outerwearPlan,accessoryRelevant} from './recommendationPolicy.js';
+import {selectConsistentItems,outerwearPlan,accessoryRelevant,outfitDifference} from './recommendationPolicy.js';
 import {comfortPlan,matchesWear,comfortExplanation} from './comfortPreferences.js';
 import {matchesPreference,heightGuidance} from './profilePreferences.js';
 import {occasionsOf,canCombine,normalizeGarment} from './garmentSchema.js';
@@ -55,6 +55,7 @@ export function buildRecommendation(data, fixed, variant, wardrobe = [],options=
   if(variant&&!options.exactItems){
     const first=selectConsistentItems(wardrobe,fixed,0,data,palette),changed=items.filter(x=>!first.some(y=>y.id===x.id));
     warnings.push(changed.length?'與提案一相比，更換 '+changed.map(x=>x.name).join('、')+'；保留指定單品與較合適的衣物。':'目前衣櫥或限制下沒有同等合適的不同組合，兩套使用相同衣物。');
+    const difference=outfitDifference(first,items,fixedItems.map(x=>x.id));if(changed.length&&difference.color<.15&&difference.shape===0)warnings.push('目前可替換衣物的配色與輪廓相近，兩套視覺差異有限；可補充不同款式或完善版型標籤。');
   }
   const fitMatches=items.filter(item=>matchesPreference(item,data.shape));
   const wardrobeMatches=wardrobe.filter(item=>matchesPreference(item,data.shape));
@@ -62,7 +63,7 @@ export function buildRecommendation(data, fixed, variant, wardrobe = [],options=
   const fitEvidence=data.shape && data.shape!=='自然' ? fitMatches.length
     ? `本套已選用符合「${data.shape}」的衣物：${fitMatches.map(item=>item.name).join('、')}。`
     : fixedBottom ? `本套保留你指定的「${fixedBottom.name}」，其版型未符合「${data.shape}」標籤。` : wardrobeMatches.length ? `衣櫥有符合「${data.shape}」的版型；本套綜合天氣、場合與提案變化，選用了其他單品。` : `衣櫥目前沒有符合「${data.shape}」的已標記版型；本套先依天氣與場合挑選，以上版型方向供試穿參考。` : '';
-  return {rulesVersion:'rules-v2',items,pieces,palette,warnings,limitations:recommendationLimitations(items,wardrobe,data),title:variant ? '提案 02 / 換個角度的日常' : '提案 01 / 剛剛好的你',description:pieces.map(piece => piece.item?piece.label:'建議補充：'+piece.label).join(' ＋ '),fit:fit+' '+heightNote+' '+fitEvidence+(data.shape==='拉長比例'?' 衣長依已填標籤排序；未填部分與色彩延續仍為穿法建議。':''),weather:weatherNote+rainNote+" "+comfortExplanation(data,items,wardrobe),context:occasionNote+moodNote+templateGuidance(data)+(brief.summary?" "+brief.summary+" "+brief.notice:""),missing,searches};
+  return {rulesVersion:'rules-v3',items,pieces,palette,warnings,limitations:recommendationLimitations(items,wardrobe,data),title:variant ? '提案 02 / 換個角度的日常' : '提案 01 / 剛剛好的你',description:pieces.map(piece => piece.item?piece.label:'建議補充：'+piece.label).join(' ＋ '),fit:fit+' '+heightNote+' '+fitEvidence+(data.shape==='拉長比例'?' 衣長依已填標籤排序；未填部分與色彩延續仍為穿法建議。':''),weather:weatherNote+rainNote+" "+comfortExplanation(data,items,wardrobe),context:occasionNote+moodNote+templateGuidance(data)+(brief.summary?" "+brief.summary+" "+brief.notice:""),missing,searches};
 }
 export function replaceRecommendationItem(data,current,targetId,replacementId,wardrobe,fixedIds=[]){
  if(fixedIds.includes(targetId))throw new Error('這件是指定單品，請先解除指定再更換。');

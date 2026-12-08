@@ -1,5 +1,21 @@
 /* Compact page structure and shared native controls. */
 [hidden] { display:none !important; }
+.wardrobe-card .style-from-item { position:static; display:block; width:100%; margin:10px 0; min-height:44px; padding:8px 12px; border:1px solid #c9b797; border-radius:10px; background:#f7f0e3; color:#59442c; font:inherit; cursor:pointer; }
+.wardrobe-card .style-from-item:disabled { opacity:.55; cursor:not-allowed; }
+.pinned-items { margin:16px 0; padding:14px 16px; border:1px solid #d8c8b4; border-radius:16px; background:#fffaf2; }
+.pinned-items > header { display:flex; gap:16px; align-items:center; justify-content:space-between; }
+.pinned-items > header button { border:0; background:transparent; color:#705737; min-height:44px; }
+.pinned-items > div { display:flex; gap:12px; flex-wrap:wrap; }
+.pinned-items figure { margin:0; width:128px; min-width:0; }
+.pinned-items img { width:100%; height:100px; object-fit:contain; background:#fff; border-radius:10px; }
+.pinned-items figcaption { font-size:13px; overflow-wrap:anywhere; margin:6px 0; }
+.pinned-items figure button { min-height:44px; font-size:12px; }
+.pinned-items p { font-size:12px; color:#756552; margin:10px 0 0; }
+.pinned-badge { display:block; width:fit-content; background:#ede1c9; color:#59442c; border-radius:5px; padding:3px 6px; font-size:11px; margin-bottom:5px; }
+.outfit-references { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin:0 0 18px; }
+.outfit-references a { display:inline-flex; align-items:center; min-height:44px; padding:0 12px; border:1px solid #d8c8b4; border-radius:10px; color:#59442c; background:#fff9; text-decoration:none; }
+.outfit-references span { font-size:12px; color:#756552; }
+.diversity-note { padding:10px 12px; margin:12px 0; border-radius:10px; background:#f4eddf; color:#695336; font-size:13px; line-height:1.7; }
 #root { min-height:100dvh; display:flex; flex-direction:column; }
 #root > main { flex:1; width:100%; box-sizing:border-box; }
 .desktop-brand { flex:1; font:600 24px 'Noto Serif TC',serif; color:#493b2d; text-decoration:none; }
