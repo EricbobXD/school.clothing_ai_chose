@@ -9,6 +9,7 @@ reference-inspired-studio.jpg
 .tmp/
 training/
 __pycache__/
+.venv-body/
 
 playwright-report/
 test-results/

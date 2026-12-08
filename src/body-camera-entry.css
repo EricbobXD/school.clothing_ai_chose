@@ -1,0 +1,21 @@
+.profile-camera-entry {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #ded4c4;
+  border-radius: 14px;
+  background: linear-gradient(115deg, #f3ecdfb3, #ffffffc7);
+}
+.profile-camera-icon {font-size: 26px; color: #7b6446; text-align: center;}
+.profile-camera-entry h4 {margin: 0 0 5px; font-size: 15px;}
+.profile-camera-entry h4 span {margin-left: 6px; font-size: 11px; font-weight: 400; color: #736550;}
+.profile-camera-entry p {margin: 0 0 4px; font-size: 13px; line-height: 1.6;}
+.profile-camera-entry small {font-size: 12px; color: #6c6152;}
+.profile-camera-entry a {white-space: nowrap; text-decoration: none; text-align: center;}
+@media (max-width: 600px) {
+  .profile-camera-entry {grid-template-columns: 28px minmax(0, 1fr); padding: 14px; gap: 10px;}
+  .profile-camera-entry a {grid-column: 2; justify-self: start; white-space: normal;}
+}

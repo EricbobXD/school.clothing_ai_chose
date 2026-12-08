@@ -16,6 +16,10 @@
 - 返回衣櫥保留位置與篩選，管理選單支援鍵盤與外部收合。
 - 模型維持 garment-v7；本次不宣稱辨識或推薦準確度提升。
 
+## 鏡頭比例參考（試驗版）
+
+個人設定提供本機 Python 工具入口，檢查單人全身入鏡、姿態與可見衣物輪廓，再提供粗略穿法。寬鬆或無法判斷時提示調整，不自動更改偏好；GitHub Pages 僅提供啟動說明。[安裝、啟動與限制](docs/body-camera.md)。
+
 ## 本機預覽
 
 正式網站：https://ericbobxd.github.io/school.clothing_ai_chose/
