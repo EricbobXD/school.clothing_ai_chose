@@ -1,0 +1,30 @@
+{
+  "targets": 10,
+  "catalogueRows": 63,
+  "reservedRows": 804,
+  "directedComparisonsWithoutSelf": 8660,
+  "observedAccountIdentityGroupsAmongTargets": 7,
+  "within63MatchingPairs": 4,
+  "confirmedKnownWithin63SourceGroups": 2,
+  "reservedMatchingPairs": 3,
+  "reservedSourceConflictCandidates": 3,
+  "exactImageMatchesReserved": 0,
+  "samePhotoReferencesReserved": 0,
+  "existingPhashNearMatchesReservedAt12": 0,
+  "reservedFilePresentInSealed191": false,
+  "reservedWithObservedAccountKey": 134,
+  "reservedWithoutObservedAccountKey": 670,
+  "catalogueWithObservedAccountKey": 21,
+  "prospectiveCountsIfThreeIsolatedNotApplied": {
+    "SingleGarment": 20,
+    "MultiGarment": 20,
+    "NonGarment": 20,
+    "total": 60
+  },
+  "inputSha256": "3590bb746d5359577592912e8bee769a2b2b800f7cd140d1abc4b43e80c9326d",
+  "registrySha256": "ba5c2e9ee0072c83f48337401c9bb19e6cb92f876ce1696730a5c3fbe0d392a2",
+  "automaticSignoff": false,
+  "formalSplitsWritten": false,
+  "modelExecuted": false,
+  "originalRecordsModified": false
+}

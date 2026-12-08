@@ -1,0 +1,150 @@
+{
+  "within63": [
+    {
+      "a": "commons-24979262",
+      "b": "commons-24979268",
+      "reasons": [
+        {
+          "kind": "same-account-or-author-profile",
+          "sharedKeys": [
+            "commons:user:hornet driver"
+          ]
+        },
+        {
+          "kind": "same-display-name-candidate",
+          "sharedKeys": [
+            "hornet driver"
+          ]
+        }
+      ],
+      "alreadyKnownConstraint": true
+    },
+    {
+      "a": "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "b": "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "reasons": [
+        {
+          "kind": "same-account-or-author-profile",
+          "sharedKeys": [
+            "flickr:account:54115831@n07"
+          ]
+        },
+        {
+          "kind": "same-display-name-candidate",
+          "sharedKeys": [
+            "theuglysweatershop"
+          ]
+        }
+      ],
+      "alreadyKnownConstraint": true
+    },
+    {
+      "a": "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "b": "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+      "reasons": [
+        {
+          "kind": "same-account-or-author-profile",
+          "sharedKeys": [
+            "flickr:account:54115831@n07"
+          ]
+        },
+        {
+          "kind": "same-display-name-candidate",
+          "sharedKeys": [
+            "theuglysweatershop"
+          ]
+        }
+      ],
+      "alreadyKnownConstraint": true
+    },
+    {
+      "a": "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "b": "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+      "reasons": [
+        {
+          "kind": "same-account-or-author-profile",
+          "sharedKeys": [
+            "flickr:account:54115831@n07"
+          ]
+        },
+        {
+          "kind": "same-display-name-candidate",
+          "sharedKeys": [
+            "theuglysweatershop"
+          ]
+        }
+      ],
+      "alreadyKnownConstraint": true
+    }
+  ],
+  "against804": [
+    {
+      "candidateId": "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "reservedId": "commons-148680043",
+      "reasons": [
+        {
+          "kind": "same-account-or-author-profile",
+          "sharedKeys": [
+            "flickr:account:54115831@n07"
+          ]
+        }
+      ],
+      "recommendation": "proposed-isolation-from-development-and-fresh-blind; original records unchanged"
+    },
+    {
+      "candidateId": "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "reservedId": "commons-148680043",
+      "reasons": [
+        {
+          "kind": "same-account-or-author-profile",
+          "sharedKeys": [
+            "flickr:account:54115831@n07"
+          ]
+        }
+      ],
+      "recommendation": "proposed-isolation-from-development-and-fresh-blind; original records unchanged"
+    },
+    {
+      "candidateId": "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+      "reservedId": "commons-148680043",
+      "reasons": [
+        {
+          "kind": "same-account-or-author-profile",
+          "sharedKeys": [
+            "flickr:account:54115831@n07"
+          ]
+        }
+      ],
+      "recommendation": "proposed-isolation-from-development-and-fresh-blind; original records unchanged"
+    }
+  ],
+  "priorTrainingExposure": [
+    {
+      "candidateId": "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "existingIntakeOrigin": "existing-major-training",
+      "matchingAdmitted70Ids": [
+        "ov-1652ca5d-b29e-4414-bd55-039fd4f97950"
+      ]
+    },
+    {
+      "candidateId": "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "existingIntakeOrigin": "existing-major-training",
+      "matchingAdmitted70Ids": [
+        "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7"
+      ]
+    },
+    {
+      "candidateId": "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+      "existingIntakeOrigin": "existing-major-training",
+      "matchingAdmitted70Ids": [
+        "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+      ]
+    }
+  ],
+  "rejectedWeakNameSignal": {
+    "targetName": "Douglas Whitaker",
+    "reservedId": "commons-173301472",
+    "reservedName": "Douglas Peacock",
+    "reason": "Only first name overlaps; not an identity match."
+  }
+}

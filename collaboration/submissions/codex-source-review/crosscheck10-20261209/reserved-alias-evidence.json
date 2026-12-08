@@ -1,0 +1,20 @@
+{
+  "reservedId": "commons-148680043",
+  "checkedAt": "2026-12-08T19:39:04.647256+00:00",
+  "metadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=148680043&prop=imageinfo&iiprop=url%7Cuser%7Ctimestamp%7Cextmetadata&format=json",
+  "responseSha256": "0b7e2427a80f08d67832bd03b54dafdb3733a1b68ed1d30fe2ebc8f3ec5563ce",
+  "title": "File:Mr Awkward Mitten Pockets Ugly Christmas Sweater Vest.jpg",
+  "artist": "TheUglySweaterShop.com from Fort Worth, TX, USA",
+  "artistLinks": [
+    "https://www.flickr.com/people/54115831@N07"
+  ],
+  "credit": "Mr Awkward Mitten Pockets Ugly Christmas Sweater Vest",
+  "creditLinks": [
+    "https://www.flickr.com/photos/54115831@N07/15668664251/"
+  ],
+  "uploader": "RealShirty",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "uploadedAt": "2023-11-22T21:59:21Z",
+  "description": "Mr Awkward Mitten Pockets Ugly Christmas Sweater Vest"
+}

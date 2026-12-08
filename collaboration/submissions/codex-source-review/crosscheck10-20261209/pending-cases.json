@@ -1,0 +1,82 @@
+[
+  {
+    "id": "reserved-author-conflict",
+    "affectedIds": [
+      "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+    ],
+    "evidence": "TheUglySweaterShop與保留照片TheUglySweaterShop.com的原頁均指向Flickr帳號54115831@N07。",
+    "nextAction": "依既定整個來源隔離規則提出隔離3張的修訂案，保留原始標註與原清單；不可只靠不同商品設計忽略同源。",
+    "status": "pending-maintainer-isolation-decision"
+  },
+  {
+    "id": "historical-exposure-review",
+    "affectedIds": [
+      "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+    ],
+    "evidence": [
+      {
+        "candidateId": "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+        "existingIntakeOrigin": "existing-major-training",
+        "matchingAdmitted70Ids": [
+          "ov-1652ca5d-b29e-4414-bd55-039fd4f97950"
+        ]
+      },
+      {
+        "candidateId": "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+        "existingIntakeOrigin": "existing-major-training",
+        "matchingAdmitted70Ids": [
+          "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7"
+        ]
+      },
+      {
+        "candidateId": "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+        "existingIntakeOrigin": "existing-major-training",
+        "matchingAdmitted70Ids": [
+          "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+        ]
+      }
+    ],
+    "nextAction": "3張已存在先前admitted-70訓練補圖，需另查當時來源隔離與實驗限制；本次不改歷史報告、不重算分數。",
+    "status": "pending-provenance-review"
+  },
+  {
+    "id": "original-wikipedia-file-unresolved",
+    "affectedIds": [
+      "commons-41765969"
+    ],
+    "evidence": "已知英文維基轉入Commons，但Credit只提供站點與作者頁，沒有特定原始File頁或完整上傳紀錄。",
+    "nextAction": "補原始檔案紀錄或保留無法核實的範圍；不可用共同en.wikipedia.org首頁認定照片相同。",
+    "status": "pending-original-file-evidence"
+  },
+  {
+    "id": "possible-flickr-alias-not-established",
+    "affectedIds": [
+      "commons-8293761"
+    ],
+    "evidence": "檔名含mchangsp，原作者頁為95941063@N00；未把檔名片段自動當作已證實帳號別名。",
+    "nextAction": "若要用mchangsp參與身分比對，先補帳號頁或明確對應證據。",
+    "status": "pending-alias-evidence"
+  },
+  {
+    "id": "coverage-and-independent-signoff",
+    "affectedIds": [
+      "commons-24979262",
+      "commons-24979268",
+      "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+      "commons-74232130",
+      "commons-8293761",
+      "commons-16572977",
+      "commons-41765969",
+      "commons-111602651"
+    ],
+    "evidence": "本次只使用既有清單欄位、已保存10筆原頁資料及1筆保留來源補查；未全面取得其他來源的作者／轉載中繼資料。",
+    "nextAction": "對具體疑點補證並記錄查核範圍，維護者另行覆核；查無命中不代表絕對獨立。",
+    "status": "pending-scope-review"
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "commons-74232130",
+    "source": "https://commons.wikimedia.org/wiki/File:Computer_Desk_at_Narita_Airport_1_(3545071396).jpg",
+    "metadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=74232130%7C8293761%7C16572977%7C41765969%7C111602651&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+    "checkedAt": "2026-12-08T19:28:23.217739+00:00",
+    "httpStatus": 200,
+    "responseSha256": "d5d22b6aa7573f8315612b3c4f6a89612019215862d5ce4af183f440113b1dd3",
+    "pageId": 74232130,
+    "title": "File:Computer Desk at Narita Airport 1 (3545071396).jpg",
+    "artist": "D Coetzee from San Mateo, CA, USA",
+    "artistLinks": [
+      "https://www.flickr.com/people/29507259@N02"
+    ],
+    "uploader": "Benzoyl",
+    "uploadedAt": "2018-11-08T11:06:57Z",
+    "takenAt": "2007-04-15 02:09",
+    "credit": "Computer Desk at Narita Airport 1",
+    "creditLinks": [
+      "https://www.flickr.com/photos/dcoetzee/3545071396/"
+    ],
+    "description": "This kiosk at Narita Airport featured U.S. compatible power and Internet for travelers with laptops. CC0 waiver: To the extent possible under law, I waive all copyright and related or neighboring rights to this work.",
+    "descriptionLinks": [
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "expectedAuthorUnchanged": "D Coetzee from San Mateo, CA, USA",
+    "expectedLicenseUnchanged": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseMatchesDeclared": true,
+    "originalCreditRecheck": {
+      "url": "https://www.flickr.com/photos/dcoetzee/3545071396/",
+      "checkedAt": "2026-12-08T19:29:36.844726+00:00",
+      "httpStatus": 200,
+      "returnedUrl": "https://www.flickr.com/photos/dcoetzee/3545071396/",
+      "photoIdPresent": true,
+      "declaredLicenseUrlPresent": true,
+      "responseSha256": "bc5dfeeab3095434f06a20e235ba82eaf330c73ad212746050671af8c71d3451",
+      "status": "reachable"
+    }
+  },
+  {
+    "id": "commons-8293761",
+    "source": "https://commons.wikimedia.org/wiki/File:WLANL_-_mchangsp_-_Radio_nieuwsbericht_over_de_Duitse_inval_(3).jpg",
+    "metadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=74232130%7C8293761%7C16572977%7C41765969%7C111602651&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+    "checkedAt": "2026-12-08T19:28:23.217739+00:00",
+    "httpStatus": 200,
+    "responseSha256": "d5d22b6aa7573f8315612b3c4f6a89612019215862d5ce4af183f440113b1dd3",
+    "pageId": 8293761,
+    "title": "File:WLANL - mchangsp - Radio nieuwsbericht over de Duitse inval (3).jpg",
+    "artist": "Marc Chang Sing Pang",
+    "artistLinks": [
+      "https://www.flickr.com/people/95941063@N00"
+    ],
+    "uploader": "BotMultichillT",
+    "uploadedAt": "2009-10-29T14:25:45Z",
+    "takenAt": "2009-06-26 11:32",
+    "credit": "Radio nieuwsbericht over de Duitse inval",
+    "creditLinks": [
+      "https://www.flickr.com/photos/95941063@N00/3664579555/"
+    ],
+    "description": "090626-113245_ 1613_50D_raw",
+    "descriptionLinks": [],
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "expectedAuthorUnchanged": "Marc Chang Sing Pang",
+    "expectedLicenseUnchanged": "https://creativecommons.org/licenses/by-sa/2.0",
+    "licenseMatchesDeclared": true,
+    "originalCreditRecheck": {
+      "url": "https://www.flickr.com/photos/95941063@N00/3664579555/",
+      "checkedAt": "2026-12-08T19:29:38.411598+00:00",
+      "httpStatus": 200,
+      "returnedUrl": "https://www.flickr.com/photos/95941063@N00/3664579555/",
+      "photoIdPresent": true,
+      "declaredLicenseUrlPresent": true,
+      "responseSha256": "b991b349e93817210d6e06449d96324a94d5b4f8526a7f8c784ce006011a684f",
+      "status": "reachable"
+    }
+  },
+  {
+    "id": "commons-16572977",
+    "source": "https://commons.wikimedia.org/wiki/File:Mobili%C3%A1rio_do_quarto_da_Pousada_de_Estoi.jpg",
+    "metadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=74232130%7C8293761%7C16572977%7C41765969%7C111602651&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+    "checkedAt": "2026-12-08T19:28:23.217739+00:00",
+    "httpStatus": 200,
+    "responseSha256": "d5d22b6aa7573f8315612b3c4f6a89612019215862d5ce4af183f440113b1dd3",
+    "pageId": 16572977,
+    "title": "File:Mobiliário do quarto da Pousada de Estoi.jpg",
+    "artist": "Elisete Reis",
+    "artistLinks": [
+      "https://commons.wikimedia.org/w/index.php?title=User:Elisete_Reis&action=edit&redlink=1"
+    ],
+    "uploader": "Elisete Reis",
+    "uploadedAt": "2011-09-19T14:50:40Z",
+    "takenAt": "2009-08-02",
+    "credit": "Own work",
+    "creditLinks": [],
+    "description": "Mobiliário — Palácio de Estoi .",
+    "descriptionLinks": [
+      "https://commons.wikimedia.org/wiki/Category:Pal%C3%A1cio_de_Est%C3%B3i"
+    ],
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "expectedAuthorUnchanged": "Elisete Reis",
+    "expectedLicenseUnchanged": "https://creativecommons.org/licenses/by-sa/3.0",
+    "licenseMatchesDeclared": true
+  },
+  {
+    "id": "commons-41765969",
+    "source": "https://commons.wikimedia.org/wiki/File:SafelightAmberForBlackAndWhite.jpg",
+    "metadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=74232130%7C8293761%7C16572977%7C41765969%7C111602651&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+    "checkedAt": "2026-12-08T19:28:23.217739+00:00",
+    "httpStatus": 200,
+    "responseSha256": "d5d22b6aa7573f8315612b3c4f6a89612019215862d5ce4af183f440113b1dd3",
+    "pageId": 41765969,
+    "title": "File:SafelightAmberForBlackAndWhite.jpg",
+    "artist": "Douglas Whitaker at English Wikipedia",
+    "artistLinks": [
+      "https://en.wikipedia.org/wiki/User:Douglas_Whitaker",
+      "https://en.wikipedia.org/wiki/"
+    ],
+    "uploader": "Deadstar",
+    "uploadedAt": "2015-07-22T11:13:32Z",
+    "takenAt": "24 July 2006 (original upload date)",
+    "credit": "Transferred from en.wikipedia to Commons.",
+    "creditLinks": [
+      "https://en.wikipedia.org",
+      "https://en.wikipedia.org"
+    ],
+    "description": "A picture I took of an amber (light brown) safelight for use with Ilford black and white photographic paper. -- Douglas Whitaker 02:18, 24 July 2006 (UTC)",
+    "descriptionLinks": [
+      "https://en.wikipedia.org/wiki/User:Douglas_Whitaker"
+    ],
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "expectedAuthorUnchanged": "Douglas Whitaker at English Wikipedia",
+    "expectedLicenseUnchanged": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "licenseMatchesDeclared": true,
+    "dateInterpretation": "DateTimeOriginal text identifies original upload date, not a verified capture timestamp."
+  },
+  {
+    "id": "commons-111602651",
+    "source": "https://commons.wikimedia.org/wiki/File:Desktop-lamp-1_hg.jpg",
+    "metadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=74232130%7C8293761%7C16572977%7C41765969%7C111602651&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+    "checkedAt": "2026-12-08T19:28:23.217739+00:00",
+    "httpStatus": 200,
+    "responseSha256": "d5d22b6aa7573f8315612b3c4f6a89612019215862d5ce4af183f440113b1dd3",
+    "pageId": 111602651,
+    "title": "File:Desktop-lamp-1 hg.jpg",
+    "artist": "Hannes Grobe",
+    "artistLinks": [
+      "https://commons.wikimedia.org/wiki/User:Hgrobe"
+    ],
+    "uploader": "Hgrobe",
+    "uploadedAt": "2021-10-24T06:46:45Z",
+    "takenAt": "2021-01-09 22:41:32",
+    "credit": "Own work",
+    "creditLinks": [],
+    "description": "Lamp for desk or piano",
+    "descriptionLinks": [],
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "expectedAuthorUnchanged": "Hannes Grobe",
+    "expectedLicenseUnchanged": "https://creativecommons.org/licenses/by-sa/4.0",
+    "licenseMatchesDeclared": true
+  }
+]

@@ -1,0 +1,225 @@
+{
+  "items": [
+    {
+      "id": "commons-24979262",
+      "authorLabelUnchanged": "Hornet Driver",
+      "observedAccountKeys": [
+        "commons:user:hornet driver"
+      ],
+      "displayNamesNotUniqueIdentities": [
+        "hornet driver"
+      ],
+      "uploaderNotUsedAsAuthor": "Hornet Driver",
+      "source": "https://commons.wikimedia.org/wiki/File:Pullover_Schweizer_Armee.JPG",
+      "provenanceMetadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=24979262&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+      "knownTransfer": null,
+      "reviewStatusUnchanged": false
+    },
+    {
+      "id": "commons-24979268",
+      "authorLabelUnchanged": "Hornet Driver",
+      "observedAccountKeys": [
+        "commons:user:hornet driver"
+      ],
+      "displayNamesNotUniqueIdentities": [
+        "hornet driver"
+      ],
+      "uploaderNotUsedAsAuthor": "Hornet Driver",
+      "source": "https://commons.wikimedia.org/wiki/File:Instruktor_Pullover.JPG",
+      "provenanceMetadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=24979268&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+      "knownTransfer": null,
+      "reviewStatusUnchanged": false
+    },
+    {
+      "id": "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "authorLabelUnchanged": "TheUglySweaterShop",
+      "observedAccountKeys": [
+        "flickr:account:54115831@n07"
+      ],
+      "displayNamesNotUniqueIdentities": [
+        "theuglysweatershop"
+      ],
+      "uploaderNotUsedAsAuthor": null,
+      "source": "https://www.flickr.com/photos/54115831@N07/15485353557",
+      "provenanceMetadataUrl": "https://www.flickr.com/photos/54115831@N07/15485353557",
+      "knownTransfer": null,
+      "reviewStatusUnchanged": false
+    },
+    {
+      "id": "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "authorLabelUnchanged": "TheUglySweaterShop",
+      "observedAccountKeys": [
+        "flickr:account:54115831@n07"
+      ],
+      "displayNamesNotUniqueIdentities": [
+        "theuglysweatershop"
+      ],
+      "uploaderNotUsedAsAuthor": null,
+      "source": "https://www.flickr.com/photos/54115831@N07/8119823941",
+      "provenanceMetadataUrl": "https://www.flickr.com/photos/54115831@N07/8119823941",
+      "knownTransfer": null,
+      "reviewStatusUnchanged": false
+    },
+    {
+      "id": "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+      "authorLabelUnchanged": "TheUglySweaterShop",
+      "observedAccountKeys": [
+        "flickr:account:54115831@n07"
+      ],
+      "displayNamesNotUniqueIdentities": [
+        "theuglysweatershop"
+      ],
+      "uploaderNotUsedAsAuthor": null,
+      "source": "https://www.flickr.com/photos/54115831@N07/8119823603",
+      "provenanceMetadataUrl": "https://www.flickr.com/photos/54115831@N07/8119823603",
+      "knownTransfer": null,
+      "reviewStatusUnchanged": false
+    },
+    {
+      "id": "commons-74232130",
+      "authorLabelUnchanged": "D Coetzee from San Mateo, CA, USA",
+      "observedAccountKeys": [
+        "flickr:account:29507259@n02"
+      ],
+      "displayNamesNotUniqueIdentities": [
+        "d coetzee from san mateo, ca, usa"
+      ],
+      "uploaderNotUsedAsAuthor": "Benzoyl",
+      "source": "https://commons.wikimedia.org/wiki/File:Computer_Desk_at_Narita_Airport_1_(3545071396).jpg",
+      "provenanceMetadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=74232130%7C8293761%7C16572977%7C41765969%7C111602651&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+      "knownTransfer": {
+        "kind": "Commons-credit-to-Flickr",
+        "originUrls": [
+          "https://www.flickr.com/photos/dcoetzee/3545071396/"
+        ],
+        "canonicalAuthorLinks": [
+          "https://www.flickr.com/people/29507259@N02"
+        ],
+        "note": "Commons指向Flickr原來源，原頁再次讀取成功；Commons uploader Benzoyl不是攝影者D Coetzee。"
+      },
+      "reviewStatusUnchanged": false
+    },
+    {
+      "id": "commons-8293761",
+      "authorLabelUnchanged": "Marc Chang Sing Pang",
+      "observedAccountKeys": [
+        "flickr:account:95941063@n00"
+      ],
+      "displayNamesNotUniqueIdentities": [
+        "marc chang sing pang"
+      ],
+      "uploaderNotUsedAsAuthor": "BotMultichillT",
+      "source": "https://commons.wikimedia.org/wiki/File:WLANL_-_mchangsp_-_Radio_nieuwsbericht_over_de_Duitse_inval_(3).jpg",
+      "provenanceMetadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=74232130%7C8293761%7C16572977%7C41765969%7C111602651&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+      "knownTransfer": {
+        "kind": "Commons-credit-to-Flickr",
+        "originUrls": [
+          "https://www.flickr.com/photos/95941063@N00/3664579555/"
+        ],
+        "canonicalAuthorLinks": [
+          "https://www.flickr.com/people/95941063@N00"
+        ],
+        "note": "Commons指向Flickr原來源，原頁再次讀取成功；BotMultichillT為搬運上傳者，不應當作攝影者。"
+      },
+      "reviewStatusUnchanged": false
+    },
+    {
+      "id": "commons-16572977",
+      "authorLabelUnchanged": "Elisete Reis",
+      "observedAccountKeys": [
+        "commons:user:elisete reis"
+      ],
+      "displayNamesNotUniqueIdentities": [
+        "elisete reis"
+      ],
+      "uploaderNotUsedAsAuthor": "Elisete Reis",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobili%C3%A1rio_do_quarto_da_Pousada_de_Estoi.jpg",
+      "provenanceMetadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=74232130%7C8293761%7C16572977%7C41765969%7C111602651&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+      "knownTransfer": {
+        "kind": "Commons-own-work",
+        "originUrls": [],
+        "canonicalAuthorLinks": [
+          "https://commons.wikimedia.org/w/index.php?title=User:Elisete_Reis&action=edit&redlink=1"
+        ],
+        "note": "Commons標示Own work，作者與上傳者均為Elisete Reis；未因此排除其他轉載。"
+      },
+      "reviewStatusUnchanged": false
+    },
+    {
+      "id": "commons-41765969",
+      "authorLabelUnchanged": "Douglas Whitaker at English Wikipedia",
+      "observedAccountKeys": [
+        "enwiki:user:douglas whitaker"
+      ],
+      "displayNamesNotUniqueIdentities": [
+        "douglas whitaker at english wikipedia"
+      ],
+      "uploaderNotUsedAsAuthor": "Deadstar",
+      "source": "https://commons.wikimedia.org/wiki/File:SafelightAmberForBlackAndWhite.jpg",
+      "provenanceMetadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=74232130%7C8293761%7C16572977%7C41765969%7C111602651&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+      "knownTransfer": {
+        "kind": "Commons-transfer-from-English-Wikipedia",
+        "originUrls": [
+          "https://en.wikipedia.org/"
+        ],
+        "canonicalAuthorLinks": [
+          "https://en.wikipedia.org/wiki/User:Douglas_Whitaker",
+          "https://en.wikipedia.org/wiki/"
+        ],
+        "note": "Credit明列Transferred from en.wikipedia to Commons；原作者為Douglas Whitaker，上傳者Deadstar不同。未核對到原站特定檔案URL。DateTimeOriginal文字是原始上傳日期，不當作拍攝日期。"
+      },
+      "reviewStatusUnchanged": false
+    },
+    {
+      "id": "commons-111602651",
+      "authorLabelUnchanged": "Hannes Grobe",
+      "observedAccountKeys": [
+        "commons:user:hgrobe"
+      ],
+      "displayNamesNotUniqueIdentities": [
+        "hannes grobe"
+      ],
+      "uploaderNotUsedAsAuthor": "Hgrobe",
+      "source": "https://commons.wikimedia.org/wiki/File:Desktop-lamp-1_hg.jpg",
+      "provenanceMetadataUrl": "https://commons.wikimedia.org/w/api.php?action=query&pageids=74232130%7C8293761%7C16572977%7C41765969%7C111602651&prop=imageinfo&iiprop=url%7Ctimestamp%7Cuser%7Cextmetadata&format=json",
+      "knownTransfer": {
+        "kind": "Commons-own-work",
+        "originUrls": [],
+        "canonicalAuthorLinks": [
+          "https://commons.wikimedia.org/wiki/User:Hgrobe"
+        ],
+        "note": "Artist連結為User:Hgrobe；Hannes Grobe與上傳帳號Hgrobe的現有來源關聯已記錄。"
+      },
+      "reviewStatusUnchanged": false
+    }
+  ],
+  "observedGroups": {
+    "commons:user:hornet driver": [
+      "commons-24979262",
+      "commons-24979268"
+    ],
+    "flickr:account:54115831@n07": [
+      "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+    ],
+    "flickr:account:29507259@n02": [
+      "commons-74232130"
+    ],
+    "flickr:account:95941063@n00": [
+      "commons-8293761"
+    ],
+    "commons:user:elisete reis": [
+      "commons-16572977"
+    ],
+    "enwiki:user:douglas whitaker": [
+      "commons-41765969"
+    ],
+    "commons:user:hgrobe": [
+      "commons-111602651"
+    ]
+  },
+  "confirmedUrlAliasMap": {
+    "dcoetzee": "29507259@n02"
+  }
+}
