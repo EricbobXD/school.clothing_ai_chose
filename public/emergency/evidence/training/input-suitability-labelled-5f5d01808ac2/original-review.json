@@ -1,0 +1,161 @@
+{
+  "purpose": "human-input-suitability-review",
+  "source": "suitability-review-manifest.json",
+  "sourceManifestSha256": "27ec6716b2694b46c2248e6e23b4f588c1fa6ac394fdd0d3df8fc9c3ddd9fdd6",
+  "independentHumanReviewComplete": true,
+  "decisions": [
+    {
+      "id": "commons-118281867",
+      "sha256": "dff032b41b41e7b5ebd3a10cc35b6de02ce936908e5d0ada172af7e4ad75610a",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "外層黑色開襟上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "內層紫色CC圖案T恤"
+        }
+      ]
+    },
+    {
+      "id": "commons-116222780",
+      "sha256": "33468e5f9daf095a8ef5dd7813ba514eb3417079689e86188b1cd12563328480",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-58173075",
+      "sha256": "502b95fe181c24407e9146c24857a7b410badcf92e5a05bb3f0e023853b81c65",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-177140885",
+      "sha256": "e2c375aa28c72a46e85c097d40f2524690a402e8bb8ea4353262e410d63e47df",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-47652990",
+      "sha256": "6ddd158c620ac76bef8a14e2b22b871d59549d2a8a07e4b7771e32e7a445b369",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-74732294",
+      "sha256": "654a5112b1af94f93231b69032895674971a66e9087c79ab8bfa56239c16c6b3",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-61732227",
+      "sha256": "47ebe7d0bc28e5aa9f02ede95a772efeab89037b361b0e2c08c5498f0087ad96",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-29879327",
+      "sha256": "d506c7c99ad8ec7c86e62be3d4c804e3313790ec9ae046da89d39b63a357afaa",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側人物穿著的迷彩上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "中央人物穿著的紫粉色上衣"
+        }
+      ]
+    },
+    {
+      "id": "commons-200015500",
+      "sha256": "3b7ac717d464e6975f3a4b7f256d255e956e6368ded80923d2103e08fb2df2d9",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-73629000",
+      "sha256": "7b253c3fc7b6af802da5117eb31a2751aee2c5e49f272bbf86311353e6ef9306",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-116820653",
+      "sha256": "baa962fd0b4ed2ec874ae80e53a29d07cd76c57f4fa8879a4c19e30fd2f5d42c",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-96179437",
+      "sha256": "a1639162e64ae89956b3d2366caeb3aa5d6db83bac376f4bb757f201b455b9e4",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側紫色長袍"
+        },
+        {
+          "kind": "garment",
+          "description": "右側藍色長袍"
+        }
+      ]
+    },
+    {
+      "id": "commons-44052660",
+      "sha256": "e237d4e12343678a32be7fb0baba56f563b83b5aa66e2ccf2a4e92d192c7fee4",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-26693779",
+      "sha256": "f98fd87205f17f7ede95ac0200a9b733449a64d80b3a518f9fa72034c84a234a",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    }
+  ]
+}

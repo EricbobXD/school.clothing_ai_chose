@@ -1,0 +1,20 @@
+[
+  {
+    "id": "commons-70089086",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-12130294",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-10701367",
+    "previous": "MultiGarment",
+    "decision": "SingleGarment",
+    "notes": ""
+  }
+]

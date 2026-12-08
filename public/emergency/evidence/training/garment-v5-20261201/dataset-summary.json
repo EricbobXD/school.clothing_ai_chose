@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "test": 144,
+    "validation": 71,
+    "calibration": 73,
+    "train": 664
+  },
+  "perClass": {
+    "Pant.short": {
+      "test": 8,
+      "validation": 4,
+      "calibration": 4,
+      "train": 34
+    },
+    "Pant.default": {
+      "test": 35,
+      "validation": 17,
+      "calibration": 18,
+      "train": 161
+    },
+    "Pant.skirt": {
+      "test": 22,
+      "calibration": 11,
+      "validation": 11,
+      "train": 105
+    },
+    "Shose": {
+      "test": 8,
+      "validation": 4,
+      "calibration": 4,
+      "train": 36
+    },
+    "Shirt.outside": {
+      "test": 34,
+      "validation": 17,
+      "calibration": 17,
+      "train": 158
+    },
+    "Shirt.default": {
+      "test": 22,
+      "validation": 11,
+      "calibration": 11,
+      "train": 100
+    },
+    "Other.decoration": {
+      "test": 15,
+      "validation": 7,
+      "calibration": 8,
+      "train": 70
+    }
+  },
+  "captureAnnotationsPending": 952,
+  "newPhotosCollected": 0,
+  "external": 101,
+  "rulesVersion": "2.0.0"
+}

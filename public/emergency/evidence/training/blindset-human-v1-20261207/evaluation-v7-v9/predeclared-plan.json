@@ -1,0 +1,52 @@
+{
+  "createdAt": "2026-12-07T15:33:51.458Z",
+  "datasetDigest": "46f75be01a679622da0f84796e3d127f1b17937acf51b2ef0aa60e953e7e347b",
+  "manifestSha256": "185f3748a8ec4a73f047edf146d98a056e0595999b17fd13894802dcca351ea0",
+  "pipelineDigest": "011f85800dd4e73f355a669296e6319b4904f39c848c0ce9fd72e6e7b5a26097",
+  "models": {
+    "v7": {
+      "model.json": "fd5be059e9b4dd189c11eb6f0b1bf7c1dc94827820b17156c35ace21f702891b",
+      "metadata.json": "6e29c1f0431c112af528008aa4cd48f435afb7aae5872fec8be829509481063e",
+      "weights.bin": "1e40d6369762706513e2c556b4dfef66c0211ed5e28a30ba094833e887df9a4c"
+    },
+    "v9": {
+      "model.json": "afe71ec85e061bad690c08e59dde00a642b62dcbd9b1489983ee061747cebf13",
+      "metadata.json": "376098c87fa128c50aa69943ea6bec4699d1c7a7e81e9e2b7b9f61203cf4954a",
+      "weights.bin": "87dedd41a5df166354bceb6fb50dae9150f0c73da28e2c18a00ee316f8178062"
+    }
+  },
+  "calibration": {
+    "targetPrecision": 0.9,
+    "minClassSupport": 10,
+    "minAccepted": 6,
+    "scoreGrid": [
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.925,
+      0.95,
+      0.975,
+      0.99
+    ],
+    "marginGrid": [
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "temperature": "Use existing model metadata; no new temperature fit"
+  },
+  "arms": [
+    "v7 raw category suggestions",
+    "v9 raw category suggestions",
+    "v7 with own calibration rejection policy",
+    "v9 with own calibration rejection policy"
+  ],
+  "cohorts": [
+    "external-public",
+    "untrained-contributor"
+  ],
+  "policy": "Both policies locked before any holdout prediction. Infer each model holdout once; derive policy decisions from the same scores. No retraining or website changes."
+}

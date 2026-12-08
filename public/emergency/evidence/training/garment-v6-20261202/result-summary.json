@@ -1,0 +1,19 @@
+{
+  "candidate": "garment-v6",
+  "activeModel": "garment-v3",
+  "addedTrainingImages": 209,
+  "quarantinedNewImages": 147,
+  "existingSkirtTotal": 149,
+  "existingSkirtTrain": 105,
+  "train": 873,
+  "validation": 71,
+  "calibration": 73,
+  "heldout": 144,
+  "external": 101,
+  "externalCategoryCorrect": 80,
+  "externalFineLabelCorrect": 75,
+  "acceptedSuggestions": 34,
+  "acceptedCategoryCorrect": 29,
+  "activeModelChanged": false,
+  "independentNewTestSet": false
+}

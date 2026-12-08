@@ -1,0 +1,29 @@
+{
+  "images": 191,
+  "counts": {
+    "Top": 30,
+    "Bottom": 30,
+    "Outer": 30,
+    "Shoes": 30,
+    "Accessory": 31,
+    "MultiGarment": 20,
+    "NonGarment": 20
+  },
+  "deficits": {
+    "Top": 0,
+    "Bottom": 0,
+    "Outer": 0,
+    "Shoes": 0,
+    "Accessory": 0,
+    "NonGarment": 0,
+    "MultiGarment": 0
+  },
+  "replacementsAccepted": 37,
+  "replacementExclusions": [],
+  "cohorts": {
+    "external-public": 111,
+    "untrained-contributor": 80
+  },
+  "modelInferencePerformed": false,
+  "sealed": false
+}

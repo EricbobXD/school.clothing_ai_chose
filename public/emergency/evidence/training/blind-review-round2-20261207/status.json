@@ -1,0 +1,25 @@
+{
+  "labelReviewed": 122,
+  "counts": {
+    "Top": 15,
+    "Bottom": 9,
+    "Outer": 6,
+    "Shoes": 27,
+    "Accessory": 19,
+    "MultiGarment": 26,
+    "NonGarment": 20
+  },
+  "quotaDeficits": {
+    "Top": 15,
+    "Bottom": 21,
+    "Outer": 24,
+    "Shoes": 3,
+    "Accessory": 11,
+    "NonGarment": 0,
+    "MultiGarment": 0
+  },
+  "sourceGroups": 94,
+  "pendingOriginalLicenseChecks": 29,
+  "eligibleForBlindComparison": false,
+  "protectedPoolUnchanged": true
+}

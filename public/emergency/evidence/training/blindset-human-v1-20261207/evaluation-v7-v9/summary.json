@@ -1,0 +1,1038 @@
+{
+  "datasetDigest": "46f75be01a679622da0f84796e3d127f1b17937acf51b2ef0aa60e953e7e347b",
+  "websiteUnchanged": true,
+  "models": {
+    "v7": {
+      "raw": {
+        "count": 110,
+        "top1Accuracy": 0.6823529411764706,
+        "acceptedAccuracy": 0.5272727272727272,
+        "coverage": 1,
+        "garmentCoverage": 1,
+        "acceptedCount": 110,
+        "perClass": [
+          {
+            "label": "Bottom",
+            "support": 16,
+            "acceptedPredictions": 23,
+            "truePositive": 12,
+            "precision": 0.5217391304347826,
+            "recall": 0.75,
+            "top1Precision": 0.5217391304347826,
+            "top1Recall": 0.75
+          },
+          {
+            "label": "Shoes",
+            "support": 18,
+            "acceptedPredictions": 16,
+            "truePositive": 13,
+            "precision": 0.8125,
+            "recall": 0.7222222222222222,
+            "top1Precision": 0.8125,
+            "top1Recall": 0.7222222222222222
+          },
+          {
+            "label": "Outer",
+            "support": 19,
+            "acceptedPredictions": 12,
+            "truePositive": 8,
+            "precision": 0.6666666666666666,
+            "recall": 0.42105263157894735,
+            "top1Precision": 0.6666666666666666,
+            "top1Recall": 0.42105263157894735
+          },
+          {
+            "label": "Top",
+            "support": 16,
+            "acceptedPredictions": 22,
+            "truePositive": 11,
+            "precision": 0.5,
+            "recall": 0.6875,
+            "top1Precision": 0.5,
+            "top1Recall": 0.6875
+          },
+          {
+            "label": "Accessory",
+            "support": 16,
+            "acceptedPredictions": 37,
+            "truePositive": 14,
+            "precision": 0.3783783783783784,
+            "recall": 0.875,
+            "top1Precision": 0.3783783783783784,
+            "top1Recall": 0.875
+          }
+        ],
+        "ood": [
+          {
+            "label": "NonGarment",
+            "count": 12,
+            "falseAccepted": 12,
+            "falseAcceptanceRate": 1,
+            "rejectionRate": 0
+          },
+          {
+            "label": "MultiGarment",
+            "count": 13,
+            "falseAccepted": 13,
+            "falseAcceptanceRate": 1,
+            "rejectionRate": 0
+          }
+        ]
+      },
+      "policy": {
+        "count": 110,
+        "top1Accuracy": 0.6823529411764706,
+        "acceptedAccuracy": 0.6666666666666666,
+        "coverage": 0.10909090909090909,
+        "garmentCoverage": 0.10588235294117647,
+        "acceptedCount": 12,
+        "perClass": [
+          {
+            "label": "Bottom",
+            "support": 16,
+            "acceptedPredictions": 12,
+            "truePositive": 8,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "top1Precision": 0.5217391304347826,
+            "top1Recall": 0.75
+          },
+          {
+            "label": "Shoes",
+            "support": 18,
+            "acceptedPredictions": 0,
+            "truePositive": 0,
+            "precision": null,
+            "recall": 0,
+            "top1Precision": 0.8125,
+            "top1Recall": 0.7222222222222222
+          },
+          {
+            "label": "Outer",
+            "support": 19,
+            "acceptedPredictions": 0,
+            "truePositive": 0,
+            "precision": null,
+            "recall": 0,
+            "top1Precision": 0.6666666666666666,
+            "top1Recall": 0.42105263157894735
+          },
+          {
+            "label": "Top",
+            "support": 16,
+            "acceptedPredictions": 0,
+            "truePositive": 0,
+            "precision": null,
+            "recall": 0,
+            "top1Precision": 0.5,
+            "top1Recall": 0.6875
+          },
+          {
+            "label": "Accessory",
+            "support": 16,
+            "acceptedPredictions": 0,
+            "truePositive": 0,
+            "precision": null,
+            "recall": 0,
+            "top1Precision": 0.3783783783783784,
+            "top1Recall": 0.875
+          }
+        ],
+        "ood": [
+          {
+            "label": "NonGarment",
+            "count": 12,
+            "falseAccepted": 0,
+            "falseAcceptanceRate": 0,
+            "rejectionRate": 1
+          },
+          {
+            "label": "MultiGarment",
+            "count": 13,
+            "falseAccepted": 3,
+            "falseAcceptanceRate": 0.23076923076923078,
+            "rejectionRate": 0.7692307692307693
+          }
+        ]
+      },
+      "policyRules": {
+        "Bottom": {
+          "manualOnly": false,
+          "support": 14,
+          "minScore": 0.75,
+          "minMargin": 0.1,
+          "accepted": 12,
+          "correct": 11,
+          "precision": 0.9166666666666666,
+          "reason": "calibration-target-met"
+        },
+        "Shoes": {
+          "manualOnly": true,
+          "support": 12,
+          "minScore": 1,
+          "minMargin": 1,
+          "accepted": 0,
+          "correct": 0,
+          "precision": null,
+          "reason": "no-reliable-threshold"
+        },
+        "Outer": {
+          "manualOnly": true,
+          "support": 11,
+          "minScore": 1,
+          "minMargin": 1,
+          "accepted": 0,
+          "correct": 0,
+          "precision": null,
+          "reason": "no-reliable-threshold"
+        },
+        "Top": {
+          "manualOnly": true,
+          "support": 14,
+          "minScore": 1,
+          "minMargin": 1,
+          "accepted": 0,
+          "correct": 0,
+          "precision": null,
+          "reason": "no-reliable-threshold"
+        },
+        "Accessory": {
+          "manualOnly": true,
+          "support": 15,
+          "minScore": 1,
+          "minMargin": 1,
+          "accepted": 0,
+          "correct": 0,
+          "precision": null,
+          "reason": "no-reliable-threshold"
+        }
+      },
+      "cohorts": {
+        "external-public": {
+          "raw": {
+            "count": 69,
+            "top1Accuracy": 0.6666666666666666,
+            "acceptedAccuracy": 0.43478260869565216,
+            "coverage": 1,
+            "garmentCoverage": 1,
+            "acceptedCount": 69,
+            "perClass": [
+              {
+                "label": "Bottom",
+                "support": 4,
+                "acceptedPredictions": 13,
+                "truePositive": 3,
+                "precision": 0.23076923076923078,
+                "recall": 0.75,
+                "top1Precision": 0.23076923076923078,
+                "top1Recall": 0.75
+              },
+              {
+                "label": "Shoes",
+                "support": 12,
+                "acceptedPredictions": 10,
+                "truePositive": 7,
+                "precision": 0.7,
+                "recall": 0.5833333333333334,
+                "top1Precision": 0.7,
+                "top1Recall": 0.5833333333333334
+              },
+              {
+                "label": "Outer",
+                "support": 13,
+                "acceptedPredictions": 8,
+                "truePositive": 6,
+                "precision": 0.75,
+                "recall": 0.46153846153846156,
+                "top1Precision": 0.75,
+                "top1Recall": 0.46153846153846156
+              },
+              {
+                "label": "Top",
+                "support": 9,
+                "acceptedPredictions": 14,
+                "truePositive": 7,
+                "precision": 0.5,
+                "recall": 0.7777777777777778,
+                "top1Precision": 0.5,
+                "top1Recall": 0.7777777777777778
+              },
+              {
+                "label": "Accessory",
+                "support": 7,
+                "acceptedPredictions": 24,
+                "truePositive": 7,
+                "precision": 0.2916666666666667,
+                "recall": 1,
+                "top1Precision": 0.2916666666666667,
+                "top1Recall": 1
+              }
+            ],
+            "ood": [
+              {
+                "label": "NonGarment",
+                "count": 12,
+                "falseAccepted": 12,
+                "falseAcceptanceRate": 1,
+                "rejectionRate": 0
+              },
+              {
+                "label": "MultiGarment",
+                "count": 12,
+                "falseAccepted": 12,
+                "falseAcceptanceRate": 1,
+                "rejectionRate": 0
+              }
+            ]
+          },
+          "policy": {
+            "count": 69,
+            "top1Accuracy": 0.6666666666666666,
+            "acceptedAccuracy": 0.3333333333333333,
+            "coverage": 0.08695652173913043,
+            "garmentCoverage": 0.06666666666666667,
+            "acceptedCount": 6,
+            "perClass": [
+              {
+                "label": "Bottom",
+                "support": 4,
+                "acceptedPredictions": 6,
+                "truePositive": 2,
+                "precision": 0.3333333333333333,
+                "recall": 0.5,
+                "top1Precision": 0.23076923076923078,
+                "top1Recall": 0.75
+              },
+              {
+                "label": "Shoes",
+                "support": 12,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.7,
+                "top1Recall": 0.5833333333333334
+              },
+              {
+                "label": "Outer",
+                "support": 13,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.75,
+                "top1Recall": 0.46153846153846156
+              },
+              {
+                "label": "Top",
+                "support": 9,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.5,
+                "top1Recall": 0.7777777777777778
+              },
+              {
+                "label": "Accessory",
+                "support": 7,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.2916666666666667,
+                "top1Recall": 1
+              }
+            ],
+            "ood": [
+              {
+                "label": "NonGarment",
+                "count": 12,
+                "falseAccepted": 0,
+                "falseAcceptanceRate": 0,
+                "rejectionRate": 1
+              },
+              {
+                "label": "MultiGarment",
+                "count": 12,
+                "falseAccepted": 3,
+                "falseAcceptanceRate": 0.25,
+                "rejectionRate": 0.75
+              }
+            ]
+          }
+        },
+        "untrained-contributor": {
+          "raw": {
+            "count": 41,
+            "top1Accuracy": 0.7,
+            "acceptedAccuracy": 0.6829268292682927,
+            "coverage": 1,
+            "garmentCoverage": 1,
+            "acceptedCount": 41,
+            "perClass": [
+              {
+                "label": "Bottom",
+                "support": 12,
+                "acceptedPredictions": 10,
+                "truePositive": 9,
+                "precision": 0.9,
+                "recall": 0.75,
+                "top1Precision": 0.9,
+                "top1Recall": 0.75
+              },
+              {
+                "label": "Shoes",
+                "support": 6,
+                "acceptedPredictions": 6,
+                "truePositive": 6,
+                "precision": 1,
+                "recall": 1,
+                "top1Precision": 1,
+                "top1Recall": 1
+              },
+              {
+                "label": "Outer",
+                "support": 6,
+                "acceptedPredictions": 4,
+                "truePositive": 2,
+                "precision": 0.5,
+                "recall": 0.3333333333333333,
+                "top1Precision": 0.5,
+                "top1Recall": 0.3333333333333333
+              },
+              {
+                "label": "Top",
+                "support": 7,
+                "acceptedPredictions": 8,
+                "truePositive": 4,
+                "precision": 0.5,
+                "recall": 0.5714285714285714,
+                "top1Precision": 0.5,
+                "top1Recall": 0.5714285714285714
+              },
+              {
+                "label": "Accessory",
+                "support": 9,
+                "acceptedPredictions": 13,
+                "truePositive": 7,
+                "precision": 0.5384615384615384,
+                "recall": 0.7777777777777778,
+                "top1Precision": 0.5384615384615384,
+                "top1Recall": 0.7777777777777778
+              }
+            ],
+            "ood": [
+              {
+                "label": "NonGarment",
+                "count": 0,
+                "falseAccepted": 0,
+                "falseAcceptanceRate": null,
+                "rejectionRate": null
+              },
+              {
+                "label": "MultiGarment",
+                "count": 1,
+                "falseAccepted": 1,
+                "falseAcceptanceRate": 1,
+                "rejectionRate": 0
+              }
+            ]
+          },
+          "policy": {
+            "count": 41,
+            "top1Accuracy": 0.7,
+            "acceptedAccuracy": 1,
+            "coverage": 0.14634146341463414,
+            "garmentCoverage": 0.15,
+            "acceptedCount": 6,
+            "perClass": [
+              {
+                "label": "Bottom",
+                "support": 12,
+                "acceptedPredictions": 6,
+                "truePositive": 6,
+                "precision": 1,
+                "recall": 0.5,
+                "top1Precision": 0.9,
+                "top1Recall": 0.75
+              },
+              {
+                "label": "Shoes",
+                "support": 6,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 1,
+                "top1Recall": 1
+              },
+              {
+                "label": "Outer",
+                "support": 6,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.5,
+                "top1Recall": 0.3333333333333333
+              },
+              {
+                "label": "Top",
+                "support": 7,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.5,
+                "top1Recall": 0.5714285714285714
+              },
+              {
+                "label": "Accessory",
+                "support": 9,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.5384615384615384,
+                "top1Recall": 0.7777777777777778
+              }
+            ],
+            "ood": [
+              {
+                "label": "NonGarment",
+                "count": 0,
+                "falseAccepted": 0,
+                "falseAcceptanceRate": null,
+                "rejectionRate": null
+              },
+              {
+                "label": "MultiGarment",
+                "count": 1,
+                "falseAccepted": 0,
+                "falseAcceptanceRate": 0,
+                "rejectionRate": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    "v9": {
+      "raw": {
+        "count": 110,
+        "top1Accuracy": 0.7294117647058823,
+        "acceptedAccuracy": 0.5636363636363636,
+        "coverage": 1,
+        "garmentCoverage": 1,
+        "acceptedCount": 110,
+        "perClass": [
+          {
+            "label": "Bottom",
+            "support": 16,
+            "acceptedPredictions": 24,
+            "truePositive": 11,
+            "precision": 0.4583333333333333,
+            "recall": 0.6875,
+            "top1Precision": 0.4583333333333333,
+            "top1Recall": 0.6875
+          },
+          {
+            "label": "Shoes",
+            "support": 18,
+            "acceptedPredictions": 16,
+            "truePositive": 13,
+            "precision": 0.8125,
+            "recall": 0.7222222222222222,
+            "top1Precision": 0.8125,
+            "top1Recall": 0.7222222222222222
+          },
+          {
+            "label": "Outer",
+            "support": 19,
+            "acceptedPredictions": 14,
+            "truePositive": 10,
+            "precision": 0.7142857142857143,
+            "recall": 0.5263157894736842,
+            "top1Precision": 0.7142857142857143,
+            "top1Recall": 0.5263157894736842
+          },
+          {
+            "label": "Top",
+            "support": 16,
+            "acceptedPredictions": 26,
+            "truePositive": 15,
+            "precision": 0.5769230769230769,
+            "recall": 0.9375,
+            "top1Precision": 0.5769230769230769,
+            "top1Recall": 0.9375
+          },
+          {
+            "label": "Accessory",
+            "support": 16,
+            "acceptedPredictions": 30,
+            "truePositive": 13,
+            "precision": 0.43333333333333335,
+            "recall": 0.8125,
+            "top1Precision": 0.43333333333333335,
+            "top1Recall": 0.8125
+          }
+        ],
+        "ood": [
+          {
+            "label": "NonGarment",
+            "count": 12,
+            "falseAccepted": 12,
+            "falseAcceptanceRate": 1,
+            "rejectionRate": 0
+          },
+          {
+            "label": "MultiGarment",
+            "count": 13,
+            "falseAccepted": 13,
+            "falseAcceptanceRate": 1,
+            "rejectionRate": 0
+          }
+        ]
+      },
+      "policy": {
+        "count": 110,
+        "top1Accuracy": 0.7294117647058823,
+        "acceptedAccuracy": 0.7096774193548387,
+        "coverage": 0.2818181818181818,
+        "garmentCoverage": 0.3058823529411765,
+        "acceptedCount": 31,
+        "perClass": [
+          {
+            "label": "Bottom",
+            "support": 16,
+            "acceptedPredictions": 12,
+            "truePositive": 8,
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "top1Precision": 0.4583333333333333,
+            "top1Recall": 0.6875
+          },
+          {
+            "label": "Shoes",
+            "support": 18,
+            "acceptedPredictions": 0,
+            "truePositive": 0,
+            "precision": null,
+            "recall": 0,
+            "top1Precision": 0.8125,
+            "top1Recall": 0.7222222222222222
+          },
+          {
+            "label": "Outer",
+            "support": 19,
+            "acceptedPredictions": 0,
+            "truePositive": 0,
+            "precision": null,
+            "recall": 0,
+            "top1Precision": 0.7142857142857143,
+            "top1Recall": 0.5263157894736842
+          },
+          {
+            "label": "Top",
+            "support": 16,
+            "acceptedPredictions": 19,
+            "truePositive": 14,
+            "precision": 0.7368421052631579,
+            "recall": 0.875,
+            "top1Precision": 0.5769230769230769,
+            "top1Recall": 0.9375
+          },
+          {
+            "label": "Accessory",
+            "support": 16,
+            "acceptedPredictions": 0,
+            "truePositive": 0,
+            "precision": null,
+            "recall": 0,
+            "top1Precision": 0.43333333333333335,
+            "top1Recall": 0.8125
+          }
+        ],
+        "ood": [
+          {
+            "label": "NonGarment",
+            "count": 12,
+            "falseAccepted": 1,
+            "falseAcceptanceRate": 0.08333333333333333,
+            "rejectionRate": 0.9166666666666666
+          },
+          {
+            "label": "MultiGarment",
+            "count": 13,
+            "falseAccepted": 4,
+            "falseAcceptanceRate": 0.3076923076923077,
+            "rejectionRate": 0.6923076923076923
+          }
+        ]
+      },
+      "policyRules": {
+        "Bottom": {
+          "manualOnly": false,
+          "support": 14,
+          "minScore": 0.8,
+          "minMargin": 0.1,
+          "accepted": 12,
+          "correct": 11,
+          "precision": 0.9166666666666666,
+          "reason": "calibration-target-met"
+        },
+        "Shoes": {
+          "manualOnly": true,
+          "support": 12,
+          "minScore": 1,
+          "minMargin": 1,
+          "accepted": 0,
+          "correct": 0,
+          "precision": null,
+          "reason": "no-reliable-threshold"
+        },
+        "Outer": {
+          "manualOnly": true,
+          "support": 11,
+          "minScore": 1,
+          "minMargin": 1,
+          "accepted": 0,
+          "correct": 0,
+          "precision": null,
+          "reason": "no-reliable-threshold"
+        },
+        "Top": {
+          "manualOnly": false,
+          "support": 14,
+          "minScore": 0.75,
+          "minMargin": 0.1,
+          "accepted": 10,
+          "correct": 9,
+          "precision": 0.9,
+          "reason": "calibration-target-met"
+        },
+        "Accessory": {
+          "manualOnly": true,
+          "support": 15,
+          "minScore": 1,
+          "minMargin": 1,
+          "accepted": 0,
+          "correct": 0,
+          "precision": null,
+          "reason": "no-reliable-threshold"
+        }
+      },
+      "cohorts": {
+        "external-public": {
+          "raw": {
+            "count": 69,
+            "top1Accuracy": 0.7111111111111111,
+            "acceptedAccuracy": 0.463768115942029,
+            "coverage": 1,
+            "garmentCoverage": 1,
+            "acceptedCount": 69,
+            "perClass": [
+              {
+                "label": "Bottom",
+                "support": 4,
+                "acceptedPredictions": 15,
+                "truePositive": 2,
+                "precision": 0.13333333333333333,
+                "recall": 0.5,
+                "top1Precision": 0.13333333333333333,
+                "top1Recall": 0.5
+              },
+              {
+                "label": "Shoes",
+                "support": 12,
+                "acceptedPredictions": 12,
+                "truePositive": 9,
+                "precision": 0.75,
+                "recall": 0.75,
+                "top1Precision": 0.75,
+                "top1Recall": 0.75
+              },
+              {
+                "label": "Outer",
+                "support": 13,
+                "acceptedPredictions": 10,
+                "truePositive": 7,
+                "precision": 0.7,
+                "recall": 0.5384615384615384,
+                "top1Precision": 0.7,
+                "top1Recall": 0.5384615384615384
+              },
+              {
+                "label": "Top",
+                "support": 9,
+                "acceptedPredictions": 14,
+                "truePositive": 8,
+                "precision": 0.5714285714285714,
+                "recall": 0.8888888888888888,
+                "top1Precision": 0.5714285714285714,
+                "top1Recall": 0.8888888888888888
+              },
+              {
+                "label": "Accessory",
+                "support": 7,
+                "acceptedPredictions": 18,
+                "truePositive": 6,
+                "precision": 0.3333333333333333,
+                "recall": 0.8571428571428571,
+                "top1Precision": 0.3333333333333333,
+                "top1Recall": 0.8571428571428571
+              }
+            ],
+            "ood": [
+              {
+                "label": "NonGarment",
+                "count": 12,
+                "falseAccepted": 12,
+                "falseAcceptanceRate": 1,
+                "rejectionRate": 0
+              },
+              {
+                "label": "MultiGarment",
+                "count": 12,
+                "falseAccepted": 12,
+                "falseAcceptanceRate": 1,
+                "rejectionRate": 0
+              }
+            ]
+          },
+          "policy": {
+            "count": 69,
+            "top1Accuracy": 0.7111111111111111,
+            "acceptedAccuracy": 0.5,
+            "coverage": 0.2318840579710145,
+            "garmentCoverage": 0.24444444444444444,
+            "acceptedCount": 16,
+            "perClass": [
+              {
+                "label": "Bottom",
+                "support": 4,
+                "acceptedPredictions": 4,
+                "truePositive": 0,
+                "precision": 0,
+                "recall": 0,
+                "top1Precision": 0.13333333333333333,
+                "top1Recall": 0.5
+              },
+              {
+                "label": "Shoes",
+                "support": 12,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.75,
+                "top1Recall": 0.75
+              },
+              {
+                "label": "Outer",
+                "support": 13,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.7,
+                "top1Recall": 0.5384615384615384
+              },
+              {
+                "label": "Top",
+                "support": 9,
+                "acceptedPredictions": 12,
+                "truePositive": 8,
+                "precision": 0.6666666666666666,
+                "recall": 0.8888888888888888,
+                "top1Precision": 0.5714285714285714,
+                "top1Recall": 0.8888888888888888
+              },
+              {
+                "label": "Accessory",
+                "support": 7,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.3333333333333333,
+                "top1Recall": 0.8571428571428571
+              }
+            ],
+            "ood": [
+              {
+                "label": "NonGarment",
+                "count": 12,
+                "falseAccepted": 1,
+                "falseAcceptanceRate": 0.08333333333333333,
+                "rejectionRate": 0.9166666666666666
+              },
+              {
+                "label": "MultiGarment",
+                "count": 12,
+                "falseAccepted": 4,
+                "falseAcceptanceRate": 0.3333333333333333,
+                "rejectionRate": 0.6666666666666666
+              }
+            ]
+          }
+        },
+        "untrained-contributor": {
+          "raw": {
+            "count": 41,
+            "top1Accuracy": 0.75,
+            "acceptedAccuracy": 0.7317073170731707,
+            "coverage": 1,
+            "garmentCoverage": 1,
+            "acceptedCount": 41,
+            "perClass": [
+              {
+                "label": "Bottom",
+                "support": 12,
+                "acceptedPredictions": 9,
+                "truePositive": 9,
+                "precision": 1,
+                "recall": 0.75,
+                "top1Precision": 1,
+                "top1Recall": 0.75
+              },
+              {
+                "label": "Shoes",
+                "support": 6,
+                "acceptedPredictions": 4,
+                "truePositive": 4,
+                "precision": 1,
+                "recall": 0.6666666666666666,
+                "top1Precision": 1,
+                "top1Recall": 0.6666666666666666
+              },
+              {
+                "label": "Outer",
+                "support": 6,
+                "acceptedPredictions": 4,
+                "truePositive": 3,
+                "precision": 0.75,
+                "recall": 0.5,
+                "top1Precision": 0.75,
+                "top1Recall": 0.5
+              },
+              {
+                "label": "Top",
+                "support": 7,
+                "acceptedPredictions": 12,
+                "truePositive": 7,
+                "precision": 0.5833333333333334,
+                "recall": 1,
+                "top1Precision": 0.5833333333333334,
+                "top1Recall": 1
+              },
+              {
+                "label": "Accessory",
+                "support": 9,
+                "acceptedPredictions": 12,
+                "truePositive": 7,
+                "precision": 0.5833333333333334,
+                "recall": 0.7777777777777778,
+                "top1Precision": 0.5833333333333334,
+                "top1Recall": 0.7777777777777778
+              }
+            ],
+            "ood": [
+              {
+                "label": "NonGarment",
+                "count": 0,
+                "falseAccepted": 0,
+                "falseAcceptanceRate": null,
+                "rejectionRate": null
+              },
+              {
+                "label": "MultiGarment",
+                "count": 1,
+                "falseAccepted": 1,
+                "falseAcceptanceRate": 1,
+                "rejectionRate": 0
+              }
+            ]
+          },
+          "policy": {
+            "count": 41,
+            "top1Accuracy": 0.75,
+            "acceptedAccuracy": 0.9333333333333333,
+            "coverage": 0.36585365853658536,
+            "garmentCoverage": 0.375,
+            "acceptedCount": 15,
+            "perClass": [
+              {
+                "label": "Bottom",
+                "support": 12,
+                "acceptedPredictions": 8,
+                "truePositive": 8,
+                "precision": 1,
+                "recall": 0.6666666666666666,
+                "top1Precision": 1,
+                "top1Recall": 0.75
+              },
+              {
+                "label": "Shoes",
+                "support": 6,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 1,
+                "top1Recall": 0.6666666666666666
+              },
+              {
+                "label": "Outer",
+                "support": 6,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.75,
+                "top1Recall": 0.5
+              },
+              {
+                "label": "Top",
+                "support": 7,
+                "acceptedPredictions": 7,
+                "truePositive": 6,
+                "precision": 0.8571428571428571,
+                "recall": 0.8571428571428571,
+                "top1Precision": 0.5833333333333334,
+                "top1Recall": 1
+              },
+              {
+                "label": "Accessory",
+                "support": 9,
+                "acceptedPredictions": 0,
+                "truePositive": 0,
+                "precision": null,
+                "recall": 0,
+                "top1Precision": 0.5833333333333334,
+                "top1Recall": 0.7777777777777778
+              }
+            ],
+            "ood": [
+              {
+                "label": "NonGarment",
+                "count": 0,
+                "falseAccepted": 0,
+                "falseAcceptanceRate": null,
+                "rejectionRate": null
+              },
+              {
+                "label": "MultiGarment",
+                "count": 1,
+                "falseAccepted": 0,
+                "falseAcceptanceRate": 0,
+                "rejectionRate": 1
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

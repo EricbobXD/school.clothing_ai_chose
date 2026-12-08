@@ -1,0 +1,411 @@
+{
+  "reason": "Correct inherited Commons method wording without modifying frozen experiment inputs",
+  "items": [
+    {
+      "id": "community-73724d60-78b2-4bdd-84b0-a25d8c772beb",
+      "sha256": "99047d2cc69dbd85a29ee9447f81955405f565365f6951bb9369c8aa8e4580d8",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276",
+      "sha256": "e2b8a0438c54fe4551a1ad0233699d9628d96c956e15c4dc23831c19b9db0da5",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-9fda860e-3de6-4b36-80e7-63e794902370",
+      "sha256": "8c53651064b4e04479a69c1a56986b00b095463ae08c68b77c4ca7459cf20bd4",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-64b0151b-6138-470c-b699-8fb6db3898f2",
+      "sha256": "7d097aae3619479de7b4c232b54c2de3be64ac7e04dedf2ffce5a711177f6965",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-e5a96bcb-997e-48e8-bb48-fa31513a2df0",
+      "sha256": "7121616638b7f3e072091734299b15d76e80da129063bbee52e6a3adc6da94eb",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-2e4a6e78-3040-4796-8e6b-7ecbb5118150",
+      "sha256": "8eafb55676efcc5639b9d1b9a858708f83ed238e27eede1e2944429f171749ab",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-07600f96-c7e5-4bfa-9fb7-e66e38aa66b9",
+      "sha256": "4687281012865d5fa0baa76d733fdc1b43db1f3ce62c04d62f55789030701b28",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-a59e9a01-e4d1-4194-94eb-100809153382",
+      "sha256": "3cc37803d8509ac39d5cd82e61d82d57130d92c8016cbebb19bcd697d74b418b",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-d9c392bc-d12b-4bba-824e-4730765ff0ed",
+      "sha256": "2b69d4e811d8d72ed972a4908e9d55f91e2da0802f773a04c2e8e8539ae90b2b",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-c3eaa0a4-4c21-4960-949d-3bfbbd99beaf",
+      "sha256": "b5a9a4975c05724bd3eb375acbe2998be2d161742860bcb6124dbf6d93eea879",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-63fd7e77-fa32-44a2-964b-8ab764ca9efa",
+      "sha256": "1ca501bea14cd6efd33c0369f6f0576ae7cdd0f0d21de5b2a2f3821012d51fb9",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-8f6822c3-862b-4126-9a35-585569aec240",
+      "sha256": "dc5a409b554b0672cf4d900783e464007258558b8e59407371b88ccbb7edc587",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-b63b4282-9892-4994-97f4-27452af0f034",
+      "sha256": "52914bdee7da8579aa824f0c7634f4887fee0fcb550da635df713ff393e9e649",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-1468e9b6-1856-4cfa-aefd-3bfc3e59d4e3",
+      "sha256": "398e57d2fbabb49d983c4c7b8870f1368004a5446e6f781cc86806a31f895ff8",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-fc2c397f-29cb-4524-b797-5bda35da7d18",
+      "sha256": "706fd9ac00353afd23ee532b54487d566f33a31cbd6671a71179f87b403dc315",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-7614aedf-0a27-4ad8-973d-2a17a067d540",
+      "sha256": "121403638fba727c5bda1c76197b9776abf1f5dc51a08cc30725006d3e2dfd4e",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-22d1bf2d-56ff-4094-adcd-0ce3a47e69a1",
+      "sha256": "26f9cc7b048c6eb9a33f0b8bf794f0d6b672d00bfb03530f417c36ad25f789d0",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-cb84bc2d-863e-4e5e-bc69-8be2b5975390",
+      "sha256": "c2c43a0f16a6ab32d67c19cc936b902550d33accc721576679a05c0b2c65bb38",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-ecf5dd44-9c10-4576-adfa-2850e803ad39",
+      "sha256": "2098b5a76df81803c87ccaa6388f47d159358484f024a4fecdeccda62298bf28",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-120db955-d975-4be6-b2d8-b09ab17e7b7c",
+      "sha256": "26d3e57d37bc7504a679b5228318674f10bdb83b91b04ac06e8687a76ff17f16",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-00588f87-cda1-46d7-93be-71f0fa889895",
+      "sha256": "8e9c1c79bbad22d1fbfa48ca963ecbdbbf6176ad61890ce396d41c1531a92ca5",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-349cf35c-eaad-49af-b0c9-3c88b8d0afc1",
+      "sha256": "4497fff3a4a2942471e0911102f0499f839d2f3b441ba14c4b7a23cc5de2e03c",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-bd37c451-2e49-4688-bc91-84edac27bb7c",
+      "sha256": "dba82e2858f1afb6f7db3c27a3916887120c112177149cebaaeea2112e955a55",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-1823c84a-dc6f-4edc-ae75-b54303132369",
+      "sha256": "c28eee9e08b1156a383aac8a6c161036f19b606fb04b17f87c98a3375f3c2c89",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-ebbf2464-a39e-4457-a161-d9a0f0ad4beb",
+      "sha256": "3112230428b6e1dbaa1ecbcab4be8c1de8eec6e7641c36269fe648ba6b78ec57",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-32e6f7d3-a90c-43dc-bf88-e1c09251219f",
+      "sha256": "9848d77ef555e9e74a6f08077aa15c14e862afe5c32c645eb3ba7b218e15ec56",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-2fabbb28-f7b2-4da2-89cf-7937da3c6f67",
+      "sha256": "2419f4b9e5e6956c27cc41ad22624cf10d4f1a6ca12965e081640ae5dd34ed98",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-0fc3fbae-1ce6-47c3-b183-0d12bf11914f",
+      "sha256": "1ba26b539b80a0d14f08769d4fc8da2289b09f92013de66d929eb4ab117379d9",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-d69bda44-f17c-4f19-ad35-ecab00301e74",
+      "sha256": "1805e8560fa72cb534b9fd950020a57f92fcfa742e170331faa9bc6eb0e7c58e",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-f7170885-3680-4190-9b4e-3fc73c4ee553",
+      "sha256": "74ba1f653640e19d3eeacf936bf45e08d17863effabcb7dd210cd59b4dbfbada",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-8e8547e9-0c95-4c22-a5de-4a2b096ca6c0",
+      "sha256": "8a80078f36532d57e4260f8d1b729d2c3e543f4f2b51668bb7aef64f07cc78c1",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-e871c8b7-723e-47c3-9714-b6821269ff2a",
+      "sha256": "7513ef2061c923cf876df14441366cd77cac1e86f43be07ddf9b42c4a174200d",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-1ea1d5e8-6613-442b-822c-f10319d14da3",
+      "sha256": "b32f434b55ae8a335db2d4ad83cf928b1a8a1cc6f159ecb3b32d9ac3cdbfaa1f",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-bcc1aec3-9913-4a2d-b6a0-8f4d97e58b0c",
+      "sha256": "e7f4fe1346860b8873bf45e55c10a184d76a4991109d4189b5f711e990b0dafa",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-eb5b5b2d-1db8-4a2a-9ab7-53067df7558b",
+      "sha256": "ee6c40eaf1e0b53073e30484ab5e51fab3b9e781fa0832cf58581308c10336b2",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-bb1c6a76-4a1d-4734-8f07-4dfabaa40561",
+      "sha256": "3d30704407ec59d710fe4a4773546bf80f578a6d7b25968b43ba8ae9d6e0ea79",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-6a09b559-bca5-444f-b433-e3aff6197b5c",
+      "sha256": "3ef9f22553f05c971930b9c021f21ffb3d716259210a502834ed93f133e8abef",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-5ddedf0c-2cfa-4285-b384-d39505a815a4",
+      "sha256": "13122b05a79f345cdb94b776f7faeca37f47c2175fabb1e0995d266a1f4b3a57",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-a2b1af1e-dc4a-4e74-b7ae-3290dbe564d9",
+      "sha256": "206195a7a706a5cea5e1173253863e059ae867519bdd5e6463e07d57d1c39b9f",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-51f52902-2209-4e89-a0a5-0b8d01572d28",
+      "sha256": "ab2e20ed2c46abd90c8370d5ee487b7fa63bf52208ec1bad2282e00a78d3948a",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-70a61a27-9d6b-449a-b4b0-826da05ce2a7",
+      "sha256": "aabbdf661a6763af82fceeb496ea28d1ff77a9b3643587c34d44af8c65466ad3",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-06bb461c-a133-46be-9663-a56a14cf6712",
+      "sha256": "6b9f97778ff7cf6bd67b8df00398806394fb39372353ce8ffd565518d2267be7",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-405cc200-8f74-4917-adaa-d43cca8e8ba4",
+      "sha256": "6f747db238dbb766989d73c80b1406a19eb319de2e776770737b9e4f7f1c51ee",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-39d3866f-ed4e-44ae-854e-d65d34b2ce7f",
+      "sha256": "39f52e68fbd91efa77ef52bcacbd3766e78ab6dca13b88f96fa5d79c818b408c",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-93b4efc3-7c1b-4b4d-898f-a10106e39a67",
+      "sha256": "7c0ff2838c4a8808e3dd1e52ac94e220d9668c787a9b8d61294f79f0a6b050a3",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-ca5feda8-c495-4ede-bfd9-f785d9004f35",
+      "sha256": "b0ea4fc1133c734e2f6823036a7e12dc05d18c7afe9393c0fbb1d10106d1750e",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-d8fab624-77ea-48e9-a1fd-3ccfebf4a0e7",
+      "sha256": "0862a153c3a61daee774d9076edd2e0aaf730be94258d7e5fd86c0fc9519d2cd",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-17f8f985-89d8-47be-891c-952953cfb20d",
+      "sha256": "5f3d996d8947555461c716e82112d65dfdd2773909f91a782067a7eb846b2ad2",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-82dee9a8-a859-45b4-8214-16e10b615b17",
+      "sha256": "127bdce7231d4b14310a4c62bf2bd3f00c4ebc3be63d30a122d01422811117c5",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-3902b16f-a0e4-49c4-adba-75a2ba07d224",
+      "sha256": "64dc997d8635e1189d48fc044797c4000a1a23d8caec8e11c443ed3147e2f087",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-1e644fc1-d3ba-4da2-954e-68879e020a2f",
+      "sha256": "429b429a0142660bdb4de7767a2d91f4406e17f0935e0fb484e83cbdf94417c5",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-10529e10-2487-405d-93e9-696e1cc81f96",
+      "sha256": "3894d108d80c61e043023d70bdfb8dd0e090585263eb330cd2ccbdb96140b06c",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-ac607963-d6e4-48c9-9610-32bfd1d00258",
+      "sha256": "3f6be2ffdce0366d91f7324bb8473a644c4aebaf58be1de3b03a9e82cee700f4",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-739bafaa-cce9-4322-b16c-21baac21a313",
+      "sha256": "a2c444fbf6caf3410b10c7995423d6166c6479bac98c883efb9ce54a3869e275",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-2c74a33c-4267-4bd0-946c-0dd214183f5b",
+      "sha256": "2efb773ef152a5131bb2ce947d501e53a2c8915ac70bec0e8d09e8703109b38f",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-e2d5c118-6989-4682-b822-3171074af425",
+      "sha256": "b052de269a60ae74613ac06ae9cbe3c0dcffff0f8bef2f8d0eb7e9fdd99dc117",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-fd576f74-65ea-4c1f-95dc-1b541a9b7988",
+      "sha256": "5b95b9a7b895413b50906e6b318d9c6a61193e40d41eb00537de41221ced34b1",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    },
+    {
+      "id": "community-8a21d557-1c9d-4769-af62-e8cf24dbdf0e",
+      "sha256": "be7141bc2a51ab45c95c461f1ff1b4b7f827616f2f114cb7c72467da8d4dd728",
+      "verifiedAtSource": true,
+      "method": "Pinned clothing-dataset repository CC0 LICENSE and contributor CSV",
+      "evidence": "community-source.json; community-LICENSE.txt; community-images.csv"
+    }
+  ]
+}

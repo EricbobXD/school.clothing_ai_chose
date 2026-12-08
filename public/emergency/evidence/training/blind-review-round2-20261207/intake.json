@@ -1,0 +1,14 @@
+{
+  "candidateManifestSha256": "93787fb85ea29d3b1b3992b7ee7b825c168765d5596657b71e6f46f0d3558ed1",
+  "reviewPurpose": "Labels and groups only; no model scores inspected",
+  "screeningCounts": {
+    "Top": 21,
+    "Bottom": 21,
+    "Outer": 10,
+    "Shoes": 32,
+    "MultiGarment": 155,
+    "Accessory": 27,
+    "NonGarment": 37
+  },
+  "eligibleForBlindComparison": false
+}

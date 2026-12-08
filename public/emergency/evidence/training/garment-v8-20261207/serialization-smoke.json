@@ -1,0 +1,457 @@
+{
+  "createdAt": "2026-12-06T17:33:50.487Z",
+  "split": "holdout",
+  "purpose": "pipeline-smoke",
+  "eligibleForBlindComparison": false,
+  "datasetDigest": "9d39d509c6049503fd6074835967d1198c73c4c6d0f4247fa7273c7d6151c21e",
+  "pipelineDigest": "011f85800dd4e73f355a669296e6319b4904f39c848c0ce9fd72e6e7b5a26097",
+  "modelDigest": "c1fec21b0e33b09c02c807966cf6ac28a25b0f06b25728d2777de1780ffc39ab",
+  "model": "yixu-garment-v8-candidate",
+  "policy": null,
+  "tfjsVersion": "4.22.0",
+  "predictions": [
+    {
+      "id": "synthetic-top",
+      "relativePath": "photos/top.png",
+      "expected": "Top",
+      "targetCount": 1,
+      "source": "synthetic e2e fixture, not quality evidence",
+      "sourceGroup": "synthetic-top",
+      "split": "holdout",
+      "reviewed": true,
+      "conditions": [
+        "flat"
+      ],
+      "sha256": "80fd9934e3a3f0a6bb27af908b675457437d54bd4aff8cf111bcc3631413e3ac",
+      "scores": [
+        0.03692879162569279,
+        0.0002647447486775151,
+        0.0008891696601148412,
+        0.9228367486907549,
+        0.039080545274759834
+      ],
+      "accepted": true,
+      "ms": 2117.899999976158
+    },
+    {
+      "id": "synthetic-bottom",
+      "relativePath": "photos/bottom.png",
+      "expected": "Bottom",
+      "targetCount": 1,
+      "source": "synthetic e2e fixture, not quality evidence",
+      "sourceGroup": "synthetic-bottom",
+      "split": "holdout",
+      "reviewed": true,
+      "conditions": [
+        "flat"
+      ],
+      "sha256": "111e7ad99ba89abc954bf33544f830af939f3cf209fbd281bc592a6d03af766e",
+      "scores": [
+        0.23682851751137216,
+        0.0008209723527780689,
+        0.0002034095371628776,
+        0.006016359586102978,
+        0.7561307410125838
+      ],
+      "accepted": true,
+      "ms": 72.19999998807907
+    }
+  ],
+  "metrics": {
+    "count": 2,
+    "sourceGroups": 2,
+    "garmentCount": 2,
+    "top1Accuracy": 0.5,
+    "acceptedCount": 2,
+    "acceptedAccuracy": 0.5,
+    "coverage": 1,
+    "garmentCoverage": 1,
+    "perClass": [
+      {
+        "label": "Bottom",
+        "support": 1,
+        "acceptedPredictions": 0,
+        "truePositive": 0,
+        "precision": null,
+        "recall": 0,
+        "top1Precision": null,
+        "top1Recall": 0
+      },
+      {
+        "label": "Shoes",
+        "support": 0,
+        "acceptedPredictions": 0,
+        "truePositive": 0,
+        "precision": null,
+        "recall": null,
+        "top1Precision": null,
+        "top1Recall": null
+      },
+      {
+        "label": "Outer",
+        "support": 0,
+        "acceptedPredictions": 0,
+        "truePositive": 0,
+        "precision": null,
+        "recall": null,
+        "top1Precision": null,
+        "top1Recall": null
+      },
+      {
+        "label": "Top",
+        "support": 1,
+        "acceptedPredictions": 1,
+        "truePositive": 1,
+        "precision": 1,
+        "recall": 1,
+        "top1Precision": 1,
+        "top1Recall": 1
+      },
+      {
+        "label": "Accessory",
+        "support": 0,
+        "acceptedPredictions": 1,
+        "truePositive": 0,
+        "precision": 0,
+        "recall": null,
+        "top1Precision": 0,
+        "top1Recall": null
+      }
+    ],
+    "missingClasses": [
+      "Shoes",
+      "Outer",
+      "Accessory"
+    ],
+    "ood": [
+      {
+        "label": "NonGarment",
+        "count": 0,
+        "falseAccepted": 0,
+        "falseAcceptanceRate": null,
+        "rejectionRate": null
+      },
+      {
+        "label": "MultiGarment",
+        "count": 0,
+        "falseAccepted": 0,
+        "falseAcceptanceRate": null,
+        "rejectionRate": null
+      }
+    ],
+    "confusion": {
+      "Bottom": {
+        "Bottom": 0,
+        "Shoes": 0,
+        "Outer": 0,
+        "Top": 0,
+        "Accessory": 1,
+        "Reject": 0
+      },
+      "Shoes": {
+        "Bottom": 0,
+        "Shoes": 0,
+        "Outer": 0,
+        "Top": 0,
+        "Accessory": 0,
+        "Reject": 0
+      },
+      "Outer": {
+        "Bottom": 0,
+        "Shoes": 0,
+        "Outer": 0,
+        "Top": 0,
+        "Accessory": 0,
+        "Reject": 0
+      },
+      "Top": {
+        "Bottom": 0,
+        "Shoes": 0,
+        "Outer": 0,
+        "Top": 1,
+        "Accessory": 0,
+        "Reject": 0
+      },
+      "Accessory": {
+        "Bottom": 0,
+        "Shoes": 0,
+        "Outer": 0,
+        "Top": 0,
+        "Accessory": 0,
+        "Reject": 0
+      },
+      "NonGarment": {
+        "Bottom": 0,
+        "Shoes": 0,
+        "Outer": 0,
+        "Top": 0,
+        "Accessory": 0,
+        "Reject": 0
+      },
+      "MultiGarment": {
+        "Bottom": 0,
+        "Shoes": 0,
+        "Outer": 0,
+        "Top": 0,
+        "Accessory": 0,
+        "Reject": 0
+      }
+    },
+    "rows": [
+      {
+        "id": "synthetic-top",
+        "relativePath": "photos/top.png",
+        "expected": "Top",
+        "targetCount": 1,
+        "source": "synthetic e2e fixture, not quality evidence",
+        "sourceGroup": "synthetic-top",
+        "split": "holdout",
+        "reviewed": true,
+        "conditions": [
+          "flat"
+        ],
+        "sha256": "80fd9934e3a3f0a6bb27af908b675457437d54bd4aff8cf111bcc3631413e3ac",
+        "scores": [
+          0.03692879162569279,
+          0.0002647447486775151,
+          0.0008891696601148412,
+          0.9228367486907549,
+          0.039080545274759834
+        ],
+        "accepted": true,
+        "ms": 2117.899999976158,
+        "top1": "Top",
+        "predicted": "Top",
+        "correct": true,
+        "margin": 0.8837562034159951
+      },
+      {
+        "id": "synthetic-bottom",
+        "relativePath": "photos/bottom.png",
+        "expected": "Bottom",
+        "targetCount": 1,
+        "source": "synthetic e2e fixture, not quality evidence",
+        "sourceGroup": "synthetic-bottom",
+        "split": "holdout",
+        "reviewed": true,
+        "conditions": [
+          "flat"
+        ],
+        "sha256": "111e7ad99ba89abc954bf33544f830af939f3cf209fbd281bc592a6d03af766e",
+        "scores": [
+          0.23682851751137216,
+          0.0008209723527780689,
+          0.0002034095371628776,
+          0.006016359586102978,
+          0.7561307410125838
+        ],
+        "accepted": true,
+        "ms": 72.19999998807907,
+        "top1": "Accessory",
+        "predicted": "Accessory",
+        "correct": false,
+        "margin": 0.5193022235012117
+      }
+    ]
+  },
+  "byCondition": {
+    "flat": {
+      "count": 2,
+      "sourceGroups": 2,
+      "garmentCount": 2,
+      "top1Accuracy": 0.5,
+      "acceptedCount": 2,
+      "acceptedAccuracy": 0.5,
+      "coverage": 1,
+      "garmentCoverage": 1,
+      "perClass": [
+        {
+          "label": "Bottom",
+          "support": 1,
+          "acceptedPredictions": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": 0,
+          "top1Precision": null,
+          "top1Recall": 0
+        },
+        {
+          "label": "Shoes",
+          "support": 0,
+          "acceptedPredictions": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null,
+          "top1Precision": null,
+          "top1Recall": null
+        },
+        {
+          "label": "Outer",
+          "support": 0,
+          "acceptedPredictions": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null,
+          "top1Precision": null,
+          "top1Recall": null
+        },
+        {
+          "label": "Top",
+          "support": 1,
+          "acceptedPredictions": 1,
+          "truePositive": 1,
+          "precision": 1,
+          "recall": 1,
+          "top1Precision": 1,
+          "top1Recall": 1
+        },
+        {
+          "label": "Accessory",
+          "support": 0,
+          "acceptedPredictions": 1,
+          "truePositive": 0,
+          "precision": 0,
+          "recall": null,
+          "top1Precision": 0,
+          "top1Recall": null
+        }
+      ],
+      "missingClasses": [
+        "Shoes",
+        "Outer",
+        "Accessory"
+      ],
+      "ood": [
+        {
+          "label": "NonGarment",
+          "count": 0,
+          "falseAccepted": 0,
+          "falseAcceptanceRate": null,
+          "rejectionRate": null
+        },
+        {
+          "label": "MultiGarment",
+          "count": 0,
+          "falseAccepted": 0,
+          "falseAcceptanceRate": null,
+          "rejectionRate": null
+        }
+      ],
+      "confusion": {
+        "Bottom": {
+          "Bottom": 0,
+          "Shoes": 0,
+          "Outer": 0,
+          "Top": 0,
+          "Accessory": 1,
+          "Reject": 0
+        },
+        "Shoes": {
+          "Bottom": 0,
+          "Shoes": 0,
+          "Outer": 0,
+          "Top": 0,
+          "Accessory": 0,
+          "Reject": 0
+        },
+        "Outer": {
+          "Bottom": 0,
+          "Shoes": 0,
+          "Outer": 0,
+          "Top": 0,
+          "Accessory": 0,
+          "Reject": 0
+        },
+        "Top": {
+          "Bottom": 0,
+          "Shoes": 0,
+          "Outer": 0,
+          "Top": 1,
+          "Accessory": 0,
+          "Reject": 0
+        },
+        "Accessory": {
+          "Bottom": 0,
+          "Shoes": 0,
+          "Outer": 0,
+          "Top": 0,
+          "Accessory": 0,
+          "Reject": 0
+        },
+        "NonGarment": {
+          "Bottom": 0,
+          "Shoes": 0,
+          "Outer": 0,
+          "Top": 0,
+          "Accessory": 0,
+          "Reject": 0
+        },
+        "MultiGarment": {
+          "Bottom": 0,
+          "Shoes": 0,
+          "Outer": 0,
+          "Top": 0,
+          "Accessory": 0,
+          "Reject": 0
+        }
+      },
+      "rows": [
+        {
+          "id": "synthetic-top",
+          "relativePath": "photos/top.png",
+          "expected": "Top",
+          "targetCount": 1,
+          "source": "synthetic e2e fixture, not quality evidence",
+          "sourceGroup": "synthetic-top",
+          "split": "holdout",
+          "reviewed": true,
+          "conditions": [
+            "flat"
+          ],
+          "sha256": "80fd9934e3a3f0a6bb27af908b675457437d54bd4aff8cf111bcc3631413e3ac",
+          "scores": [
+            0.03692879162569279,
+            0.0002647447486775151,
+            0.0008891696601148412,
+            0.9228367486907549,
+            0.039080545274759834
+          ],
+          "accepted": true,
+          "ms": 2117.899999976158,
+          "top1": "Top",
+          "predicted": "Top",
+          "correct": true,
+          "margin": 0.8837562034159951
+        },
+        {
+          "id": "synthetic-bottom",
+          "relativePath": "photos/bottom.png",
+          "expected": "Bottom",
+          "targetCount": 1,
+          "source": "synthetic e2e fixture, not quality evidence",
+          "sourceGroup": "synthetic-bottom",
+          "split": "holdout",
+          "reviewed": true,
+          "conditions": [
+            "flat"
+          ],
+          "sha256": "111e7ad99ba89abc954bf33544f830af939f3cf209fbd281bc592a6d03af766e",
+          "scores": [
+            0.23682851751137216,
+            0.0008209723527780689,
+            0.0002034095371628776,
+            0.006016359586102978,
+            0.7561307410125838
+          ],
+          "accepted": true,
+          "ms": 72.19999998807907,
+          "top1": "Accessory",
+          "predicted": "Accessory",
+          "correct": false,
+          "margin": 0.5193022235012117
+        }
+      ]
+    }
+  },
+  "decisionMeaning": "Accept means category candidate offered for manual confirmation, not automatic classification."
+}

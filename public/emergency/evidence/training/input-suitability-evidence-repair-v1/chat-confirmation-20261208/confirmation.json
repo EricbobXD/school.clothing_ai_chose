@@ -1,0 +1,11 @@
+{
+  "method": "explicit user confirmation in chat",
+  "date": "2026-12-08",
+  "userStatement": "確認以上決議",
+  "confirmedDecisions": {
+    "commons-70089086": "Exclude",
+    "commons-12130294": "Exclude",
+    "commons-10701367": "SingleGarment"
+  },
+  "originalExportSha256": "cf00a2e8d79aec26b3be3bdf1740371d3db743870b4dda7ef615afebe730d9d4"
+}

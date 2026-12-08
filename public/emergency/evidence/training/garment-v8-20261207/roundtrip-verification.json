@@ -1,0 +1,120 @@
+{
+  "tfjsVersion": "4.22.0",
+  "backend": "webgl",
+  "models": {
+    "v7": {
+      "count": 101,
+      "correct": 81,
+      "accuracy": 0.801980198019802,
+      "macroF1": 0.7573303172814284,
+      "balancedAccuracy": 0.8204374572795625,
+      "perClass": [
+        {
+          "label": "Bottom",
+          "support": 21,
+          "correct": 18,
+          "predicted": 20,
+          "precision": 0.9,
+          "recall": 0.8571428571428571,
+          "f1": 0.8780487804878048
+        },
+        {
+          "label": "Shoes",
+          "support": 38,
+          "correct": 33,
+          "predicted": 33,
+          "precision": 1,
+          "recall": 0.868421052631579,
+          "f1": 0.9295774647887324
+        },
+        {
+          "label": "Outer",
+          "support": 14,
+          "correct": 11,
+          "predicted": 13,
+          "precision": 0.8461538461538461,
+          "recall": 0.7857142857142857,
+          "f1": 0.8148148148148148
+        },
+        {
+          "label": "Top",
+          "support": 22,
+          "correct": 13,
+          "predicted": 16,
+          "precision": 0.8125,
+          "recall": 0.5909090909090909,
+          "f1": 0.6842105263157896
+        },
+        {
+          "label": "Accessory",
+          "support": 6,
+          "correct": 6,
+          "predicted": 19,
+          "precision": 0.3157894736842105,
+          "recall": 1,
+          "f1": 0.4799999999999999
+        }
+      ],
+      "missingClasses": [],
+      "maxScoreDelta": 0,
+      "changedPredictions": []
+    },
+    "v8": {
+      "count": 101,
+      "correct": 79,
+      "accuracy": 0.7821782178217822,
+      "macroF1": 0.728030875758822,
+      "balancedAccuracy": 0.8026885395306447,
+      "perClass": [
+        {
+          "label": "Bottom",
+          "support": 21,
+          "correct": 19,
+          "predicted": 22,
+          "precision": 0.8636363636363636,
+          "recall": 0.9047619047619048,
+          "f1": 0.8837209302325582
+        },
+        {
+          "label": "Shoes",
+          "support": 38,
+          "correct": 33,
+          "predicted": 33,
+          "precision": 1,
+          "recall": 0.868421052631579,
+          "f1": 0.9295774647887324
+        },
+        {
+          "label": "Outer",
+          "support": 14,
+          "correct": 11,
+          "predicted": 15,
+          "precision": 0.7333333333333333,
+          "recall": 0.7857142857142857,
+          "f1": 0.7586206896551724
+        },
+        {
+          "label": "Top",
+          "support": 22,
+          "correct": 10,
+          "predicted": 12,
+          "precision": 0.8333333333333334,
+          "recall": 0.45454545454545453,
+          "f1": 0.5882352941176471
+        },
+        {
+          "label": "Accessory",
+          "support": 6,
+          "correct": 6,
+          "predicted": 19,
+          "precision": 0.3157894736842105,
+          "recall": 1,
+          "f1": 0.4799999999999999
+        }
+      ],
+      "missingClasses": [],
+      "maxScoreDelta": 0,
+      "changedPredictions": []
+    }
+  }
+}

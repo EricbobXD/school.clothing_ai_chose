@@ -1,0 +1,68 @@
+[
+  {
+    "id": "commons-93642798",
+    "previous": "MultiGarment",
+    "decision": "SingleGarment",
+    "notes": ""
+  },
+  {
+    "id": "commons-76489301",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-38856383",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-12791966",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-137758167",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-35193947",
+    "previous": "MultiGarment",
+    "decision": "SingleGarment",
+    "notes": ""
+  },
+  {
+    "id": "commons-114632896",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-147123972",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-181465353",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-109383084",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-115130411",
+    "previous": "MultiGarment",
+    "decision": "Exclude",
+    "notes": ""
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "commons-148395803",
+    "sha256": "ad84fa5f66f4f3974812803baf17cee03040495f8cdf2c85b62c58841213a242",
+    "previous": "MultiGarment",
+    "humanDecision": "Accessory",
+    "notes": ""
+  },
+  {
+    "id": "commons-202224190",
+    "sha256": "852e62d48ffe6e1e9a85913276bb833fa727fd9d8ad13053cdd1aca84d4e173f",
+    "previous": "Accessory",
+    "humanDecision": "Exclude",
+    "notes": "US only"
+  },
+  {
+    "id": "commons-99399002",
+    "sha256": "6a3a7d8c690042dc023da8677566815ce81bb7f5ad0b744f16d0ecd1cd522538",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-61799257",
+    "sha256": "f679ba5ae61d736fa24f8254bc4f40b9a5c31e76ad67a597012892f5db9a9619",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-47597470",
+    "sha256": "76775e421383ed70e2755c2eb4c5f668cf2aceb7b536eb7f6556e2fff138a911",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-61778248",
+    "sha256": "b31e1c68b4d27d9310f4bd5ecaa8c16236511f549f2853bc72e9df629564eaf0",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-184735752",
+    "sha256": "bd154cbb598af24e58eb036fce77ef4951db189f35a52afa1e8290db5d13cf27",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-99427195",
+    "sha256": "2afb8fc54e44777cd79cb59e566324dd9786f7cebc0ee5c3eabd96099fc9dc7e",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-148796159",
+    "sha256": "1c995f2eb56eff9ff7d97c987ffdd0e997042cdc84b128448ea877d97fea74ce",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-50319023",
+    "sha256": "f997021e7fa8754eb1b789655942d1a1e571d2ca687e7b6bea4cb157b06603f2",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-50318998",
+    "sha256": "3321b27fcc890ad689db4cb34ca25e0d682b1cfdec3fbe99b71fd359d9ddba61",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-50319010",
+    "sha256": "9c854b19dbf5e4248e34fea90e2e1a505714e04b8bf3c4769469cc663ecc7312",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-50319018",
+    "sha256": "1484dedd99eae92ef4543820c2c495f5282d63d300889e210f21a5a065ff7169",
+    "previous": "MultiGarment",
+    "humanDecision": "Top",
+    "notes": ""
+  },
+  {
+    "id": "commons-50319022",
+    "sha256": "396fc00bf92066eb2fb6cca4fc526d444e2992ac18f4916503d9ede288ecac65",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-50318999",
+    "sha256": "e68e10cac3a2dd2f118a8ce41526fd5c5c1ef474db79e7d08b9a61022f0eb442",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-50319024",
+    "sha256": "376cde7f8f37979ba344ec970b09f26c09d2261f61e0c6e9b32a0013e77b83f7",
+    "previous": "MultiGarment",
+    "humanDecision": "Top",
+    "notes": ""
+  },
+  {
+    "id": "commons-50318989",
+    "sha256": "3fa1d15db934bb862d1677b76586b980a7b96a611e57994a38db449dc864640e",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-50319015",
+    "sha256": "76db7dd311f78b79fafb89df149d1b5d9f3dff5fb1e86299b5640688bd7c5287",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-50319012",
+    "sha256": "f8514024dbe2a48625a55cf892d4a7202bd351a1dcd15845886c88d0aeb2a04b",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-22024871",
+    "sha256": "01963da38adc988f7933b8e563a6459bd6244d7a70c4e13261a5d4af7f020573",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-194795343",
+    "sha256": "8a3bb7901fc878dfe6a429725248015f847231cd3dc31e708c74337e9dc320cd",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-180456429",
+    "sha256": "471c65d8d81dcdc022c521906ce62c030e806d74c3d6787354c60b74418ef1ca",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-180399833",
+    "sha256": "1ae0181fd67582953bc0aabdd1dbc19d76ac9380bdeb4ef31f703d18525922ea",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-9891101",
+    "sha256": "c8a33b1e8553da6ecf6d731b24dceb9b5dac5d22d1c540f0b3490e0cf197c663",
+    "previous": "MultiGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-29040015",
+    "sha256": "a0aa06a5e24fa926cc4544f7c572935388c72779d104894127a188a39473402c",
+    "previous": "Bottom",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-75069350",
+    "sha256": "64a37c02a502c7b9e8da261cbc7131699d6106e6038fdea3d624d78ae09f7fac",
+    "previous": "Bottom",
+    "humanDecision": "Accessory",
+    "notes": ""
+  },
+  {
+    "id": "commons-70039313",
+    "sha256": "e7c6585fc94a9e6d109500c4233b3b2e64a3229448ba151f5efe9ece0060c3f9",
+    "previous": "MultiGarment",
+    "humanDecision": "Outer",
+    "notes": ""
+  },
+  {
+    "id": "commons-87019113",
+    "sha256": "e2ef9d2f6385e9e2f62a045d75b6c79f500c50d3dbb77b72ce38620e4e149f7d",
+    "previous": "MultiGarment",
+    "humanDecision": "Outer",
+    "notes": ""
+  },
+  {
+    "id": "commons-9057627",
+    "sha256": "4c0fbd219a114266a028c415fc0262ed19657c6a5a38a8d35f051f2bfef6488a",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-68511267",
+    "sha256": "801fee61a066df6f4f2ab5897850e95723d43fb73cfd859a7411d20000ed4bdd",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-91650229",
+    "sha256": "2af8c79667b1c1ae2de2cacf43c1b619c53834382f8a130069098f092184f834",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-201860533",
+    "sha256": "d7fefba3ef756f5f8000626bcff30ddda1fb280e77aaf73cff1a96f434fe1769",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-95761796",
+    "sha256": "ce499c9c6b750d23e277684828df091571c70ec6327fc702b3d60e4a409887bd",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-148028698",
+    "sha256": "1fa0ecacbbc102c424b293112145338c4f7568c7727188e9f522b719988f0c4d",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-116819540",
+    "sha256": "ea29d1fdeea8f9efddae5b8cb03b1fc859f80b0ee2532e61a4c0456150de1d72",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-113794896",
+    "sha256": "f0141d9cd467ae0c2e2179e71e8287d724eb4b6f5393b9b93d89d675ccf9b764",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-4863811",
+    "sha256": "cfdff8ca6f8921231b34534861e39b2a8964ce282d1424db19a5fc2cffa7b15c",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-202118637",
+    "sha256": "40f6f1a03d399d148a9b15cf85e35853039623ab53f4e3628853ea7ff4310ebb",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-204321818",
+    "sha256": "0df596ac7d04ba9d2fad5c695e61801694520a7556a7e5c0766d7580513bba0d",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-156239452",
+    "sha256": "df2153005f016f36439d64ffcee938d5b99c2fa34a475451c595886dde68370b",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-16332929",
+    "sha256": "efb69c20c781e08e88ab9e8872f04d2a0b2a1de542dfcffe98e188b709f3d392",
+    "previous": "NonGarment",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-203502638",
+    "sha256": "bb18903b279c38299ac138911d511d141aaab0c03d9bfadbc7927c529dfdf167",
+    "previous": "Top",
+    "humanDecision": "MultiGarment",
+    "notes": ""
+  },
+  {
+    "id": "commons-146246564",
+    "sha256": "fa4084fe658536a8611688b8890afcef61663c574465f58abc247147554ba0f6",
+    "previous": "Top",
+    "humanDecision": "MultiGarment",
+    "notes": ""
+  },
+  {
+    "id": "commons-38289086",
+    "sha256": "7e88f07e671ead057eaec07a6cc8ad24e982b257398211b9331a899dcc2b1d29",
+    "previous": "Top",
+    "humanDecision": "MultiGarment",
+    "notes": ""
+  },
+  {
+    "id": "commons-88276079",
+    "sha256": "ce8abd54a1d6936f5c92d991d32aa803459adfcebd5c7c2e4d5e1b4852e547ee",
+    "previous": "Top",
+    "humanDecision": "MultiGarment",
+    "notes": ""
+  },
+  {
+    "id": "commons-26254570",
+    "sha256": "1e6294b2696c928a7be396849ae362e57958d154897707a0b80ecaae8710e31a",
+    "previous": "Bottom",
+    "humanDecision": "Exclude",
+    "notes": ""
+  },
+  {
+    "id": "commons-3584306",
+    "sha256": "a2f00ab22ebec375a637b2e07f983645aec9de2cb97dc5a0945058912e8972dc",
+    "previous": "Outer",
+    "humanDecision": "MultiGarment",
+    "notes": ""
+  },
+  {
+    "id": "community-32f7bb4b-cf54-4b56-bf99-77eeb1d68bc5",
+    "sha256": "377931205a37fd5f092b31efe40780084a646d3599144bdc38a35487e9bbe7f3",
+    "previous": "Outer",
+    "humanDecision": "MultiGarment",
+    "notes": ""
+  },
+  {
+    "id": "community-f000dafc-8ea1-4354-8c2b-afea5e07f354",
+    "sha256": "84f2120a11a88e8d98b74f17d7308eaa5d94a357b866ec632c1f5ff048ccc52b",
+    "previous": "Outer",
+    "humanDecision": "MultiGarment",
+    "notes": ""
+  },
+  {
+    "id": "community-05a5ad6f-6a04-4d4f-9bd1-16f3c3485ec5",
+    "sha256": "7fcd5b1ddf353afb3b47b09bc81b84a747fce8bcb00df8f3d1ee75db172d85d0",
+    "previous": "Outer",
+    "humanDecision": "MultiGarment",
+    "notes": ""
+  }
+]

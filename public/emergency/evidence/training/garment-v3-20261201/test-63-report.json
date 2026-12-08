@@ -1,0 +1,2167 @@
+{
+  "model": "garment-v3",
+  "count": 63,
+  "correct": 47,
+  "accuracy": 0.746031746031746,
+  "accepted": 39,
+  "acceptedCorrect": 34,
+  "acceptedAccuracy": 0.8717948717948718,
+  "confusion": {
+    "上衣": {
+      "上衣": 14,
+      "下身": 2,
+      "配件": 3,
+      "外套": 6
+    },
+    "下身": {
+      "下身": 16,
+      "配件": 3,
+      "外套": 1,
+      "上衣": 1
+    },
+    "外套": {
+      "外套": 11
+    },
+    "配件": {
+      "配件": 6
+    }
+  },
+  "missingTestCategories": [
+    "鞋子"
+  ],
+  "results": [
+    {
+      "name": "images (8).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "上衣",
+      "score": 0.8270069360733032,
+      "margin": 0.7162826731801033,
+      "accepted": false,
+      "correct": true,
+      "ms": 2239,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.8270069360733032
+        },
+        {
+          "category": "外套",
+          "score": 0.11072426289319992
+        },
+        {
+          "category": "下身",
+          "score": 0.03295952029293403
+        },
+        {
+          "category": "配件",
+          "score": 0.02881655842065811
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000492656254209578
+        }
+      ]
+    },
+    {
+      "name": "下載 (6).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "上衣",
+      "score": 0.8107715845108032,
+      "margin": 0.635549071332207,
+      "accepted": false,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.8107715845108032
+        },
+        {
+          "category": "下身",
+          "score": 0.17522251317859627
+        },
+        {
+          "category": "配件",
+          "score": 0.00646688649430871
+        },
+        {
+          "category": "外套",
+          "score": 0.006405775435268879
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0011332323774695396
+        }
+      ]
+    },
+    {
+      "name": "下載 (11).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "下身",
+      "predictedSubtype": "裙子",
+      "subtypeScore": 0.43219631910324097,
+      "subtypeAccepted": false,
+      "score": 0.44102394563378766,
+      "margin": 0.08099228126229718,
+      "accepted": false,
+      "correct": false,
+      "ms": 10,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.44102394563378766
+        },
+        {
+          "category": "外套",
+          "score": 0.3600316643714905
+        },
+        {
+          "category": "上衣",
+          "score": 0.18181616067886353
+        },
+        {
+          "category": "配件",
+          "score": 0.0158296637237072
+        },
+        {
+          "category": "鞋子",
+          "score": 0.001298547605983913
+        }
+      ]
+    },
+    {
+      "name": "裙子1.png",
+      "expected": "下身",
+      "subtype": "裙子",
+      "predicted": "下身",
+      "predictedSubtype": "短褲",
+      "subtypeScore": 0.6747741103172302,
+      "subtypeAccepted": false,
+      "score": 0.6921320077963173,
+      "margin": 0.38841648073866963,
+      "accepted": false,
+      "correct": true,
+      "ms": 14,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.6921320077963173
+        },
+        {
+          "category": "配件",
+          "score": 0.3037155270576477
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0033643345814198256
+        },
+        {
+          "category": "上衣",
+          "score": 0.0007831991533748806
+        },
+        {
+          "category": "外套",
+          "score": 0.000004929085662297439
+        }
+      ]
+    },
+    {
+      "name": "裙子8.png",
+      "expected": "下身",
+      "subtype": "裙子",
+      "predicted": "下身",
+      "predictedSubtype": "裙子",
+      "subtypeScore": 0.8757823705673218,
+      "subtypeAccepted": false,
+      "score": 0.9862105883657932,
+      "margin": 0.9732826594263315,
+      "accepted": true,
+      "correct": true,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9862105883657932
+        },
+        {
+          "category": "配件",
+          "score": 0.012927928939461708
+        },
+        {
+          "category": "外套",
+          "score": 0.0007559848017990589
+        },
+        {
+          "category": "上衣",
+          "score": 0.00008070411422522739
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000024782188120298088
+        }
+      ]
+    },
+    {
+      "name": "下載 (14).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "下身",
+      "predictedSubtype": "裙子",
+      "subtypeScore": 0.6492215394973755,
+      "subtypeAccepted": false,
+      "score": 0.671698475984158,
+      "margin": 0.40584441533428617,
+      "accepted": false,
+      "correct": false,
+      "ms": 10,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.671698475984158
+        },
+        {
+          "category": "上衣",
+          "score": 0.2658540606498718
+        },
+        {
+          "category": "配件",
+          "score": 0.06126287579536438
+        },
+        {
+          "category": "外套",
+          "score": 0.0007701352587901056
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00041444029193371534
+        }
+      ]
+    },
+    {
+      "name": "褲子10.png",
+      "expected": "下身",
+      "subtype": "短褲",
+      "predicted": "下身",
+      "predictedSubtype": "短褲",
+      "subtypeScore": 0.8525166511535645,
+      "subtypeAccepted": false,
+      "score": 0.9521121595753357,
+      "margin": 0.9048045118106529,
+      "accepted": true,
+      "correct": true,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9521121595753357
+        },
+        {
+          "category": "配件",
+          "score": 0.04730764776468277
+        },
+        {
+          "category": "上衣",
+          "score": 0.0005342668737284839
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000043355979869375005
+        },
+        {
+          "category": "外套",
+          "score": 0.0000024732401016080985
+        }
+      ]
+    },
+    {
+      "name": "褲子8.png",
+      "expected": "下身",
+      "subtype": "短褲",
+      "predicted": "配件",
+      "score": 0.637594997882843,
+      "margin": 0.2760852223582333,
+      "accepted": false,
+      "correct": false,
+      "ms": 15,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.637594997882843
+        },
+        {
+          "category": "下身",
+          "score": 0.3615097755246097
+        },
+        {
+          "category": "上衣",
+          "score": 0.0007563698454760015
+        },
+        {
+          "category": "外套",
+          "score": 0.00013140834926161915
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000007486027698178077
+        }
+      ]
+    },
+    {
+      "name": "褲子5.png",
+      "expected": "下身",
+      "subtype": "長褲",
+      "predicted": "外套",
+      "score": 0.9596337676048279,
+      "margin": 0.9278512425412941,
+      "accepted": true,
+      "correct": false,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.9596337676048279
+        },
+        {
+          "category": "下身",
+          "score": 0.03178252506353374
+        },
+        {
+          "category": "配件",
+          "score": 0.007879442535340786
+        },
+        {
+          "category": "上衣",
+          "score": 0.0006916944985277951
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000012622613212442957
+        }
+      ]
+    },
+    {
+      "name": "褲子2.png",
+      "expected": "下身",
+      "subtype": "長褲",
+      "predicted": "下身",
+      "predictedSubtype": "長褲",
+      "subtypeScore": 0.6836520433425903,
+      "subtypeAccepted": false,
+      "score": 0.7930875713936985,
+      "margin": 0.5939039583317935,
+      "accepted": false,
+      "correct": true,
+      "ms": 18,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.7930875713936985
+        },
+        {
+          "category": "外套",
+          "score": 0.1991836130619049
+        },
+        {
+          "category": "上衣",
+          "score": 0.005014858208596706
+        },
+        {
+          "category": "配件",
+          "score": 0.002267430303618312
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000446631689555943
+        }
+      ]
+    },
+    {
+      "name": "下載 (1).jfif",
+      "expected": "外套",
+      "subtype": "其他外套",
+      "predicted": "外套",
+      "score": 0.9999958276748657,
+      "margin": 0.9999929329649149,
+      "accepted": true,
+      "correct": true,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.9999958276748657
+        },
+        {
+          "category": "上衣",
+          "score": 0.000002894709950851393
+        },
+        {
+          "category": "配件",
+          "score": 6.600338906537218e-7
+        },
+        {
+          "category": "下身",
+          "score": 4.3726688492284893e-7
+        },
+        {
+          "category": "鞋子",
+          "score": 2.019500158212395e-7
+        }
+      ]
+    },
+    {
+      "name": "裙子9.png",
+      "expected": "下身",
+      "subtype": "裙子",
+      "predicted": "下身",
+      "predictedSubtype": "長褲",
+      "subtypeScore": 0.9875800609588623,
+      "subtypeAccepted": true,
+      "score": 0.9950425901915878,
+      "margin": 0.9924626389984041,
+      "accepted": true,
+      "correct": true,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9950425901915878
+        },
+        {
+          "category": "配件",
+          "score": 0.0025799511931836605
+        },
+        {
+          "category": "外套",
+          "score": 0.002340013161301613
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000029392296710284427
+        },
+        {
+          "category": "上衣",
+          "score": 0.000007891529094194993
+        }
+      ]
+    },
+    {
+      "name": "褲子7.png",
+      "expected": "下身",
+      "subtype": "短褲",
+      "predicted": "下身",
+      "predictedSubtype": "長褲",
+      "subtypeScore": 0.36231091618537903,
+      "subtypeAccepted": false,
+      "score": 0.5551675781607628,
+      "margin": 0.11645644158124924,
+      "accepted": false,
+      "correct": true,
+      "ms": 18,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.5551675781607628
+        },
+        {
+          "category": "外套",
+          "score": 0.43871113657951355
+        },
+        {
+          "category": "上衣",
+          "score": 0.003338735783472657
+        },
+        {
+          "category": "配件",
+          "score": 0.0026080352254211903
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00017450192535761744
+        }
+      ]
+    },
+    {
+      "name": "裙子3.png",
+      "expected": "下身",
+      "subtype": "裙子",
+      "predicted": "下身",
+      "predictedSubtype": "短褲",
+      "subtypeScore": 0.5275194048881531,
+      "subtypeAccepted": false,
+      "score": 0.9721936751157045,
+      "margin": 0.9573412919417024,
+      "accepted": true,
+      "correct": true,
+      "ms": 13,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9721936751157045
+        },
+        {
+          "category": "上衣",
+          "score": 0.01485238317400217
+        },
+        {
+          "category": "外套",
+          "score": 0.00808041077107191
+        },
+        {
+          "category": "配件",
+          "score": 0.004557624459266663
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0003159012121614069
+        }
+      ]
+    },
+    {
+      "name": "images (4).jfif",
+      "expected": "外套",
+      "subtype": "其他外套",
+      "predicted": "外套",
+      "score": 0.9693871140480042,
+      "margin": 0.9486018406460062,
+      "accepted": true,
+      "correct": true,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.9693871140480042
+        },
+        {
+          "category": "下身",
+          "score": 0.020785273401997983
+        },
+        {
+          "category": "上衣",
+          "score": 0.00899809505790472
+        },
+        {
+          "category": "配件",
+          "score": 0.0006577559397555888
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00017170797218568623
+        }
+      ]
+    },
+    {
+      "name": "裙子2.png",
+      "expected": "下身",
+      "subtype": "裙子",
+      "predicted": "下身",
+      "predictedSubtype": "長褲",
+      "subtypeScore": 0.9057767987251282,
+      "subtypeAccepted": true,
+      "score": 0.9867747432726901,
+      "margin": 0.9802497911441606,
+      "accepted": true,
+      "correct": true,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9867747432726901
+        },
+        {
+          "category": "外套",
+          "score": 0.006524952128529549
+        },
+        {
+          "category": "配件",
+          "score": 0.0060974182561039925
+        },
+        {
+          "category": "上衣",
+          "score": 0.0005568518536165357
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00004604703644872643
+        }
+      ]
+    },
+    {
+      "name": "衣服9.png",
+      "expected": "上衣",
+      "subtype": "T恤",
+      "predicted": "上衣",
+      "score": 0.9837453365325928,
+      "margin": 0.972872351296246,
+      "accepted": true,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.9837453365325928
+        },
+        {
+          "category": "配件",
+          "score": 0.010872985236346722
+        },
+        {
+          "category": "鞋子",
+          "score": 0.003963416442275047
+        },
+        {
+          "category": "下身",
+          "score": 0.0012646753671106126
+        },
+        {
+          "category": "外套",
+          "score": 0.00015360224642790854
+        }
+      ]
+    },
+    {
+      "name": "衣服2.png",
+      "expected": "上衣",
+      "subtype": "背心",
+      "predicted": "配件",
+      "score": 0.8524501919746399,
+      "margin": 0.7378325028839754,
+      "accepted": false,
+      "correct": false,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.8524501919746399
+        },
+        {
+          "category": "下身",
+          "score": 0.1146176890906645
+        },
+        {
+          "category": "上衣",
+          "score": 0.031841639429330826
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0006111637339927256
+        },
+        {
+          "category": "外套",
+          "score": 0.000479321664897725
+        }
+      ]
+    },
+    {
+      "name": "下載 (13).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "配件",
+      "score": 0.9999815225601196,
+      "margin": 0.9999670519737265,
+      "accepted": true,
+      "correct": false,
+      "ms": 11,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.9999815225601196
+        },
+        {
+          "category": "上衣",
+          "score": 0.000014470586393144913
+        },
+        {
+          "category": "外套",
+          "score": 0.000003886967988364631
+        },
+        {
+          "category": "下身",
+          "score": 6.601212571011317e-8
+        },
+        {
+          "category": "鞋子",
+          "score": 7.280219094241147e-9
+        }
+      ]
+    },
+    {
+      "name": "帽子1.png",
+      "expected": "配件",
+      "subtype": "帽子",
+      "predicted": "配件",
+      "score": 0.9964103102684021,
+      "margin": 0.9942470018286258,
+      "accepted": true,
+      "correct": true,
+      "ms": 15,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.9964103102684021
+        },
+        {
+          "category": "上衣",
+          "score": 0.0021633084397763014
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0011193066602572799
+        },
+        {
+          "category": "下身",
+          "score": 0.00021414087677840143
+        },
+        {
+          "category": "外套",
+          "score": 0.00009292394679505378
+        }
+      ]
+    },
+    {
+      "name": "帽子6.png",
+      "expected": "配件",
+      "subtype": "帽子",
+      "predicted": "配件",
+      "score": 0.9994170665740967,
+      "margin": 0.9989119832753204,
+      "accepted": true,
+      "correct": true,
+      "ms": 19,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.9994170665740967
+        },
+        {
+          "category": "外套",
+          "score": 0.0005050832987762988
+        },
+        {
+          "category": "上衣",
+          "score": 0.00004630210969480686
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00002573052370280493
+        },
+        {
+          "category": "下身",
+          "score": 0.000005853014368062404
+        }
+      ]
+    },
+    {
+      "name": "下載 (4).jfif",
+      "expected": "外套",
+      "subtype": "其他外套",
+      "predicted": "外套",
+      "score": 0.9399111270904541,
+      "margin": 0.8830989636480808,
+      "accepted": true,
+      "correct": true,
+      "ms": 13,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.9399111270904541
+        },
+        {
+          "category": "上衣",
+          "score": 0.056812163442373276
+        },
+        {
+          "category": "鞋子",
+          "score": 0.001414307625964284
+        },
+        {
+          "category": "下身",
+          "score": 0.0013521055934688775
+        },
+        {
+          "category": "配件",
+          "score": 0.0005102591821923852
+        }
+      ]
+    },
+    {
+      "name": "images (7).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "上衣",
+      "score": 0.8998925089836121,
+      "margin": 0.8351911306381226,
+      "accepted": false,
+      "correct": true,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.8998925089836121
+        },
+        {
+          "category": "外套",
+          "score": 0.0647013783454895
+        },
+        {
+          "category": "下身",
+          "score": 0.034082686295732856
+        },
+        {
+          "category": "配件",
+          "score": 0.0009202733053825796
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0004030792333651334
+        }
+      ]
+    },
+    {
+      "name": "衣服3.png",
+      "expected": "上衣",
+      "subtype": "帽T／大學T",
+      "predicted": "外套",
+      "score": 0.6252187490463257,
+      "margin": 0.26480600237846375,
+      "accepted": false,
+      "correct": false,
+      "ms": 17,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.6252187490463257
+        },
+        {
+          "category": "上衣",
+          "score": 0.36041274666786194
+        },
+        {
+          "category": "配件",
+          "score": 0.01395938266068697
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00033310920116491616
+        },
+        {
+          "category": "下身",
+          "score": 0.00007596732029924169
+        }
+      ]
+    },
+    {
+      "name": "images (1).jfif",
+      "expected": "外套",
+      "subtype": "其他外套",
+      "predicted": "外套",
+      "score": 0.9693933725357056,
+      "margin": 0.9431550707668066,
+      "accepted": true,
+      "correct": true,
+      "ms": 15,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.9693933725357056
+        },
+        {
+          "category": "上衣",
+          "score": 0.026238301768898964
+        },
+        {
+          "category": "下身",
+          "score": 0.004067992431373568
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00016090855933725834
+        },
+        {
+          "category": "配件",
+          "score": 0.00013938841584604234
+        }
+      ]
+    },
+    {
+      "name": "裙子6.png",
+      "expected": "下身",
+      "subtype": "裙子",
+      "predicted": "上衣",
+      "score": 0.9673024415969849,
+      "margin": 0.953065624460578,
+      "accepted": true,
+      "correct": false,
+      "ms": 19,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.9673024415969849
+        },
+        {
+          "category": "外套",
+          "score": 0.014236817136406898
+        },
+        {
+          "category": "下身",
+          "score": 0.012939448039105628
+        },
+        {
+          "category": "配件",
+          "score": 0.005482763051986694
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000038602895074291155
+        }
+      ]
+    },
+    {
+      "name": "衣服5.png",
+      "expected": "上衣",
+      "subtype": "T恤",
+      "predicted": "上衣",
+      "score": 0.9759659767150879,
+      "margin": 0.9583633840084076,
+      "accepted": true,
+      "correct": true,
+      "ms": 14,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.9759659767150879
+        },
+        {
+          "category": "外套",
+          "score": 0.017602592706680298
+        },
+        {
+          "category": "下身",
+          "score": 0.005668402161973063
+        },
+        {
+          "category": "配件",
+          "score": 0.0004572801408357918
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0003057332069147378
+        }
+      ]
+    },
+    {
+      "name": "帽子5.png",
+      "expected": "配件",
+      "subtype": "帽子",
+      "predicted": "配件",
+      "score": 0.9825528860092163,
+      "margin": 0.973209947176656,
+      "accepted": true,
+      "correct": true,
+      "ms": 17,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.9825528860092163
+        },
+        {
+          "category": "下身",
+          "score": 0.009342938832560321
+        },
+        {
+          "category": "上衣",
+          "score": 0.006706740707159042
+        },
+        {
+          "category": "外套",
+          "score": 0.0013520638458430767
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000045373959437711164
+        }
+      ]
+    },
+    {
+      "name": "裙子5.png",
+      "expected": "下身",
+      "subtype": "裙子",
+      "predicted": "下身",
+      "predictedSubtype": "裙子",
+      "subtypeScore": 0.8019196391105652,
+      "subtypeAccepted": false,
+      "score": 0.9129582811146975,
+      "margin": 0.8458973113447428,
+      "accepted": true,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9129582811146975
+        },
+        {
+          "category": "外套",
+          "score": 0.06706096976995468
+        },
+        {
+          "category": "上衣",
+          "score": 0.018719645217061043
+        },
+        {
+          "category": "配件",
+          "score": 0.0010001816553995013
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00026102078845724463
+        }
+      ]
+    },
+    {
+      "name": "褲子1.png",
+      "expected": "下身",
+      "subtype": "長褲",
+      "predicted": "下身",
+      "predictedSubtype": "裙子",
+      "subtypeScore": 0.838054358959198,
+      "subtypeAccepted": false,
+      "score": 0.9952380619943142,
+      "margin": 0.9911502078175545,
+      "accepted": true,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9952380619943142
+        },
+        {
+          "category": "配件",
+          "score": 0.00408785417675972
+        },
+        {
+          "category": "上衣",
+          "score": 0.00036584335612133145
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00021491543157026172
+        },
+        {
+          "category": "外套",
+          "score": 0.00009331016917712986
+        }
+      ]
+    },
+    {
+      "name": "下載 (8).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "外套",
+      "score": 0.999268114566803,
+      "margin": 0.9985900687752292,
+      "accepted": true,
+      "correct": false,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.999268114566803
+        },
+        {
+          "category": "上衣",
+          "score": 0.0006780457915738225
+        },
+        {
+          "category": "配件",
+          "score": 0.000048839890951057896
+        },
+        {
+          "category": "下身",
+          "score": 0.00000274649502784996
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0000022633385015069507
+        }
+      ]
+    },
+    {
+      "name": "褲子9.png",
+      "expected": "下身",
+      "subtype": "短褲",
+      "predicted": "下身",
+      "predictedSubtype": "長褲",
+      "subtypeScore": 0.970370888710022,
+      "subtypeAccepted": true,
+      "score": 0.9823482779320329,
+      "margin": 0.9663604774978012,
+      "accepted": true,
+      "correct": true,
+      "ms": 19,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9823482779320329
+        },
+        {
+          "category": "外套",
+          "score": 0.015987800434231758
+        },
+        {
+          "category": "配件",
+          "score": 0.0009754511411301792
+        },
+        {
+          "category": "上衣",
+          "score": 0.000671579095069319
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000016741965737310238
+        }
+      ]
+    },
+    {
+      "name": "下載 (12).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "上衣",
+      "score": 0.7069023251533508,
+      "margin": 0.49514244696183596,
+      "accepted": false,
+      "correct": true,
+      "ms": 17,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.7069023251533508
+        },
+        {
+          "category": "下身",
+          "score": 0.21175987819151487
+        },
+        {
+          "category": "外套",
+          "score": 0.08026371151208878
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0007288622437044978
+        },
+        {
+          "category": "配件",
+          "score": 0.000345253647537902
+        }
+      ]
+    },
+    {
+      "name": "下載 (10).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "上衣",
+      "score": 0.5134806632995605,
+      "margin": 0.03244033455848694,
+      "accepted": false,
+      "correct": true,
+      "ms": 17,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.5134806632995605
+        },
+        {
+          "category": "配件",
+          "score": 0.4810403287410736
+        },
+        {
+          "category": "外套",
+          "score": 0.004242333117872477
+        },
+        {
+          "category": "下身",
+          "score": 0.0009645739929737829
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00027212989516556263
+        }
+      ]
+    },
+    {
+      "name": "褲子3.png",
+      "expected": "下身",
+      "subtype": "長褲",
+      "predicted": "下身",
+      "predictedSubtype": "長褲",
+      "subtypeScore": 0.9900449514389038,
+      "subtypeAccepted": true,
+      "score": 0.9998159036604193,
+      "margin": 0.9997280591105664,
+      "accepted": true,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9998159036604193
+        },
+        {
+          "category": "外套",
+          "score": 0.00008784454985288903
+        },
+        {
+          "category": "配件",
+          "score": 0.00006038873107172549
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000029912207537563518
+        },
+        {
+          "category": "上衣",
+          "score": 0.000006040854259481421
+        }
+      ]
+    },
+    {
+      "name": "images (6).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "外套",
+      "score": 0.5109220743179321,
+      "margin": 0.0926859974861145,
+      "accepted": false,
+      "correct": false,
+      "ms": 18,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.5109220743179321
+        },
+        {
+          "category": "上衣",
+          "score": 0.4182360768318176
+        },
+        {
+          "category": "下身",
+          "score": 0.06920623697078554
+        },
+        {
+          "category": "配件",
+          "score": 0.0011700026225298643
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00046564408694393933
+        }
+      ]
+    },
+    {
+      "name": "下載.jfif",
+      "expected": "外套",
+      "subtype": "羽絨／鋪棉",
+      "predicted": "外套",
+      "score": 0.9999759197235107,
+      "margin": 0.9999610016423333,
+      "accepted": true,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.9999759197235107
+        },
+        {
+          "category": "下身",
+          "score": 0.000014918081177484055
+        },
+        {
+          "category": "配件",
+          "score": 0.000006869934168207692
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0000017534658809381654
+        },
+        {
+          "category": "上衣",
+          "score": 4.7393902491421613e-7
+        }
+      ]
+    },
+    {
+      "name": "褲子4.png",
+      "expected": "下身",
+      "subtype": "短褲",
+      "predicted": "配件",
+      "score": 0.7282024025917053,
+      "margin": 0.5124706355854869,
+      "accepted": false,
+      "correct": false,
+      "ms": 14,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.7282024025917053
+        },
+        {
+          "category": "下身",
+          "score": 0.21573176700621843
+        },
+        {
+          "category": "上衣",
+          "score": 0.04815486818552017
+        },
+        {
+          "category": "鞋子",
+          "score": 0.005132627673447132
+        },
+        {
+          "category": "外套",
+          "score": 0.0027782570105046034
+        }
+      ]
+    },
+    {
+      "name": "褲子6.png",
+      "expected": "下身",
+      "subtype": "長褲",
+      "predicted": "下身",
+      "predictedSubtype": "長褲",
+      "subtypeScore": 0.9266639947891235,
+      "subtypeAccepted": true,
+      "score": 0.9276277804456186,
+      "margin": 0.8558765956840944,
+      "accepted": true,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9276277804456186
+        },
+        {
+          "category": "外套",
+          "score": 0.0717511847615242
+        },
+        {
+          "category": "配件",
+          "score": 0.0005286514642648399
+        },
+        {
+          "category": "上衣",
+          "score": 0.00007604568963870406
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00001649182740948163
+        }
+      ]
+    },
+    {
+      "name": "帽子2.png",
+      "expected": "配件",
+      "subtype": "帽子",
+      "predicted": "配件",
+      "score": 0.9989697933197021,
+      "margin": 0.9982247478910722,
+      "accepted": true,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.9989697933197021
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0007450454286299646
+        },
+        {
+          "category": "上衣",
+          "score": 0.00022566906409338117
+        },
+        {
+          "category": "下身",
+          "score": 0.000035408742405707017
+        },
+        {
+          "category": "外套",
+          "score": 0.000024054788809735328
+        }
+      ]
+    },
+    {
+      "name": "裙子7.png",
+      "expected": "下身",
+      "subtype": "裙子",
+      "predicted": "下身",
+      "predictedSubtype": "短褲",
+      "subtypeScore": 0.6070264577865601,
+      "subtypeAccepted": false,
+      "score": 0.614763975070673,
+      "margin": 0.23900312178011518,
+      "accepted": false,
+      "correct": true,
+      "ms": 15,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.614763975070673
+        },
+        {
+          "category": "外套",
+          "score": 0.37576085329055786
+        },
+        {
+          "category": "配件",
+          "score": 0.005585111677646637
+        },
+        {
+          "category": "上衣",
+          "score": 0.0032660476863384247
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0006240709335543215
+        }
+      ]
+    },
+    {
+      "name": "images.jfif",
+      "expected": "外套",
+      "subtype": "其他外套",
+      "predicted": "外套",
+      "score": 0.9850505590438843,
+      "margin": 0.9726437414065003,
+      "accepted": true,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.9850505590438843
+        },
+        {
+          "category": "上衣",
+          "score": 0.012406817637383938
+        },
+        {
+          "category": "下身",
+          "score": 0.0021610895710182376
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00019534790772013366
+        },
+        {
+          "category": "配件",
+          "score": 0.00018619000911712646
+        }
+      ]
+    },
+    {
+      "name": "衣服6.png",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "上衣",
+      "score": 0.9937852621078491,
+      "margin": 0.9907466368749738,
+      "accepted": true,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.9937852621078491
+        },
+        {
+          "category": "配件",
+          "score": 0.003038625232875347
+        },
+        {
+          "category": "外套",
+          "score": 0.0017926120199263096
+        },
+        {
+          "category": "下身",
+          "score": 0.0013472442685369401
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00003619775816332549
+        }
+      ]
+    },
+    {
+      "name": "衣服8.png",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "上衣",
+      "score": 0.4657416045665741,
+      "margin": 0.19277891307137907,
+      "accepted": false,
+      "correct": true,
+      "ms": 18,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.4657416045665741
+        },
+        {
+          "category": "下身",
+          "score": 0.27296269149519503
+        },
+        {
+          "category": "配件",
+          "score": 0.22906723618507385
+        },
+        {
+          "category": "外套",
+          "score": 0.03191717714071274
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00031130577553994954
+        }
+      ]
+    },
+    {
+      "name": "下載 (2).jfif",
+      "expected": "外套",
+      "subtype": "其他外套",
+      "predicted": "外套",
+      "score": 0.964771568775177,
+      "margin": 0.930344719439745,
+      "accepted": true,
+      "correct": true,
+      "ms": 17,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.964771568775177
+        },
+        {
+          "category": "上衣",
+          "score": 0.03442684933543205
+        },
+        {
+          "category": "下身",
+          "score": 0.0005570102330239024
+        },
+        {
+          "category": "配件",
+          "score": 0.00019628529844339937
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00004819205423700623
+        }
+      ]
+    },
+    {
+      "name": "下載 (5).jfif",
+      "expected": "外套",
+      "subtype": "其他外套",
+      "predicted": "外套",
+      "score": 0.999957799911499,
+      "margin": 0.9999367673335655,
+      "accepted": true,
+      "correct": true,
+      "ms": 27,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.999957799911499
+        },
+        {
+          "category": "上衣",
+          "score": 0.000021032577933510765
+        },
+        {
+          "category": "下身",
+          "score": 0.000019041463019675575
+        },
+        {
+          "category": "配件",
+          "score": 0.00000119089895633806
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000001026702307171945
+        }
+      ]
+    },
+    {
+      "name": "衣服7.png",
+      "expected": "上衣",
+      "subtype": "其他上衣",
+      "predicted": "上衣",
+      "score": 0.5714969635009766,
+      "margin": 0.21423041820526123,
+      "accepted": false,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.5714969635009766
+        },
+        {
+          "category": "配件",
+          "score": 0.35726654529571533
+        },
+        {
+          "category": "外套",
+          "score": 0.04054292291402817
+        },
+        {
+          "category": "鞋子",
+          "score": 0.024899249896407127
+        },
+        {
+          "category": "下身",
+          "score": 0.005794272816274315
+        }
+      ]
+    },
+    {
+      "name": "下載 (3).jfif",
+      "expected": "外套",
+      "subtype": "羽絨／鋪棉",
+      "predicted": "外套",
+      "score": 0.9998770952224731,
+      "margin": 0.9997787175670965,
+      "accepted": true,
+      "correct": true,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.9998770952224731
+        },
+        {
+          "category": "上衣",
+          "score": 0.0000983776553766802
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000012717907338810619
+        },
+        {
+          "category": "配件",
+          "score": 0.000010169633242185228
+        },
+        {
+          "category": "下身",
+          "score": 0.0000016975220802351032
+        }
+      ]
+    },
+    {
+      "name": "images (2).jfif",
+      "expected": "外套",
+      "subtype": "其他外套",
+      "predicted": "外套",
+      "score": 0.9943827390670776,
+      "margin": 0.9900504038669169,
+      "accepted": true,
+      "correct": true,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.9943827390670776
+        },
+        {
+          "category": "上衣",
+          "score": 0.004332335200160742
+        },
+        {
+          "category": "下身",
+          "score": 0.0012100740932510234
+        },
+        {
+          "category": "配件",
+          "score": 0.00005160522778169252
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000023236552806338295
+        }
+      ]
+    },
+    {
+      "name": "裙子10.png",
+      "expected": "下身",
+      "subtype": "裙子",
+      "predicted": "下身",
+      "predictedSubtype": "裙子",
+      "subtypeScore": 0.8215131759643555,
+      "subtypeAccepted": false,
+      "score": 0.9565128971080412,
+      "margin": 0.9188679818253149,
+      "accepted": true,
+      "correct": true,
+      "ms": 14,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9565128971080412
+        },
+        {
+          "category": "外套",
+          "score": 0.03764491528272629
+        },
+        {
+          "category": "上衣",
+          "score": 0.005181410349905491
+        },
+        {
+          "category": "配件",
+          "score": 0.0006547645898535848
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000005995433184580179
+        }
+      ]
+    },
+    {
+      "name": "下載 (16).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "外套",
+      "score": 0.6692489981651306,
+      "margin": 0.3973673526197672,
+      "accepted": false,
+      "correct": false,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.6692489981651306
+        },
+        {
+          "category": "下身",
+          "score": 0.2718816455453634
+        },
+        {
+          "category": "上衣",
+          "score": 0.05579104647040367
+        },
+        {
+          "category": "配件",
+          "score": 0.002909165108576417
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0001690610806690529
+        }
+      ]
+    },
+    {
+      "name": "下載 (9).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "上衣",
+      "score": 0.5093916654586792,
+      "margin": 0.026837855577468872,
+      "accepted": false,
+      "correct": true,
+      "ms": 15,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.5093916654586792
+        },
+        {
+          "category": "配件",
+          "score": 0.4825538098812103
+        },
+        {
+          "category": "外套",
+          "score": 0.006178405601531267
+        },
+        {
+          "category": "下身",
+          "score": 0.001320575974204985
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0005556417745538056
+        }
+      ]
+    },
+    {
+      "name": "裙子4.png",
+      "expected": "下身",
+      "subtype": "裙子",
+      "predicted": "下身",
+      "predictedSubtype": "裙子",
+      "subtypeScore": 0.90879225730896,
+      "subtypeAccepted": true,
+      "score": 0.9853176236647414,
+      "margin": 0.9790265103365527,
+      "accepted": true,
+      "correct": true,
+      "ms": 14,
+      "candidates": [
+        {
+          "category": "下身",
+          "score": 0.9853176236647414
+        },
+        {
+          "category": "配件",
+          "score": 0.006291113328188658
+        },
+        {
+          "category": "外套",
+          "score": 0.005128338932991028
+        },
+        {
+          "category": "上衣",
+          "score": 0.003242701757699251
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000020148279872955754
+        }
+      ]
+    },
+    {
+      "name": "下載 (15).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "配件",
+      "score": 0.9137337803840637,
+      "margin": 0.8276008144021034,
+      "accepted": true,
+      "correct": false,
+      "ms": 13,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.9137337803840637
+        },
+        {
+          "category": "外套",
+          "score": 0.0861329659819603
+        },
+        {
+          "category": "下身",
+          "score": 0.00006751358728251944
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000056658871471881866
+        },
+        {
+          "category": "上衣",
+          "score": 0.00000907640605873894
+        }
+      ]
+    },
+    {
+      "name": "衣服4.png",
+      "expected": "上衣",
+      "subtype": "帽T／大學T",
+      "predicted": "外套",
+      "score": 0.863461971282959,
+      "margin": 0.7472501322627068,
+      "accepted": false,
+      "correct": false,
+      "ms": 19,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.863461971282959
+        },
+        {
+          "category": "上衣",
+          "score": 0.11621183902025223
+        },
+        {
+          "category": "配件",
+          "score": 0.014647136442363262
+        },
+        {
+          "category": "下身",
+          "score": 0.004153640493314015
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0015254172030836344
+        }
+      ]
+    },
+    {
+      "name": "衣服1.png",
+      "expected": "上衣",
+      "subtype": "T恤",
+      "predicted": "上衣",
+      "score": 0.999890923500061,
+      "margin": 0.9998488665514742,
+      "accepted": true,
+      "correct": true,
+      "ms": 14,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.999890923500061
+        },
+        {
+          "category": "配件",
+          "score": 0.00004205694858683273
+        },
+        {
+          "category": "外套",
+          "score": 0.00003006308361364063
+        },
+        {
+          "category": "下身",
+          "score": 0.000026499580144445645
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000010435473996039946
+        }
+      ]
+    },
+    {
+      "name": "褲子11.png",
+      "expected": "下身",
+      "subtype": "長褲",
+      "predicted": "配件",
+      "score": 0.72368323802948,
+      "margin": 0.44882492179749534,
+      "accepted": false,
+      "correct": false,
+      "ms": 16,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.72368323802948
+        },
+        {
+          "category": "下身",
+          "score": 0.27485831623198465
+        },
+        {
+          "category": "外套",
+          "score": 0.0011966420570388436
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00024587655207142234
+        },
+        {
+          "category": "上衣",
+          "score": 0.00001584335586812813
+        }
+      ]
+    },
+    {
+      "name": "帽子3.png",
+      "expected": "配件",
+      "subtype": "帽子",
+      "predicted": "配件",
+      "score": 0.9996784925460815,
+      "margin": 0.999368217511801,
+      "accepted": true,
+      "correct": true,
+      "ms": 14,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.9996784925460815
+        },
+        {
+          "category": "上衣",
+          "score": 0.00031027503428049386
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000010477046089363284
+        },
+        {
+          "category": "外套",
+          "score": 6.3899398128342e-7
+        },
+        {
+          "category": "下身",
+          "score": 1.1652940279383017e-7
+        }
+      ]
+    },
+    {
+      "name": "衣服10.png",
+      "expected": "上衣",
+      "subtype": "T恤",
+      "predicted": "上衣",
+      "score": 0.5672230124473572,
+      "margin": 0.16474896669387817,
+      "accepted": false,
+      "correct": true,
+      "ms": 14,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.5672230124473572
+        },
+        {
+          "category": "配件",
+          "score": 0.402474045753479
+        },
+        {
+          "category": "下身",
+          "score": 0.014978917184635065
+        },
+        {
+          "category": "外套",
+          "score": 0.012934769503772259
+        },
+        {
+          "category": "鞋子",
+          "score": 0.002389215398579836
+        }
+      ]
+    },
+    {
+      "name": "下載 (7).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "上衣",
+      "score": 0.9481520056724548,
+      "margin": 0.900128748267889,
+      "accepted": true,
+      "correct": true,
+      "ms": 12,
+      "candidates": [
+        {
+          "category": "上衣",
+          "score": 0.9481520056724548
+        },
+        {
+          "category": "配件",
+          "score": 0.04802325740456581
+        },
+        {
+          "category": "外套",
+          "score": 0.003804394043982029
+        },
+        {
+          "category": "鞋子",
+          "score": 0.000011373905181244481
+        },
+        {
+          "category": "下身",
+          "score": 0.000008990047660972778
+        }
+      ]
+    },
+    {
+      "name": "images (5).jfif",
+      "expected": "上衣",
+      "subtype": "針織衫",
+      "predicted": "外套",
+      "score": 0.7401507496833801,
+      "margin": 0.481636643409729,
+      "accepted": false,
+      "correct": false,
+      "ms": 15,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.7401507496833801
+        },
+        {
+          "category": "上衣",
+          "score": 0.2585141062736511
+        },
+        {
+          "category": "配件",
+          "score": 0.0009572033304721117
+        },
+        {
+          "category": "下身",
+          "score": 0.0003127788077108562
+        },
+        {
+          "category": "鞋子",
+          "score": 0.00006508662772830576
+        }
+      ]
+    },
+    {
+      "name": "images (3).jfif",
+      "expected": "外套",
+      "subtype": "羽絨／鋪棉",
+      "predicted": "外套",
+      "score": 0.9955558180809021,
+      "margin": 0.992072857900439,
+      "accepted": true,
+      "correct": true,
+      "ms": 14,
+      "candidates": [
+        {
+          "category": "外套",
+          "score": 0.9955558180809021
+        },
+        {
+          "category": "下身",
+          "score": 0.003482960180463124
+        },
+        {
+          "category": "配件",
+          "score": 0.0005368847050704062
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0004081646620761603
+        },
+        {
+          "category": "上衣",
+          "score": 0.00001615088876860682
+        }
+      ]
+    },
+    {
+      "name": "帽子4.png",
+      "expected": "配件",
+      "subtype": "帽子",
+      "predicted": "配件",
+      "score": 0.994414210319519,
+      "margin": 0.9921171441674232,
+      "accepted": true,
+      "correct": true,
+      "ms": 14,
+      "candidates": [
+        {
+          "category": "配件",
+          "score": 0.994414210319519
+        },
+        {
+          "category": "鞋子",
+          "score": 0.0022970661520957947
+        },
+        {
+          "category": "上衣",
+          "score": 0.0020181366708129644
+        },
+        {
+          "category": "下身",
+          "score": 0.0010423928979435004
+        },
+        {
+          "category": "外套",
+          "score": 0.000228190328925848
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2157 @@
+{
+  "schemaVersion": 1,
+  "purpose": "human-labelled-input-suitability-catalogue",
+  "approvedForTraining": false,
+  "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+  "sourceManifestSha256": "13dad6ee569a2313794909865fc1a1235e01a9d76870ca5f388b9d696c29740f",
+  "note": "Human labels imported; splits intentionally unassigned. MultiGarment data insufficient for independent train/validation/calibration. Do not train yet.",
+  "items": [
+    {
+      "id": "commons-137580162",
+      "pageId": 137580162,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"T-shirts\"",
+      "title": "File:Maglia rione Bregoglio.jpg",
+      "relativePath": "photos/commons-137580162.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Maglia_rione_Bregoglio.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Maglia_rione_Bregoglio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Maglia_rione_Bregoglio.jpg/960px-Maglia_rione_Bregoglio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "CervoThePres",
+      "credit": "Own work",
+      "description": "Maglia rione Bregoglio",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "conditions": [
+        "flat"
+      ],
+      "sourceGroup": "author-8c15e69d9139676d",
+      "productGroups": [
+        "object-commons-137580162"
+      ],
+      "split": null,
+      "phash": "18124758900786640039",
+      "sha256": "8ef71db619a3cc364bbd6f9470d4bb81845d81fce838471fba08e0d3dcb13844",
+      "bytes": 115747,
+      "humanReviewed": true,
+      "author": "CervoThePres",
+      "intakeOrigin": "new-public",
+      "targetCount": 1,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-12605017",
+      "pageId": 12605017,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"Tank tops\"",
+      "title": "File:1ss8954161.jpg",
+      "relativePath": "photos/commons-12605017.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1ss8954161.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/1ss8954161.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/1ss8954161.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Dami96",
+      "credit": "Own work",
+      "description": "Bokserka",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "conditions": [
+        "flat"
+      ],
+      "sourceGroup": "author-32f73d3c8644fe1e",
+      "productGroups": [
+        "object-commons-12605017"
+      ],
+      "split": null,
+      "phash": "13601889548043403294",
+      "sha256": "8bbcbfd5229dee0dce5515ab3a12b3976280ac9c90a24c833baf1ec71e051f68",
+      "bytes": 21762,
+      "humanReviewed": true,
+      "author": "Dami96",
+      "intakeOrigin": "new-public",
+      "targetCount": 1,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-11943401",
+      "pageId": 11943401,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"Sports jerseys\"",
+      "title": "File:Downsized 1019102010a.jpg",
+      "relativePath": "photos/commons-11943401.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Downsized_1019102010a.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Downsized_1019102010a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Downsized_1019102010a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "artist": "Mahoney, Son",
+      "credit": "Own work",
+      "description": "Jersey of Champiomns 2010-2011",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "conditions": [
+        "flat"
+      ],
+      "sourceGroup": "author-9dde96ddfa45b2ca",
+      "productGroups": [
+        "object-commons-11943401"
+      ],
+      "split": null,
+      "phash": "15000698444894496151",
+      "sha256": "d3a7b22a5aabf58243c57804eff2db0e3755eb0b22a3a4b5c7718eebb0bcbcd4",
+      "bytes": 29331,
+      "humanReviewed": true,
+      "author": "Mahoney, Son",
+      "intakeOrigin": "new-public",
+      "targetCount": 1,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-29332775",
+      "pageId": 29332775,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"Sports jerseys\"",
+      "title": "File:Vernon-Hatton-jersey.jpg",
+      "relativePath": "photos/commons-29332775.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vernon-Hatton-jersey.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Vernon-Hatton-jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Vernon-Hatton-jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Acdixon",
+      "credit": "Own work",
+      "description": "A jersey honoring Vernon Hatton hanging in Rupp Arena in Lexington, Kentucky",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "conditions": [
+        "flat"
+      ],
+      "sourceGroup": "author-4d18e12618e4416f",
+      "productGroups": [
+        "object-commons-29332775"
+      ],
+      "split": null,
+      "phash": "14032224409851927154",
+      "sha256": "34f58ab7a072bba27e2b11d13e1e7b2280c645c26de5370bed4965b48cb32dc4",
+      "bytes": 61355,
+      "humanReviewed": true,
+      "author": "Acdixon",
+      "intakeOrigin": "new-public",
+      "targetCount": 1,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-190813222",
+      "pageId": 190813222,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"Leather jackets\"",
+      "title": "File:Michael Jackson's leather jacket at Hard Rock Cafe in Bucharest, Romania (2010).jpg",
+      "relativePath": "photos/commons-190813222.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Jackson%27s_leather_jacket_at_Hard_Rock_Cafe_in_Bucharest,_Romania_(2010).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Michael_Jackson%27s_leather_jacket_at_Hard_Rock_Cafe_in_Bucharest%2C_Romania_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Michael_Jackson%27s_leather_jacket_at_Hard_Rock_Cafe_in_Bucharest%2C_Romania_%282010%29.jpg/960px-Michael_Jackson%27s_leather_jacket_at_Hard_Rock_Cafe_in_Bucharest%2C_Romania_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Rosenborg BK Fan",
+      "credit": "Own work",
+      "description": "This is Michael Jackson's leather jacket on display at Hard Rock Cafe in Bucharest, Romania (2010).",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "conditions": [
+        "flat"
+      ],
+      "sourceGroup": "author-768602814322d2fd",
+      "productGroups": [
+        "object-commons-190813222"
+      ],
+      "split": null,
+      "phash": "16112235012435070546",
+      "sha256": "4d5b25bf791c6b2589e58c780f7e68582ff00c486f124184dd35686aaadcaabf",
+      "bytes": 273186,
+      "humanReviewed": true,
+      "author": "Rosenborg BK Fan",
+      "intakeOrigin": "new-public",
+      "targetCount": 1,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-60732162",
+      "pageId": 60732162,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"Leather jackets\"",
+      "title": "File:2017.05.19 Capital TransPride Weekend Washington, DC USA 5068 (34386777810).jpg",
+      "relativePath": "photos/commons-60732162.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2017.05.19_Capital_TransPride_Weekend_Washington,_DC_USA_5068_(34386777810).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/2017.05.19_Capital_TransPride_Weekend_Washington%2C_DC_USA_5068_%2834386777810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2017.05.19_Capital_TransPride_Weekend_Washington%2C_DC_USA_5068_%2834386777810%29.jpg/960px-2017.05.19_Capital_TransPride_Weekend_Washington%2C_DC_USA_5068_%2834386777810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Ted Eytan",
+      "credit": "https://www.flickr.com/photos/taedc/34386777810/",
+      "description": "\"Chests\" is an art exhibition by Matt Storm\nCapital TransPride is one of the largest pride events for the transgender communities in the United States. This year, it includes a first ever trans youth ball.\n\nSee http://www.capitalpride.org/events/capital-trans-pride/ for the schedule.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "conditions": [
+        "flat"
+      ],
+      "sourceGroup": "author-fa27b96012373bb7",
+      "productGroups": [
+        "object-commons-60732162"
+      ],
+      "split": null,
+      "phash": "16202991806053719146",
+      "sha256": "77123c3e955496beb887e6a8d29d877713a58723367a089c4470a4de12a53faa",
+      "bytes": 201921,
+      "humanReviewed": true,
+      "author": "Ted Eytan",
+      "intakeOrigin": "new-public",
+      "targetCount": 1,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-81691638",
+      "searchQuery": "intitle:\"sweatshirt\"",
+      "title": "File:Generra Hypercolor sweatshirt.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Generra_Hypercolor_sweatshirt.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Generra_Hypercolor_sweatshirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Generra_Hypercolor_sweatshirt.jpg/960px-Generra_Hypercolor_sweatshirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "artist": "Joe Mabel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Hypercolor sweatshirt, made 1991-1992 by Generra (of Seattle), \"Seattle Style: Fashion/Function\" exhibit (2019), Museum of History and Industy, South Lake Union, Seattle, Washington, USA. Hypercolor was an example of thermochromism: the Hypercolor pigments changed color in response to temperature.",
+      "credit": "Photograph by Joe Mabel",
+      "licenseEvidence": "current first-party Commons file metadata",
+      "provider": "commons",
+      "sha256": "be2549503250b496665156c500e334beecc83f8ff44d2fb692d95605a1566ce0",
+      "phash": "12341081630037676904",
+      "relativePath": "photos/commons-81691638.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 134779,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-2d754d4ee68bc576",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "sweatshirt",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-commons-81691638",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "Joe Mabel",
+      "productGroups": [
+        "object-commons-81691638"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-12215988",
+      "searchQuery": "intitle:\"sweatshirt\"",
+      "title": "File:Brainstorm Sweatshirt.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Brainstorm_Sweatshirt.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Brainstorm_Sweatshirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Brainstorm_Sweatshirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "artist": "MaryEF",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "description": "Sweatshirt from the BBC 1988 Gameshow \"Brainstorm\"",
+      "credit": "Own work",
+      "licenseEvidence": "current first-party Commons file metadata",
+      "provider": "commons",
+      "sha256": "5f8c82dfcb9a5f18ba9191009ea461b34f5b7175b289fddd26146926b40bb958",
+      "phash": "14542144333306103583",
+      "relativePath": "photos/commons-12215988.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 122078,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-365b1bff6a4143cb",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "sweatshirt",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-commons-12215988",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "MaryEF",
+      "productGroups": [
+        "object-commons-12215988"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-24979262",
+      "searchQuery": "intitle:\"pullover\"",
+      "title": "File:Pullover Schweizer Armee.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Pullover_Schweizer_Armee.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pullover_Schweizer_Armee.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Pullover_Schweizer_Armee.JPG/960px-Pullover_Schweizer_Armee.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "artist": "Hornet Driver",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Pullover Schweizer Armee",
+      "credit": "Own work",
+      "licenseEvidence": "current first-party Commons file metadata",
+      "provider": "commons",
+      "sha256": "b3ef4926c48f0aa562ffd6db1f134b29e2582d4070aed0250d921b091e3834c6",
+      "phash": "10766647061363455387",
+      "relativePath": "photos/commons-24979262.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 373672,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-5d63400f1c3dac4b",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "pullover-knit",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-commons-24979262",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "Hornet Driver",
+      "productGroups": [
+        "object-commons-24979262"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-24979268",
+      "searchQuery": "intitle:\"pullover\"",
+      "title": "File:Instruktor Pullover.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Instruktor_Pullover.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Instruktor_Pullover.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Instruktor_Pullover.JPG/960px-Instruktor_Pullover.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "artist": "Hornet Driver",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Instruktor Pullover",
+      "credit": "Own work",
+      "licenseEvidence": "current first-party Commons file metadata",
+      "provider": "commons",
+      "sha256": "ab9332230f1ff46bd94b74953819987569cbcdbf5f5f631efb245032ff97c83e",
+      "phash": "12068614711743571354",
+      "relativePath": "photos/commons-24979268.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 422348,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-5d63400f1c3dac4b",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "pullover-knit",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-commons-24979268",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "Hornet Driver",
+      "productGroups": [
+        "object-commons-24979268"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-158137607",
+      "searchQuery": "intitle:\"cardigan\" knit",
+      "title": "File:Brown Wool Knit Cardigan Sweater of Charles Lindbergh - DPLA - c76bd59b2824736409a2eb2dbbfb58b3 (page 2).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Brown_Wool_Knit_Cardigan_Sweater_of_Charles_Lindbergh_-_DPLA_-_c76bd59b2824736409a2eb2dbbfb58b3_(page_2).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Brown_Wool_Knit_Cardigan_Sweater_of_Charles_Lindbergh_-_DPLA_-_c76bd59b2824736409a2eb2dbbfb58b3_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Brown_Wool_Knit_Cardigan_Sweater_of_Charles_Lindbergh_-_DPLA_-_c76bd59b2824736409a2eb2dbbfb58b3_%28page_2%29.jpg/960px-Brown_Wool_Knit_Cardigan_Sweater_of_Charles_Lindbergh_-_DPLA_-_c76bd59b2824736409a2eb2dbbfb58b3_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "artist": "Piqua Hosiery Co",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "description": "Men's brown wool rib knit cardigan sweater and metal National Aeronautic Association pin which belonged to Charles Lindbergh.",
+      "credit": "This file was contributed to Wikimedia Commons by Missouri Historical Society as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Heartland Hub.\nRecord in source catalog\nDPLA identifier: c76bd59b2824736409a2eb2dbbfb58b3\nMissouri Historical Society identifier: 1927-066-0076",
+      "licenseEvidence": "current first-party Commons file metadata",
+      "provider": "commons",
+      "sha256": "6ec8529f95355e9bd6a2194afc3038fc61d5564bca4e542e25244622affe304e",
+      "phash": "13429946394938453365",
+      "relativePath": "photos/commons-158137607.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 139098,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-866eee151e6a3635",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "full-opening-knit",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-commons-158137607",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "Piqua Hosiery Co",
+      "productGroups": [
+        "object-commons-158137607"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-186166041",
+      "searchQuery": "intitle:\"Tshirt\" -intitle:design",
+      "title": "File:Blue-tshirt.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Blue-tshirt.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Blue-tshirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Blue-tshirt.jpg/960px-Blue-tshirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "artist": "Paulinaela",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "description": "koszulka",
+      "credit": "Own work",
+      "licenseEvidence": "current first-party Commons file metadata",
+      "provider": "commons",
+      "sha256": "74045aab6e6140c3c2be42e835d1c59a55d08168bf2c72643b27218040f2e348",
+      "phash": "12812396454186135750",
+      "relativePath": "photos/commons-186166041.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 67050,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-46db67bf6a1e5643",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "T-shirt",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-commons-186166041",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "Paulinaela",
+      "productGroups": [
+        "object-commons-186166041"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-22412779",
+      "searchQuery": "intitle:\"Tshirt\" -intitle:design",
+      "title": "File:Wikipedia i utbildning tshirt.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wikipedia_i_utbildning_tshirt.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Wikipedia_i_utbildning_tshirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Wikipedia_i_utbildning_tshirt.jpg/960px-Wikipedia_i_utbildning_tshirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "artist": "Ainali",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Wikipedia i utbildning t-shirt.",
+      "credit": "Own work",
+      "licenseEvidence": "current first-party Commons file metadata",
+      "provider": "commons",
+      "sha256": "a6360582cd818a30de9c6313698770ea41d69a2cebc74742b6ff225995b8f19b",
+      "phash": "17897259704981817095",
+      "relativePath": "photos/commons-22412779.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 163208,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-1f0793c69a993ebb",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "T-shirt",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-commons-22412779",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "Ainali",
+      "productGroups": [
+        "object-commons-22412779"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-123185329",
+      "searchQuery": "intitle:\"Tshirt\" -intitle:design",
+      "title": "File:Tshirt of Stal Sanok junior team.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tshirt_of_Stal_Sanok_junior_team.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Tshirt_of_Stal_Sanok_junior_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Tshirt_of_Stal_Sanok_junior_team.jpg/960px-Tshirt_of_Stal_Sanok_junior_team.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "artist": "Lowdown",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Juniorska koszulka Stali Sanok",
+      "credit": "Own work",
+      "licenseEvidence": "current first-party Commons file metadata",
+      "provider": "commons",
+      "sha256": "6530f3f97c42f5251faaa4b2f2194ac08c3c4443a6923410bedd19348264419b",
+      "phash": "12278489019469391231",
+      "relativePath": "photos/commons-123185329.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 188101,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-0730f43e144b0fe2",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "sports-jersey",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-commons-123185329",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "Lowdown",
+      "productGroups": [
+        "object-commons-123185329"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "searchQuery": "sweatshirt",
+      "title": "Vintage Totally 80s Valley Girl Comic Pop Art Tacky Ugly Sweatshirt",
+      "source": "https://www.flickr.com/photos/54115831@N07/15485353557",
+      "originalUrl": "https://live.staticflickr.com/3955/15485353557_64513848b4_b.jpg",
+      "downloadUrl": "https://live.staticflickr.com/3955/15485353557_64513848b4_b.jpg",
+      "artist": "TheUglySweaterShop",
+      "creatorUrl": "https://www.flickr.com/photos/54115831@N07",
+      "license": "by 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "description": "",
+      "credit": "\"Vintage Totally 80s Valley Girl Comic Pop Art Tacky Ugly Sweatshirt\" by TheUglySweaterShop is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "providerRecord": "https://api.openverse.org/v1/images/1652ca5d-b29e-4414-bd55-039fd4f97950/",
+      "licenseEvidence": "Openverse index; source-page license review pending",
+      "provider": "openverse",
+      "sha256": "14091c311012bebf23c25a9c91ed2b7568b189e490afcbbd1a984d0501b9a2f5",
+      "phash": "13811097517929074680",
+      "relativePath": "photos/ov-1652ca5d-b29e-4414-bd55-039fd4f97950.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 204312,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-9fb1e4081c35a218",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "sweatshirt",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "partition": "train",
+      "licenseReview": {
+        "id": "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+        "source": "https://www.flickr.com/photos/54115831@N07/15485353557",
+        "declaredLicense": "https://creativecommons.org/licenses/by/2.0/",
+        "verifiedAtSource": true,
+        "pageSha256": "254e20b16a3fdd0a6192b9b7e6613da4b91de9b6fcf86be3b906bb1ed412e635",
+        "title": "Vintage Totally 80s Valley Girl Comic Pop Art Tacky Ugly S… | Flickr",
+        "method": "Original photo page contains the declared license URL; source attribution retained in candidate metadata."
+      },
+      "humanReviewed": true,
+      "author": "TheUglySweaterShop",
+      "productGroups": [
+        "object-ov-1652ca5d-b29e-4414-bd55-039fd4f97950"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "searchQuery": "sweater",
+      "title": "Vintage 80s Mountain Range Tacky Acrylic Ugly Christmas Sweater",
+      "source": "https://www.flickr.com/photos/54115831@N07/8119823941",
+      "originalUrl": "https://live.staticflickr.com/8330/8119823941_9b13fbae18.jpg",
+      "downloadUrl": "https://live.staticflickr.com/8330/8119823941_9b13fbae18.jpg",
+      "artist": "TheUglySweaterShop",
+      "creatorUrl": "https://www.flickr.com/photos/54115831@N07",
+      "license": "by 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "description": "",
+      "credit": "\"Vintage 80s Mountain Range Tacky Acrylic Ugly Christmas Sweater\" by TheUglySweaterShop is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "providerRecord": "https://api.openverse.org/v1/images/6405362e-6289-43f1-b6d1-ea6d88e6e0c7/",
+      "licenseEvidence": "Openverse index; source-page license review pending",
+      "provider": "openverse",
+      "sha256": "e335029a62e49ac004be60648c54f303d0c39cb17f21836c5324a18927254f4b",
+      "phash": "13482867522535739283",
+      "relativePath": "photos/ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 52832,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-9fb1e4081c35a218",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "pullover-knit",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "partition": "train",
+      "licenseReview": {
+        "id": "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+        "source": "https://www.flickr.com/photos/54115831@N07/8119823941",
+        "declaredLicense": "https://creativecommons.org/licenses/by/2.0/",
+        "verifiedAtSource": true,
+        "pageSha256": "e9bf649f0697fe19f3d9fab5ec6b9af8d01639f6580a03ea4e7f1f4f26e3fa43",
+        "title": "Vintage 80s Mountain Range Tacky Acrylic Ugly Christmas Sw… | Flickr",
+        "method": "Original photo page contains the declared license URL; source attribution retained in candidate metadata."
+      },
+      "humanReviewed": true,
+      "author": "TheUglySweaterShop",
+      "productGroups": [
+        "object-ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+      "searchQuery": "sweater",
+      "title": "Bright Day-Glo Vintage 80s Tacky Ugly Cosby Sweater",
+      "source": "https://www.flickr.com/photos/54115831@N07/8119823603",
+      "originalUrl": "https://live.staticflickr.com/8470/8119823603_6d2b355b20.jpg",
+      "downloadUrl": "https://live.staticflickr.com/8470/8119823603_6d2b355b20.jpg",
+      "artist": "TheUglySweaterShop",
+      "creatorUrl": "https://www.flickr.com/photos/54115831@N07",
+      "license": "by 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "description": "",
+      "credit": "\"Bright Day-Glo Vintage 80s Tacky Ugly Cosby Sweater\" by TheUglySweaterShop is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "providerRecord": "https://api.openverse.org/v1/images/ad3d567e-aec0-4373-903e-6dbaa12bb2c5/",
+      "licenseEvidence": "Openverse index; source-page license review pending",
+      "provider": "openverse",
+      "sha256": "acccb67d81e3c5d327cc3e3b0c194aa38605c81612d0972583851194121085a5",
+      "phash": "13442594881038180032",
+      "relativePath": "photos/ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 70476,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-9fb1e4081c35a218",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "pullover-knit",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+      "partition": "train",
+      "licenseReview": {
+        "id": "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+        "source": "https://www.flickr.com/photos/54115831@N07/8119823603",
+        "declaredLicense": "https://creativecommons.org/licenses/by/2.0/",
+        "verifiedAtSource": true,
+        "pageSha256": "e1fcc06756454b45746207a61841254b8711cbf874d5427e820256e29c10bb11",
+        "title": "Bright Day-Glo Vintage 80s Tacky Ugly Cosby Sweater | Flickr",
+        "method": "Original photo page contains the declared license URL; source attribution retained in candidate metadata."
+      },
+      "humanReviewed": true,
+      "author": "TheUglySweaterShop",
+      "productGroups": [
+        "object-ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-4986767",
+      "searchQuery": "curated-known-file-titles",
+      "title": "File:THW Pullover.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:THW_Pullover.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/THW_Pullover.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/THW_Pullover.JPG/960px-THW_Pullover.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "artist": "Bushwerck",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "This is a pullover of the German Civil Protection Service \"THW\"",
+      "credit": "Own work",
+      "licenseEvidence": "current first-party Commons file metadata",
+      "provider": "commons",
+      "sha256": "e4c1eb6c6c7e4ac2c3482b613ab7f7e9f6e1a30f619617e3f8c1827333c20700",
+      "phash": "11799084405133380510",
+      "relativePath": "photos/commons-4986767.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 207085,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-4db6c35054cc5df3",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "pullover-knit",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-commons-4986767",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "Bushwerck",
+      "productGroups": [
+        "object-commons-4986767"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "community-73724d60-78b2-4bdd-84b0-a25d8c772beb",
+      "searchQuery": "community:Longsleeve",
+      "title": "Longsleeve / 73724d60-78b2-4bdd-84b0-a25d8c772beb",
+      "source": "https://github.com/alexeygrigorev/clothing-dataset/blob/7ed86a9cc56763b6acb35e41cb35184e43a5d218/images/73724d60-78b2-4bdd-84b0-a25d8c772beb.jpg",
+      "originalUrl": "https://raw.githubusercontent.com/alexeygrigorev/clothing-dataset/7ed86a9cc56763b6acb35e41cb35184e43a5d218/images/73724d60-78b2-4bdd-84b0-a25d8c772beb.jpg",
+      "downloadUrl": "https://raw.githubusercontent.com/alexeygrigorev/clothing-dataset/7ed86a9cc56763b6acb35e41cb35184e43a5d218/images/73724d60-78b2-4bdd-84b0-a25d8c772beb.jpg",
+      "artist": "Clothing dataset contributor 148",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://raw.githubusercontent.com/alexeygrigorev/clothing-dataset/7ed86a9cc56763b6acb35e41cb35184e43a5d218/LICENSE",
+      "credit": "Clothing dataset / Alexey Grigorev and contributors; contributor ID 148",
+      "description": "Community image; original dataset label is a collection hint, not an approved local label.",
+      "provider": "clothing-community",
+      "senderId": "148",
+      "datasetLabel": "Longsleeve",
+      "datasetCommit": "7ed86a9cc56763b6acb35e41cb35184e43a5d218",
+      "licenseEvidence": "Publisher CC0 release pinned to repository commit; local license and README retained.",
+      "sha256": "99047d2cc69dbd85a29ee9447f81955405f565365f6951bb9369c8aa8e4580d8",
+      "phash": "9294149861174603149",
+      "relativePath": "photos/community-73724d60-78b2-4bdd-84b0-a25d8c772beb.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 43072,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-077d1d15a9e4a543",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "pullover-knit",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-community-73724d60-78b2-4bdd-84b0-a25d8c772beb",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "Clothing dataset contributor 148",
+      "productGroups": [
+        "object-community-73724d60-78b2-4bdd-84b0-a25d8c772beb"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "community-b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276",
+      "searchQuery": "community:Longsleeve",
+      "title": "Longsleeve / b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276",
+      "source": "https://github.com/alexeygrigorev/clothing-dataset/blob/7ed86a9cc56763b6acb35e41cb35184e43a5d218/images/b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276.jpg",
+      "originalUrl": "https://raw.githubusercontent.com/alexeygrigorev/clothing-dataset/7ed86a9cc56763b6acb35e41cb35184e43a5d218/images/b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276.jpg",
+      "downloadUrl": "https://raw.githubusercontent.com/alexeygrigorev/clothing-dataset/7ed86a9cc56763b6acb35e41cb35184e43a5d218/images/b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276.jpg",
+      "artist": "Clothing dataset contributor 88",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://raw.githubusercontent.com/alexeygrigorev/clothing-dataset/7ed86a9cc56763b6acb35e41cb35184e43a5d218/LICENSE",
+      "credit": "Clothing dataset / Alexey Grigorev and contributors; contributor ID 88",
+      "description": "Community image; original dataset label is a collection hint, not an approved local label.",
+      "provider": "clothing-community",
+      "senderId": "88",
+      "datasetLabel": "Longsleeve",
+      "datasetCommit": "7ed86a9cc56763b6acb35e41cb35184e43a5d218",
+      "licenseEvidence": "Publisher CC0 release pinned to repository commit; local license and README retained.",
+      "sha256": "e2b8a0438c54fe4551a1ad0233699d9628d96c956e15c4dc23831c19b9db0da5",
+      "phash": "12370496909546262747",
+      "relativePath": "photos/community-b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276.jpg",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "bytes": 18985,
+      "eligibleForTraining": true,
+      "sourceGroup": "author-6aa4945523064703",
+      "sourceGroupingMeaning": "Conservative whole-author block; product identity still requires visual review",
+      "reviewMethod": "assistant visual single-garment structure review",
+      "subtypeForCollection": "pullover-knit",
+      "captureMode": "unworn-single-product",
+      "targetCount": 1,
+      "productGroup": "product-community-b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276",
+      "partition": "train",
+      "licenseReview": {
+        "verifiedAtSource": true,
+        "method": "Current first-party Commons file metadata"
+      },
+      "humanReviewed": true,
+      "author": "Clothing dataset contributor 88",
+      "productGroups": [
+        "object-community-b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276"
+      ],
+      "split": null,
+      "intakeOrigin": "existing-major-training",
+      "conditions": [
+        "flat"
+      ],
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "SingleGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-83604066",
+      "pageId": 83604066,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"T-shirts\"",
+      "title": "File:Nuclear shirts.jpg",
+      "relativePath": "photos/commons-83604066.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nuclear_shirts.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nuclear_shirts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Nuclear_shirts.jpg/960px-Nuclear_shirts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "ArticCynda",
+      "credit": "Own work",
+      "description": "2 nuclear themed T-shirts for sale in a gift shop in the centre of Chernobyl, Ukraine.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "MultiGarment",
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "sourceGroup": "author-c4b61c7711f36233",
+      "productGroups": [
+        "object-commons-83604066"
+      ],
+      "split": null,
+      "phash": "13385410492038189458",
+      "sha256": "f2802c17c11661454ad1777ea2cb7e9cbea9e96bf4441bfc4965a5b47d940c9d",
+      "bytes": 160877,
+      "humanReviewed": true,
+      "author": "ArticCynda",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側紅色T恤"
+        },
+        {
+          "kind": "garment",
+          "description": "右側橘色上衣"
+        }
+      ],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "MultiGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-53578481",
+      "pageId": 53578481,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"T-shirts\"",
+      "title": "File:Reggaes respects The Exploited - panoramio.jpg",
+      "relativePath": "photos/commons-53578481.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Reggaes_respects_The_Exploited_-_panoramio.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Reggaes_respects_The_Exploited_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Reggaes_respects_The_Exploited_-_panoramio.jpg/960px-Reggaes_respects_The_Exploited_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "warabi hatogaya",
+      "credit": "https://web.archive.org/web/20161016193558/http://www.panoramio.com/photo/46441172",
+      "description": "Reggaes respects The Exploited",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "MultiGarment",
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "sourceGroup": "author-36555bbc1ef72abb",
+      "productGroups": [
+        "object-commons-53578481"
+      ],
+      "split": null,
+      "phash": "10934852606230109151",
+      "sha256": "f677707969339d20b073212068f8431d8d0dc42fefad35cd0e7fa14d6e5823ee",
+      "bytes": 134213,
+      "humanReviewed": true,
+      "author": "warabi hatogaya",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側紅色文字上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "右側藍色印花上衣"
+        }
+      ],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "MultiGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-41747029",
+      "pageId": 41747029,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"Tank tops\"",
+      "title": "File:WonderCon 2015 - Spider-Man jerseys (16863407159).jpg",
+      "relativePath": "photos/commons-41747029.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:WonderCon_2015_-_Spider-Man_jerseys_(16863407159).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/WonderCon_2015_-_Spider-Man_jerseys_%2816863407159%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/WonderCon_2015_-_Spider-Man_jerseys_%2816863407159%29.jpg/960px-WonderCon_2015_-_Spider-Man_jerseys_%2816863407159%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "William Tung from USA",
+      "credit": "WonderCon 2015 - Spider-Man jerseys",
+      "description": "WonderCon 2015 - Spider-Man jerseys",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "MultiGarment",
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "sourceGroup": "author-56754d66ec79081f",
+      "productGroups": [
+        "object-commons-41747029"
+      ],
+      "split": null,
+      "phash": "15600988968461056425",
+      "sha256": "532294e20c97db0d4d3502c50d09a3906df825eb8b667fa0b8456ccd3ffde9c4",
+      "bytes": 377280,
+      "humanReviewed": true,
+      "author": "William Tung from USA",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前方主體紅色+黑色蜘蛛圖樣+側邊藍色運動背心"
+        },
+        {
+          "kind": "garment",
+          "description": "左後方主體紅色+黑色蜘蛛圖樣+側邊藍色運動背心"
+        }
+      ],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "MultiGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-79087369",
+      "pageId": 79087369,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"Tank tops\"",
+      "title": "File:Pysanka festival 2014-1-45 (22938535654).jpg",
+      "relativePath": "photos/commons-79087369.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pysanka_festival_2014-1-45_(22938535654).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Pysanka_festival_2014-1-45_%2822938535654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Pysanka_festival_2014-1-45_%2822938535654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Lucky Lynda",
+      "credit": "pysanka festival 2014-1-45",
+      "description": "Vegreville 2014 Pysanka Festival",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "MultiGarment",
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "sourceGroup": "author-ec6f0a942bc59379",
+      "productGroups": [
+        "object-commons-79087369"
+      ],
+      "split": null,
+      "phash": "17508723439677247202",
+      "sha256": "303ff04f06cb413bd49693a7d5a5abe5333ecdfc76eef9d0a46ff654973d43d5",
+      "bytes": 444796,
+      "humanReviewed": true,
+      "author": "Lucky Lynda",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "上排背心(白/黑/橘/黑)"
+        },
+        {
+          "kind": "garment",
+          "description": "下排背心(黑/白/黑/藍/紅/黑/白/黑/紅)"
+        }
+      ],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "MultiGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-93642798",
+      "pageId": 93642798,
+      "collectionBucket": "SingleGarment",
+      "searchQuery": "incategory:\"Leather jackets\"",
+      "title": "File:Chamois leather jacket.jpg",
+      "relativePath": "photos/commons-93642798.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chamois_leather_jacket.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Chamois_leather_jacket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Chamois_leather_jacket.jpg/960px-Chamois_leather_jacket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Nikolay Komarov",
+      "credit": "Own work",
+      "description": "Chamois leather jacket by Benetton",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "conditions": [
+        "complexBackground"
+      ],
+      "sourceGroup": "author-144e6c24a467529b",
+      "productGroups": [
+        "object-commons-93642798"
+      ],
+      "split": null,
+      "phash": "18050778387601005496",
+      "sha256": "d6cd2806348e324f3303dc3ffa6df7e929709ec9630c6319ddcdc5e6b749f499",
+      "bytes": 310877,
+      "humanReviewed": true,
+      "author": "Nikolay Komarov",
+      "intakeOrigin": "new-public",
+      "targetCount": 1,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "MultiGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-35193947",
+      "pageId": 35193947,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "incategory:\"Clothing racks\"",
+      "title": "File:Kledingruil kledingrek.jpg",
+      "relativePath": "photos/commons-35193947.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kledingruil_kledingrek.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kledingruil_kledingrek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Kledingruil_kledingrek.jpg/960px-Kledingruil_kledingrek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Little Green Dress",
+      "credit": "https://www.flickr.com/photos/46295417@N08/9271044152/",
+      "description": "Een kledingrek waaraan kleding is gehangen die bedoeld is om te ruilen.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "SingleGarment",
+      "conditions": [
+        "complexBackground"
+      ],
+      "sourceGroup": "author-3bb872d52e232f44",
+      "productGroups": [
+        "object-commons-35193947"
+      ],
+      "split": null,
+      "phash": "18419983962179053997",
+      "sha256": "4c5b490c0328bc7f0e410916189775cdf86194d61c0e797e86ce973dc8fa45ca",
+      "bytes": 147490,
+      "humanReviewed": true,
+      "author": "Little Green Dress",
+      "intakeOrigin": "new-public",
+      "targetCount": 1,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "MultiGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-115130406",
+      "pageId": 115130406,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "intitle:\"laundry hanging\"",
+      "title": "File:Laundry hanging in the sun Monday 20210104 150337.jpg",
+      "relativePath": "photos/commons-115130406.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Laundry_hanging_in_the_sun_Monday_20210104_150337.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Laundry_hanging_in_the_sun_Monday_20210104_150337.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Laundry_hanging_in_the_sun_Monday_20210104_150337.jpg/960px-Laundry_hanging_in_the_sun_Monday_20210104_150337.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "el cajon yacht club",
+      "credit": "https://www.flickr.com/photos/60944636@N00/50803373888/",
+      "description": "Laundry on a clothesline",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "MultiGarment",
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "sourceGroup": "author-40a9b9160b511980",
+      "productGroups": [
+        "object-commons-115130406"
+      ],
+      "split": null,
+      "phash": "16105776499704506128",
+      "sha256": "e667299daeb4b27d9e21a17d724c5b95ca59e70436988dda9da9ca3ad5e613bc",
+      "bytes": 210751,
+      "humanReviewed": true,
+      "author": "el cajon yacht club",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側白迷彩長褲"
+        },
+        {
+          "kind": "garment",
+          "description": "右側淺色上衣"
+        }
+      ],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "MultiGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-126307732",
+      "pageId": 126307732,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "intitle:\"wardrobe\"",
+      "title": "File:Celebrity wardrobe stylist Pilar Scratch and friend celebrity wardrobe stylist LooksByLunden attend Gansevoort red carpet.jpg",
+      "relativePath": "photos/commons-126307732.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Celebrity_wardrobe_stylist_Pilar_Scratch_and_friend_celebrity_wardrobe_stylist_LooksByLunden_attend_Gansevoort_red_carpet.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Celebrity_wardrobe_stylist_Pilar_Scratch_and_friend_celebrity_wardrobe_stylist_LooksByLunden_attend_Gansevoort_red_carpet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Celebrity_wardrobe_stylist_Pilar_Scratch_and_friend_celebrity_wardrobe_stylist_LooksByLunden_attend_Gansevoort_red_carpet.jpg/960px-Celebrity_wardrobe_stylist_Pilar_Scratch_and_friend_celebrity_wardrobe_stylist_LooksByLunden_attend_Gansevoort_red_carpet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "TamikaWest",
+      "credit": "Own work",
+      "description": "celebrity wardrobe stylist Pilar Scratch and friend celebrity wardrobe stylist LooksByLunden attend Gansevoort red carpet",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "MultiGarment",
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "sourceGroup": "author-88084a642d203c93",
+      "productGroups": [
+        "object-commons-126307732"
+      ],
+      "split": null,
+      "phash": "11197187588851074963",
+      "sha256": "87855d633b328324efec4530968805d6720d1ae6dc21ad4707be0c2dca366536",
+      "bytes": 332802,
+      "humanReviewed": true,
+      "author": "TamikaWest",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側人物酒紅色上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "右側人物藍色短袖上衣+白色褲子"
+        }
+      ],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "MultiGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-74232130",
+      "pageId": 74232130,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Desk lamps\"",
+      "title": "File:Computer Desk at Narita Airport 1 (3545071396).jpg",
+      "relativePath": "photos/commons-74232130.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Computer_Desk_at_Narita_Airport_1_(3545071396).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Computer_Desk_at_Narita_Airport_1_%283545071396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Computer_Desk_at_Narita_Airport_1_%283545071396%29.jpg/960px-Computer_Desk_at_Narita_Airport_1_%283545071396%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "D Coetzee from San Mateo, CA, USA",
+      "credit": "Computer Desk at Narita Airport 1",
+      "description": "This kiosk at Narita Airport featured U.S. compatible power and Internet for travelers with laptops.\n\n <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" rel=\"nofollow\">CC0 waiver: To the extent possible under law, I waive all copyright and related or neighboring rights to this work.</a>",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-3c84186c671bec22",
+      "productGroups": [
+        "object-commons-74232130"
+      ],
+      "split": null,
+      "phash": "15909002189139831149",
+      "sha256": "cdb92a9cbe56105d6a924edb6ca6000b752981d562049656b9e9477a192a3483",
+      "bytes": 161621,
+      "humanReviewed": true,
+      "author": "D Coetzee from San Mateo, CA, USA",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-8293761",
+      "pageId": 8293761,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Desk lamps\"",
+      "title": "File:WLANL - mchangsp - Radio nieuwsbericht over de Duitse inval (3).jpg",
+      "relativePath": "photos/commons-8293761.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:WLANL_-_mchangsp_-_Radio_nieuwsbericht_over_de_Duitse_inval_(3).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/WLANL_-_mchangsp_-_Radio_nieuwsbericht_over_de_Duitse_inval_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/WLANL_-_mchangsp_-_Radio_nieuwsbericht_over_de_Duitse_inval_%283%29.jpg/960px-WLANL_-_mchangsp_-_Radio_nieuwsbericht_over_de_Duitse_inval_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Marc Chang Sing Pang",
+      "credit": "Radio nieuwsbericht over de Duitse inval",
+      "description": "090626-113245_ 1613_50D_raw",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-b8bd38b4ee0647d6",
+      "productGroups": [
+        "object-commons-8293761"
+      ],
+      "split": null,
+      "phash": "12520094378008489191",
+      "sha256": "3a13590bce366f3c9ca33268c47b665ce3d289f355a9fb9882e7bead53502752",
+      "bytes": 100397,
+      "humanReviewed": true,
+      "author": "Marc Chang Sing Pang",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-16572977",
+      "pageId": 16572977,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Desk lamps\"",
+      "title": "File:Mobiliário do quarto da Pousada de Estoi.jpg",
+      "relativePath": "photos/commons-16572977.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mobili%C3%A1rio_do_quarto_da_Pousada_de_Estoi.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Mobili%C3%A1rio_do_quarto_da_Pousada_de_Estoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mobili%C3%A1rio_do_quarto_da_Pousada_de_Estoi.jpg/960px-Mobili%C3%A1rio_do_quarto_da_Pousada_de_Estoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Elisete Reis",
+      "credit": "Own work",
+      "description": "Mobiliário — Palácio de Estoi.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-413742620fb08a45",
+      "productGroups": [
+        "object-commons-16572977"
+      ],
+      "split": null,
+      "phash": "10785944790861931292",
+      "sha256": "56359a63e710b606d4dc06d5641268873948b0b04dbb4cdab9d80db4772c7693",
+      "bytes": 101042,
+      "humanReviewed": true,
+      "author": "Elisete Reis",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-41765969",
+      "pageId": 41765969,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Desk lamps\"",
+      "title": "File:SafelightAmberForBlackAndWhite.jpg",
+      "relativePath": "photos/commons-41765969.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:SafelightAmberForBlackAndWhite.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/SafelightAmberForBlackAndWhite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/SafelightAmberForBlackAndWhite.jpg/960px-SafelightAmberForBlackAndWhite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Douglas Whitaker at English Wikipedia",
+      "credit": "Transferred from en.wikipedia to Commons.",
+      "description": "A picture I took of an amber (light brown) safelight for use with Ilford black and white photographic paper. --Douglas Whitaker 02:18, 24 July 2006 (UTC)",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-75ad356994e6c42a",
+      "productGroups": [
+        "object-commons-41765969"
+      ],
+      "split": null,
+      "phash": "10535843989136697746",
+      "sha256": "ef02bb6605f6a825883530c92755e0cabfd3a8bf9a5ce5a28389b63c13604ce9",
+      "bytes": 227201,
+      "humanReviewed": true,
+      "author": "Douglas Whitaker at English Wikipedia",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-111602651",
+      "pageId": 111602651,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Desk lamps\"",
+      "title": "File:Desktop-lamp-1 hg.jpg",
+      "relativePath": "photos/commons-111602651.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Desktop-lamp-1_hg.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Desktop-lamp-1_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Desktop-lamp-1_hg.jpg/960px-Desktop-lamp-1_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Hannes Grobe",
+      "credit": "Own work",
+      "description": "Lamp for desk or piano",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-9f326677f6d28ce2",
+      "productGroups": [
+        "object-commons-111602651"
+      ],
+      "split": null,
+      "phash": "17389075038797664873",
+      "sha256": "12e54b6f8a422c1e149b36d1c1cbc9342d08725f1834f26440258ce7e9bfd7ae",
+      "bytes": 86529,
+      "humanReviewed": true,
+      "author": "Hannes Grobe",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-15882317",
+      "pageId": 15882317,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Desk lamps\"",
+      "title": "File:Austria - Schloss Leopoldskron Library - 2805.jpg",
+      "relativePath": "photos/commons-15882317.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Austria_-_Schloss_Leopoldskron_Library_-_2805.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Austria_-_Schloss_Leopoldskron_Library_-_2805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Austria_-_Schloss_Leopoldskron_Library_-_2805.jpg/960px-Austria_-_Schloss_Leopoldskron_Library_-_2805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Jorge Royan",
+      "credit": "Own work",
+      "description": "Max Reinhardt Library in Schloss Leopoldskron, Salzburg, Austria. Modelled after the St. Gallen's monastery library in Switzerland.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-4b9a6f9e88b360f2",
+      "productGroups": [
+        "object-commons-15882317"
+      ],
+      "split": null,
+      "phash": "13849306862452232541",
+      "sha256": "ec5b16f47755ee841f064deb52e3f20f4968e9fdb7842ea2aee68d04bcc43da1",
+      "bytes": 183928,
+      "humanReviewed": true,
+      "author": "Jorge Royan",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-10261493",
+      "pageId": 10261493,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Desk lamps\"",
+      "title": "File:Nagy olvasóterem.jpg",
+      "relativePath": "photos/commons-10261493.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nagy_olvas%C3%B3terem.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Nagy_olvas%C3%B3terem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Nagy_olvas%C3%B3terem.jpg/960px-Nagy_olvas%C3%B3terem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "artist": "user:Borosl",
+      "credit": "Own work",
+      "description": "Library of the Hungarian Parliament.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-eb186724df891722",
+      "productGroups": [
+        "object-commons-10261493"
+      ],
+      "split": null,
+      "phash": "16045628481094080158",
+      "sha256": "b5a60b8c9aaf4b17bf28a1a11dab580facf64c0deb003c1198793901f174bd44",
+      "bytes": 137278,
+      "humanReviewed": true,
+      "author": "user:Borosl",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-143642683",
+      "pageId": 143642683,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Desk lamps\"",
+      "title": "File:Настольная лампа завода Карболит.jpg",
+      "relativePath": "photos/commons-143642683.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%81%D1%82%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D0%B0_%D0%9A%D0%B0%D1%80%D0%B1%D0%BE%D0%BB%D0%B8%D1%82.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/%D0%9D%D0%B0%D1%81%D1%82%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D0%B0_%D0%9A%D0%B0%D1%80%D0%B1%D0%BE%D0%BB%D0%B8%D1%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/%D0%9D%D0%B0%D1%81%D1%82%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D0%B0_%D0%9A%D0%B0%D1%80%D0%B1%D0%BE%D0%BB%D0%B8%D1%82.jpg/960px-%D0%9D%D0%B0%D1%81%D1%82%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%BB%D0%B0%D0%BC%D0%BF%D0%B0_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D0%B0_%D0%9A%D0%B0%D1%80%D0%B1%D0%BE%D0%BB%D0%B8%D1%82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "Карма2",
+      "credit": "Own work",
+      "description": "Настольная лампа производства завода «Карболит» и ионизатор бытовой Marta.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-613aee9da314bd5d",
+      "productGroups": [
+        "object-commons-143642683"
+      ],
+      "split": null,
+      "phash": "17060518279471417609",
+      "sha256": "9ba95ee10c0312955458dfe6cc64e6ef1916bb3d5f50ed431ce83677266cee76",
+      "bytes": 181413,
+      "humanReviewed": true,
+      "author": "Карма2",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-133735278",
+      "pageId": 133735278,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Electric kettles\"",
+      "title": "File:2023 Czajnik elektryczny Bosch (1).jpg",
+      "relativePath": "photos/commons-133735278.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Czajnik_elektryczny_Bosch_(1).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/2023_Czajnik_elektryczny_Bosch_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2023_Czajnik_elektryczny_Bosch_%281%29.jpg/960px-2023_Czajnik_elektryczny_Bosch_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Jacek Halicki",
+      "credit": "Own work",
+      "description": "Bosch electric kettle",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-df3742888fe1f457",
+      "productGroups": [
+        "object-commons-133735278"
+      ],
+      "split": null,
+      "phash": "16738672193664502642",
+      "sha256": "b77c2e7e99550197040c0502d742553b08bbf496421626dd70b276725f914dbf",
+      "bytes": 88692,
+      "humanReviewed": true,
+      "author": "Jacek Halicki",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-114062975",
+      "pageId": 114062975,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Electric kettles\"",
+      "title": "File:Kettle pic.jpg",
+      "relativePath": "photos/commons-114062975.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kettle_pic.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kettle_pic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kettle_pic.jpg/960px-Kettle_pic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Manojkumar Subramani",
+      "credit": "Own work",
+      "description": "make a tea",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-e559ce1d1aa14d62",
+      "productGroups": [
+        "object-commons-114062975"
+      ],
+      "split": null,
+      "phash": "17980821648405318505",
+      "sha256": "8170c5bf14ecb5c521fd2a9c67abebe0e5f50aa2eb3042a04a082f4a99108785",
+      "bytes": 250431,
+      "humanReviewed": true,
+      "author": "Manojkumar Subramani",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-268478",
+      "pageId": 268478,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Electric kettles\"",
+      "title": "File:Waterboiler-internal.jpg",
+      "relativePath": "photos/commons-268478.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Waterboiler-internal.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Waterboiler-internal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Waterboiler-internal.jpg/960px-Waterboiler-internal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+      "artist": "Henna",
+      "credit": "Own work",
+      "description": "limestone in water kettle",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-c9594fc759fab5ab",
+      "productGroups": [
+        "object-commons-268478"
+      ],
+      "split": null,
+      "phash": "15491618600990599493",
+      "sha256": "dfae39aeb4a8d83114ffee0f073b0886c65b19322e46c0e81a2615d24cf4ccbf",
+      "bytes": 107189,
+      "humanReviewed": true,
+      "author": "Henna",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-34163363",
+      "pageId": 34163363,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Electric kettles\"",
+      "title": "File:Kofewarka kubek z grzałką Minutka.JPG",
+      "relativePath": "photos/commons-34163363.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kofewarka_kubek_z_grza%C5%82k%C4%85_Minutka.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kofewarka_kubek_z_grza%C5%82k%C4%85_Minutka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Kofewarka_kubek_z_grza%C5%82k%C4%85_Minutka.JPG/960px-Kofewarka_kubek_z_grza%C5%82k%C4%85_Minutka.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Łukasz Karolewski",
+      "credit": "Own work",
+      "description": "Radziecki kubek do gotowania wody, działający na zasadzie bezpośredniego przepływu prądu przez ciecz.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-893e6d23c488be04",
+      "productGroups": [
+        "object-commons-34163363"
+      ],
+      "split": null,
+      "phash": "14890467002746614685",
+      "sha256": "05d316d17a655b0d0391166f75838e9c5b6f94139d957e70c45d0426618797bc",
+      "bytes": 163106,
+      "humanReviewed": true,
+      "author": "Łukasz Karolewski",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-97855635",
+      "pageId": 97855635,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Electric kettles\"",
+      "title": "File:Kettle (4140317175).jpg",
+      "relativePath": "photos/commons-97855635.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kettle_(4140317175).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Kettle_%284140317175%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kettle_%284140317175%29.jpg/960px-Kettle_%284140317175%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Lee Haywood from Wollaton, Nottingham, England",
+      "credit": "Kettle",
+      "description": "My oldest kettle, looking much the worse-for-wear from limescale.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-3fe3c15d8eb0d007",
+      "productGroups": [
+        "object-commons-97855635"
+      ],
+      "split": null,
+      "phash": "10864706556996087448",
+      "sha256": "fadba90f8634c605f20a979e539b4bac09ee7d82806be12b3dd033272757dff1",
+      "bytes": 150357,
+      "humanReviewed": true,
+      "author": "Lee Haywood from Wollaton, Nottingham, England",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-57752833",
+      "pageId": 57752833,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Electric kettles\"",
+      "title": "File:Glaswasserkocher.jpg",
+      "relativePath": "photos/commons-57752833.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Glaswasserkocher.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Glaswasserkocher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Glaswasserkocher.jpg/960px-Glaswasserkocher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "joho345",
+      "credit": "Own work",
+      "description": "Glaswasserkocher",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-0d3af4fb7445bbb7",
+      "productGroups": [
+        "object-commons-57752833"
+      ],
+      "split": null,
+      "phash": "14501089187542898372",
+      "sha256": "ebee86b3720a2b1e832161ecc74cf7b8a39f866af2cafd9ae59fe13729979347",
+      "bytes": 233334,
+      "humanReviewed": true,
+      "author": "joho345",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-160536971",
+      "pageId": 160536971,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Houseplants\"",
+      "title": "File:Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg",
+      "relativePath": "photos/commons-160536971.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg/960px-Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Agnes Monkelbaan",
+      "credit": "Own work",
+      "description": "Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-df63402b7b652f52",
+      "productGroups": [
+        "object-commons-160536971"
+      ],
+      "split": null,
+      "phash": "10607732826759050801",
+      "sha256": "9a76330668a30bd45862e1e3c226f50392812db9a733671fdc2b421a9557d9d9",
+      "bytes": 190800,
+      "humanReviewed": true,
+      "author": "Agnes Monkelbaan",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-158858832",
+      "pageId": 158858832,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Houseplants\"",
+      "title": "File:Листья на солнце.jpg",
+      "relativePath": "photos/commons-158858832.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B8%D1%81%D1%82%D1%8C%D1%8F_%D0%BD%D0%B0_%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B5.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%D0%9B%D0%B8%D1%81%D1%82%D1%8C%D1%8F_%D0%BD%D0%B0_%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%D0%9B%D0%B8%D1%81%D1%82%D1%8C%D1%8F_%D0%BD%D0%B0_%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B5.jpg/960px-%D0%9B%D0%B8%D1%81%D1%82%D1%8C%D1%8F_%D0%BD%D0%B0_%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Горбунова М.С.",
+      "credit": "Own work",
+      "description": "houseplants on a window shelf",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-ce8b2316dc4143e6",
+      "productGroups": [
+        "object-commons-158858832"
+      ],
+      "split": null,
+      "phash": "12824567142214538889",
+      "sha256": "bb90051d018345b78a8186217eb5c000abac2731c0ce08c1422f3b4580c052ad",
+      "bytes": 159599,
+      "humanReviewed": true,
+      "author": "Горбунова М.С.",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-142120234",
+      "pageId": 142120234,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Houseplants\"",
+      "title": "File:Ipomoea nil Gorlitsa20230807 22281.jpg",
+      "relativePath": "photos/commons-142120234.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_nil_Gorlitsa20230807_22281.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ipomoea_nil_Gorlitsa20230807_22281.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ipomoea_nil_Gorlitsa20230807_22281.jpg/960px-Ipomoea_nil_Gorlitsa20230807_22281.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Bff",
+      "credit": "Own work",
+      "description": "Habitus of flowering Japanese morning glory 'Gorlitsa' as a house plant. Flower diameter is 9 cm, plant height is 22 cm.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-789547faf32d975b",
+      "productGroups": [
+        "object-commons-142120234"
+      ],
+      "split": null,
+      "phash": "14102064806775540788",
+      "sha256": "6b966b14b7a962b69150c46db7dd67195a85d3f1a8a8c5cf6573faa36eb67a4c",
+      "bytes": 88338,
+      "humanReviewed": true,
+      "author": "Bff",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-74576930",
+      "pageId": 74576930,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Houseplants\"",
+      "title": "File:Calathea picturata argentea-1-JNTBGRI-palode-kerala-India.jpg",
+      "relativePath": "photos/commons-74576930.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Calathea_picturata_argentea-1-JNTBGRI-palode-kerala-India.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Calathea_picturata_argentea-1-JNTBGRI-palode-kerala-India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Calathea_picturata_argentea-1-JNTBGRI-palode-kerala-India.jpg/960px-Calathea_picturata_argentea-1-JNTBGRI-palode-kerala-India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Yercaud-elango",
+      "credit": "Own work",
+      "description": "Marantaceae-house plant, leaves dark green above,purple below,marked heavily  with silver and midrib.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-9625f7d90a6dfba5",
+      "productGroups": [
+        "object-commons-74576930"
+      ],
+      "split": null,
+      "phash": "17348305185091122838",
+      "sha256": "f87800e608125eb72b08bab4b5d1f8fb5cdaeb1740b266391d15de1a72386ebb",
+      "bytes": 182402,
+      "humanReviewed": true,
+      "author": "Yercaud-elango",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-97692673",
+      "pageId": 97692673,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Houseplants\"",
+      "title": "File:Plants at Bijalinagar 13.jpg",
+      "relativePath": "photos/commons-97692673.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Plants_at_Bijalinagar_13.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Plants_at_Bijalinagar_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Plants_at_Bijalinagar_13.jpg/960px-Plants_at_Bijalinagar_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Suresh Khole",
+      "credit": "Own work",
+      "description": "Ananta flower",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-2a8e014d3cf0edf8",
+      "productGroups": [
+        "object-commons-97692673"
+      ],
+      "split": null,
+      "phash": "15579749760085991578",
+      "sha256": "4ba5d95d2ef3f262215173bf10229b57f2d717a502e88663f8db0b5f0d2dbcac",
+      "bytes": 191142,
+      "humanReviewed": true,
+      "author": "Suresh Khole",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    },
+    {
+      "id": "commons-41906483",
+      "pageId": 41906483,
+      "collectionBucket": "NonGarment",
+      "searchQuery": "incategory:\"Ceramic bowls\"",
+      "title": "File:Baked apple 02.JPG",
+      "relativePath": "photos/commons-41906483.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Baked_apple_02.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Baked_apple_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Baked_apple_02.JPG/960px-Baked_apple_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Andrey Korzun",
+      "credit": "Own work",
+      "description": "Freshly baked apple filled with prunes and honey.",
+      "restrictions": "",
+      "reviewed": true,
+      "expected": "NonGarment",
+      "conditions": [
+        "nonGarment"
+      ],
+      "sourceGroup": "author-405e5a80eaa75d04",
+      "productGroups": [
+        "object-commons-41906483"
+      ],
+      "split": null,
+      "phash": "18198416978204386100",
+      "sha256": "0bce460312fd36d08285d6da0cc8b142eb6d96356b57dd04da00cea78cfb0630",
+      "bytes": 90653,
+      "humanReviewed": true,
+      "author": "Andrey Korzun",
+      "intakeOrigin": "new-public",
+      "targetCount": 0,
+      "targetEvidence": [],
+      "humanReview": {
+        "sourceReviewSha256": "c7719d9f3c1dfad7a00b815bc3f4ba6fa72c09045798864040164b779e3da47e",
+        "previousLabel": "NonGarment",
+        "notes": ""
+      }
+    }
+  ]
+}

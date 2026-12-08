@@ -1,0 +1,19 @@
+{
+  "activeRecords": 1702,
+  "partitionCounts": {
+    "validation": 256,
+    "calibration": 252,
+    "train": 1194
+  },
+  "correctedLabels": 17,
+  "correctedByPartition": {
+    "train": 8,
+    "validation": 7,
+    "calibration": 2
+  },
+  "retainedHenley": 1,
+  "pendingTargetReview": 11,
+  "oldManifestPreserved": true,
+  "approvedForTraining": false,
+  "newModelTrained": false
+}

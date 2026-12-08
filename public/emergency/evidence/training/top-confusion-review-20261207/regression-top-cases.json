@@ -1,0 +1,772 @@
+[
+  {
+    "split": "test",
+    "folder": "上衣",
+    "name": "衣服1.png",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\上衣\\衣服1.png",
+    "sha256": "79a5e0b72d0172ceb216e6d9dfe0969b5f6bb99aa43e087a2f25a907b1d8d737",
+    "size": [
+      525,
+      587
+    ],
+    "pixelHash": "d51c65011f95e5d633d6b7f35d9d774bc68abb95c3d96385d1fbc532df6a34e6",
+    "phash": "18413742218588422738",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/79a5e0b72d0172ce.png",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Top",
+    "v7Scores": [
+      3.0000410333741456e-06,
+      1.119089532153339e-08,
+      2.0133555267420888e-07,
+      0.99998939037323,
+      7.406434178847121e-06
+    ],
+    "v8Scores": [
+      2.1195561203057878e-05,
+      2.6234064876007324e-07,
+      5.889314707019366e-07,
+      0.9997854828834534,
+      0.00019248305761720985
+    ],
+    "filenameCohort": "衣服"
+  },
+  {
+    "split": "test",
+    "folder": "上衣",
+    "name": "衣服10.png",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\上衣\\衣服10.png",
+    "sha256": "ee2a6a1ba853a4a5bcc1dfe8015eaf2b4f51264b2f6ff57aed677596a7e2a357",
+    "size": [
+      500,
+      649
+    ],
+    "pixelHash": "5b886d2ff008b954adb19a52047a3f1c50ff29a3bec7cfd369348a0f7085f0d6",
+    "phash": "14995661848692995582",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/ee2a6a1ba853a4a5.png",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Accessory",
+    "v7Scores": [
+      0.0029044589027762413,
+      1.8897256950367591e-06,
+      0.00010122024832526222,
+      0.5051799416542053,
+      0.49181246757507324
+    ],
+    "v8Scores": [
+      0.01037309505045414,
+      4.053716838825494e-05,
+      3.061826282646507e-05,
+      0.07850748300552368,
+      0.9110482335090637
+    ],
+    "filenameCohort": "衣服"
+  },
+  {
+    "split": "test",
+    "folder": "上衣",
+    "name": "衣服2.png",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\上衣\\衣服2.png",
+    "sha256": "384fe6b0ba5a4c6a92819db7c11e27a480a115b5771fa17ac9adb9c9e40e7371",
+    "size": [
+      489,
+      642
+    ],
+    "pixelHash": "f613032651273735644b2bd0b83a8e72f405bc5e6d2041acb57c57947ed6fe2b",
+    "phash": "13275713175300499001",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/384fe6b0ba5a4c6a.png",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Accessory",
+    "v8": "Accessory",
+    "v7Scores": [
+      0.005490178242325783,
+      5.646536919812206e-06,
+      4.650206847145455e-06,
+      0.002644694410264492,
+      0.9918547868728638
+    ],
+    "v8Scores": [
+      0.006761686876416206,
+      5.9479998526512645e-06,
+      4.418013759277528e-06,
+      0.002211044542491436,
+      0.9910168647766113
+    ],
+    "filenameCohort": "衣服"
+  },
+  {
+    "split": "test",
+    "folder": "上衣",
+    "name": "衣服3.png",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\上衣\\衣服3.png",
+    "sha256": "f44e9597f37752972e226b834ca5f269154ee17821b6eb9ecfda5ee2481424b3",
+    "size": [
+      539,
+      686
+    ],
+    "pixelHash": "36b698dc548f56ff74d72ed5ccc6c26e7db7e9f1df09e4165b6685449b5a9506",
+    "phash": "18059862021083140751",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/f44e9597f3775297.png",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Accessory",
+    "v7Scores": [
+      0.00011522355634951964,
+      5.201603016757872e-06,
+      0.04856470227241516,
+      0.8126653432846069,
+      0.1386496126651764
+    ],
+    "v8Scores": [
+      0.0004640452971216291,
+      1.5251301192620303e-05,
+      0.35952243208885193,
+      0.1795397847890854,
+      0.4604584574699402
+    ],
+    "filenameCohort": "衣服"
+  },
+  {
+    "split": "test",
+    "folder": "上衣",
+    "name": "衣服4.png",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\上衣\\衣服4.png",
+    "sha256": "bec6daadd5203f8241bdcfe53454f6b48110d580717cf810c2971a540f3f904b",
+    "size": [
+      514,
+      644
+    ],
+    "pixelHash": "0b1668f2d696867333835a059187e1e7efed1e54370766e5d96a93ba3060b31e",
+    "phash": "13449372769925121087",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/bec6daadd5203f82.png",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Accessory",
+    "v7Scores": [
+      0.00038189906626939774,
+      8.549390622647479e-05,
+      0.42017635703086853,
+      0.4623456597328186,
+      0.11701056361198425
+    ],
+    "v8Scores": [
+      0.00118568679317832,
+      0.00015613756841048598,
+      0.137240469455719,
+      0.2987951636314392,
+      0.5626225471496582
+    ],
+    "filenameCohort": "衣服"
+  },
+  {
+    "split": "test",
+    "folder": "上衣",
+    "name": "衣服5.png",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\上衣\\衣服5.png",
+    "sha256": "e24dd82c366c2e7d0f363693590ce4114ca0b766376dd2103e90ebd53ff80e7f",
+    "size": [
+      285,
+      402
+    ],
+    "pixelHash": "44a379f26b02a947d3f18daa53d4e4f495ab9e511b1a678959151c5470038e49",
+    "phash": "15268378368904319152",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/e24dd82c366c2e7d.png",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Top",
+    "v7Scores": [
+      0.004576065577566624,
+      2.606757789180847e-06,
+      1.7805417883209884e-05,
+      0.9947615265846252,
+      0.0006420632125809789
+    ],
+    "v8Scores": [
+      0.012458467856049538,
+      8.908455129130743e-06,
+      7.785604248056188e-05,
+      0.9855016469955444,
+      0.00195308739785105
+    ],
+    "filenameCohort": "衣服"
+  },
+  {
+    "split": "test",
+    "folder": "上衣",
+    "name": "衣服7.png",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\上衣\\衣服7.png",
+    "sha256": "5f0ee0ba9f24100eedf358361f5698d73aaa5ee53285fcc85e32d78fdb8e6d2b",
+    "size": [
+      361,
+      493
+    ],
+    "pixelHash": "5fd211209b10c2690f849cca5eee423fbdde763d2a5021f78cbd24291d1a0a94",
+    "phash": "13052958771511740050",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/5f0ee0ba9f24100e.png",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Accessory",
+    "v8": "Top",
+    "v7Scores": [
+      0.00424580555409193,
+      3.544950232026167e-05,
+      0.0025134675670415163,
+      0.4308599531650543,
+      0.5623453259468079
+    ],
+    "v8Scores": [
+      0.022570382803678513,
+      0.0005154137033969164,
+      0.022138938307762146,
+      0.6035733819007874,
+      0.3512018322944641
+    ],
+    "filenameCohort": "衣服"
+  },
+  {
+    "split": "test",
+    "folder": "上衣",
+    "name": "衣服9.png",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\上衣\\衣服9.png",
+    "sha256": "13c497a01e007e4131aa7cf6b1835d885176d332d31f1754d0ea0192831427f6",
+    "size": [
+      498,
+      435
+    ],
+    "pixelHash": "5ff50f6b8c24d951dfa2375bb359f5752af91859f712baf1a05f0c5624b194f1",
+    "phash": "10529479766954536077",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/13c497a01e007e41.png",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Top",
+    "v7Scores": [
+      0.002265942981466651,
+      1.5676479961257428e-05,
+      1.6526520312254434e-06,
+      0.990062415599823,
+      0.007654251996427774
+    ],
+    "v8Scores": [
+      0.0004121373640373349,
+      6.825403397670016e-05,
+      5.59505792807613e-07,
+      0.9961672425270081,
+      0.0033518397249281406
+    ],
+    "filenameCohort": "衣服"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "images (5).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\images (5).jfif",
+    "sha256": "182bfd23b91f6987f16c23e9a7a150d29f534ef6ef2f82b4a0a2eab9ff286131",
+    "size": [
+      225,
+      225
+    ],
+    "pixelHash": "45f273d60bb87f03163b17dfe646f5f19bb87e61f0947973794feeafecc7a0f9",
+    "phash": "16831789480618334245",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/182bfd23b91f6987.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Outer",
+    "v7Scores": [
+      3.89717060897965e-05,
+      9.211835276801139e-07,
+      0.2315889596939087,
+      0.768082857131958,
+      0.00028825938352383673
+    ],
+    "v8Scores": [
+      2.598730497993529e-05,
+      2.6071427328133723e-06,
+      0.8670387864112854,
+      0.13278597593307495,
+      0.00014665504568256438
+    ],
+    "filenameCohort": "images"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "images (6).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\images (6).jfif",
+    "sha256": "aa1e62617a9fddcbd96fe947ed1746f284aaa36d481a334498196feedd0ffc16",
+    "size": [
+      225,
+      224
+    ],
+    "pixelHash": "da402211c4ffc8dad3658f3b4d69d71f3a5e8dd9534e12739c5080c9381e6055",
+    "phash": "12660973218543947546",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/aa1e62617a9fddcb.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Top",
+    "v7Scores": [
+      0.002527988515794277,
+      1.566480568726547e-05,
+      0.1666051149368286,
+      0.8284748196601868,
+      0.002376449992880225
+    ],
+    "v8Scores": [
+      0.0028911461122334003,
+      4.658659963752143e-05,
+      0.235121488571167,
+      0.7577754259109497,
+      0.004165375139564276
+    ],
+    "filenameCohort": "images"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "images (7).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\images (7).jfif",
+    "sha256": "9844cfd399741428fbcdad0d0499093a1efff1b871d6948606fba50e1baaa3a1",
+    "size": [
+      225,
+      225
+    ],
+    "pixelHash": "b0728b0db754f0491fc644c479716d6658bb5f5d2193e75095896e94c4047563",
+    "phash": "16744831184543846558",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/9844cfd399741428.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Outer",
+    "v7Scores": [
+      0.005951825994998217,
+      6.999188371992204e-06,
+      0.4506792724132538,
+      0.5405122637748718,
+      0.00284959701821208
+    ],
+    "v8Scores": [
+      0.0013928900007158518,
+      9.974784916266799e-06,
+      0.8255541920661926,
+      0.172450453042984,
+      0.0005924577708356082
+    ],
+    "filenameCohort": "images"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "images (8).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\images (8).jfif",
+    "sha256": "0a6d1869950897ee701b7fdb98a148364718ca1e81786466f8f2979e206a18e4",
+    "size": [
+      194,
+      259
+    ],
+    "pixelHash": "863da8d686cac33aee3e1e6822a74f3fbf42bd89d99fccf9d80a6e95cdcaf6c9",
+    "phash": "16367531063831580983",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/0a6d1869950897ee.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Top",
+    "v7Scores": [
+      0.007243107073009014,
+      8.634012374386657e-06,
+      0.00036404249840416014,
+      0.9537468552589417,
+      0.03863731399178505
+    ],
+    "v8Scores": [
+      0.007231442723423243,
+      3.0393452107091434e-05,
+      0.00412018084898591,
+      0.9728351831436157,
+      0.015782788395881653
+    ],
+    "filenameCohort": "images"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "下載 (10).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\下載 (10).jfif",
+    "sha256": "5b558253298fbb6886dbe5af5a7ea2ae203f674337c99d7c4e073380e357bdb1",
+    "size": [
+      222,
+      227
+    ],
+    "pixelHash": "e789bc3516f9858bc00954c54e4e2ab185188e34b3f590cb9f7f1abe3652a475",
+    "phash": "16908085657504285033",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/5b558253298fbb68.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Accessory",
+    "v8": "Top",
+    "v7Scores": [
+      0.00023469343432225287,
+      2.4706366730242735e-06,
+      0.00024859458790160716,
+      0.17218564450740814,
+      0.8273285627365112
+    ],
+    "v8Scores": [
+      0.00024902934092096984,
+      7.14261332177557e-05,
+      0.00027966639026999474,
+      0.6035488843917847,
+      0.3958510160446167
+    ],
+    "filenameCohort": "下載"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "下載 (12).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\下載 (12).jfif",
+    "sha256": "ea34286e56004ca613eb92f9fbff2ffd4cdce2c54ad58a967da92da575ed0dcf",
+    "size": [
+      225,
+      225
+    ],
+    "pixelHash": "97a974c3016196e6797fda3ada5b47019609f8aa0e3be248b5b66d25e13caf8d",
+    "phash": "16831805973106236041",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/ea34286e56004ca6.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Top",
+    "v7Scores": [
+      0.01091828290373087,
+      3.313462366349995e-05,
+      0.05295879766345024,
+      0.9327398538589478,
+      0.0033499798737466335
+    ],
+    "v8Scores": [
+      0.015067027881741524,
+      0.00023275204875972122,
+      0.024758223444223404,
+      0.9560762047767639,
+      0.00386573513969779
+    ],
+    "filenameCohort": "下載"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "下載 (13).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\下載 (13).jfif",
+    "sha256": "ba742983cd7581bec368535ac081f76cc1ef03a0de371c3f77e2231971edcf50",
+    "size": [
+      194,
+      259
+    ],
+    "pixelHash": "7ccb9c1031be08cd73c62c2750053dc1dc3e6f8b350ae3d97bb15801ab4f0305",
+    "phash": "18053292517041210190",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/ba742983cd7581be.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Accessory",
+    "v8": "Accessory",
+    "v7Scores": [
+      3.340709895383043e-07,
+      9.952348989372695e-08,
+      7.130173003133677e-07,
+      2.6709090889198706e-05,
+      0.9999721050262451
+    ],
+    "v8Scores": [
+      3.661985488179198e-07,
+      3.147707445805281e-07,
+      1.3550082258007023e-05,
+      4.376289143692702e-05,
+      0.9999419450759888
+    ],
+    "filenameCohort": "下載"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "下載 (14).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\下載 (14).jfif",
+    "sha256": "c71e432b28e760266d12e058d91099e01869bbcc9683935b2dd70f5ab40c0f2a",
+    "size": [
+      194,
+      259
+    ],
+    "pixelHash": "27deb8b959610bc7f2a20fb51149a87c60c5053585778c81c46da633edfa85e4",
+    "phash": "16912304419818858893",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/c71e432b28e76026.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Accessory",
+    "v8": "Accessory",
+    "v7Scores": [
+      0.09301456809043884,
+      2.021267391683068e-05,
+      3.0312783565022983e-05,
+      0.051527902483940125,
+      0.8554069995880127
+    ],
+    "v8Scores": [
+      0.03809112310409546,
+      3.5676188417710364e-05,
+      5.807728030049475e-06,
+      0.0471179224550724,
+      0.9147495031356812
+    ],
+    "filenameCohort": "下載"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "下載 (15).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\下載 (15).jfif",
+    "sha256": "7cfef10e1f0a2563b822e4f35e42ed0ffb9d58a06d793bd8c9dad69c1dd831bd",
+    "size": [
+      225,
+      225
+    ],
+    "pixelHash": "9dbafc8b7f414ae0ca0b1a9dbec0b8290af78f11c98a40164a10ac4f4c965ba5",
+    "phash": "12450978684834970771",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/7cfef10e1f0a2563.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Accessory",
+    "v8": "Accessory",
+    "v7Scores": [
+      0.0003401805297471583,
+      2.648596273502335e-05,
+      0.0074134450405836105,
+      3.8236998989304993e-07,
+      0.9922195672988892
+    ],
+    "v8Scores": [
+      1.4382710105564911e-05,
+      3.42469138558954e-06,
+      0.0006602151552215219,
+      1.8548662410466932e-06,
+      0.9993201494216919
+    ],
+    "filenameCohort": "下載"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "下載 (16).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\下載 (16).jfif",
+    "sha256": "03a7c6f1a388760bf0915b04be6ce3cde8a50fe6020e4620034de717ebe96c3b",
+    "size": [
+      225,
+      225
+    ],
+    "pixelHash": "82616f7514a6e7ec4423faa65fb7bb97f72b89c937421ff53cd59064116335d4",
+    "phash": "13669764537070109195",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/03a7c6f1a388760b.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Outer",
+    "v8": "Outer",
+    "v7Scores": [
+      0.07204044610261917,
+      2.992439658555668e-05,
+      0.8684402108192444,
+      0.054532427340745926,
+      0.004957034718245268
+    ],
+    "v8Scores": [
+      0.08446403592824936,
+      3.0421875635511242e-05,
+      0.8891249895095825,
+      0.020224833860993385,
+      0.006155709270387888
+    ],
+    "filenameCohort": "下載"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "下載 (6).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\下載 (6).jfif",
+    "sha256": "8380d9855e851426990cad094ed2c4b9b7c7fb6ea2eeff993abaf0007441fb1d",
+    "size": [
+      225,
+      225
+    ],
+    "pixelHash": "61767a0493dd162a903e39ef68bb24b10e3b417d1d18cd982fb43b27a757d78a",
+    "phash": "13597723297392676516",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/8380d9855e851426.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Top",
+    "v7Scores": [
+      0.11978920549154282,
+      0.0001374765415675938,
+      0.0014090790646150708,
+      0.5717094540596008,
+      0.3069547712802887
+    ],
+    "v8Scores": [
+      0.31489697098731995,
+      0.00047010721755214036,
+      0.0024924047756940126,
+      0.5780739784240723,
+      0.10406652837991714
+    ],
+    "filenameCohort": "下載"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "下載 (7).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\下載 (7).jfif",
+    "sha256": "a7bcca2bc949d5dc56141c339e0dd5eedc76650cf55b44d34c6f330c6b1575a0",
+    "size": [
+      194,
+      259
+    ],
+    "pixelHash": "0e1ff5b67e33c195df54dcb8f7fd7c13b4e67869bb547b2fff8813a489dd30c3",
+    "phash": "18131919116372028772",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/a7bcca2bc949d5dc.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Top",
+    "v8": "Top",
+    "v7Scores": [
+      1.6485212199768284e-06,
+      8.521957397533697e-07,
+      0.00464730616658926,
+      0.9208987951278687,
+      0.07445138692855835
+    ],
+    "v8Scores": [
+      1.484085828451498e-06,
+      9.860997124633286e-06,
+      0.006704149767756462,
+      0.9237621426582336,
+      0.06952235847711563
+    ],
+    "filenameCohort": "下載"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "下載 (8).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\下載 (8).jfif",
+    "sha256": "3120d67caa03bb51202d24dea5fb6b32289a74923cc7e05da898b3af733a8b45",
+    "size": [
+      225,
+      225
+    ],
+    "pixelHash": "013271093572a6fde912408a624c798a77a38bfa615d8679f3e6961149c20340",
+    "phash": "16899077393097476397",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/3120d67caa03bb51.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Outer",
+    "v8": "Outer",
+    "v7Scores": [
+      1.4108576579019427e-05,
+      1.0526501910135266e-06,
+      0.9813637733459473,
+      0.01792662777006626,
+      0.0006944729248061776
+    ],
+    "v8Scores": [
+      3.873076366289752e-06,
+      3.1272111300495453e-07,
+      0.9893323183059692,
+      0.01051018200814724,
+      0.0001534574548713863
+    ],
+    "filenameCohort": "下載"
+  },
+  {
+    "split": "test",
+    "folder": "毛衣",
+    "name": "下載 (9).jfif",
+    "path": "C:\\Users\\eric1\\Downloads\\test\\毛衣\\下載 (9).jfif",
+    "sha256": "1f69eb2482c537db38fe67f3f79224c35d63239738146e4692b5ae85308bc112",
+    "size": [
+      183,
+      275
+    ],
+    "pixelHash": "06c303e90b63377d279291056b48ef3c38e76203824d319d5b91eef39445d0c4",
+    "phash": "18370326157631436001",
+    "label": "Top",
+    "labelIndex": 3,
+    "category": "上衣",
+    "url": "/training/garment-v7-20261205/external/Top/1f69eb2482c537db.jfif",
+    "annotationSource": "previous human labels plus documented rule-v2 cardigan overrides",
+    "v7": "Accessory",
+    "v8": "Accessory",
+    "v7Scores": [
+      0.0007206262089312077,
+      5.5615684686927125e-05,
+      0.0012339509557932615,
+      0.07967793941497803,
+      0.9183118343353271
+    ],
+    "v8Scores": [
+      0.0028852892573922873,
+      0.00019044642976950854,
+      0.0001367935910820961,
+      0.09163037687540054,
+      0.9051570296287537
+    ],
+    "filenameCohort": "下載"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "images": 190,
+  "independentComponents": 140,
+  "splitCounts": {
+    "calibration": {
+      "Top": 13,
+      "Outer": 11,
+      "NonGarment": 7,
+      "MultiGarment": 11,
+      "Bottom": 14,
+      "Accessory": 15,
+      "Shoes": 11
+    },
+    "holdout": {
+      "Top": 17,
+      "Bottom": 16,
+      "Shoes": 19,
+      "Accessory": 15,
+      "MultiGarment": 9,
+      "NonGarment": 13,
+      "Outer": 19
+    }
+  },
+  "cohorts": {
+    "external-public": 117,
+    "untrained-contributor": 73
+  },
+  "labelReview": "assistant visual draft; independent human review pending",
+  "groupCrossings": 0,
+  "modelInferencePerformed": false,
+  "sealed": false,
+  "websiteModel": "v7",
+  "eligibleForBlindComparison": false
+}

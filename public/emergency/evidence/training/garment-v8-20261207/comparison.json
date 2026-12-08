@@ -1,0 +1,214 @@
+{
+  "validation": {
+    "count": 257,
+    "correct": 242,
+    "accuracy": 0.9416342412451362,
+    "macroF1": 0.940024268502109,
+    "perClass": [
+      {
+        "label": "Bottom",
+        "support": 117,
+        "correct": 111,
+        "predicted": 116,
+        "precision": 0.9568965517241379,
+        "recall": 0.9487179487179487,
+        "f1": 0.9527896995708154
+      },
+      {
+        "label": "Shoes",
+        "support": 14,
+        "correct": 13,
+        "predicted": 13,
+        "precision": 1,
+        "recall": 0.9285714285714286,
+        "f1": 0.962962962962963
+      },
+      {
+        "label": "Outer",
+        "support": 34,
+        "correct": 32,
+        "predicted": 35,
+        "precision": 0.9142857142857143,
+        "recall": 0.9411764705882353,
+        "f1": 0.9275362318840579
+      },
+      {
+        "label": "Top",
+        "support": 37,
+        "correct": 35,
+        "predicted": 39,
+        "precision": 0.8974358974358975,
+        "recall": 0.9459459459459459,
+        "f1": 0.9210526315789475
+      },
+      {
+        "label": "Accessory",
+        "support": 55,
+        "correct": 51,
+        "predicted": 54,
+        "precision": 0.9444444444444444,
+        "recall": 0.9272727272727272,
+        "f1": 0.9357798165137615
+      }
+    ]
+  },
+  "baselineValidation": {
+    "count": 257,
+    "correct": 237,
+    "accuracy": 0.9221789883268483,
+    "macroF1": 0.9167608571768474,
+    "perClass": [
+      {
+        "label": "Bottom",
+        "support": 117,
+        "correct": 108,
+        "predicted": 112,
+        "precision": 0.9642857142857143,
+        "recall": 0.9230769230769231,
+        "f1": 0.943231441048035
+      },
+      {
+        "label": "Shoes",
+        "support": 14,
+        "correct": 13,
+        "predicted": 13,
+        "precision": 1,
+        "recall": 0.9285714285714286,
+        "f1": 0.962962962962963
+      },
+      {
+        "label": "Outer",
+        "support": 34,
+        "correct": 29,
+        "predicted": 34,
+        "precision": 0.8529411764705882,
+        "recall": 0.8529411764705882,
+        "f1": 0.8529411764705882
+      },
+      {
+        "label": "Top",
+        "support": 37,
+        "correct": 36,
+        "predicted": 44,
+        "precision": 0.8181818181818182,
+        "recall": 0.972972972972973,
+        "f1": 0.8888888888888891
+      },
+      {
+        "label": "Accessory",
+        "support": 55,
+        "correct": 51,
+        "predicted": 54,
+        "precision": 0.9444444444444444,
+        "recall": 0.9272727272727272,
+        "f1": 0.9357798165137615
+      }
+    ]
+  },
+  "candidateRegression": {
+    "count": 101,
+    "correct": 79,
+    "accuracy": 0.7821782178217822,
+    "macroF1": 0.728030875758822,
+    "perClass": [
+      {
+        "label": "Bottom",
+        "support": 21,
+        "correct": 19,
+        "predicted": 22,
+        "precision": 0.8636363636363636,
+        "recall": 0.9047619047619048,
+        "f1": 0.8837209302325582
+      },
+      {
+        "label": "Shoes",
+        "support": 38,
+        "correct": 33,
+        "predicted": 33,
+        "precision": 1,
+        "recall": 0.868421052631579,
+        "f1": 0.9295774647887324
+      },
+      {
+        "label": "Outer",
+        "support": 14,
+        "correct": 11,
+        "predicted": 15,
+        "precision": 0.7333333333333333,
+        "recall": 0.7857142857142857,
+        "f1": 0.7586206896551724
+      },
+      {
+        "label": "Top",
+        "support": 22,
+        "correct": 10,
+        "predicted": 12,
+        "precision": 0.8333333333333334,
+        "recall": 0.45454545454545453,
+        "f1": 0.5882352941176471
+      },
+      {
+        "label": "Accessory",
+        "support": 6,
+        "correct": 6,
+        "predicted": 19,
+        "precision": 0.3157894736842105,
+        "recall": 1,
+        "f1": 0.4799999999999999
+      }
+    ]
+  },
+  "baselineRegression": {
+    "count": 101,
+    "correct": 81,
+    "accuracy": 0.801980198019802,
+    "macroF1": 0.7573303172814284,
+    "perClass": [
+      {
+        "label": "Bottom",
+        "support": 21,
+        "correct": 18,
+        "predicted": 20,
+        "precision": 0.9,
+        "recall": 0.8571428571428571,
+        "f1": 0.8780487804878048
+      },
+      {
+        "label": "Shoes",
+        "support": 38,
+        "correct": 33,
+        "predicted": 33,
+        "precision": 1,
+        "recall": 0.868421052631579,
+        "f1": 0.9295774647887324
+      },
+      {
+        "label": "Outer",
+        "support": 14,
+        "correct": 11,
+        "predicted": 13,
+        "precision": 0.8461538461538461,
+        "recall": 0.7857142857142857,
+        "f1": 0.8148148148148148
+      },
+      {
+        "label": "Top",
+        "support": 22,
+        "correct": 13,
+        "predicted": 16,
+        "precision": 0.8125,
+        "recall": 0.5909090909090909,
+        "f1": 0.6842105263157896
+      },
+      {
+        "label": "Accessory",
+        "support": 6,
+        "correct": 6,
+        "predicted": 19,
+        "precision": 0.3157894736842105,
+        "recall": 1,
+        "f1": 0.4799999999999999
+      }
+    ]
+  }
+}

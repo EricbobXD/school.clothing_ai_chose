@@ -1,0 +1,3727 @@
+{
+  "annotationVersion": "2.0.0",
+  "historicalResultsUnchanged": true,
+  "overrides": [
+    {
+      "sha256": "e31731bf73a05c8bb578fda4909610c0fd63c0eea58c74f2d1f6416f8221644e",
+      "name": "衣服6.png",
+      "source": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服6.png",
+      "oldLabel": "Shirt.default",
+      "newLabel": "Shirt.outside",
+      "newCategory": "外套",
+      "newSubtype": "針織外套",
+      "evidence": "Manual photo inspection: full front-opening knit cardigan; annotation rules v2",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "sha256": "c2c30d4c8d32be2b3a88f9c53802649608978d2a0ad576bbe7d7597bd01b5aaa",
+      "name": "衣服8.png",
+      "source": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服8.png",
+      "oldLabel": "Shirt.default",
+      "newLabel": "Shirt.outside",
+      "newCategory": "外套",
+      "newSubtype": "針織外套",
+      "evidence": "Manual photo inspection: full front-opening knit cardigan; annotation rules v2",
+      "reviewStatus": "confirmed"
+    },
+    {
+      "sha256": "396dc987329121a01c03aecf3abd6ffc2346a59299cb528edda970d8f05dcd68",
+      "name": "下載 (11).jfif",
+      "source": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (11).jfif",
+      "oldLabel": "Shirt.default",
+      "newLabel": "Shirt.outside",
+      "newCategory": "外套",
+      "newSubtype": "針織外套",
+      "evidence": "Manual photo inspection: full front-opening knit cardigan; annotation rules v2",
+      "reviewStatus": "confirmed"
+    }
+  ],
+  "records": [
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服1.png",
+      "name": "衣服1.png",
+      "folder": "上衣",
+      "sha256": "79a5e0b72d0172ceb216e6d9dfe0969b5f6bb99aa43e087a2f25a907b1d8d737",
+      "pixelHash": "d51c65011f95e5d633d6b7f35d9d774bc68abb95c3d96385d1fbc532df6a34e6",
+      "phash": "18413742218588422738",
+      "oldLabel": {
+        "name": "衣服1.png",
+        "category": "上衣",
+        "subtype": "T恤"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_40.jpg",
+          "Other.decoration"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_97.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_14.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "T恤",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/79a5e0b72d0172ce__衣服1.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服2.png",
+      "name": "衣服2.png",
+      "folder": "上衣",
+      "sha256": "384fe6b0ba5a4c6a92819db7c11e27a480a115b5771fa17ac9adb9c9e40e7371",
+      "pixelHash": "f613032651273735644b2bd0b83a8e72f405bc5e6d2041acb57c57947ed6fe2b",
+      "phash": "13275713175300499001",
+      "oldLabel": {
+        "name": "衣服2.png",
+        "category": "上衣",
+        "subtype": "背心"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_13.jpg",
+          "Pant.short"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_15.jpg",
+          "Pant.short"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_好醜的一些短褲樣本_261201_2.jpg",
+          "Pant.default"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "背心",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/384fe6b0ba5a4c6a__衣服2.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服3.png",
+      "name": "衣服3.png",
+      "folder": "上衣",
+      "sha256": "f44e9597f37752972e226b834ca5f269154ee17821b6eb9ecfda5ee2481424b3",
+      "pixelHash": "36b698dc548f56ff74d72ed5ccc6c26e7db7e9f1df09e4165b6685449b5a9506",
+      "phash": "18059862021083140751",
+      "oldLabel": {
+        "name": "衣服3.png",
+        "category": "上衣",
+        "subtype": "帽T／大學T"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_28.jpg",
+          "Pant.short"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_72.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_120.jpg",
+          "Pant.skirt"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "帽T／大學T",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/f44e9597f3775297__衣服3.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服4.png",
+      "name": "衣服4.png",
+      "folder": "上衣",
+      "sha256": "bec6daadd5203f8241bdcfe53454f6b48110d580717cf810c2971a540f3f904b",
+      "pixelHash": "0b1668f2d696867333835a059187e1e7efed1e54370766e5d96a93ba3060b31e",
+      "phash": "13449372769925121087",
+      "oldLabel": {
+        "name": "衣服4.png",
+        "category": "上衣",
+        "subtype": "帽T／大學T"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_55.jpg",
+          "Pant.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_1.jpg",
+          "Pant.short"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_130.jpg",
+          "Pant.skirt"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "帽T／大學T",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/bec6daadd5203f82__衣服4.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服5.png",
+      "name": "衣服5.png",
+      "folder": "上衣",
+      "sha256": "e24dd82c366c2e7d0f363693590ce4114ca0b766376dd2103e90ebd53ff80e7f",
+      "pixelHash": "44a379f26b02a947d3f18daa53d4e4f495ab9e511b1a678959151c5470038e49",
+      "phash": "15268378368904319152",
+      "oldLabel": {
+        "name": "衣服5.png",
+        "category": "上衣",
+        "subtype": "T恤"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_101.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_141.jpg",
+          "Pant.skirt"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_16.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "T恤",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/e24dd82c366c2e7d__衣服5.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服6.png",
+      "name": "衣服6.png",
+      "folder": "上衣",
+      "sha256": "e31731bf73a05c8bb578fda4909610c0fd63c0eea58c74f2d1f6416f8221644e",
+      "pixelHash": "b2446140dd0f3de06e1b9858c7c99de265a89e6d7a7e426bcfd6098773550a3e",
+      "phash": "12015329713138485704",
+      "oldLabel": {
+        "name": "衣服6.png",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_69.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_25.jpg",
+          "Pant.skirt"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_11.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "針織外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/e31731bf73a05c8b__衣服6.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服7.png",
+      "name": "衣服7.png",
+      "folder": "上衣",
+      "sha256": "5f0ee0ba9f24100eedf358361f5698d73aaa5ee53285fcc85e32d78fdb8e6d2b",
+      "pixelHash": "5fd211209b10c2690f849cca5eee423fbdde763d2a5021f78cbd24291d1a0a94",
+      "phash": "13052958771511740050",
+      "oldLabel": {
+        "name": "衣服7.png",
+        "category": "上衣",
+        "subtype": "其他上衣"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_35.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_3.jpg",
+          "Shose"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_135.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "其他上衣",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/5f0ee0ba9f24100e__衣服7.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服8.png",
+      "name": "衣服8.png",
+      "folder": "上衣",
+      "sha256": "c2c30d4c8d32be2b3a88f9c53802649608978d2a0ad576bbe7d7597bd01b5aaa",
+      "pixelHash": "017543b639a07ebc1607714959070401cb83a031291c8eb4fffc9250f06556c3",
+      "phash": "18332049170728321990",
+      "oldLabel": {
+        "name": "衣服8.png",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_29.jpg",
+          "Shose"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_98.jpg",
+          "Pant.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_28.jpg",
+          "Shose"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "針織外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/c2c30d4c8d32be2b__衣服8.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服9.png",
+      "name": "衣服9.png",
+      "folder": "上衣",
+      "sha256": "13c497a01e007e4131aa7cf6b1835d885176d332d31f1754d0ea0192831427f6",
+      "pixelHash": "5ff50f6b8c24d951dfa2375bb359f5752af91859f712baf1a05f0c5624b194f1",
+      "phash": "10529479766954536077",
+      "oldLabel": {
+        "name": "衣服9.png",
+        "category": "上衣",
+        "subtype": "T恤"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_8.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_9.jpg",
+          "Shirt.default"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_93.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "T恤",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/13c497a01e007e41__衣服9.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\上衣\\衣服10.png",
+      "name": "衣服10.png",
+      "folder": "上衣",
+      "sha256": "ee2a6a1ba853a4a5bcc1dfe8015eaf2b4f51264b2f6ff57aed677596a7e2a357",
+      "pixelHash": "5b886d2ff008b954adb19a52047a3f1c50ff29a3bec7cfd369348a0f7085f0d6",
+      "phash": "14995661848692995582",
+      "oldLabel": {
+        "name": "衣服10.png",
+        "category": "上衣",
+        "subtype": "T恤"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_2.jpg",
+          "Shirt.default"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_6.jpg",
+          "Other.decoration"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_36.jpg",
+          "Pant.default"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "T恤",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/ee2a6a1ba853a4a5__衣服10.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\外套\\images (1).jfif",
+      "name": "images (1).jfif",
+      "folder": "外套",
+      "sha256": "85943700917bcc499e80c7bdbdcf0a0a52364673d231b5d42c610009c5d8f5a3",
+      "pixelHash": "3954999f788a46fbe165b3f51a208d47be2f7ca28af67431d61438a7eedc4a07",
+      "phash": "16494041352691606684",
+      "oldLabel": {
+        "name": "images (1).jfif",
+        "category": "外套",
+        "subtype": "其他外套"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_75.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_106.jpg",
+          "Pant.skirt"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_38.jpg",
+          "Shose"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "其他外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/85943700917bcc49__images (1).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\外套\\images (2).jfif",
+      "name": "images (2).jfif",
+      "folder": "外套",
+      "sha256": "b6468265838b3614c63b4e954cde10e7911512cf3a01d0702c609e318b02783e",
+      "pixelHash": "29c0164db7dc873a7034928519e585a979d82b250b4d8e53c87f6a34a4734daa",
+      "phash": "16494322828469419204",
+      "oldLabel": {
+        "name": "images (2).jfif",
+        "category": "外套",
+        "subtype": "其他外套"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          10,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_38.jpg",
+          "Shose"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_50.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_115.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "其他外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/b6468265838b3614__images (2).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\外套\\images (4).jfif",
+      "name": "images (4).jfif",
+      "folder": "外套",
+      "sha256": "150ddbfee126b2f2b4a031405d9c4a2fdff752b7aaf4ab6ef67787b4409fa180",
+      "pixelHash": "7f21ff7c1fdf996d41f182def53251893fc5ddbaa900fe9bc084649207a14d6a",
+      "phash": "12795503687828229734",
+      "oldLabel": {
+        "name": "images (4).jfif",
+        "category": "外套",
+        "subtype": "其他外套"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_16.jpg",
+          "Shirt.outside"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_鞋子更新版_261201_5.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_36.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "其他外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/150ddbfee126b2f2__images (4).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\外套\\images.jfif",
+      "name": "images.jfif",
+      "folder": "外套",
+      "sha256": "58111ff7cc9337bdd99469c7be772a45bb230d10f2b830feba0d382a0fcc97e3",
+      "pixelHash": "9d1fdee92063b50a5f69e150ca85cbfde3aec7d558dbdb308a70115e8bf6a5cb",
+      "phash": "16840812931828128537",
+      "oldLabel": {
+        "name": "images.jfif",
+        "category": "外套",
+        "subtype": "其他外套"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_149.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_23.jpg",
+          "Pant.short"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_46.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "其他外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/58111ff7cc9337bd__images.jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\外套\\下載 (1).jfif",
+      "name": "下載 (1).jfif",
+      "folder": "外套",
+      "sha256": "1b177f3ac849a60a11c959b3e70ec327c691b2ad56f2177aecb90f5e30668be3",
+      "pixelHash": "0bd19453d260090bb194e013f316bd5107f23594a5357af49ce6a00830238a74",
+      "phash": "12724853739434315723",
+      "oldLabel": {
+        "name": "下載 (1).jfif",
+        "category": "外套",
+        "subtype": "其他外套"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_7.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_68.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_72.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "其他外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/1b177f3ac849a60a__下載 (1).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\外套\\下載 (2).jfif",
+      "name": "下載 (2).jfif",
+      "folder": "外套",
+      "sha256": "c2bbdc592a6a0b72b895ccdf90ea18ae4ff8e3a6137bcce5a65c4f3aa1bee2ea",
+      "pixelHash": "40909cf1de8af9b8c30dcb96e1fd3d34a3f523c5027ceb6abd59c16067ee3b49",
+      "phash": "13729099342105117750",
+      "oldLabel": {
+        "name": "下載 (2).jfif",
+        "category": "外套",
+        "subtype": "其他外套"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_22.jpg",
+          "Pant.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_58.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_58.jpg",
+          "Pant.default"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "其他外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/c2bbdc592a6a0b72__下載 (2).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\外套\\下載 (3).jfif",
+      "name": "下載 (3).jfif",
+      "folder": "外套",
+      "sha256": "2a8dac2fd5a1bcddcb232f70a2621cbcd345a4598d356fbf637869fb61081ae8",
+      "pixelHash": "4e7bd1039569953e69e04087051bf25e3ddd8bbc7322245c655e716ec1f92816",
+      "phash": "18132004586285547595",
+      "oldLabel": {
+        "name": "下載 (3).jfif",
+        "category": "外套",
+        "subtype": "羽絨／鋪棉"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_113.jpg",
+          "Shirt.outside"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_115.jpg",
+          "Shirt.outside"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_28.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "羽絨／鋪棉",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/2a8dac2fd5a1bcdd__下載 (3).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\外套\\下載 (4).jfif",
+      "name": "下載 (4).jfif",
+      "folder": "外套",
+      "sha256": "6199116bee22ee9ec2a87455f0635c9873e4a873434807b709ef4da98cf82208",
+      "pixelHash": "225204fcdcc40034b39f8f317f24930f0b9031ec15aca0d1a6b3d8f2962aa3ea",
+      "phash": "12948854001711680864",
+      "oldLabel": {
+        "name": "下載 (4).jfif",
+        "category": "外套",
+        "subtype": "其他外套"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_36.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_113.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_115.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "其他外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/6199116bee22ee9e__下載 (4).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\外套\\下載 (5).jfif",
+      "name": "下載 (5).jfif",
+      "folder": "外套",
+      "sha256": "464ef829186eddd2d19b7b2ba1194432a5ad404859e65101ab255cbd2186f1f7",
+      "pixelHash": "03f45c3c2cb780286df24fe8ce4cf08298736511deb4bc7b1637626d17c60039",
+      "phash": "16254496252702281518",
+      "oldLabel": {
+        "name": "下載 (5).jfif",
+        "category": "外套",
+        "subtype": "其他外套"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_74.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_122.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_36.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "其他外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/464ef829186eddd2__下載 (5).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\帽子\\帽子1.png",
+      "name": "帽子1.png",
+      "folder": "帽子",
+      "sha256": "a16256b1e546a56cecc1c1389b645136e4589a6d259c1eca8e29b48c4abf32ba",
+      "pixelHash": "3dee3179b133f233cb0bfcf29a934593328aedb0d724333f2bfefa198056b5aa",
+      "phash": "16915965901308615203",
+      "oldLabel": {
+        "name": "帽子1.png",
+        "category": "配件",
+        "subtype": "帽子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_127.jpg",
+          "Pant.skirt"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_118.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_117.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "配件",
+      "subtype": "帽子",
+      "label": "Other.decoration",
+      "labelIndex": 6,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Other.decoration/a16256b1e546a56c__帽子1.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\帽子\\帽子2.png",
+      "name": "帽子2.png",
+      "folder": "帽子",
+      "sha256": "43557f51995ed7ddbe522be18739daca9719940f7229dadf117cf2f9d089cf79",
+      "pixelHash": "961c56efe2670571520647bdbbb71046e076f84db0dfc94ac796394db83461cf",
+      "phash": "16917091534861232421",
+      "oldLabel": {
+        "name": "帽子2.png",
+        "category": "配件",
+        "subtype": "帽子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_117.jpg",
+          "Shirt.outside"
+        ],
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_72.jpg",
+          "Shirt.outside"
+        ],
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_43.jpg",
+          "Shose"
+        ]
+      ],
+      "category": "配件",
+      "subtype": "帽子",
+      "label": "Other.decoration",
+      "labelIndex": 6,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Other.decoration/43557f51995ed7dd__帽子2.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\帽子\\帽子3.png",
+      "name": "帽子3.png",
+      "folder": "帽子",
+      "sha256": "7ffb28e1977186a9b7359c25965dd068bb071a92acecc9563a91fb2e5f7bac64",
+      "pixelHash": "bc13c0f0808f9bd32c1df6dae1ccc58b5b14371b5d8faa2dda18318cc894c0e1",
+      "phash": "17628663179289677464",
+      "oldLabel": {
+        "name": "帽子3.png",
+        "category": "配件",
+        "subtype": "帽子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_32.jpg",
+          "Pant.skirt"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_202.jpg",
+          "Pant.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_53.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "配件",
+      "subtype": "帽子",
+      "label": "Other.decoration",
+      "labelIndex": 6,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Other.decoration/7ffb28e1977186a9__帽子3.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\帽子\\帽子4.png",
+      "name": "帽子4.png",
+      "folder": "帽子",
+      "sha256": "d88f1fd401a1e95f01a30a259691a423c55a243f192843ce5a750e40cab74b70",
+      "pixelHash": "b01fa53e8ec7bbea2342f2f2ac4a2f2adebb55a4a12f46440e6c1d10108d0fe9",
+      "phash": "16903563211559244902",
+      "oldLabel": {
+        "name": "帽子4.png",
+        "category": "配件",
+        "subtype": "帽子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_118.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_57.jpg",
+          "Pant.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_58.jpg",
+          "Pant.default"
+        ]
+      ],
+      "category": "配件",
+      "subtype": "帽子",
+      "label": "Other.decoration",
+      "labelIndex": 6,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Other.decoration/d88f1fd401a1e95f__帽子4.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\帽子\\帽子5.png",
+      "name": "帽子5.png",
+      "folder": "帽子",
+      "sha256": "67a86e2a60264201b8957cc4fb901ad2abc35370a771941a72ab3b024e7f1a5d",
+      "pixelHash": "f5e2bc6e931d3ad9d827dff0de8c657ebfb4e1e358aaf8414f06e94cf4bcf532",
+      "phash": "16827575275893851496",
+      "oldLabel": {
+        "name": "帽子5.png",
+        "category": "配件",
+        "subtype": "帽子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_84.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_70.jpg",
+          "Pant.skirt"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_7.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "配件",
+      "subtype": "帽子",
+      "label": "Other.decoration",
+      "labelIndex": 6,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Other.decoration/67a86e2a60264201__帽子5.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\帽子\\帽子6.png",
+      "name": "帽子6.png",
+      "folder": "帽子",
+      "sha256": "0d15432f6523bcc221655aba38eccb5655b790a69306f656d527736b62656ae7",
+      "pixelHash": "16a05dffd5526c5219fdf6b3ccb21276f217740cb1170fa19d026648ea4b2555",
+      "phash": "18340769126343597428",
+      "oldLabel": {
+        "name": "帽子6.png",
+        "category": "配件",
+        "subtype": "帽子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_85.jpg",
+          "Other.decoration"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_113.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_52.jpg",
+          "Pant.skirt"
+        ]
+      ],
+      "category": "配件",
+      "subtype": "帽子",
+      "label": "Other.decoration",
+      "labelIndex": 6,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Other.decoration/0d15432f6523bcc2__帽子6.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\images (3).jfif",
+      "name": "images (3).jfif",
+      "folder": "毛衣",
+      "sha256": "3add935a355c6518521bac22f2efa9a36f6d8463433fff1dc3ef43c9be8c7a11",
+      "pixelHash": "2caba04328cdcd95a84b7e43c60cbd482b511c59629b3df72311af3c9d3967ae",
+      "phash": "16852618371099879342",
+      "oldLabel": {
+        "name": "images (3).jfif",
+        "category": "外套",
+        "subtype": "羽絨／鋪棉"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_103.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_67.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_80.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "羽絨／鋪棉",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/3add935a355c6518__images (3).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\images (5).jfif",
+      "name": "images (5).jfif",
+      "folder": "毛衣",
+      "sha256": "182bfd23b91f6987f16c23e9a7a150d29f534ef6ef2f82b4a0a2eab9ff286131",
+      "pixelHash": "45f273d60bb87f03163b17dfe646f5f19bb87e61f0947973794feeafecc7a0f9",
+      "phash": "16831789480618334245",
+      "oldLabel": {
+        "name": "images (5).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_103.jpg",
+          "Shirt.outside"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_44.jpg",
+          "Shirt.outside"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_118.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/182bfd23b91f6987__images (5).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\images (6).jfif",
+      "name": "images (6).jfif",
+      "folder": "毛衣",
+      "sha256": "aa1e62617a9fddcbd96fe947ed1746f284aaa36d481a334498196feedd0ffc16",
+      "pixelHash": "da402211c4ffc8dad3658f3b4d69d71f3a5e8dd9534e12739c5080c9381e6055",
+      "phash": "12660973218543947546",
+      "oldLabel": {
+        "name": "images (6).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM__261201_1.jpg",
+          "Pant.short"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_150.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_113.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/aa1e62617a9fddcb__images (6).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\images (7).jfif",
+      "name": "images (7).jfif",
+      "folder": "毛衣",
+      "sha256": "9844cfd399741428fbcdad0d0499093a1efff1b871d6948606fba50e1baaa3a1",
+      "pixelHash": "b0728b0db754f0491fc644c479716d6658bb5f5d2193e75095896e94c4047563",
+      "phash": "16744831184543846558",
+      "oldLabel": {
+        "name": "images (7).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_23.jpg",
+          "Pant.short"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_127.jpg",
+          "Pant.skirt"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_63.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/9844cfd399741428__images (7).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\images (8).jfif",
+      "name": "images (8).jfif",
+      "folder": "毛衣",
+      "sha256": "0a6d1869950897ee701b7fdb98a148364718ca1e81786466f8f2979e206a18e4",
+      "pixelHash": "863da8d686cac33aee3e1e6822a74f3fbf42bd89d99fccf9d80a6e95cdcaf6c9",
+      "phash": "16367531063831580983",
+      "oldLabel": {
+        "name": "images (8).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_142.jpg",
+          "Pant.skirt"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_56.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_68.jpg",
+          "Pant.default"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/0a6d1869950897ee__images (8).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (6).jfif",
+      "name": "下載 (6).jfif",
+      "folder": "毛衣",
+      "sha256": "8380d9855e851426990cad094ed2c4b9b7c7fb6ea2eeff993abaf0007441fb1d",
+      "pixelHash": "61767a0493dd162a903e39ef68bb24b10e3b417d1d18cd982fb43b27a757d78a",
+      "phash": "13597723297392676516",
+      "oldLabel": {
+        "name": "下載 (6).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          10,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_36.jpg",
+          "Pant.skirt"
+        ],
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_好醜的一些短褲樣本_261201_14.jpg",
+          "Pant.short"
+        ],
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_80.jpg",
+          "Pant.skirt"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/8380d9855e851426__下載 (6).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (7).jfif",
+      "name": "下載 (7).jfif",
+      "folder": "毛衣",
+      "sha256": "a7bcca2bc949d5dc56141c339e0dd5eedc76650cf55b44d34c6f330c6b1575a0",
+      "pixelHash": "0e1ff5b67e33c195df54dcb8f7fd7c13b4e67869bb547b2fff8813a489dd30c3",
+      "phash": "18131919116372028772",
+      "oldLabel": {
+        "name": "下載 (7).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          10,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_71.jpg",
+          "Shirt.outside"
+        ],
+        [
+          10,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_75.jpg",
+          "Shirt.outside"
+        ],
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_70.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/a7bcca2bc949d5dc__下載 (7).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (8).jfif",
+      "name": "下載 (8).jfif",
+      "folder": "毛衣",
+      "sha256": "3120d67caa03bb51202d24dea5fb6b32289a74923cc7e05da898b3af733a8b45",
+      "pixelHash": "013271093572a6fde912408a624c798a77a38bfa615d8679f3e6961149c20340",
+      "phash": "16899077393097476397",
+      "oldLabel": {
+        "name": "下載 (8).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_20.jpg",
+          "Pant.skirt"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_115.jpg",
+          "Shirt.outside"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_48.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/3120d67caa03bb51__下載 (8).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (9).jfif",
+      "name": "下載 (9).jfif",
+      "folder": "毛衣",
+      "sha256": "1f69eb2482c537db38fe67f3f79224c35d63239738146e4692b5ae85308bc112",
+      "pixelHash": "06c303e90b63377d279291056b48ef3c38e76203824d319d5b91eef39445d0c4",
+      "phash": "18370326157631436001",
+      "oldLabel": {
+        "name": "下載 (9).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_64.jpg",
+          "Pant.skirt"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_92.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_21.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/1f69eb2482c537db__下載 (9).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (10).jfif",
+      "name": "下載 (10).jfif",
+      "folder": "毛衣",
+      "sha256": "5b558253298fbb6886dbe5af5a7ea2ae203f674337c99d7c4e073380e357bdb1",
+      "pixelHash": "e789bc3516f9858bc00954c54e4e2ab185188e34b3f590cb9f7f1abe3652a475",
+      "phash": "16908085657504285033",
+      "oldLabel": {
+        "name": "下載 (10).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          10,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_77.jpg",
+          "Pant.skirt"
+        ],
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_115.jpg",
+          "Shirt.outside"
+        ],
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_28.jpg",
+          "Pant.short"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/5b558253298fbb68__下載 (10).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (11).jfif",
+      "name": "下載 (11).jfif",
+      "folder": "毛衣",
+      "sha256": "396dc987329121a01c03aecf3abd6ffc2346a59299cb528edda970d8f05dcd68",
+      "pixelHash": "f4ddb82d421e130cb271c30fee86226916f905fb805d06ec22987df08a8c007e",
+      "phash": "17915836289239602313",
+      "oldLabel": {
+        "name": "下載 (11).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_39.jpg",
+          "Pant.skirt"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_119.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_19.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "針織外套",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/396dc987329121a0__下載 (11).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (12).jfif",
+      "name": "下載 (12).jfif",
+      "folder": "毛衣",
+      "sha256": "ea34286e56004ca613eb92f9fbff2ffd4cdce2c54ad58a967da92da575ed0dcf",
+      "pixelHash": "97a974c3016196e6797fda3ada5b47019609f8aa0e3be248b5b66d25e13caf8d",
+      "phash": "16831805973106236041",
+      "oldLabel": {
+        "name": "下載 (12).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_118.jpg",
+          "Shirt.outside"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_47.jpg",
+          "Shirt.outside"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_47.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/ea34286e56004ca6__下載 (12).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (13).jfif",
+      "name": "下載 (13).jfif",
+      "folder": "毛衣",
+      "sha256": "ba742983cd7581bec368535ac081f76cc1ef03a0de371c3f77e2231971edcf50",
+      "pixelHash": "7ccb9c1031be08cd73c62c2750053dc1dc3e6f8b350ae3d97bb15801ab4f0305",
+      "phash": "18053292517041210190",
+      "oldLabel": {
+        "name": "下載 (13).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_79.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_68.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_92.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/ba742983cd7581be__下載 (13).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (14).jfif",
+      "name": "下載 (14).jfif",
+      "folder": "毛衣",
+      "sha256": "c71e432b28e760266d12e058d91099e01869bbcc9683935b2dd70f5ab40c0f2a",
+      "pixelHash": "27deb8b959610bc7f2a20fb51149a87c60c5053585778c81c46da633edfa85e4",
+      "phash": "16912304419818858893",
+      "oldLabel": {
+        "name": "下載 (14).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_好醜的一些短褲樣本_261201_1.jpg",
+          "Pant.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_65.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_87.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/c71e432b28e76026__下載 (14).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (15).jfif",
+      "name": "下載 (15).jfif",
+      "folder": "毛衣",
+      "sha256": "7cfef10e1f0a2563b822e4f35e42ed0ffb9d58a06d793bd8c9dad69c1dd831bd",
+      "pixelHash": "9dbafc8b7f414ae0ca0b1a9dbec0b8290af78f11c98a40164a10ac4f4c965ba5",
+      "phash": "12450978684834970771",
+      "oldLabel": {
+        "name": "下載 (15).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_111.jpg",
+          "Pant.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_46.jpg",
+          "Shose"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_5.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/7cfef10e1f0a2563__下載 (15).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載 (16).jfif",
+      "name": "下載 (16).jfif",
+      "folder": "毛衣",
+      "sha256": "03a7c6f1a388760bf0915b04be6ce3cde8a50fe6020e4620034de717ebe96c3b",
+      "pixelHash": "82616f7514a6e7ec4423faa65fb7bb97f72b89c937421ff53cd59064116335d4",
+      "phash": "13669764537070109195",
+      "oldLabel": {
+        "name": "下載 (16).jfif",
+        "category": "上衣",
+        "subtype": "針織衫"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          10,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_47.jpg",
+          "Shirt.default"
+        ],
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_好醜的一些短褲樣本_261201_18.jpg",
+          "Pant.short"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_150.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "上衣",
+      "subtype": "針織衫",
+      "label": "Shirt.default",
+      "labelIndex": 5,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.default/03a7c6f1a388760b__下載 (16).jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\毛衣\\下載.jfif",
+      "name": "下載.jfif",
+      "folder": "毛衣",
+      "sha256": "a088748ff8488006f03f96bdf4db799ed30f36615e014fb93f957defe4eafab5",
+      "pixelHash": "48c5c177c0042c09fc17e12372d06145246e00f1ba2a39461b48c7a9cb6b60c2",
+      "phash": "13758989506968563939",
+      "oldLabel": {
+        "name": "下載.jfif",
+        "category": "外套",
+        "subtype": "羽絨／鋪棉"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_117.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_92.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_84.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "外套",
+      "subtype": "羽絨／鋪棉",
+      "label": "Shirt.outside",
+      "labelIndex": 4,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Shirt.outside/a088748ff8488006__下載.jfif",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\裙子\\裙子1.png",
+      "name": "裙子1.png",
+      "folder": "裙子",
+      "sha256": "3a15eaa2a605f2608a5a5a7a3942a6253b517b4824ec2885bacdb846e8aaccd1",
+      "pixelHash": "7c748606513ec1a685c9e05a4f6c0b34ef61ea874290f5ab003689d8916359e3",
+      "phash": "17916307914318440552",
+      "oldLabel": {
+        "name": "裙子1.png",
+        "category": "下身",
+        "subtype": "裙子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_114.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_53.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_65.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "裙子",
+      "label": "Pant.skirt",
+      "labelIndex": 2,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.skirt/3a15eaa2a605f260__裙子1.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\裙子\\裙子2.png",
+      "name": "裙子2.png",
+      "folder": "裙子",
+      "sha256": "ca367b98c9b624ff45ef75d7fb65b3e4e78a2f66d32a031594959ec3a944e5d4",
+      "pixelHash": "15ad678607ee1c9b7c55051a314ec3bb250a49cf07837f925f1cd09ae426ced1",
+      "phash": "17126404675398523922",
+      "oldLabel": {
+        "name": "裙子2.png",
+        "category": "下身",
+        "subtype": "裙子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_7.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_91.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_53.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "裙子",
+      "label": "Pant.skirt",
+      "labelIndex": 2,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.skirt/ca367b98c9b624ff__裙子2.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\裙子\\裙子3.png",
+      "name": "裙子3.png",
+      "folder": "裙子",
+      "sha256": "31fd4d8e33f21f36007347a6f16d7ec3739d835c3618f3c6b9e398a68ab56f84",
+      "pixelHash": "7282c28f89cc03c6ccf66509fdb8ace9fc79e0d1d302a3c6d08ce236369058a7",
+      "phash": "13006299026148673883",
+      "oldLabel": {
+        "name": "裙子3.png",
+        "category": "下身",
+        "subtype": "裙子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_67.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_123.jpg",
+          "Pant.skirt"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_175.jpg",
+          "Pant.default"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "裙子",
+      "label": "Pant.skirt",
+      "labelIndex": 2,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.skirt/31fd4d8e33f21f36__裙子3.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\裙子\\裙子4.png",
+      "name": "裙子4.png",
+      "folder": "裙子",
+      "sha256": "2c4f1c95a138d6bb5fde9ff9d24e59a1e4163900e03ca910d6644356f3217d56",
+      "pixelHash": "3a5e993615d15c4685c9b25bde4d0c50029a91333aab76d4fbe65f1dd3452dd6",
+      "phash": "12588915877893627651",
+      "oldLabel": {
+        "name": "裙子4.png",
+        "category": "下身",
+        "subtype": "裙子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM__261201_1.jpg",
+          "Pant.short"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_191.jpg",
+          "Pant.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_150.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "裙子",
+      "label": "Pant.skirt",
+      "labelIndex": 2,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.skirt/2c4f1c95a138d6bb__裙子4.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\裙子\\裙子5.png",
+      "name": "裙子5.png",
+      "folder": "裙子",
+      "sha256": "179c86b345e7db7a717c0a29c4f21b9f864c11982cfec192a3e8c080a96f5eb4",
+      "pixelHash": "3ba4fcd13ca2134cffe1c05129ab9f29de4c2c06b65f0be4b41777be807c959d",
+      "phash": "17893479177805589971",
+      "oldLabel": {
+        "name": "裙子5.png",
+        "category": "下身",
+        "subtype": "裙子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_63.jpg",
+          "Pant.skirt"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_鞋子更新版_261201_4.jpg",
+          "Shirt.outside"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_10.jpg",
+          "Pant.short"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "裙子",
+      "label": "Pant.skirt",
+      "labelIndex": 2,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.skirt/179c86b345e7db7a__裙子5.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\裙子\\裙子6.png",
+      "name": "裙子6.png",
+      "folder": "裙子",
+      "sha256": "c61ecfb0d9c777b4812a51646fb987c531b12253455a353f8b2cec7fb26ddb03",
+      "pixelHash": "52c1c4d84846bd1a65cb988a829f31d606de3f6e2372a10f88eca02935844832",
+      "phash": "10007887692944583878",
+      "oldLabel": {
+        "name": "裙子6.png",
+        "category": "下身",
+        "subtype": "裙子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_41.jpg",
+          "Pant.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_56.jpg",
+          "Pant.default"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_114.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "裙子",
+      "label": "Pant.skirt",
+      "labelIndex": 2,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.skirt/c61ecfb0d9c777b4__裙子6.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\裙子\\裙子7.png",
+      "name": "裙子7.png",
+      "folder": "裙子",
+      "sha256": "257515037200f80d8cfb3e7780c5f8b94343892bbb2e47780c1ce9601aa39aff",
+      "pixelHash": "722b726b432f9620ceb0e270a578c30dffe5e12ca7df7bbdf5a140e4f1961977",
+      "phash": "13830765865774076475",
+      "oldLabel": {
+        "name": "裙子7.png",
+        "category": "下身",
+        "subtype": "裙子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          10,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_1.jpg",
+          "Pant.short"
+        ],
+        [
+          10,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_112.jpg",
+          "Pant.skirt"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_150.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "裙子",
+      "label": "Pant.skirt",
+      "labelIndex": 2,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.skirt/257515037200f80d__裙子7.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\裙子\\裙子8.png",
+      "name": "裙子8.png",
+      "folder": "裙子",
+      "sha256": "ece89c2935ef1de12e6fa2ffbad94985116a7225f196cfd962b01197aaf71fe1",
+      "pixelHash": "5caeaf0cefeb143a5e34bf2213b91c0c76628da18f07b668cae8a7424ed3829a",
+      "phash": "13703847201972447628",
+      "oldLabel": {
+        "name": "裙子8.png",
+        "category": "下身",
+        "subtype": "裙子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_6.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_159.jpg",
+          "Pant.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_129.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "裙子",
+      "label": "Pant.skirt",
+      "labelIndex": 2,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.skirt/ece89c2935ef1de1__裙子8.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\裙子\\裙子9.png",
+      "name": "裙子9.png",
+      "folder": "裙子",
+      "sha256": "2e35c60d2d0375d4b9a68ec4ec1fc8c98f89c17f584bc1cd421aa2bafd36b66f",
+      "pixelHash": "8565572bc6a397fffccd1310ef70f53c2f1f88f2b93cebf959f3bb01a6c7a7dd",
+      "phash": "16932889484109193310",
+      "oldLabel": {
+        "name": "裙子9.png",
+        "category": "下身",
+        "subtype": "裙子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_121.jpg",
+          "Pant.skirt"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_118.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_87.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "裙子",
+      "label": "Pant.skirt",
+      "labelIndex": 2,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.skirt/2e35c60d2d0375d4__裙子9.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\裙子\\裙子10.png",
+      "name": "裙子10.png",
+      "folder": "裙子",
+      "sha256": "fc44d1a9f58cd40abe8bdc1eee4b12302c92d94e16970eef62fdcbec14595b3b",
+      "pixelHash": "286b30317258e65ea17c057f21a5ab1b5eed3a25d4566363b67f13114d1e7e19",
+      "phash": "18146187653262485690",
+      "oldLabel": {
+        "name": "裙子10.png",
+        "category": "下身",
+        "subtype": "裙子"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_197.jpg",
+          "Pant.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_16.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_126.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "裙子",
+      "label": "Pant.skirt",
+      "labelIndex": 2,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.skirt/fc44d1a9f58cd40a__裙子10.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子1.png",
+      "name": "褲子1.png",
+      "folder": "褲子",
+      "sha256": "71bea9fa91ff8fa0e7f61f2e6cf3673e908e59120d0a80afb36498fa8450e0ae",
+      "pixelHash": "f7b87720caff63d1fec4fac8a072f7071737973265d3a543f8e0aad3c1aa68e7",
+      "phash": "12732743964754234156",
+      "oldLabel": {
+        "name": "褲子1.png",
+        "category": "下身",
+        "subtype": "長褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_36.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_72.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_87.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "長褲",
+      "label": "Pant.default",
+      "labelIndex": 1,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.default/71bea9fa91ff8fa0__褲子1.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子2.png",
+      "name": "褲子2.png",
+      "folder": "褲子",
+      "sha256": "022fc5f0801a1f95619f46a42c915eb7d94937aa5914bb486683153243b293a4",
+      "pixelHash": "6e3c19a8b2025ada9301b5bbe22ff79de9ea02991e770452280f28047896f456",
+      "phash": "9793636061918662586",
+      "oldLabel": {
+        "name": "褲子2.png",
+        "category": "下身",
+        "subtype": "長褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_105.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_73.jpg",
+          "Other.decoration"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_7.jpg",
+          "Pant.short"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "長褲",
+      "label": "Pant.default",
+      "labelIndex": 1,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.default/022fc5f0801a1f95__褲子2.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子3.png",
+      "name": "褲子3.png",
+      "folder": "褲子",
+      "sha256": "12612555089dfd48d4f0047557774b3541b2a5e4d6a825d8ba3d37b3dc0bbf2b",
+      "pixelHash": "b32264a0f99cd5fcea348697e5dbd95e94e2f52996df437fe26832ce54b24c3d",
+      "phash": "9268820415337667958",
+      "oldLabel": {
+        "name": "褲子3.png",
+        "category": "下身",
+        "subtype": "長褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_9.jpg",
+          "Pant.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_87.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_10.jpg",
+          "Pant.skirt"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "長褲",
+      "label": "Pant.default",
+      "labelIndex": 1,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.default/12612555089dfd48__褲子3.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子4.png",
+      "name": "褲子4.png",
+      "folder": "褲子",
+      "sha256": "01a12c7af071e6b7f5bce9eb0b24d4456f42c6e0429bd7c5537ae5281a0206bc",
+      "pixelHash": "ac13496825624bd6a333964f52eb43dfdf6ca94150affc6186697e14ec84b814",
+      "phash": "13839608926039555533",
+      "oldLabel": {
+        "name": "褲子4.png",
+        "category": "下身",
+        "subtype": "短褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_35.jpg",
+          "Pant.skirt"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_53.jpg",
+          "Pant.skirt"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_83.jpg",
+          "Pant.skirt"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "短褲",
+      "label": "Pant.short",
+      "labelIndex": 0,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.short/01a12c7af071e6b7__褲子4.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子5.png",
+      "name": "褲子5.png",
+      "folder": "褲子",
+      "sha256": "88cf1ec19a4854e40dcdba75dda84ba6eea9522af9f0ad11b6763a428af059df",
+      "pixelHash": "6ab344e8149c17aac38f40f065b6015e521a6562b3060241f7c6d131b6a47725",
+      "phash": "17937364878722729653",
+      "oldLabel": {
+        "name": "褲子5.png",
+        "category": "下身",
+        "subtype": "長褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_199.jpg",
+          "Pant.default"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_125.jpg",
+          "Shirt.default"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_126.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "長褲",
+      "label": "Pant.default",
+      "labelIndex": 1,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.default/88cf1ec19a4854e4__褲子5.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子6.png",
+      "name": "褲子6.png",
+      "folder": "褲子",
+      "sha256": "176027f5c5040d5ac0115830487b4d379e8069e3c5cf88bae96d29bf93973bb2",
+      "pixelHash": "5d42cb09b6cbd70ee3acfc6e55d2a3e8f60bcce145b798339a5bb66c7a308898",
+      "phash": "12553175995527108802",
+      "oldLabel": {
+        "name": "褲子6.png",
+        "category": "下身",
+        "subtype": "長褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_63.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_119.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_193.jpg",
+          "Pant.default"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "長褲",
+      "label": "Pant.default",
+      "labelIndex": 1,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.default/176027f5c5040d5a__褲子6.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子7.png",
+      "name": "褲子7.png",
+      "folder": "褲子",
+      "sha256": "9ebf665b37a6c552ed4e282629dbbceac580b70156733bcb150d7a244f329415",
+      "pixelHash": "c82b1da31daaa97f7c6904b93316a4a4004f9988906672ba849d901a46b8c22d",
+      "phash": "12579303627738537463",
+      "oldLabel": {
+        "name": "褲子7.png",
+        "category": "下身",
+        "subtype": "短褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_49.jpg",
+          "Shirt.outside"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_112.jpg",
+          "Shirt.outside"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_70.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "短褲",
+      "label": "Pant.short",
+      "labelIndex": 0,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.short/9ebf665b37a6c552__褲子7.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子8.png",
+      "name": "褲子8.png",
+      "folder": "褲子",
+      "sha256": "05a5e4dd748f9e5ab78b495d4a6160b0e611e8a5fb3cf6254b61b4108ed95fb2",
+      "pixelHash": "5a23ea88dd03dfad62d946fde35d29ad9845ed3ba455959494389f9813d417ad",
+      "phash": "13758923848153729674",
+      "oldLabel": {
+        "name": "褲子8.png",
+        "category": "下身",
+        "subtype": "短褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_118.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_118.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_75.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "短褲",
+      "label": "Pant.short",
+      "labelIndex": 0,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.short/05a5e4dd748f9e5a__褲子8.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子9.png",
+      "name": "褲子9.png",
+      "folder": "褲子",
+      "sha256": "8937e0f755cea3d8156cb4b77fade6e9c8956ce61764c785e0449e33d015fa7d",
+      "pixelHash": "b7d2978b9d6f83d59a4c659ee6c7c0384a651e977495c4bce5a6d2e2b8bb4385",
+      "phash": "13764731296274556289",
+      "oldLabel": {
+        "name": "褲子9.png",
+        "category": "下身",
+        "subtype": "短褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_58.jpg",
+          "Other.decoration"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_1.jpg",
+          "Pant.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_5.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "短褲",
+      "label": "Pant.short",
+      "labelIndex": 0,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.short/8937e0f755cea3d8__褲子9.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子10.png",
+      "name": "褲子10.png",
+      "folder": "褲子",
+      "sha256": "a0700f05b3d2e2e667490f33c6b3ab66f282360b73fa71710b243fbe7bce10e0",
+      "pixelHash": "1498c0cfcb96a09af5827e8e0c1fdd304bf99c64f2cd7dec6d7d246505c9e071",
+      "phash": "12625222623973781804",
+      "oldLabel": {
+        "name": "褲子10.png",
+        "category": "下身",
+        "subtype": "短褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_14.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_17.jpg",
+          "Pant.short"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_22.jpg",
+          "Pant.short"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "短褲",
+      "label": "Pant.short",
+      "labelIndex": 0,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.short/a0700f05b3d2e2e6__褲子10.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\褲子\\褲子11.png",
+      "name": "褲子11.png",
+      "folder": "褲子",
+      "sha256": "4e0552c47cb787d200434fedd6b6e6fbe3f266c9863307e8828c2d00864d5b55",
+      "pixelHash": "e17ca5d1a17b4c893b818aad092e211711a9b1b26e74cb8f6f61a59e408d60c3",
+      "phash": "14196781966054792306",
+      "oldLabel": {
+        "name": "褲子11.png",
+        "category": "下身",
+        "subtype": "長褲"
+      },
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_75.jpg",
+          "Pant.default"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_1.jpg",
+          "Shirt.outside"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_107.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "下身",
+      "subtype": "長褲",
+      "label": "Pant.default",
+      "labelIndex": 1,
+      "cohort": "legacy-63",
+      "url": "/training/garment-v4-20261201/external/Pant.default/4e0552c47cb787d2__褲子11.png",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM__261201_1.jpg",
+      "name": "LINE_ALBUM__261201_1.jpg",
+      "folder": "鞋子",
+      "sha256": "ebc1a71742d927a01d411078e766e8c349960797a5a570db82a7462d833507e0",
+      "pixelHash": "0ca2cbce1db55e9ec63cd7aedb15f4da5dc3cacb356b8d4377fc59a25057b1d4",
+      "phash": "13740695144527212773",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_26.jpg",
+          "Pant.short"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_72.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_69.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/ebc1a71742d927a0__LINE_ALBUM__261201_1.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_好醜的一些短褲樣本_261201_1.jpg",
+      "name": "LINE_ALBUM_好醜的一些短褲樣本_261201_1.jpg",
+      "folder": "鞋子",
+      "sha256": "10f76d1e836d6d774a9ba9326d4cbae68d7b4c2257f1d3a26c4df17d708703ba",
+      "pixelHash": "bd68b8c2fa71debedbb0a6a14117888f2d5c8ed3a8bc738420fc5ec70746e24c",
+      "phash": "13948522210262971471",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_50.jpg",
+          "Shirt.outside"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_104.jpg",
+          "Shirt.default"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_5.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/10f76d1e836d6d77__LINE_ALBUM_好醜的一些短褲樣本_261201_1.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_好醜的一些短褲樣本_261201_2.jpg",
+      "name": "LINE_ALBUM_好醜的一些短褲樣本_261201_2.jpg",
+      "folder": "鞋子",
+      "sha256": "a5a7130e6cd1f50cafeb68fdcece399630ee5dc6a92c96a53d8638635d549b46",
+      "pixelHash": "b85cd3a751a0b1f491ec52ae613aa2a60c40b80d76edd8243ac8086df8eb3e46",
+      "phash": "12652741215959761892",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_56.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_45.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_66.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/a5a7130e6cd1f50c__LINE_ALBUM_好醜的一些短褲樣本_261201_2.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_好醜的一些短褲樣本_261201_3.jpg",
+      "name": "LINE_ALBUM_好醜的一些短褲樣本_261201_3.jpg",
+      "folder": "鞋子",
+      "sha256": "3a97280540c6ae3f3cf4dae567e4753865530769b625abc0d136fa1b89d490d4",
+      "pixelHash": "8d4006b006b1959cedbe6d376bb4a87a35291c31483c7c42461f9df5d3b8d192",
+      "phash": "12651948819917200072",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          12,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_99.jpg",
+          "Other.decoration"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_40.jpg",
+          "Shose"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_35.jpg",
+          "Shose"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/3a97280540c6ae3f__LINE_ALBUM_好醜的一些短褲樣本_261201_3.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_好醜的一些短褲樣本_261201_4.jpg",
+      "name": "LINE_ALBUM_好醜的一些短褲樣本_261201_4.jpg",
+      "folder": "鞋子",
+      "sha256": "6e8928fb53faa65c7b4fba457974751f4653dea1e983f1756515e06eec2d2134",
+      "pixelHash": "5d3dd1dc8a4d30f2ba81edf73dff74ed5b1c2bc8f22e3bc06fd380f781726701",
+      "phash": "12669122798093654115",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_24.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_71.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_14.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/6e8928fb53faa65c__LINE_ALBUM_好醜的一些短褲樣本_261201_4.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_1.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_1.jpg",
+      "folder": "鞋子",
+      "sha256": "d553f1173d975333d321c7b2d6201f0ac66caf6f9522df7cbf08e0547139d156",
+      "pixelHash": "b1e286f9b4cd3325844b011f19e8be3a70695648978960b3c9741523032adb61",
+      "phash": "15723312918623167817",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_43.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_113.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_8.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/d553f1173d975333__LINE_ALBUM_鞋子更新版_261201_1.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_2.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_2.jpg",
+      "folder": "鞋子",
+      "sha256": "a0932a5443e625942ae56ab1cab540a45ce391c8d8e9d9f43211bcbae90d2dc6",
+      "pixelHash": "1ec7b3bb9b35191844c9609338d92836ad38869bbc3e04cc592f3684abbde6d5",
+      "phash": "13287455471492828363",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_68.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_109.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_35.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/a0932a5443e62594__LINE_ALBUM_鞋子更新版_261201_2.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_3.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_3.jpg",
+      "folder": "鞋子",
+      "sha256": "a2bf9709f0144f3ec1398d70d214765e6c31f218b4a2a5555f15c0de976e1979",
+      "pixelHash": "44eb9c57fe1827930d1c42fa573371be24d51ade2339e39976037cab370615dc",
+      "phash": "15677934567861669169",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_1.jpg",
+          "Other.decoration"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_70.jpg",
+          "Pant.skirt"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_5.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/a2bf9709f0144f3e__LINE_ALBUM_鞋子更新版_261201_3.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_4.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_4.jpg",
+      "folder": "鞋子",
+      "sha256": "7e9fe8ec4f222259278dbb1998a0e2148e682253dca2ceaf1819bc3bd06395a7",
+      "pixelHash": "0ae18ec3a6a7c59ffe96121ab19a0dc3d28eab582492acfb18f3708246a420e4",
+      "phash": "13789705814499629221",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_31.jpg",
+          "Shose"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_106.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_103.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/7e9fe8ec4f222259__LINE_ALBUM_鞋子更新版_261201_4.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_5.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_5.jpg",
+      "folder": "鞋子",
+      "sha256": "c1f61228f4fbdfb449746776579dd546708549ad6ac8f8d104128f93ca30fc16",
+      "pixelHash": "1ffa0e24dae66a184567a912fe286f1dab469b1729259eb714cabd4fbedb0ab6",
+      "phash": "12984610882793405536",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_14.jpg",
+          "Shose"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_135.jpg",
+          "Pant.skirt"
+        ],
+        [
+          22,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_88.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/c1f61228f4fbdfb4__LINE_ALBUM_鞋子更新版_261201_5.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_6.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_6.jpg",
+      "folder": "鞋子",
+      "sha256": "b4822d09e04ab9710b04da57ee268f77604d41195274e7f281fe9752742db028",
+      "pixelHash": "72e61fabecca3b391a5df620155a8dfc60ebb15b0fcd4dc52789c5291f90c000",
+      "phash": "18333763313083703619",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_117.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_67.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_1.jpg",
+          "Shose"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/b4822d09e04ab971__LINE_ALBUM_鞋子更新版_261201_6.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_7.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_7.jpg",
+      "folder": "鞋子",
+      "sha256": "487dd191a8c9f31454da6fde0cf1f80cd72f767b65a8698f1c540dacfb4e1f5d",
+      "pixelHash": "5728ae9bd3265b3dc2f52e5add53e38c9cfbdb3af22f47036beda938ce7cde36",
+      "phash": "18041021511811467907",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_23.jpg",
+          "Shose"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_好醜的一些短褲樣本_261201_11.jpg",
+          "Pant.short"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_21.jpg",
+          "Shose"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/487dd191a8c9f314__LINE_ALBUM_鞋子更新版_261201_7.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_8.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_8.jpg",
+      "folder": "鞋子",
+      "sha256": "c6b657df340a4fa46327b00dd88c011f7799a1c485f8f15042562afe0d156cf7",
+      "pixelHash": "85e19dfde106550fbb93e79ee27de8b7f2bbcfa1bdc68f8895c2f26abf5ec1bf",
+      "phash": "13686677234076749323",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_150.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_58.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_99.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/c6b657df340a4fa4__LINE_ALBUM_鞋子更新版_261201_8.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_9.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_9.jpg",
+      "folder": "鞋子",
+      "sha256": "da14e5561e7d439d34510fca4051dee60400d55021ae4ccf8b0fdd3f43a4b2b5",
+      "pixelHash": "762dee6285fbea08b5529e9f37ce37cfeb7e9127d8d37424a85c0c6d71c9654b",
+      "phash": "13799240904545583328",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_71.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_99.jpg",
+          "Other.decoration"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_40.jpg",
+          "Shose"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/da14e5561e7d439d__LINE_ALBUM_鞋子更新版_261201_9.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_10.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_10.jpg",
+      "folder": "鞋子",
+      "sha256": "68d7b3e20b8b771d1185fca2e2a6e919a753476420616f735a8007a76fc848d8",
+      "pixelHash": "c85f23b0b728698986421247a9ae366b58e8b7225c6929e1950f46d2a12ecbac",
+      "phash": "13697990215208787406",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_58.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_53.jpg",
+          "Pant.skirt"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_82.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/68d7b3e20b8b771d__LINE_ALBUM_鞋子更新版_261201_10.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_11.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_11.jpg",
+      "folder": "鞋子",
+      "sha256": "0699bdd40517d471e76946906eaa67707fc2dca4535f5c61a4d84d42082ddb6d",
+      "pixelHash": "23119fdcaf06c53e33e7010fc629cc6b0120e3e1a2f3080ed933c5e026f83e1c",
+      "phash": "16916818834809078130",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_33.jpg",
+          "Pant.short"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_45.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_9.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/0699bdd40517d471__LINE_ALBUM_鞋子更新版_261201_11.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_12.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_12.jpg",
+      "folder": "鞋子",
+      "sha256": "51ed7e29fc0e548bd56d795ebb907e8b22028e919f417f0c5f3b82fc3f0abc48",
+      "pixelHash": "6568762f257d12df1829b1746966b04bd520071dd64c0524a819d231d7595f16",
+      "phash": "13561635113930573213",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_57.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_150.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_好醜的一些短褲樣本_261201_4.jpg",
+          "Pant.default"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/51ed7e29fc0e548b__LINE_ALBUM_鞋子更新版_261201_12.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_13.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_13.jpg",
+      "folder": "鞋子",
+      "sha256": "eb20e57670bc5c1fae8a1db1afa830ae37a771e21209bf671b18b32dbd5a1cdb",
+      "pixelHash": "02ae95984f13979debd91986d0199816cf6b9decad714876e0a7b1ee701a2e4e",
+      "phash": "17061493811359172114",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_139.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_3.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_43.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/eb20e57670bc5c1f__LINE_ALBUM_鞋子更新版_261201_13.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_14.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_14.jpg",
+      "folder": "鞋子",
+      "sha256": "f5ecc2a656f4d63f8e4a7107c11a640aa249be59e7f3438a2e5a18ea93b5cf8a",
+      "pixelHash": "7bf8c6a90cda6c97157ed688a4f1f0c91f167d8310dce8c4fa55a8273093d9dc",
+      "phash": "13697628218002099767",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_48.jpg",
+          "Shirt.outside"
+        ],
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_好醜的一些短褲樣本_261201_14.jpg",
+          "Pant.short"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_119.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/f5ecc2a656f4d63f__LINE_ALBUM_鞋子更新版_261201_14.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_15.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_15.jpg",
+      "folder": "鞋子",
+      "sha256": "cc577b98f27ccca5dbc0d9f9964b7178d307a60e6e57a52080ac37c843af1106",
+      "pixelHash": "1ea7bab68e0112e98584bab377138cb2c0049f832bc0c898f9f8d7a26b3aea66",
+      "phash": "16025104249479836874",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_14.jpg",
+          "Other.decoration"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_上衣更新版_261201_19.jpg",
+          "Pant.short"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_94.jpg",
+          "Pant.skirt"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/cc577b98f27ccca5__LINE_ALBUM_鞋子更新版_261201_15.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_16.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_16.jpg",
+      "folder": "鞋子",
+      "sha256": "64389c3588a1c7621ad53be78d7813f0f94e5af3aa897b3aadcdb1526742b723",
+      "pixelHash": "2bd9fa7fe73053ef4931d32ee28b793361ea6533dc20444c7b80b85a703eadb6",
+      "phash": "16380582634077671269",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_1.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_44.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_85.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/64389c3588a1c762__LINE_ALBUM_鞋子更新版_261201_16.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_17.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_17.jpg",
+      "folder": "鞋子",
+      "sha256": "f10da6a6d1608e44dd0d384dfc20938124e484e49e8556e2771f3c8fe8992171",
+      "pixelHash": "b16df156f60e1f0bb6ea74933746dfd44028a421939fbf5e80182373a4bfab49",
+      "phash": "16457212198207772726",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_152.jpg",
+          "Pant.skirt"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_88.jpg",
+          "Pant.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_139.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/f10da6a6d1608e44__LINE_ALBUM_鞋子更新版_261201_17.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_18.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_18.jpg",
+      "folder": "鞋子",
+      "sha256": "cc2febdd227dc9fdda85d6465e5c125f023a89ed304951f2e23aa96fabc19665",
+      "pixelHash": "9d54710e39c37e2dc4768730d4070666405ba0eaee57a94b10034bcd0267d6e3",
+      "phash": "13300188870446692953",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_22.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_84.jpg",
+          "Other.decoration"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_64.jpg",
+          "Pant.skirt"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/cc2febdd227dc9fd__LINE_ALBUM_鞋子更新版_261201_18.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_19.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_19.jpg",
+      "folder": "鞋子",
+      "sha256": "f3a51971f5bdb2ef0fd0f6c1875fd2310ae0c448bda14d5a6d5099975bac2168",
+      "pixelHash": "a1409e7c382267d4b6d1f9aeeb92e16be734705dd291b8b7f7e8dc94ff3fea06",
+      "phash": "17330826583908302260",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_12.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_1.jpg",
+          "Other.decoration"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_3.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/f3a51971f5bdb2ef__LINE_ALBUM_鞋子更新版_261201_19.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_20.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_20.jpg",
+      "folder": "鞋子",
+      "sha256": "e2da7a06ffdad7fb500f8fd2e69aa76b13b16b7b91ccbf3151037e688f99b483",
+      "pixelHash": "b1b9b5dd1ca41c70501fdbc0824fcb190d278bcb52134998ea8a43c2ca9d1faa",
+      "phash": "13373038027387514513",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_103.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_63.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_79.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/e2da7a06ffdad7fb__LINE_ALBUM_鞋子更新版_261201_20.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_21.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_21.jpg",
+      "folder": "鞋子",
+      "sha256": "aa467ea93c70926740abac4aa77d866b6a7b59016a24da73eb80f9f165b60673",
+      "pixelHash": "4e76a0c509ba6236bfc9fb22d4284e9a72fa55e51fa16f74440ebc8a2a0a1a55",
+      "phash": "18415452538698383980",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_24.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM__261201_1.jpg",
+          "Pant.short"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_好醜的一些短褲樣本_261201_18.jpg",
+          "Pant.short"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/aa467ea93c709267__LINE_ALBUM_鞋子更新版_261201_21.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\LINE_ALBUM_鞋子更新版_261201_22.jpg",
+      "name": "LINE_ALBUM_鞋子更新版_261201_22.jpg",
+      "folder": "鞋子",
+      "sha256": "7ed5bc6c3e1952dd7d4929875dd2b49c7faaeea491e4478a27b3b3b1b6a7e043",
+      "pixelHash": "0690bf11458ea08e53844b53105c3e85328bf5b9e8ad003720b87b56666bb0bd",
+      "phash": "13731616120785046885",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_71.jpg",
+          "Shirt.default"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_106.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_66.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/7ed5bc6c3e1952dd__LINE_ALBUM_鞋子更新版_261201_22.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\images (1).jpg",
+      "name": "images (1).jpg",
+      "folder": "鞋子",
+      "sha256": "b91b5248cfe834b5577831a7ed6a93102c81ba4e088d2b61de73974613558de1",
+      "pixelHash": "7ce9ec56d908cd5725aa31da2c1862a29294bcd8de86b88a201bae5dd989ccb1",
+      "phash": "12653292351618796641",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_118.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_72.jpg",
+          "Pant.skirt"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_77.jpg",
+          "Pant.skirt"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/b91b5248cfe834b5__images (1).jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\images (2).jpg",
+      "name": "images (2).jpg",
+      "folder": "鞋子",
+      "sha256": "c75b2ec02a8bd82c3b8128a6bdef1c66911e7678d7ee40f8fc700bf14f27bcfd",
+      "pixelHash": "07d944c980f2f03b967784048fa0dced672b1b0aa889bf557e509295b3644ae2",
+      "phash": "18100676418596364444",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_168.jpg",
+          "Pant.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_125.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_67.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/c75b2ec02a8bd82c__images (2).jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\images (3).jpg",
+      "name": "images (3).jpg",
+      "folder": "鞋子",
+      "sha256": "6341cb87b46c69ede619b121178f7ef1682c3e60f668603e458ae00518b5e000",
+      "pixelHash": "6ff5f93a173878f43b321e28f7bb83d0d1e643f6aee3155a6a64de638251a87d",
+      "phash": "13443742717882921624",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_117.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_136.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_51.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/6341cb87b46c69ed__images (3).jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\images (4).jpg",
+      "name": "images (4).jpg",
+      "folder": "鞋子",
+      "sha256": "207c82d8420e3c5003fa59368ecc00dacec27d6d880f9cb6179be71fe6990094",
+      "pixelHash": "9b5012a497e7e38f27313a7b6837b69b94c5ed6a664ca3a884f9de13074c1147",
+      "phash": "16257659034139530417",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_104.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_22.jpg",
+          "Shirt.outside"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_81.jpg",
+          "Other.decoration"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/207c82d8420e3c50__images (4).jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\images (5).jpg",
+      "name": "images (5).jpg",
+      "folder": "鞋子",
+      "sha256": "a3a7ae283b14f0f9533ba00fac04544ff1b25fef3ecd0756650881ebb9f65083",
+      "pixelHash": "d7418a708c532f59a1bea55e73c82a9efa7b08cd2213d1cb9e65dd3b43d57153",
+      "phash": "12651948821499366069",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          14,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_31.jpg",
+          "Shose"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_90.jpg",
+          "Shirt.outside"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\短褲\\LINE_ALBUM_好醜的一些短褲樣本_261201_14.jpg",
+          "Pant.short"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/a3a7ae283b14f0f9__images (5).jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\images.jpg",
+      "name": "images.jpg",
+      "folder": "鞋子",
+      "sha256": "692630906dbfe0984e549afdee5ed08956198464869a114d3ac9ffd2052ad1bf",
+      "pixelHash": "9f99324a91528dd5ef7e74652c25d710dbceea7acd1da33f636cf562d69c3ddc",
+      "phash": "12436850563841503639",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_9.jpg",
+          "Other.decoration"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_76.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_110.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/692630906dbfe098__images.jpg",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\shopping (1).webp",
+      "name": "shopping (1).webp",
+      "folder": "鞋子",
+      "sha256": "ba7e1a0a65391e81fefffac525347f9bf81970540c476e38f575a62d7c7de3e7",
+      "pixelHash": "73d028b465866b40c546fc2a9ef9e275a60851d04a81ac6b75b972d761b16351",
+      "phash": "16889507465819479585",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_2.jpg",
+          "Shose"
+        ],
+        [
+          16,
+          "C:\\Users\\eric1\\Downloads\\鞋子\\LINE_ALBUM_專案照片_261130_25.jpg",
+          "Shose"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_外套補充_261201_72.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/ba7e1a0a65391e81__shopping (1).webp",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\shopping (2).webp",
+      "name": "shopping (2).webp",
+      "folder": "鞋子",
+      "sha256": "b34a08b7472ad000ff6dcff130d85b3a977b070e20309cfad56596a6e1cf2442",
+      "pixelHash": "677109c2df00644e052c6035ef22efba01d121218ca77ad7c68e6624ec899768",
+      "phash": "11396273755064164745",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\褲子\\LINE_ALBUM_褲子_261130_64.jpg",
+          "Pant.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_76.jpg",
+          "Shirt.default"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_43.jpg",
+          "Shirt.outside"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/b34a08b7472ad000__shopping (2).webp",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\shopping (3).webp",
+      "name": "shopping (3).webp",
+      "folder": "鞋子",
+      "sha256": "b6a2711e8e3f1f4b706b260799d117b93d191e6dceb1c2b71b01a94476461ff5",
+      "pixelHash": "dc936128faf83ca28fa1fb8b1fd75c21e1a506f958db677be998c8d6f84823ac",
+      "phash": "9574788625235406927",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_143.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\服飾配件\\LINE_ALBUM_服飾配件_261130_63.jpg",
+          "Other.decoration"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_134.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/b6a2711e8e3f1f4b__shopping (3).webp",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\shopping (4).webp",
+      "name": "shopping (4).webp",
+      "folder": "鞋子",
+      "sha256": "97df1d2066405169f3ad8f93723a902e6e0fd07994e00703182d0c8a3bbb4f18",
+      "pixelHash": "2ec52e745d499acc8a0b9bf20ad896562a8f37392a74b4e68cbe0fbbb8429855",
+      "phash": "13194472568847000007",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_23.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\外套\\LINE_ALBUM_2026.11.30_261130_54.jpg",
+          "Shirt.outside"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_23.jpg",
+          "Pant.skirt"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/97df1d2066405169__shopping (4).webp",
+      "split": "external"
+    },
+    {
+      "path": "C:\\Users\\eric1\\Downloads\\網頁圖片庫\\鞋子\\shopping.webp",
+      "name": "shopping.webp",
+      "folder": "鞋子",
+      "sha256": "c1c117bb8cd8d62075a8ab7328ea741273235c6171594b2f5ad34fd9ecd21b5f",
+      "pixelHash": "86967dc55566ca219be5e2a29fbe46bf5462665ad4e810a9edfc63cea3d72129",
+      "phash": "13676471653041496726",
+      "oldLabel": null,
+      "trainExact": [],
+      "trainNearest": [
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_102.jpg",
+          "Shirt.default"
+        ],
+        [
+          18,
+          "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_56.jpg",
+          "Pant.skirt"
+        ],
+        [
+          20,
+          "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_22.jpg",
+          "Shirt.default"
+        ]
+      ],
+      "category": "鞋子",
+      "subtype": "未設定",
+      "label": "Shose",
+      "labelIndex": 3,
+      "cohort": "new-shoes-38",
+      "url": "/training/garment-v4-20261201/external/Shose/c1c117bb8cd8d620__shopping.webp",
+      "split": "external"
+    }
+  ]
+}

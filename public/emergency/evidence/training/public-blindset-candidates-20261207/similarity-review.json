@@ -1,0 +1,42 @@
+{
+  "existingRecordsCompared": 2078,
+  "candidatesCompared": 528,
+  "existingMatches": [
+    {
+      "candidate": "commons-61337727",
+      "existingNearMatches": [
+        {
+          "path": "C:\\Users\\eric1\\Downloads\\train\\鞋子\\LINE_ALBUM_短袖T恤_261202_23.jpg",
+          "distance": 0
+        },
+        {
+          "path": "C:\\Users\\eric1\\Downloads\\test\\鞋子\\LINE_ALBUM_鞋子更新版_261201_17.jpg",
+          "distance": 0
+        }
+      ]
+    }
+  ],
+  "candidatePairs": [
+    {
+      "left": "commons-18124862",
+      "right": "commons-33008054",
+      "distance": 6
+    },
+    {
+      "left": "commons-138277181",
+      "right": "commons-12199150",
+      "distance": 2
+    },
+    {
+      "left": "ov-5e2f9c55",
+      "right": "ov-12b71f47",
+      "distance": 0
+    },
+    {
+      "left": "ov-91eae622",
+      "right": "ov-bf9c11dc",
+      "distance": 0
+    }
+  ],
+  "note": "Heuristic flags only. Absence of a match does not establish different products or sources."
+}

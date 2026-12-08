@@ -1,0 +1,1257 @@
+{
+  "purpose": "observed-holdout-diagnostics-only",
+  "datasetDigest": "46f75be01a679622da0f84796e3d127f1b17937acf51b2ef0aa60e953e7e347b",
+  "eligibleForTraining": false,
+  "models": {
+    "v7": {
+      "ood": {
+        "NonGarment": {
+          "count": 12,
+          "policyFalseAccepted": 0,
+          "top1Distribution": {
+            "Accessory": 7,
+            "Top": 1,
+            "Outer": 1,
+            "Shoes": 2,
+            "Bottom": 1
+          },
+          "rawScoreAtLeast90": 4
+        },
+        "MultiGarment": {
+          "count": 13,
+          "policyFalseAccepted": 3,
+          "top1Distribution": {
+            "Top": 4,
+            "Bottom": 5,
+            "Outer": 1,
+            "Accessory": 3
+          },
+          "rawScoreAtLeast90": 2
+        }
+      },
+      "sourceCategoryRecall": {
+        "external-public": {
+          "Bottom": {
+            "support": 4,
+            "top1Correct": 3
+          },
+          "Shoes": {
+            "support": 12,
+            "top1Correct": 7
+          },
+          "Outer": {
+            "support": 13,
+            "top1Correct": 6
+          },
+          "Top": {
+            "support": 9,
+            "top1Correct": 7
+          },
+          "Accessory": {
+            "support": 7,
+            "top1Correct": 7
+          }
+        },
+        "untrained-contributor": {
+          "Bottom": {
+            "support": 12,
+            "top1Correct": 9
+          },
+          "Shoes": {
+            "support": 6,
+            "top1Correct": 6
+          },
+          "Outer": {
+            "support": 6,
+            "top1Correct": 2
+          },
+          "Top": {
+            "support": 7,
+            "top1Correct": 4
+          },
+          "Accessory": {
+            "support": 9,
+            "top1Correct": 7
+          }
+        }
+      },
+      "highConfidenceOOD": [
+        {
+          "id": "commons-159845178",
+          "expected": "NonGarment",
+          "top1": "Accessory",
+          "score": 0.992189630420515,
+          "accepted": false,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-144025039",
+          "expected": "NonGarment",
+          "top1": "Accessory",
+          "score": 0.9826040616420633,
+          "accepted": false,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-67420054",
+          "expected": "NonGarment",
+          "top1": "Outer",
+          "score": 0.9053804517361406,
+          "accepted": false,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-31281241",
+          "expected": "NonGarment",
+          "top1": "Shoes",
+          "score": 0.9254580827323575,
+          "accepted": false,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-136612043",
+          "expected": "MultiGarment",
+          "top1": "Top",
+          "score": 0.9448869528578755,
+          "accepted": false,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-146246564",
+          "expected": "MultiGarment",
+          "top1": "Bottom",
+          "score": 0.9294653154706121,
+          "accepted": true,
+          "cohort": "external-public"
+        }
+      ]
+    },
+    "v9": {
+      "ood": {
+        "NonGarment": {
+          "count": 12,
+          "policyFalseAccepted": 1,
+          "top1Distribution": {
+            "Accessory": 7,
+            "Bottom": 2,
+            "Outer": 1,
+            "Shoes": 2
+          },
+          "rawScoreAtLeast90": 5
+        },
+        "MultiGarment": {
+          "count": 13,
+          "policyFalseAccepted": 4,
+          "top1Distribution": {
+            "Top": 4,
+            "Bottom": 5,
+            "Outer": 2,
+            "Accessory": 2
+          },
+          "rawScoreAtLeast90": 2
+        }
+      },
+      "sourceCategoryRecall": {
+        "external-public": {
+          "Bottom": {
+            "support": 4,
+            "top1Correct": 2
+          },
+          "Shoes": {
+            "support": 12,
+            "top1Correct": 9
+          },
+          "Outer": {
+            "support": 13,
+            "top1Correct": 7
+          },
+          "Top": {
+            "support": 9,
+            "top1Correct": 8
+          },
+          "Accessory": {
+            "support": 7,
+            "top1Correct": 6
+          }
+        },
+        "untrained-contributor": {
+          "Bottom": {
+            "support": 12,
+            "top1Correct": 9
+          },
+          "Shoes": {
+            "support": 6,
+            "top1Correct": 4
+          },
+          "Outer": {
+            "support": 6,
+            "top1Correct": 3
+          },
+          "Top": {
+            "support": 7,
+            "top1Correct": 7
+          },
+          "Accessory": {
+            "support": 9,
+            "top1Correct": 7
+          }
+        }
+      },
+      "highConfidenceOOD": [
+        {
+          "id": "commons-159845178",
+          "expected": "NonGarment",
+          "top1": "Accessory",
+          "score": 0.9921419850894844,
+          "accepted": false,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-144025039",
+          "expected": "NonGarment",
+          "top1": "Accessory",
+          "score": 0.9575509535017445,
+          "accepted": false,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-50742891",
+          "expected": "NonGarment",
+          "top1": "Bottom",
+          "score": 0.9183304738140193,
+          "accepted": true,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-31281241",
+          "expected": "NonGarment",
+          "top1": "Shoes",
+          "score": 0.9061366546892557,
+          "accepted": false,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-86021379",
+          "expected": "NonGarment",
+          "top1": "Accessory",
+          "score": 0.9753568623976819,
+          "accepted": false,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-146246564",
+          "expected": "MultiGarment",
+          "top1": "Bottom",
+          "score": 0.9223560587744976,
+          "accepted": true,
+          "cohort": "external-public"
+        },
+        {
+          "id": "commons-38289086",
+          "expected": "MultiGarment",
+          "top1": "Outer",
+          "score": 0.9995307314158937,
+          "accepted": false,
+          "cohort": "external-public"
+        }
+      ]
+    }
+  },
+  "geometry": [
+    {
+      "id": "commons-83076658",
+      "expected": "Top",
+      "width": 960,
+      "height": 960,
+      "visibleAreaFraction": 1.0,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-59514090",
+      "expected": "Top",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-86794277",
+      "expected": "Top",
+      "width": 960,
+      "height": 1305,
+      "visibleAreaFraction": 0.7344262295081967,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-162918106",
+      "expected": "Top",
+      "width": 800,
+      "height": 600,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-167569255",
+      "expected": "Bottom",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-75896900",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 540,
+      "visibleAreaFraction": 0.5614035087719298,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-135447755",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 480,
+      "visibleAreaFraction": 0.5,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-5709186",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 820,
+      "visibleAreaFraction": 0.8479256442754541,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-28871751",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 1280,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-88329765",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 638,
+      "visibleAreaFraction": 0.6627218934911243,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-152463280",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 960,
+      "visibleAreaFraction": 1.0,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-48187369",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 1173,
+      "visibleAreaFraction": 0.8175182481751825,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-6036739",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-8755235",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 675,
+      "visibleAreaFraction": 0.7021943573667712,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-156899075",
+      "expected": "Accessory",
+      "width": 960,
+      "height": 797,
+      "visibleAreaFraction": 0.8296296296296296,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-122408841",
+      "expected": "Accessory",
+      "width": 960,
+      "height": 641,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-138277181",
+      "expected": "Accessory",
+      "width": 854,
+      "height": 558,
+      "visibleAreaFraction": 0.6530612244897959,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-34398234",
+      "expected": "Accessory",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-133345994",
+      "expected": "Top",
+      "width": 960,
+      "height": 1104,
+      "visibleAreaFraction": 0.8682170542635659,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-110044656",
+      "expected": "Top",
+      "width": 960,
+      "height": 960,
+      "visibleAreaFraction": 1.0,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-136612043",
+      "expected": "MultiGarment",
+      "width": 960,
+      "height": 619,
+      "visibleAreaFraction": 0.6436781609195402,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-67325768",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1440,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-87019113",
+      "expected": "Outer",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-136274415",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1225,
+      "visibleAreaFraction": 0.7832167832167832,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-73524549",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1280,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-23150077",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-27866216",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-107495648",
+      "expected": "Shoes",
+      "width": 960,
+      "height": 960,
+      "visibleAreaFraction": 1.0,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-139451773",
+      "expected": "Accessory",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-27682966",
+      "expected": "Accessory",
+      "width": 960,
+      "height": 1280,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-77220181",
+      "expected": "Top",
+      "width": 480,
+      "height": 522,
+      "visibleAreaFraction": 0.9180327868852459,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-88256796",
+      "expected": "Top",
+      "width": 960,
+      "height": 1280,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-146246564",
+      "expected": "MultiGarment",
+      "width": 960,
+      "height": 1440,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-38289086",
+      "expected": "MultiGarment",
+      "width": 317,
+      "height": 335,
+      "visibleAreaFraction": 0.9409470229723395,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-117454726",
+      "expected": "Top",
+      "width": 960,
+      "height": 1109,
+      "visibleAreaFraction": 0.8648648648648649,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-23355730",
+      "expected": "Bottom",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-118273636",
+      "expected": "Bottom",
+      "width": 960,
+      "height": 960,
+      "visibleAreaFraction": 1.0,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-82484337",
+      "expected": "Bottom",
+      "width": 960,
+      "height": 2030,
+      "visibleAreaFraction": 0.47257383966244726,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-58796934",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1280,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-86534718",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1365,
+      "visibleAreaFraction": 0.7021943573667712,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-80506678",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1128,
+      "visibleAreaFraction": 0.8484848484848485,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-5311360",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1280,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-2384877",
+      "expected": "Outer",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-3584306",
+      "expected": "MultiGarment",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-20129237",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1280,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-121928726",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1280,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-108345892",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1419,
+      "visibleAreaFraction": 0.6746987951807228,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-3235608",
+      "expected": "Outer",
+      "width": 960,
+      "height": 1444,
+      "visibleAreaFraction": 0.6646884272997032,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-88732233",
+      "expected": "Accessory",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-b2986b3e-4fc1-4eb4-85b3-8a6776b659e3",
+      "expected": "Top",
+      "width": 433,
+      "height": 400,
+      "visibleAreaFraction": 0.917713763145862,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-d174ca83-2d40-41c3-a927-dbbca88df372",
+      "expected": "Top",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-b0fd4976-e666-4d48-bb49-193f6c93fd77",
+      "expected": "Top",
+      "width": 400,
+      "height": 534,
+      "visibleAreaFraction": 0.7433481481481482,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-c418c376-58bc-4937-a306-f438a1af347c",
+      "expected": "Top",
+      "width": 400,
+      "height": 490,
+      "visibleAreaFraction": 0.8109252525252525,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-2e9e7385-ae2f-45ce-bacd-0e9a22fd877f",
+      "expected": "Top",
+      "width": 600,
+      "height": 400,
+      "visibleAreaFraction": 0.6617342565117046,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-e85b5945-e8d0-4049-84b4-22ff5907ec8e",
+      "expected": "Top",
+      "width": 400,
+      "height": 409,
+      "visibleAreaFraction": 0.9695845410628019,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-bec98d90-ef57-41a6-b188-c5561bb9f164",
+      "expected": "Outer",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-1b66c18a-6866-4e0e-a580-f0e65a23bd10",
+      "expected": "Outer",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-32f7bb4b-cf54-4b56-bf99-77eeb1d68bc5",
+      "expected": "MultiGarment",
+      "width": 533,
+      "height": 400,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-cf6ceded-4904-4ffd-959e-bcd83ccb26f5",
+      "expected": "Outer",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-f90b7ea7-3288-410c-b577-4c21f01f31d3",
+      "expected": "Outer",
+      "width": 400,
+      "height": 489,
+      "visibleAreaFraction": 0.8138848337388483,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-14f765fd-d3f6-4c9f-8f91-df9562102171",
+      "expected": "Outer",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-35cc16d1-d4e6-4970-b0dd-0938053dd82a",
+      "expected": "Outer",
+      "width": 400,
+      "height": 455,
+      "visibleAreaFraction": 0.8745272331154684,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-97074b7f-706a-4c17-b875-bd9baa5bed0e",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 711,
+      "visibleAreaFraction": 0.5589083820662768,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-5dcc789c-2acf-425d-8f8a-a94c87acd1cc",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 600,
+      "visibleAreaFraction": 0.6617342565117046,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-7b0722e4-ecae-4332-9971-eb3ee433d748",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 711,
+      "visibleAreaFraction": 0.5589083820662768,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-18a573de-219f-44de-8dc9-0a64422e4f99",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 537,
+      "visibleAreaFraction": 0.7408785529715762,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-bd9d7a70-eaa4-4bc8-ad2c-15da61aae61f",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-26ac7ba6-1aa0-4dd7-a9e9-2562a9679332",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-6728b4d4-1f7d-4875-8a72-3899f61468cd",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-d46ac56e-a5aa-4960-9b01-a072ad89a372",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-12f7dcc1-a830-4a57-8d6e-088cb0ae4d08",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 867,
+      "visibleAreaFraction": 0.458856881572931,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-201d7c0c-4e6f-47c9-bb55-44890164c6a7",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-6e70492a-b2c9-4fcd-8bd4-5395af5a9e26",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-d9218439-14f1-46fa-8c35-f17f112b08fe",
+      "expected": "Shoes",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-ade4c3c3-86ce-4187-b601-989279c0592d",
+      "expected": "Shoes",
+      "width": 400,
+      "height": 711,
+      "visibleAreaFraction": 0.5589083820662768,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-76bec031-f9e8-4b13-8b28-e4d216ffc29f",
+      "expected": "Shoes",
+      "width": 400,
+      "height": 534,
+      "visibleAreaFraction": 0.7433481481481482,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-e3b615cd-c024-41b3-b9fa-5040a23b2572",
+      "expected": "Shoes",
+      "width": 400,
+      "height": 711,
+      "visibleAreaFraction": 0.5589083820662768,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-cf846233-591b-43e6-865c-0365caa69aa5",
+      "expected": "Shoes",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-bcc238bc-3ec1-4b8e-b93d-a2e3fa730f7e",
+      "expected": "Shoes",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-a9c5f50d-abad-46f0-9bc1-4cef08015143",
+      "expected": "Accessory",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-8f809fea-1f7d-4695-be36-a061bd77c170",
+      "expected": "Accessory",
+      "width": 400,
+      "height": 568,
+      "visibleAreaFraction": 0.6990734935562521,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-7bfaa9c2-d467-4627-9ff4-233075aa65d4",
+      "expected": "Accessory",
+      "width": 400,
+      "height": 711,
+      "visibleAreaFraction": 0.5589083820662768,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-e15db3d5-25ff-42d2-bde0-6c9547bfff6b",
+      "expected": "Accessory",
+      "width": 533,
+      "height": 400,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-5ee53ada-dcce-4c0a-ba69-d0e8881985e3",
+      "expected": "Accessory",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-65033884-8747-4857-967e-af03bd61c6d5",
+      "expected": "Accessory",
+      "width": 533,
+      "height": 400,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-2d6afa47-fd6f-4b2b-9e51-010280547753",
+      "expected": "Accessory",
+      "width": 400,
+      "height": 712,
+      "visibleAreaFraction": 0.5589083820662768,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-66807c84-da44-4af2-b9be-3848a52a7073",
+      "expected": "Accessory",
+      "width": 711,
+      "height": 400,
+      "visibleAreaFraction": 0.5589083820662768,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-26fca408-4412-466b-972a-3a160051534a",
+      "expected": "Accessory",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "community-f7825b1f-0f9e-4e37-8c93-1cc1c6b82970",
+      "expected": "Top",
+      "width": 400,
+      "height": 533,
+      "visibleAreaFraction": 0.7458342623560015,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "community-68ff2e07-5cee-42f1-a727-2c7d0b1912bd",
+      "expected": "Bottom",
+      "width": 400,
+      "height": 534,
+      "visibleAreaFraction": 0.7433481481481482,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-76242083",
+      "expected": "MultiGarment",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-69146484",
+      "expected": "MultiGarment",
+      "width": 960,
+      "height": 639,
+      "visibleAreaFraction": 0.6646884272997032,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-38734835",
+      "expected": "MultiGarment",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-159845178",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-144025039",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-50742891",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 1280,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-70751657",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-67420054",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Outer",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-31281241",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 638,
+      "visibleAreaFraction": 0.6627218934911243,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-141240214",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-86021379",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-84832953",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 1440,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-23128708",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 699,
+      "visibleAreaFraction": 0.7272727272727273,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-31128724",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 638,
+      "visibleAreaFraction": 0.6627218934911243,
+      "v9Top1": "Shoes",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-61001660",
+      "expected": "MultiGarment",
+      "width": 960,
+      "height": 640,
+      "visibleAreaFraction": 0.6666666666666666,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-70476595",
+      "expected": "MultiGarment",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-136189184",
+      "expected": "MultiGarment",
+      "width": 900,
+      "height": 1200,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Accessory",
+      "v9PolicyAccepted": false
+    },
+    {
+      "id": "commons-108126041",
+      "expected": "MultiGarment",
+      "width": 960,
+      "height": 720,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-149685642",
+      "expected": "MultiGarment",
+      "width": 960,
+      "height": 1280,
+      "visibleAreaFraction": 0.7491638795986622,
+      "v9Top1": "Top",
+      "v9PolicyAccepted": true
+    },
+    {
+      "id": "commons-198017345",
+      "expected": "NonGarment",
+      "width": 960,
+      "height": 540,
+      "visibleAreaFraction": 0.5614035087719298,
+      "v9Top1": "Bottom",
+      "v9PolicyAccepted": false
+    }
+  ],
+  "annotationQuestions": {
+    "commons-38289086": "Visual review shows one purple button-front shirt with tags; second independent garment target is unclear.",
+    "commons-146246564": "Visual review shows one white shirt on a hanger; second independent garment target is unclear."
+  },
+  "note": "Post-holdout diagnosis. Preserve frozen answers and metrics; annotation questions require a separately documented version, not retrospective performance claims."
+}

@@ -1,0 +1,17 @@
+{
+  "candidates": 105,
+  "pilot": 60,
+  "classCounts": {
+    "SingleGarment": 20,
+    "MultiGarment": 20,
+    "NonGarment": 20
+  },
+  "origins": {
+    "new-public": 46,
+    "existing-major-training": 14
+  },
+  "authorGroups": 56,
+  "confirmedSuitabilityTrainingPhotos": 0,
+  "approvedForTraining": false,
+  "reservedExactAuthorNearOverlap": 0
+}

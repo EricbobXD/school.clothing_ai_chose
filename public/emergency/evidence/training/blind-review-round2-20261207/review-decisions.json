@@ -1,0 +1,1169 @@
+[
+  {
+    "id": "commons-61576025",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-83076658",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-149291247",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-198017348",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-79105104",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-79105105",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-59514090",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-86794277",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-162918106",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-83012316",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-29738803",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-65719881",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-65325834",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-65340460",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-65936621",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-65958792",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-167569255",
+    "decision": "label-reviewed",
+    "expected": "Bottom",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-148747405",
+    "decision": "label-reviewed",
+    "expected": "Outer",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-83774195",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-192537021",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-75896900",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-135447755",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-5709186",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-28871751",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-88329765",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-152463280",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-48187369",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "worn"
+    ]
+  },
+  {
+    "id": "commons-11981136",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-6036739",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-8755235",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-156899075",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-58435135",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-83583875",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-84426814",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-83066978",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-148395803",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-122408841",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-138277181",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-34398234",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-202224190",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "worn"
+    ]
+  },
+  {
+    "id": "commons-99399002",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-61799257",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-47597470",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-61778248",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-184735752",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-99427195",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-148796159",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-50319023",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-50318998",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-50319010",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-50319018",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-50319022",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-50318999",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-50319024",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-50318989",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-50319015",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-50319012",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-22024871",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-194795343",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-180456429",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-180399833",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-9891101",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-133345994",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-110044656",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-203742984",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-66360040",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-136612043",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-44895575",
+    "decision": "label-reviewed",
+    "expected": "Bottom",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-53693361",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-75070459",
+    "decision": "label-reviewed",
+    "expected": "Bottom",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-53800477",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-29040015",
+    "decision": "label-reviewed",
+    "expected": "Bottom",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-29031561",
+    "decision": "pending",
+    "reason": "Missing author/group provenance"
+  },
+  {
+    "id": "commons-75056609",
+    "decision": "label-reviewed",
+    "expected": "Bottom",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-29022979",
+    "decision": "label-reviewed",
+    "expected": "Bottom",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-75057469",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-75061328",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-75069350",
+    "decision": "label-reviewed",
+    "expected": "Bottom",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-70039313",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-67325768",
+    "decision": "label-reviewed",
+    "expected": "Outer",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-87019113",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-136274415",
+    "decision": "label-reviewed",
+    "expected": "Outer",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-104519015",
+    "decision": "label-reviewed",
+    "expected": "Outer",
+    "conditions": [
+      "hanging"
+    ]
+  },
+  {
+    "id": "commons-73524549",
+    "decision": "label-reviewed",
+    "expected": "Outer",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-187225418",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "worn"
+    ]
+  },
+  {
+    "id": "commons-23150077",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-27866216",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-70038040",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-107495648",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-166735195",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-86758688",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-29476288",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-65142920",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-184917065",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-87979802",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-64036669",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-43932695",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-38076991",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-75070953",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-139451773",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-27682966",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "commons-32729052",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "commons-9057627",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-68511267",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-91650229",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-201860533",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-95761796",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-148028698",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-116819540",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-113794896",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-4863811",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-202118637",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-204321818",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-156239452",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-16332929",
+    "decision": "label-reviewed",
+    "expected": "NonGarment",
+    "conditions": [
+      "nonGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-138406133",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-56077474",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-76242083",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-69146484",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "commons-38734835",
+    "decision": "label-reviewed",
+    "expected": "MultiGarment",
+    "conditions": [
+      "multiGarment",
+      "complexBackground"
+    ]
+  },
+  {
+    "id": "ov-61c373e2",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "ov-e7b395d8",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-bcba2d9e",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "hanging"
+    ]
+  },
+  {
+    "id": "ov-4730d1c3",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "worn"
+    ]
+  },
+  {
+    "id": "ov-9b857c78",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "worn"
+    ]
+  },
+  {
+    "id": "ov-adbaef8b",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "worn"
+    ]
+  },
+  {
+    "id": "ov-20ebd9f3",
+    "decision": "label-reviewed",
+    "expected": "Top",
+    "conditions": [
+      "hanging"
+    ]
+  },
+  {
+    "id": "ov-be12573d",
+    "decision": "exclude",
+    "reason": "Partial garment, multiple targets, or insufficiently clear main target; not a single-item test"
+  },
+  {
+    "id": "ov-0ab2e0b6",
+    "decision": "label-reviewed",
+    "expected": "Bottom",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-71d65d2f",
+    "decision": "label-reviewed",
+    "expected": "Bottom",
+    "conditions": [
+      "hanging"
+    ]
+  },
+  {
+    "id": "ov-054dfda5",
+    "decision": "label-reviewed",
+    "expected": "Outer",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-fa4ae6e7",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "worn"
+    ]
+  },
+  {
+    "id": "ov-27f1ee27",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-30a78156",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-8ce44773",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "worn"
+    ]
+  },
+  {
+    "id": "ov-e4d628ec",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "worn"
+    ]
+  },
+  {
+    "id": "ov-38587bc4",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-24d1b953",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-5f398d15",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "worn"
+    ]
+  },
+  {
+    "id": "ov-b4b5c9f8",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-45e9e095",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-94bfcd85",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-856ef47b",
+    "decision": "label-reviewed",
+    "expected": "Shoes",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-6ab751f7",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-b1db80ae",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-c9993c0a",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-63b99a30",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-ad6d0131",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-72a28c93",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-b124be51",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  },
+  {
+    "id": "ov-30c186d6",
+    "decision": "label-reviewed",
+    "expected": "Accessory",
+    "conditions": [
+      "flat"
+    ]
+  }
+]

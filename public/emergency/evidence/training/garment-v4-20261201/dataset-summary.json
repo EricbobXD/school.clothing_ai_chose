@@ -1,0 +1,59 @@
+{
+  "manifestSha256": "a5247f4db3ed85f146a73a92f8de562d5e873a040ccd98423574b56adc72979a",
+  "counts": {
+    "Pant.short": {
+      "test": 8,
+      "validation": 8,
+      "train": 34
+    },
+    "Pant.default": {
+      "test": 35,
+      "validation": 35,
+      "train": 161
+    },
+    "Pant.skirt": {
+      "test": 22,
+      "validation": 22,
+      "train": 105
+    },
+    "Shose": {
+      "test": 8,
+      "validation": 8,
+      "train": 36
+    },
+    "Shirt.outside": {
+      "test": 34,
+      "validation": 34,
+      "train": 158
+    },
+    "Shirt.default": {
+      "test": 22,
+      "validation": 22,
+      "train": 100
+    },
+    "Other.decoration": {
+      "test": 15,
+      "validation": 15,
+      "train": 70
+    }
+  },
+  "splitCounts": {
+    "test": 144,
+    "validation": 144,
+    "train": 664
+  },
+  "externalCounts": {
+    "legacy-63": 63,
+    "new-shoes-38": 38
+  },
+  "quarantined": 2,
+  "originalsUnchanged": true,
+  "externalExactOrNearOverlap": 0,
+  "detectedGroupOverlap": 0,
+  "testPolicy": "Never use test/external images, labels or scores in feature training, checkpoint choice or candidate selection; evaluate selected candidate once",
+  "limitations": [
+    "Unidentified same-product views can remain",
+    "Supplemental source holdout has historical exposure to v3; compare new models on this split only",
+    "Only new external cohort is 38 shoes; original 63 are a repeatedly used regression set"
+  ]
+}

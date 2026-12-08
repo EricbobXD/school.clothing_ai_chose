@@ -1,0 +1,200 @@
+{
+  "cleaningSummary": {
+    "originalFiles": 1105,
+    "exactDuplicateExtras": 121,
+    "quarantineUnique": 30,
+    "clean": 954
+  },
+  "counts": {
+    "Pant.short": {
+      "train": 40,
+      "validation": 10
+    },
+    "Pant.default": {
+      "validation": 46,
+      "train": 185
+    },
+    "Pant.skirt": {
+      "train": 120,
+      "validation": 30
+    },
+    "Shose": {
+      "train": 42,
+      "validation": 10
+    },
+    "Shirt.outside": {
+      "train": 182,
+      "validation": 45
+    },
+    "Shirt.default": {
+      "train": 115,
+      "validation": 29
+    },
+    "Other.decoration": {
+      "train": 80,
+      "validation": 20
+    }
+  },
+  "quarantine": [
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_10.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/17568b28865cdd9f__LINE_ALBUM_上衣_261130_10.jpg",
+      "reason": "同圖多件衣物或拼圖"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_77.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/3fc0b4a21b9a42be__LINE_ALBUM_上衣更新版_261201_77.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_28.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/29ebe92995441039__LINE_ALBUM_上衣更新版_261201_28.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_26.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/0e312af88d4bd098__LINE_ALBUM_上衣_261130_26.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_19.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/de43b150b9ccd394__LINE_ALBUM_上衣更新版_261201_19.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_29.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/772ef6b1f976be7b__LINE_ALBUM_上衣_261130_29.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_32.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/26b01befba4e41e7__LINE_ALBUM_上衣更新版_261201_32.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_31.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/cba2d0a224756517__LINE_ALBUM_上衣_261130_31.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_33.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/3a04d491a76b08f3__LINE_ALBUM_上衣更新版_261201_33.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_33.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/0a7873ce313c8b35__LINE_ALBUM_上衣_261130_33.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_34.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/bf4bb94c11a86a22__LINE_ALBUM_上衣更新版_261201_34.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_35.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/8134e93c1270526c__LINE_ALBUM_上衣_261130_35.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_38.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/958b62a76648d028__LINE_ALBUM_上衣_261130_38.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_39.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/6ea7124a1edf0bf0__LINE_ALBUM_上衣_261130_39.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_64.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/9ae715c7b820b2ac__LINE_ALBUM_上衣_261130_64.jpg",
+      "reason": "同圖多件衣物或拼圖"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_66.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/a26e17db790b6416__LINE_ALBUM_上衣_261130_66.jpg",
+      "reason": "同圖多件衣物或拼圖"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_24.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/015d92c27dabf208__LINE_ALBUM_上衣更新版_261201_24.jpg",
+      "reason": "同圖多件衣物或拼圖"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_80.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/a8484b75e2a08553__LINE_ALBUM_上衣_261130_80.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_39.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/5b16546e4a6ddccb__LINE_ALBUM_上衣更新版_261201_39.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_48.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/d722ca008667faab__LINE_ALBUM_上衣更新版_261201_48.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_51.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/00e04f7c1351ec99__LINE_ALBUM_上衣更新版_261201_51.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣_261130_133.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/6f3c9ec3df16ae99__LINE_ALBUM_上衣_261130_133.jpg",
+      "reason": "開襟、拉鍊或罩穿款，與外套定義可能重疊"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_17.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/bbfb658d82d1a03f__LINE_ALBUM_上衣更新版_261201_17.jpg",
+      "reason": "市場／曬衣場景，沒有清楚單一衣物目標"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\上衣\\LINE_ALBUM_上衣更新版_261201_18.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Shirt.default/fe04be1304b70d1a__LINE_ALBUM_上衣更新版_261201_18.jpg",
+      "reason": "市場／曬衣場景，沒有清楚單一衣物目標"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_14.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Pant.skirt/dddc9e3c71e19db3__LINE_ALBUM_裙子_261201_14.jpg",
+      "reason": "可見褲襠與兩個褲管，疑似短褲混入裙子"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_16.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Pant.skirt/16a947fe28b04d80__LINE_ALBUM_裙子_261201_16.jpg",
+      "reason": "短裙、裙褲或包覆款不易從單張圖判定"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_17.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Pant.skirt/a46e1257ada4a1ae__LINE_ALBUM_裙子_261201_17.jpg",
+      "reason": "短裙、裙褲或包覆款不易從單張圖判定"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_18.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Pant.skirt/e5d5b9a548df3625__LINE_ALBUM_裙子_261201_18.jpg",
+      "reason": "可見褲襠與兩個褲管，疑似短褲混入裙子"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_24.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Pant.skirt/4babbe1a2ed62bd6__LINE_ALBUM_裙子_261201_24.jpg",
+      "reason": "短裙、裙褲或包覆款不易從單張圖判定"
+    },
+    {
+      "source": "C:\\Users\\eric1\\Downloads\\裙子\\LINE_ALBUM_裙子_261201_128.jpg",
+      "copy": "training/garment-v3-20261201/quarantine/Pant.skirt/25d351de4533e8b3__LINE_ALBUM_裙子_261201_128.jpg",
+      "reason": "短裙、裙褲或包覆款不易從單張圖判定"
+    }
+  ],
+  "untouchedOriginals": true,
+  "splitChecks": {
+    "exactHashOverlap": 0,
+    "detectedNearDuplicateGroupOverlap": 0
+  },
+  "limitations": [
+    "Same-product variants not fully identifiable from filenames and perceptual hashes",
+    "Current source folders may differ from the training inputs of v2",
+    "Uncertain skirt/skort labels quarantined, not forcibly relabeled"
+  ]
+}

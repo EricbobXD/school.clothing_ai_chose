@@ -1,0 +1,20 @@
+{
+  "replacementCount": 37,
+  "counts": {
+    "Top": 2,
+    "Bottom": 3,
+    "Outer": 2,
+    "MultiGarment": 10,
+    "NonGarment": 20
+  },
+  "existingReviewed": 154,
+  "ifAllAccepted": 191,
+  "sourceBlocks": 35,
+  "trainingNearFlags": [],
+  "previousExclusionNearFlags": [],
+  "allReservedFromTraining": true,
+  "humanReviewed": false,
+  "modelInferencePerformed": false,
+  "sealed": false,
+  "websiteModel": "v7"
+}

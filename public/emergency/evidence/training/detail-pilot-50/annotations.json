@@ -1,0 +1,1861 @@
+{
+  "schema": "yixu-detail-pilot-v1",
+  "summary": {
+    "count": 50,
+    "categories": {
+      "上衣": 20,
+      "下身": 20,
+      "外套": 10
+    },
+    "knownTargets": {
+      "subtype": 45,
+      "sleeveLength": 30,
+      "topLength": 17,
+      "bottomLength": 12,
+      "silhouette": 13,
+      "waist": 0
+    },
+    "replacedCandidates": 4,
+    "userConfirmed": 50,
+    "originalImagesModified": false,
+    "testImagesUsed": 0,
+    "trainingPerformed": false
+  },
+  "policy": "Unknowns are masked, not negative labels. Assistant visual annotations are provisional, not human-confirmed. Do not infer thickness, fit, thermal performance or occasions from appearance alone.",
+  "records": [
+    {
+      "id": "pilot-01",
+      "index": 1,
+      "name": "LINE_ALBUM_鞋子更新版_261202_14.jpg",
+      "image": "training/garment-v7-20261205/train/Top/e8b8a462e5b2d6e6.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_鞋子更新版_261202_14.jpg",
+      "sha256": "e8b8a462e5b2d6e6083c7e1c19cb17f3604e49272b962272bec23c613fc0a283",
+      "productGroup": "e8b8a462e5b2d6e6",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "T恤",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "短袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-02",
+      "index": 2,
+      "name": "LINE_ALBUM_上衣_261130_112.jpg",
+      "image": "training/garment-v7-20261205/train/Top/650a38ff9a861af9.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣_261130_112.jpg",
+      "sha256": "650a38ff9a861af9fe2b960092b71c4dd674a0886880226efb6bf30b42c6a934",
+      "productGroup": "650a38ff9a861af9",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "帽T／大學T",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-03",
+      "index": 3,
+      "name": "LINE_ALBUM_上衣更新版_261201_59.jpg",
+      "image": "training/garment-v7-20261205/train/Top/d0069a35f67dd63a.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261201_59.jpg",
+      "sha256": "d0069a35f67dd63a5444ba28beab65e46c9758b98869dd7c1fb8bb39360f2bac",
+      "productGroup": "d0069a35f67dd63a",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "T恤",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-04",
+      "index": 4,
+      "name": "LINE_ALBUM_上衣更新版_261201_9.jpg",
+      "image": "training/garment-v7-20261205/train/Top/42fd151bcda6a820.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261201_9.jpg",
+      "sha256": "42fd151bcda6a820d6a92fd16b33788d3969622389a2318b2416a20eda4e588e",
+      "productGroup": "42fd151bcda6a820",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "背心",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "無袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "以黑色外搭背心為主體，白色內搭袖長不套用到背心。"
+      },
+      "evidence": "以黑色外搭背心為主體，白色內搭袖長不套用到背心。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-05",
+      "index": 5,
+      "name": "LINE_ALBUM_上衣更新版_261201_65.jpg",
+      "image": "training/garment-v7-20261205/train/Top/956061cb11e66784.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261201_65.jpg",
+      "sha256": "956061cb11e667840f7950e9b0cb9058ee1b7f9a8074158cc41f7bc19032d226",
+      "productGroup": "956061cb11e66784",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "T恤",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-06",
+      "index": 6,
+      "name": "LINE_ALBUM_上衣_261130_142.jpg",
+      "image": "training/garment-v7-20261205/train/Top/def8c524b81092b3.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣_261130_142.jpg",
+      "sha256": "def8c524b81092b3cdb13270c735283c8f040cd893ac15dc5e20e82541d28bec",
+      "productGroup": "def8c524b81092b3",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "T恤",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-07",
+      "index": 7,
+      "name": "LINE_ALBUM_上衣更新版_261202_7.jpg",
+      "image": "training/garment-v7-20261205/train/Top/8932320611cad090.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261202_7.jpg",
+      "sha256": "8932320611cad090259122c89a598d363b7132486997ecb1e90598c53c1f36b8",
+      "productGroup": "8932320611cad090",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "背心",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "無袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-08",
+      "index": 8,
+      "name": "LINE_ALBUM_上衣更新版_261202_15.jpg",
+      "image": "training/garment-v7-20261205/train/Top/9c2d79cd8fbcab94.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261202_15.jpg",
+      "sha256": "9c2d79cd8fbcab94b0806a93bc383bbecd26c1042a62c8d9fc172ab77f8d75d6",
+      "productGroup": "9c2d79cd8fbcab94",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "T恤",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "短袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-09",
+      "index": 9,
+      "name": "LINE_ALBUM_上衣更新版_261202_10.jpg",
+      "image": "training/garment-v7-20261205/train/Top/b0efcf967b5c9074.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261202_10.jpg",
+      "sha256": "b0efcf967b5c9074ae5cc570a5c78219afb8f1117cb598db8c255f229f6d298b",
+      "productGroup": "b0efcf967b5c9074",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "背心",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "無袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-10",
+      "index": 10,
+      "name": "LINE_ALBUM_上衣_261130_122.jpg",
+      "image": "training/garment-v7-20261205/train/Top/f1ec477f35be9490.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣_261130_122.jpg",
+      "sha256": "f1ec477f35be9490befff73efc4e17ab15378a9bb9c2154b320150c62264e156",
+      "productGroup": "f1ec477f35be9490",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "帽T／大學T",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-11",
+      "index": 11,
+      "name": "LINE_ALBUM_上衣更新版_261201_13.jpg",
+      "image": "training/garment-v7-20261205/train/Top/4f562b705952d496.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261201_13.jpg",
+      "sha256": "4f562b705952d4963c60d6d3bd2b6b7d649474fc40115d5681909dbb3fae6014",
+      "productGroup": "4f562b705952d496",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "背心",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "短版",
+        "sleeveLength": "無袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-12",
+      "index": 12,
+      "name": "LINE_ALBUM_上衣_261130_41.jpg",
+      "image": "training/garment-v7-20261205/train/Top/f1dd2f23eca4e6cd.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣_261130_41.jpg",
+      "sha256": "f1dd2f23eca4e6cdc44897f018bf1d4d9b347027b0b03fbf515024e8a2c7312d",
+      "productGroup": "f1dd2f23eca4e6cd",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "其他上衣",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "露肩長袖上衣；材質與結構不足以可靠細分。"
+      },
+      "evidence": "露肩長袖上衣；材質與結構不足以可靠細分。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-13",
+      "index": 13,
+      "name": "LINE_ALBUM_上衣更新版_261201_76.jpg",
+      "image": "training/garment-v7-20261205/train/Top/50c246ded5f6c67c.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261201_76.jpg",
+      "sha256": "50c246ded5f6c67c5e8c538d00e90d628ca9ab24916fb32af5c621181f6a5c76",
+      "productGroup": "50c246ded5f6c67c",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "針織衫",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "下擺未入鏡，衣長未知。"
+      },
+      "evidence": "下擺未入鏡，衣長未知。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-14",
+      "index": 14,
+      "name": "LINE_ALBUM_鞋子_261202_1.jpg",
+      "image": "training/garment-v7-20261205/train/Top/55c3394922d92b0e.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\背心\\LINE_ALBUM_鞋子_261202_1.jpg",
+      "sha256": "55c3394922d92b0eb2667756bee7c4bba5a1d24a0f910c8408c461042a72abbe",
+      "productGroup": "55c3394922d92b0e",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "背心",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "短版",
+        "sleeveLength": "無袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-15",
+      "index": 15,
+      "name": "LINE_ALBUM_上衣更新版_261201_7.jpg",
+      "image": "training/garment-v7-20261205/train/Top/975c172c865fa47a.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261201_7.jpg",
+      "sha256": "975c172c865fa47a5d41d2d4a3fe4bf48a8d2a605adb856a7d4c8ad22d4116cd",
+      "productGroup": "975c172c865fa47a",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "背心",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "短版",
+        "sleeveLength": "無袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-16",
+      "index": 16,
+      "name": "LINE_ALBUM_上衣_261130_144.jpg",
+      "image": "training/garment-v7-20261205/train/Top/07f7cba1d831b209.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣_261130_144.jpg",
+      "sha256": "07f7cba1d831b209921c517e8d38336ad0219207a90e89246bd47b81033461ab",
+      "productGroup": "07f7cba1d831b209",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "T恤",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-17",
+      "index": 17,
+      "name": "LINE_ALBUM_上衣更新版_261201_4.jpg",
+      "image": "training/garment-v7-20261205/train/Top/152c7287f7d1c2d8.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261201_4.jpg",
+      "sha256": "152c7287f7d1c2d8e96c05f878f1af764eb5c48f95a592bab6ee1bd1f916b30a",
+      "productGroup": "152c7287f7d1c2d8",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "背心",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "無袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-18",
+      "index": 18,
+      "name": "LINE_ALBUM_背心_261202_9.jpg",
+      "image": "training/garment-v7-20261205/train/Top/35532a5237535592.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\背心\\LINE_ALBUM_背心_261202_9.jpg",
+      "sha256": "35532a5237535592cbfd476194595d995cb3aa3ac1fb6a49b8a5e582fc179c5b",
+      "productGroup": "35532a5237535592",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "背心",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "無袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-19",
+      "index": 19,
+      "name": "LINE_ALBUM_上衣_261130_105.jpg",
+      "image": "training/garment-v7-20261205/train/Top/410282bbe322ce99.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣_261130_105.jpg",
+      "sha256": "410282bbe322ce997e5687f3b6b5c041872e46c1b1fecce28a7e4a83d79ed94c",
+      "productGroup": "410282bbe322ce99",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "其他上衣",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "半開扣長袖上衣，不能僅因前方有扣子歸外套。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-20",
+      "index": 20,
+      "name": "LINE_ALBUM_上衣更新版_261202_20.jpg",
+      "image": "training/garment-v7-20261205/train/Top/9d549d774a52b61a.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261202_20.jpg",
+      "sha256": "9d549d774a52b61a4b1d185e6823253c344991629851d4dd2213015e561df0b5",
+      "productGroup": "9d549d774a52b61a",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "上衣",
+        "subtype": "背心",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "無袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-21",
+      "index": 21,
+      "name": "LINE_ALBUM_褲子_261130_26.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/daa65b8105959d2e.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\褲子\\LINE_ALBUM_褲子_261130_26.jpg",
+      "sha256": "daa65b8105959d2ed559236cff669052cbd5c3b21a95f47e89a436b6b6865b62",
+      "productGroup": "daa65b8105959d2e",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "長褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "全長",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-22",
+      "index": 22,
+      "name": "LINE_ALBUM_補充2_261202_135.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/573b2b7c8d87f68f.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\短褲\\LINE_ALBUM_補充2_261202_135.jpg",
+      "sha256": "573b2b7c8d87f68fcc819e2a4e983241fe3d1f731071aaa250f7e01b8282e98d",
+      "productGroup": "573b2b7c8d87f68f",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "未設定",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": false,
+        "bottomLength": false,
+        "silhouette": false,
+        "waist": false
+      },
+      "unknownReasons": {
+        "subtype": "寬版及膝附近下身，膝部界線不清楚。",
+        "bottomLength": "寬版及膝附近下身，膝部界線不清楚。",
+        "silhouette": "寬版及膝附近下身，膝部界線不清楚。",
+        "waist": "寬版及膝附近下身，膝部界線不清楚。"
+      },
+      "evidence": "寬版及膝附近下身，膝部界線不清楚。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-23",
+      "index": 23,
+      "name": "LINE_ALBUM_補充2_261202_155.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/572418cef56abdce.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\短褲\\LINE_ALBUM_補充2_261202_155.jpg",
+      "sha256": "572418cef56abdce595c0c854e595e2838d8274ba3e52afedcdf5fb9a3426fbf",
+      "productGroup": "572418cef56abdce",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "未設定",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": false,
+        "bottomLength": false,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "subtype": "褲腳接近膝部，短褲／長褲細類待確認。",
+        "bottomLength": "褲腳接近膝部，短褲／長褲細類待確認。",
+        "waist": "褲腳接近膝部，短褲／長褲細類待確認。"
+      },
+      "evidence": "褲腳接近膝部，短褲／長褲細類待確認。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-24",
+      "index": 24,
+      "name": "LINE_ALBUM_褲子_261130_192.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/09164ad671f60a83.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\褲子\\LINE_ALBUM_褲子_261130_192.jpg",
+      "sha256": "09164ad671f60a834584be6d958fb6def194bf4f62ff95bc7fcbcf75caa158c6",
+      "productGroup": "09164ad671f60a83",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "長褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": false,
+        "silhouette": false,
+        "waist": false
+      },
+      "unknownReasons": {
+        "bottomLength": "平拍可見兩個褲管，沒有穿著參照，實際褲長未知。",
+        "silhouette": "平拍可見兩個褲管，沒有穿著參照，實際褲長未知。",
+        "waist": "平拍可見兩個褲管，沒有穿著參照，實際褲長未知。"
+      },
+      "evidence": "平拍可見兩個褲管，沒有穿著參照，實際褲長未知。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-25",
+      "index": 25,
+      "name": "LINE_ALBUM_帽子_261205_40.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/aac3b4bef8b0a076.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\裙子\\LINE_ALBUM_帽子_261205_40.jpg",
+      "sha256": "aac3b4bef8b0a0768961d71d6af2d5ac5535f6c3e45a1acaf979d40a2aba83b3",
+      "productGroup": "aac3b4bef8b0a076",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "裙子",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "A字",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "短款",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "以紅色格紋半身裙為主體，黑色外套不作標註。"
+      },
+      "evidence": "以紅色格紋半身裙為主體，黑色外套不作標註。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-26",
+      "index": 26,
+      "name": "LINE_ALBUM_補充2_261202_68.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/8caced46fb955e87.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\短褲\\LINE_ALBUM_補充2_261202_68.jpg",
+      "sha256": "8caced46fb955e87f42ea1c3f17dacd2fe5e3c9571e1e2b95f9fe298809ff257",
+      "productGroup": "8caced46fb955e87",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "未設定",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": false,
+        "bottomLength": false,
+        "silhouette": false,
+        "waist": false
+      },
+      "unknownReasons": {
+        "subtype": "寬版褲腳接近膝部，暫不強分短褲／長褲。",
+        "bottomLength": "寬版褲腳接近膝部，暫不強分短褲／長褲。",
+        "silhouette": "寬版褲腳接近膝部，暫不強分短褲／長褲。",
+        "waist": "寬版褲腳接近膝部，暫不強分短褲／長褲。"
+      },
+      "evidence": "寬版褲腳接近膝部，暫不強分短褲／長褲。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-27",
+      "index": 27,
+      "name": "LINE_ALBUM_補充2_261202_18.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/796a7c91c6458a57.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\短褲\\LINE_ALBUM_補充2_261202_18.jpg",
+      "sha256": "796a7c91c6458a57c95ce3ad9f936a607bfafcef5ce3bf97477d5c93f5db92a5",
+      "productGroup": "00f214d1cbc683df",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "短褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": false,
+        "silhouette": false,
+        "waist": false
+      },
+      "unknownReasons": {
+        "bottomLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。",
+        "silhouette": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。",
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-28",
+      "index": 28,
+      "name": "LINE_ALBUM_上衣更新版_261201_27.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/0961a8e441bbf568.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\短褲\\LINE_ALBUM_上衣更新版_261201_27.jpg",
+      "sha256": "0961a8e441bbf568ce4736eecf14e9d25ebe329240eb4f8cfc61cef0e95b0f4c",
+      "productGroup": "0961a8e441bbf568",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "短褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": false,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "bottomLength": "平拍牛仔短褲，無膝部參照，長度欄保留未知。",
+        "waist": "平拍牛仔短褲，無膝部參照，長度欄保留未知。"
+      },
+      "evidence": "平拍牛仔短褲，無膝部參照，長度欄保留未知。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-29",
+      "index": 29,
+      "name": "LINE_ALBUM_帽子_261205_61.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/476090050ce88f49.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\裙子\\LINE_ALBUM_帽子_261205_61.jpg",
+      "sha256": "476090050ce88f4994a85438c54fe70b3d98ba56b98a0958b3a7f90194f43d24",
+      "productGroup": "476090050ce88f49",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "裙子",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "A字",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "短款",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-30",
+      "index": 30,
+      "name": "LINE_ALBUM_褲子_261130_41.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/eb09586544cef881.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\褲子\\LINE_ALBUM_褲子_261130_41.jpg",
+      "sha256": "eb09586544cef881c7c2c6c10b2f8d39a6c9485d5e39af70e7f153ce79a20229",
+      "productGroup": "eb09586544cef881",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "長褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "全長",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-31",
+      "index": 31,
+      "name": "LINE_ALBUM_褲子_261130_123.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/b4318de97fbaf324.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\褲子\\LINE_ALBUM_褲子_261130_123.jpg",
+      "sha256": "b4318de97fbaf3240ab082d4e5e89fb4b6e2be0f7991c531b357a9d180f54f5b",
+      "productGroup": "b4318de97fbaf324",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "長褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "全長",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-32",
+      "index": 32,
+      "name": "LINE_ALBUM_裙子_261201_9.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/c44fc2b652968f4d.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\裙子\\LINE_ALBUM_裙子_261201_9.jpg",
+      "sha256": "c44fc2b652968f4dfb388f8c191d7b67a4b01f33c1e71a1bcc13c29deadb3f6f",
+      "productGroup": "c44fc2b652968f4d",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "裙子",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "中長",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "直裙至小腿，腰部被上衣遮住。"
+      },
+      "evidence": "直裙至小腿，腰部被上衣遮住。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-33",
+      "index": 33,
+      "name": "LINE_ALBUM_上衣更新版_261201_19.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/9de6be80adbbcf07.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\短褲\\LINE_ALBUM_上衣更新版_261201_19.jpg",
+      "sha256": "9de6be80adbbcf07b43b70c3f84e29e869e777b79e00b7082d07cf768155bf36",
+      "productGroup": "9de6be80adbbcf07",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "短褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "短款",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": false,
+        "waist": false
+      },
+      "unknownReasons": {
+        "silhouette": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。",
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-34",
+      "index": 34,
+      "name": "LINE_ALBUM_褲子_261130_107.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/e672feda82b371bf.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\褲子\\LINE_ALBUM_褲子_261130_107.jpg",
+      "sha256": "e672feda82b371bf809be6c9e4e4748fd3e673f070c5da7adc77b1d245fc1363",
+      "productGroup": "e672feda82b371bf",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "長褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "全長",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-35",
+      "index": 35,
+      "name": "LINE_ALBUM_補充2_261202_160.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/b2bbb40baa40c393.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\短褲\\LINE_ALBUM_補充2_261202_160.jpg",
+      "sha256": "b2bbb40baa40c393c2a1a5f98c932dbcd8842834b71a5b90bd326da83a0088bf",
+      "productGroup": "b2bbb40baa40c393",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "未設定",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": false,
+        "bottomLength": false,
+        "silhouette": false,
+        "waist": false
+      },
+      "unknownReasons": {
+        "subtype": "走動姿勢下褲腳與膝部界線不清。",
+        "bottomLength": "走動姿勢下褲腳與膝部界線不清。",
+        "silhouette": "走動姿勢下褲腳與膝部界線不清。",
+        "waist": "走動姿勢下褲腳與膝部界線不清。"
+      },
+      "evidence": "走動姿勢下褲腳與膝部界線不清。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-36",
+      "index": 36,
+      "name": "LINE_ALBUM_裙_261205_37.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/e2ad9d3b9b878273.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\裙子\\LINE_ALBUM_裙_261205_37.jpg",
+      "sha256": "e2ad9d3b9b87827344d363b6b602a632b06e54b3aa81f069bb3854de07e75130",
+      "productGroup": "e2ad9d3b9b878273",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "短褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "及膝",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-37",
+      "index": 37,
+      "name": "LINE_ALBUM_褲子_261130_153.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/edd166e656f6a215.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\褲子\\LINE_ALBUM_褲子_261130_153.jpg",
+      "sha256": "edd166e656f6a215e8dbbfc604fa24ff6e230ab5ad31a731c3b36342a4ba027d",
+      "productGroup": "edd166e656f6a215",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "長褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "全長",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-38",
+      "index": 38,
+      "name": "LINE_ALBUM_褲子_261130_161.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/8c5bfe83807c4851.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\褲子\\LINE_ALBUM_褲子_261130_161.jpg",
+      "sha256": "8c5bfe83807c4851ea7d4d887a12155c94713d3bb3148b42689ca8c95ffb4c18",
+      "productGroup": "8c5bfe83807c4851",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "長褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "全長",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-39",
+      "index": 39,
+      "name": "LINE_ALBUM_補充2_261202_97.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/9e672bbcd189c77e.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\短褲\\LINE_ALBUM_補充2_261202_97.jpg",
+      "sha256": "9e672bbcd189c77ee15b92b544d696ad38e47726b4a953b79e90f955eb009789",
+      "productGroup": "9e672bbcd189c77e",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "未設定",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": false,
+        "bottomLength": false,
+        "silhouette": false,
+        "waist": false
+      },
+      "unknownReasons": {
+        "subtype": "寬版牛仔下身，膝部位置不清楚，細類待確認。",
+        "bottomLength": "寬版牛仔下身，膝部位置不清楚，細類待確認。",
+        "silhouette": "寬版牛仔下身，膝部位置不清楚，細類待確認。",
+        "waist": "寬版牛仔下身，膝部位置不清楚，細類待確認。"
+      },
+      "evidence": "寬版牛仔下身，膝部位置不清楚，細類待確認。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-40",
+      "index": 40,
+      "name": "LINE_ALBUM_上衣更新版_261201_5.jpg",
+      "image": "training/garment-v7-20261205/train/Bottom/a93a591b14d58616.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\短褲\\LINE_ALBUM_上衣更新版_261201_5.jpg",
+      "sha256": "a93a591b14d58616e7a5dc62aab98099879c831db5139423b2e9ec12163b1d06",
+      "productGroup": "a93a591b14d58616",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "下身",
+        "subtype": "短褲",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "直筒",
+        "topLength": "未設定",
+        "sleeveLength": "未設定",
+        "bottomLength": "及膝",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "bottomLength": true,
+        "silhouette": true,
+        "waist": false
+      },
+      "unknownReasons": {
+        "waist": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-41",
+      "index": 41,
+      "name": "LINE_ALBUM_鞋子更新版_261201_5.jpg",
+      "image": "training/garment-v7-20261205/train/Outer/808a63d7e1bca3fd.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_鞋子更新版_261201_5.jpg",
+      "sha256": "808a63d7e1bca3fdb7bdfe204ea1edee68e3345eb336e06cf3b176f7378baf31",
+      "productGroup": "808a63d7e1bca3fd",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "外套",
+        "subtype": "其他外套",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-42",
+      "index": 42,
+      "name": "LINE_ALBUM_外套補充_261201_20.jpg",
+      "image": "training/garment-v7-20261205/train/Outer/761a09b0c7c4a457.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_外套補充_261201_20.jpg",
+      "sha256": "761a09b0c7c4a457cb8d604f65ba61f57cd5c5545d8683783739049a5a9b99f4",
+      "productGroup": "761a09b0c7c4a457",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "外套",
+        "subtype": "其他外套",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-43",
+      "index": 43,
+      "name": "LINE_ALBUM_外套補充_261201_60.jpg",
+      "image": "training/garment-v7-20261205/train/Outer/c9b0a62cb9512c87.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_外套補充_261201_60.jpg",
+      "sha256": "c9b0a62cb9512c87afd738df78169c8a9b74c01eab49a3dbc64ab89f791fa525",
+      "productGroup": "c9b0a62cb9512c87",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "外套",
+        "subtype": "其他外套",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-44",
+      "index": 44,
+      "name": "LINE_ALBUM_外套補充_261201_93.jpg",
+      "image": "training/garment-v7-20261205/train/Outer/2c01c08496890cc4.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_外套補充_261201_93.jpg",
+      "sha256": "2c01c08496890cc43d24a58d8c0da3555a934b4d03f0955feed47547cceafa07",
+      "productGroup": "2c01c08496890cc4",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "外套",
+        "subtype": "其他外套",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-45",
+      "index": 45,
+      "name": "LINE_ALBUM_2026.11.30_261130_53.jpg",
+      "image": "training/garment-v7-20261205/train/Outer/eabb82b8759b9664.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_2026.11.30_261130_53.jpg",
+      "sha256": "eabb82b8759b9664d65f9bc7de728aed7256d4911d686f7b105b7e2ba8429b9d",
+      "productGroup": "eabb82b8759b9664",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "外套",
+        "subtype": "其他外套",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-46",
+      "index": 46,
+      "name": "LINE_ALBUM_外套補充_261201_19.jpg",
+      "image": "training/garment-v7-20261205/train/Outer/2c79cf6efa70e56e.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_外套補充_261201_19.jpg",
+      "sha256": "2c79cf6efa70e56e3c403b5e7fb9ac191ddfc38031365f489e837622b66ca702",
+      "productGroup": "2c79cf6efa70e56e",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "外套",
+        "subtype": "其他外套",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-47",
+      "index": 47,
+      "name": "LINE_ALBUM_2026.11.30_261130_66.jpg",
+      "image": "training/garment-v7-20261205/train/Outer/c6053dc9ba0d6656.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_2026.11.30_261130_66.jpg",
+      "sha256": "c6053dc9ba0d66563e2ac59ae919582a246bda92390e74bd1286475645059d07",
+      "productGroup": "c6053dc9ba0d6656",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "外套",
+        "subtype": "其他外套",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-48",
+      "index": 48,
+      "name": "LINE_ALBUM_2026.11.30_261130_67.jpg",
+      "image": "training/garment-v7-20261205/train/Outer/521932e9eea04aa7.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_2026.11.30_261130_67.jpg",
+      "sha256": "521932e9eea04aa702608826f32adf633416bbc86f334181262e0bb3dd7e43c9",
+      "productGroup": "521932e9eea04aa7",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "外套",
+        "subtype": "其他外套",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-49",
+      "index": 49,
+      "name": "LINE_ALBUM_2026.11.30_261130_77.jpg",
+      "image": "training/garment-v7-20261205/train/Outer/d4373b2f9ecb46c3.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_2026.11.30_261130_77.jpg",
+      "sha256": "d4373b2f9ecb46c31ec2deaf09ce4497d00c65a0966061b250d3804be955b890",
+      "productGroup": "d4373b2f9ecb46c3",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "外套",
+        "subtype": "其他外套",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "一般長度",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": true
+      },
+      "unknownReasons": {},
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    },
+    {
+      "id": "pilot-50",
+      "index": 50,
+      "name": "LINE_ALBUM_外套補充_261201_110.jpg",
+      "image": "training/garment-v7-20261205/train/Outer/deed41d45e8e0003.jpg",
+      "sourcePath": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_外套補充_261201_110.jpg",
+      "sha256": "deed41d45e8e00030c853d7400f639ec1aae4bfdf965ef6dbb3fd34c1120673d",
+      "productGroup": "deed41d45e8e0003",
+      "sourceSplit": "train",
+      "fields": {
+        "category": "外套",
+        "subtype": "其他外套",
+        "fit": "未設定",
+        "thickness": "未設定",
+        "waist": "未設定",
+        "silhouette": "未設定",
+        "topLength": "未設定",
+        "sleeveLength": "長袖",
+        "bottomLength": "未設定",
+        "layering": "不可套疊",
+        "occasions": []
+      },
+      "supervisionMask": {
+        "subtype": true,
+        "sleeveLength": true,
+        "topLength": false
+      },
+      "unknownReasons": {
+        "topLength": "無完整身體比例或腰部參照，不能由平拍／遮擋圖可靠確認。"
+      },
+      "evidence": "接觸表視覺覆核：只標示可見的服裝結構；不從背景或檔名推斷屬性。",
+      "reviewStatus": "user-confirmed",
+      "humanConfirmed": true,
+      "confirmationEvidence": "User reviewed pilot report and replied: 看起來沒問題"
+    }
+  ],
+  "excludedInitialSelections": [
+    {
+      "split": "train",
+      "folder": "上衣",
+      "name": "LINE_ALBUM_鞋子更新版_261202_15.jpg",
+      "path": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_鞋子更新版_261202_15.jpg",
+      "sha256": "fa2262bbde229fadff140349b9c8e500712a5de20ad18f33df4c069376565652",
+      "size": [
+        780,
+        936
+      ],
+      "pixelHash": "a6488e296b23defc84fe993df9451cbcf8705c48bc264ec74fb62f63efa1c882",
+      "phash": "16823906373679320723",
+      "label": "Top",
+      "labelIndex": 3,
+      "group": "fa2262bbde229fad",
+      "url": "/training/garment-v7-20261205/train/Top/fa2262bbde229fad.jpg",
+      "pilotIndex": 11,
+      "reason": "Multiple-shirt collage"
+    },
+    {
+      "split": "train",
+      "folder": "上衣",
+      "name": "LINE_ALBUM_上衣_261130_66.jpg",
+      "path": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣_261130_66.jpg",
+      "sha256": "a26e17db790b6416c975ec3acdbbc1cfe377c498af0f75deb48431e56e463bfb",
+      "size": [
+        780,
+        936
+      ],
+      "pixelHash": "ff6e2b0c14e2eac29102dfcfcaed1bff8edcad8c573a39e5cbe11eb7b60ff0bd",
+      "phash": "13706358985929507780",
+      "label": "Top",
+      "labelIndex": 3,
+      "group": "a26e17db790b6416",
+      "url": "/training/garment-v7-20261205/train/Top/a26e17db790b6416.jpg",
+      "pilotIndex": 16,
+      "reason": "Two distinct tops in one image"
+    },
+    {
+      "split": "train",
+      "folder": "外套",
+      "name": "LINE_ALBUM_外套補充_261201_15.jpg",
+      "path": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_外套補充_261201_15.jpg",
+      "sha256": "6483122ca3f186b6fcd9e0011cf83c303d77bc01346d73a214d76e47d431750e",
+      "size": [
+        900,
+        900
+      ],
+      "pixelHash": "65b39c9ff381a256434c894a8b81a873af7629cd8dca2938e2b728819af99349",
+      "phash": "12953253631461369500",
+      "label": "Outer",
+      "labelIndex": 2,
+      "group": "6483122ca3f186b6",
+      "url": "/training/garment-v7-20261205/train/Outer/6483122ca3f186b6.jpg",
+      "pilotIndex": 41,
+      "reason": "Partial zip pullover; inconsistent outer folder"
+    },
+    {
+      "split": "train",
+      "folder": "外套",
+      "name": "LINE_ALBUM_外套補充_261201_56.jpg",
+      "path": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_外套補充_261201_56.jpg",
+      "sha256": "41a99c8b48db601fd8691895907873f6a32053863d7a367faa1ac603781222bc",
+      "size": [
+        950,
+        1140
+      ],
+      "pixelHash": "c0740a16f960e98c9eda808e4e887d970052008c80eb696d9e994e66c2417c37",
+      "phash": "12017403493301526076",
+      "label": "Outer",
+      "labelIndex": 2,
+      "group": "41a99c8b48db601f",
+      "url": "/training/garment-v7-20261205/train/Outer/41a99c8b48db601f.jpg",
+      "pilotIndex": 44,
+      "reason": "Partial zip pullover; inconsistent outer folder"
+    }
+  ]
+}

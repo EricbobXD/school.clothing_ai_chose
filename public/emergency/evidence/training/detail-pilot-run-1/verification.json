@@ -1,0 +1,7 @@
+{
+  "groupAndHashOverlap": 0,
+  "unknownTargetsExcluded": true,
+  "allUsedAnnotationsUserConfirmed": true,
+  "allTrainedLabelsPresentInEachSplit": true,
+  "websiteModelUnchanged": true
+}

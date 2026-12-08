@@ -1,0 +1,200 @@
+[
+  {
+    "original": {
+      "id": "commons-70089086",
+      "pageId": 70089086,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "incategory:\"Clothing racks\"",
+      "title": "File:Moscow, VDNKh, clothing racks and display (10656699673).jpg",
+      "relativePath": "photos/commons-70089086.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow,_VDNKh,_clothing_racks_and_display_(10656699673).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Moscow%2C_VDNKh%2C_clothing_racks_and_display_%2810656699673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Moscow%2C_VDNKh%2C_clothing_racks_and_display_%2810656699673%29.jpg/960px-Moscow%2C_VDNKh%2C_clothing_racks_and_display_%2810656699673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Gennady Grachev from Moscow, Russia",
+      "credit": "VDNH 444",
+      "description": "Судя по дате - фото с показа мод В. Зайцева 24.09.2013 в павильоне 75 ВДНХ.",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-2ada471b0aa2481e",
+      "productGroups": [
+        "object-commons-70089086"
+      ],
+      "split": null,
+      "phash": "11414394653807798761",
+      "sha256": "52171adc3d438904ed800d0b053b8a615270247d5b10bfc274c3b29a8c4215e4",
+      "bytes": 155900,
+      "humanReviewed": false,
+      "author": "Gennady Grachev from Moscow, Russia",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前方白色禮服"
+        },
+        {
+          "kind": "garment",
+          "description": "左後方藍色長裙"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-70089086",
+      "sha256": "52171adc3d438904ed800d0b053b8a615270247d5b10bfc274c3b29a8c4215e4",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前方白色禮服"
+        },
+        {
+          "kind": "garment",
+          "description": "---"
+        }
+      ]
+    },
+    "reason": "Second distinct garment target needs meaningful description; placeholder is not evidence"
+  },
+  {
+    "original": {
+      "id": "commons-12130294",
+      "pageId": 12130294,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "incategory:\"Clothing racks\"",
+      "title": "File:Clothes rack.jpg",
+      "relativePath": "photos/commons-12130294.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Clothes_rack.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Clothes_rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Clothes_rack.jpg/960px-Clothes_rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "UNIFORM Studio",
+      "credit": "garment rack (illustration for this post)\n\nUploaded by Waldir",
+      "description": "Clothes rack",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-442827638db74a65",
+      "productGroups": [
+        "object-commons-12130294"
+      ],
+      "split": null,
+      "phash": "14027197161209356918",
+      "sha256": "93e227eadcad53409a0e3ede50f69d21ef521a86eb82e2c66597cc2e1e1d845f",
+      "bytes": 103404,
+      "humanReviewed": false,
+      "author": "UNIFORM Studio",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "衣架左側灰色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "衣架右側黃色外套"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-12130294",
+      "sha256": "93e227eadcad53409a0e3ede50f69d21ef521a86eb82e2c66597cc2e1e1d845f",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "衣架左側灰色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "---"
+        }
+      ]
+    },
+    "reason": "Second distinct garment target needs meaningful description; placeholder is not evidence"
+  },
+  {
+    "original": {
+      "id": "commons-10701367",
+      "pageId": 10701367,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "incategory:\"Clothing racks\"",
+      "title": "File:Bagrat Utegenov.JPG",
+      "relativePath": "photos/commons-10701367.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bagrat_Utegenov.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Bagrat_Utegenov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bagrat_Utegenov.JPG/960px-Bagrat_Utegenov.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "BagratBagrat",
+      "credit": "Own work",
+      "description": "",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-d616dd966380d9c4",
+      "productGroups": [
+        "object-commons-10701367"
+      ],
+      "split": null,
+      "phash": "17941078028722160522",
+      "sha256": "80184ee33d56ac202295972ee119ce9e2ccc104abb982eac3dfe270fef555e84",
+      "bytes": 178159,
+      "humanReviewed": false,
+      "author": "BagratBagrat",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前方人物黑色T恤"
+        },
+        {
+          "kind": "garment",
+          "description": "右後方衣架上的上衣"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-10701367",
+      "sha256": "80184ee33d56ac202295972ee119ce9e2ccc104abb982eac3dfe270fef555e84",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前方人物黑色T恤"
+        },
+        {
+          "kind": "garment",
+          "description": "---"
+        }
+      ]
+    },
+    "reason": "Second distinct garment target needs meaningful description; placeholder is not evidence"
+  }
+]

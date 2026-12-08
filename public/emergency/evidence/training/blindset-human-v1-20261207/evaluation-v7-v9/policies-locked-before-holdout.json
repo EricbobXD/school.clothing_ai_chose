@@ -1,0 +1,11 @@
+{
+  "createdAt": "2026-12-07T15:34:18.147Z",
+  "planSha256": "f7ccf5e95a7aa8ef997e3b3e1b94505357ac54cd77946d41ec608a735f3342b2",
+  "datasetDigest": "46f75be01a679622da0f84796e3d127f1b17937acf51b2ef0aa60e953e7e347b",
+  "files": {
+    "v7-calibration.json": "e8cf35275cabe238151f9553ccabad78438a62a899123448405766f46f44071c",
+    "v9-calibration.json": "8bbfa78a3d4994d9e081afdf50a7b400d0965d76615898de833c7578c36d2bbb",
+    "v7-policy.json": "4dccaa9bd947b11fb1db30af8d8393d3f2d654a7224890806777021c482bafe6",
+    "v9-policy.json": "76ede0f6c7bfacd8a54cd17905d7c5bbe53009dda47906e313ceb3f90871ebb0"
+  }
+}

@@ -1,0 +1,859 @@
+{
+  "manifestHash": "0c433cc539a3563a627421b172c782e4e0a7a040a0f8dd41497a3c701c8e2bac",
+  "reports": {
+    "subtype": {
+      "training": {
+        "config": {
+          "name": "detail-subtype",
+          "units": 32,
+          "dropout": 0.1,
+          "l2": 0.0001,
+          "learningRate": 0.001,
+          "maxEpochs": 40,
+          "patience": 8,
+          "seed": 20261206
+        },
+        "bestEpoch": 12,
+        "bestLoss": 1.5911531448364258,
+        "epochs": [
+          {
+            "epoch": 1,
+            "loss": 1.9747072458267212,
+            "validationLoss": 2.021056652069092,
+            "validationAccuracy": 0,
+            "macroF1": 0
+          },
+          {
+            "epoch": 2,
+            "loss": 1.308262825012207,
+            "validationLoss": 2.047128677368164,
+            "validationAccuracy": 0.1111111111111111,
+            "macroF1": 0.06666666666666667
+          },
+          {
+            "epoch": 3,
+            "loss": 0.8859804272651672,
+            "validationLoss": 2.005885362625122,
+            "validationAccuracy": 0.1111111111111111,
+            "macroF1": 0.06666666666666667
+          },
+          {
+            "epoch": 4,
+            "loss": 0.6249945163726807,
+            "validationLoss": 1.9714285135269165,
+            "validationAccuracy": 0.1111111111111111,
+            "macroF1": 0.06666666666666667
+          },
+          {
+            "epoch": 5,
+            "loss": 0.4370555281639099,
+            "validationLoss": 1.9455246925354004,
+            "validationAccuracy": 0.1111111111111111,
+            "macroF1": 0.08333333333333333
+          },
+          {
+            "epoch": 6,
+            "loss": 0.3136157989501953,
+            "validationLoss": 1.9086689949035645,
+            "validationAccuracy": 0.1111111111111111,
+            "macroF1": 0.16666666666666666
+          },
+          {
+            "epoch": 7,
+            "loss": 0.2132691890001297,
+            "validationLoss": 1.8744313716888428,
+            "validationAccuracy": 0.1111111111111111,
+            "macroF1": 0.16666666666666666
+          },
+          {
+            "epoch": 8,
+            "loss": 0.14712244272232056,
+            "validationLoss": 1.8363878726959229,
+            "validationAccuracy": 0.1111111111111111,
+            "macroF1": 0.16666666666666666
+          },
+          {
+            "epoch": 9,
+            "loss": 0.12243682891130447,
+            "validationLoss": 1.7818289995193481,
+            "validationAccuracy": 0.1111111111111111,
+            "macroF1": 0.16666666666666666
+          },
+          {
+            "epoch": 10,
+            "loss": 0.10073894262313843,
+            "validationLoss": 1.713299036026001,
+            "validationAccuracy": 0.1111111111111111,
+            "macroF1": 0.16666666666666666
+          },
+          {
+            "epoch": 11,
+            "loss": 0.0742570012807846,
+            "validationLoss": 1.6486350297927856,
+            "validationAccuracy": 0.2222222222222222,
+            "macroF1": 0.2333333333333333
+          },
+          {
+            "epoch": 12,
+            "loss": 0.05482884868979454,
+            "validationLoss": 1.5911531448364258,
+            "validationAccuracy": 0.4444444444444444,
+            "macroF1": 0.38888888888888884
+          },
+          {
+            "epoch": 13,
+            "loss": 0.045602716505527496,
+            "validationLoss": 1.5476444959640503,
+            "validationAccuracy": 0.4444444444444444,
+            "macroF1": 0.3444444444444444
+          },
+          {
+            "epoch": 14,
+            "loss": 0.03470389172434807,
+            "validationLoss": 1.5054786205291748,
+            "validationAccuracy": 0.4444444444444444,
+            "macroF1": 0.3444444444444444
+          },
+          {
+            "epoch": 15,
+            "loss": 0.034413423389196396,
+            "validationLoss": 1.4780241250991821,
+            "validationAccuracy": 0.4444444444444444,
+            "macroF1": 0.3444444444444444
+          },
+          {
+            "epoch": 16,
+            "loss": 0.021330108866095543,
+            "validationLoss": 1.4538403749465942,
+            "validationAccuracy": 0.4444444444444444,
+            "macroF1": 0.3444444444444444
+          },
+          {
+            "epoch": 17,
+            "loss": 0.022680269554257393,
+            "validationLoss": 1.427819848060608,
+            "validationAccuracy": 0.4444444444444444,
+            "macroF1": 0.3444444444444444
+          },
+          {
+            "epoch": 18,
+            "loss": 0.02908293902873993,
+            "validationLoss": 1.4069570302963257,
+            "validationAccuracy": 0.4444444444444444,
+            "macroF1": 0.3444444444444444
+          },
+          {
+            "epoch": 19,
+            "loss": 0.022887883707880974,
+            "validationLoss": 1.394637107849121,
+            "validationAccuracy": 0.4444444444444444,
+            "macroF1": 0.3444444444444444
+          },
+          {
+            "epoch": 20,
+            "loss": 0.024587443098425865,
+            "validationLoss": 1.3970423936843872,
+            "validationAccuracy": 0.4444444444444444,
+            "macroF1": 0.3444444444444444
+          }
+        ],
+        "validationMetrics": {
+          "count": 9,
+          "correct": 4,
+          "accuracy": 0.4444444444444444,
+          "macroF1": 0.38888888888888884,
+          "balancedAccuracy": 0.3611111111111111,
+          "perClass": [
+            {
+              "label": "上衣::T恤",
+              "support": 1,
+              "correct": 0,
+              "predicted": 4,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            {
+              "label": "上衣::背心",
+              "support": 3,
+              "correct": 2,
+              "predicted": 3,
+              "precision": 0.6666666666666666,
+              "recall": 0.6666666666666666,
+              "f1": 0.6666666666666666
+            },
+            {
+              "label": "下身::短褲",
+              "support": 1,
+              "correct": 0,
+              "predicted": 0,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            {
+              "label": "下身::裙子",
+              "support": 1,
+              "correct": 0,
+              "predicted": 0,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            {
+              "label": "下身::長褲",
+              "support": 1,
+              "correct": 1,
+              "predicted": 1,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            {
+              "label": "外套::其他外套",
+              "support": 2,
+              "correct": 1,
+              "predicted": 1,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            }
+          ],
+          "missingClasses": []
+        },
+        "validationResults": [
+          {
+            "name": "LINE_ALBUM_上衣更新版_261201_9.jpg",
+            "sha256": "42fd151bcda6a820d6a92fd16b33788d3969622389a2318b2416a20eda4e588e",
+            "group": "42fd151bcda6a820",
+            "expected": "上衣::背心",
+            "predicted": "上衣::背心",
+            "scores": [
+              0.2433830350637436,
+              0.29581212997436523,
+              0.041708946228027344,
+              0.01841648668050766,
+              0.2892039120197296,
+              0.11147547513246536
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_上衣更新版_261201_65.jpg",
+            "sha256": "956061cb11e667840f7950e9b0cb9058ee1b7f9a8074158cc41f7bc19032d226",
+            "group": "956061cb11e66784",
+            "expected": "上衣::T恤",
+            "predicted": "上衣::背心",
+            "scores": [
+              0.046393245458602905,
+              0.932113766670227,
+              0.015620790421962738,
+              0.00023870685254223645,
+              0.0027587786316871643,
+              0.0028748707845807076
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_上衣更新版_261202_10.jpg",
+            "sha256": "b0efcf967b5c9074ae5cc570a5c78219afb8f1117cb598db8c255f229f6d298b",
+            "group": "b0efcf967b5c9074",
+            "expected": "上衣::背心",
+            "predicted": "上衣::T恤",
+            "scores": [
+              0.6626917123794556,
+              0.11984594166278839,
+              0.06783205270767212,
+              0.013961685821413994,
+              0.03346937149763107,
+              0.10219931602478027
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_上衣更新版_261201_7.jpg",
+            "sha256": "975c172c865fa47a5d41d2d4a3fe4bf48a8d2a605adb856a7d4c8ad22d4116cd",
+            "group": "975c172c865fa47a",
+            "expected": "上衣::背心",
+            "predicted": "上衣::背心",
+            "scores": [
+              0.3399016261100769,
+              0.40505295991897583,
+              0.04659834876656532,
+              0.027647629380226135,
+              0.10356920212507248,
+              0.07723026722669601
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_帽子_261205_61.jpg",
+            "sha256": "476090050ce88f4994a85438c54fe70b3d98ba56b98a0958b3a7f90194f43d24",
+            "group": "476090050ce88f49",
+            "expected": "下身::裙子",
+            "predicted": "上衣::T恤",
+            "scores": [
+              0.6344900131225586,
+              0.058637842535972595,
+              0.047848332673311234,
+              0.14006802439689636,
+              0.0051781050860881805,
+              0.11377764493227005
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_褲子_261130_41.jpg",
+            "sha256": "eb09586544cef881c7c2c6c10b2f8d39a6c9485d5e39af70e7f153ce79a20229",
+            "group": "eb09586544cef881",
+            "expected": "下身::長褲",
+            "predicted": "下身::長褲",
+            "scores": [
+              0.02547292411327362,
+              0.01972244307398796,
+              0.07498621195554733,
+              0.02896229922771454,
+              0.6643532514572144,
+              0.1865028589963913
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_上衣更新版_261201_5.jpg",
+            "sha256": "a93a591b14d58616e7a5dc62aab98099879c831db5139423b2e9ec12163b1d06",
+            "group": "a93a591b14d58616",
+            "expected": "下身::短褲",
+            "predicted": "上衣::T恤",
+            "scores": [
+              0.3834908604621887,
+              0.10195186734199524,
+              0.06630124151706696,
+              0.08071906119585037,
+              0.08167852461338043,
+              0.2858584225177765
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_2026.11.30_261130_67.jpg",
+            "sha256": "521932e9eea04aa702608826f32adf633416bbc86f334181262e0bb3dd7e43c9",
+            "group": "521932e9eea04aa7",
+            "expected": "外套::其他外套",
+            "predicted": "外套::其他外套",
+            "scores": [
+              0.35544684529304504,
+              0.09794218093156815,
+              0.028810948133468628,
+              0.04406076669692993,
+              0.11382583528757095,
+              0.3599133789539337
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_外套補充_261201_110.jpg",
+            "sha256": "deed41d45e8e00030c853d7400f639ec1aae4bfdf965ef6dbb3fd34c1120673d",
+            "group": "deed41d45e8e0003",
+            "expected": "外套::其他外套",
+            "predicted": "上衣::T恤",
+            "scores": [
+              0.4539128839969635,
+              0.047288987785577774,
+              0.007801840081810951,
+              0.034463733434677124,
+              0.048518866300582886,
+              0.40801364183425903
+            ]
+          }
+        ],
+        "cacheHits": 0
+      },
+      "test": {
+        "count": 9,
+        "correct": 5,
+        "accuracy": 0.5555555555555556,
+        "macroF1": 0.4222222222222222,
+        "balancedAccuracy": 0.5277777777777778,
+        "perClass": [
+          {
+            "label": "上衣::T恤",
+            "support": 1,
+            "correct": 1,
+            "predicted": 4,
+            "precision": 0.25,
+            "recall": 1,
+            "f1": 0.4
+          },
+          {
+            "label": "上衣::背心",
+            "support": 2,
+            "correct": 1,
+            "predicted": 1,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          {
+            "label": "下身::短褲",
+            "support": 1,
+            "correct": 0,
+            "predicted": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          {
+            "label": "下身::裙子",
+            "support": 1,
+            "correct": 0,
+            "predicted": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          {
+            "label": "下身::長褲",
+            "support": 1,
+            "correct": 1,
+            "predicted": 2,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666
+          },
+          {
+            "label": "外套::其他外套",
+            "support": 3,
+            "correct": 2,
+            "predicted": 2,
+            "precision": 1,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          }
+        ],
+        "missingClasses": []
+      },
+      "results": [
+        {
+          "id": "pilot-06",
+          "name": "LINE_ALBUM_上衣_261130_142.jpg",
+          "expected": "上衣::T恤",
+          "predicted": "上衣::T恤",
+          "scores": [
+            0.4580334424972534,
+            0.3497261106967926,
+            0.013155846856534481,
+            0.033699069172143936,
+            0.022380078211426735,
+            0.12300548702478409
+          ]
+        },
+        {
+          "id": "pilot-07",
+          "name": "LINE_ALBUM_上衣更新版_261202_7.jpg",
+          "expected": "上衣::背心",
+          "predicted": "上衣::T恤",
+          "scores": [
+            0.4108361303806305,
+            0.2035703957080841,
+            0.10988538712263107,
+            0.026346072554588318,
+            0.01485200971364975,
+            0.23450998961925507
+          ]
+        },
+        {
+          "id": "pilot-14",
+          "name": "LINE_ALBUM_鞋子_261202_1.jpg",
+          "expected": "上衣::背心",
+          "predicted": "上衣::背心",
+          "scores": [
+            0.10735767334699631,
+            0.31430625915527344,
+            0.1937328279018402,
+            0.09783317148685455,
+            0.023183999583125114,
+            0.26358598470687866
+          ]
+        },
+        {
+          "id": "pilot-27",
+          "name": "LINE_ALBUM_補充2_261202_18.jpg",
+          "expected": "下身::短褲",
+          "predicted": "上衣::T恤",
+          "scores": [
+            0.25886163115501404,
+            0.2072456032037735,
+            0.22292007505893707,
+            0.0429803840816021,
+            0.1105734184384346,
+            0.1574188619852066
+          ]
+        },
+        {
+          "id": "pilot-32",
+          "name": "LINE_ALBUM_裙子_261201_9.jpg",
+          "expected": "下身::裙子",
+          "predicted": "下身::長褲",
+          "scores": [
+            0.12794657051563263,
+            0.21041743457317352,
+            0.1468462198972702,
+            0.003354469547048211,
+            0.49508070945739746,
+            0.016354547813534737
+          ]
+        },
+        {
+          "id": "pilot-38",
+          "name": "LINE_ALBUM_褲子_261130_161.jpg",
+          "expected": "下身::長褲",
+          "predicted": "下身::長褲",
+          "scores": [
+            0.06336192786693573,
+            0.05150353163480759,
+            0.05552232265472412,
+            0.010107542388141155,
+            0.6491978764533997,
+            0.17030680179595947
+          ]
+        },
+        {
+          "id": "pilot-46",
+          "name": "LINE_ALBUM_外套補充_261201_19.jpg",
+          "expected": "外套::其他外套",
+          "predicted": "外套::其他外套",
+          "scores": [
+            0.21561788022518158,
+            0.029600847512483597,
+            0.035024091601371765,
+            0.05697449669241905,
+            0.019802307710051537,
+            0.6429803967475891
+          ]
+        },
+        {
+          "id": "pilot-47",
+          "name": "LINE_ALBUM_2026.11.30_261130_66.jpg",
+          "expected": "外套::其他外套",
+          "predicted": "上衣::T恤",
+          "scores": [
+            0.30342158675193787,
+            0.2559826076030731,
+            0.0373060405254364,
+            0.04227397218346596,
+            0.06362161785364151,
+            0.29739412665367126
+          ]
+        },
+        {
+          "id": "pilot-49",
+          "name": "LINE_ALBUM_2026.11.30_261130_77.jpg",
+          "expected": "外套::其他外套",
+          "predicted": "外套::其他外套",
+          "scores": [
+            0.3163345158100128,
+            0.15596653521060944,
+            0.014214910566806793,
+            0.025419944897294044,
+            0.03820987790822983,
+            0.4498542249202728
+          ]
+        }
+      ],
+      "counts": {
+        "train": 22,
+        "validation": 9,
+        "test": 9
+      },
+      "excluded": {
+        "上衣::帽T／大學T": 2,
+        "上衣::其他上衣": 2,
+        "上衣::針織衫": 1
+      }
+    },
+    "sleeveLength": {
+      "training": {
+        "config": {
+          "name": "detail-sleeveLength",
+          "units": 32,
+          "dropout": 0.1,
+          "l2": 0.0001,
+          "learningRate": 0.001,
+          "maxEpochs": 40,
+          "patience": 8,
+          "seed": 20261206
+        },
+        "bestEpoch": 2,
+        "bestLoss": 0.8669270873069763,
+        "epochs": [
+          {
+            "epoch": 1,
+            "loss": 1.082871437072754,
+            "validationLoss": 0.9522546529769897,
+            "validationAccuracy": 0.3333333333333333,
+            "macroF1": 0.25
+          },
+          {
+            "epoch": 2,
+            "loss": 0.4386450946331024,
+            "validationLoss": 0.8669270873069763,
+            "validationAccuracy": 0.5,
+            "macroF1": 0.48571428571428577
+          },
+          {
+            "epoch": 3,
+            "loss": 0.17519807815551758,
+            "validationLoss": 0.9061235785484314,
+            "validationAccuracy": 0.3333333333333333,
+            "macroF1": 0.25
+          },
+          {
+            "epoch": 4,
+            "loss": 0.09281639754772186,
+            "validationLoss": 0.9641638994216919,
+            "validationAccuracy": 0.3333333333333333,
+            "macroF1": 0.25
+          },
+          {
+            "epoch": 5,
+            "loss": 0.05887698382139206,
+            "validationLoss": 0.9807246923446655,
+            "validationAccuracy": 0.3333333333333333,
+            "macroF1": 0.25
+          },
+          {
+            "epoch": 6,
+            "loss": 0.03374677896499634,
+            "validationLoss": 0.9932901859283447,
+            "validationAccuracy": 0.3333333333333333,
+            "macroF1": 0.25
+          },
+          {
+            "epoch": 7,
+            "loss": 0.02670569345355034,
+            "validationLoss": 1.0116193294525146,
+            "validationAccuracy": 0.3333333333333333,
+            "macroF1": 0.25
+          },
+          {
+            "epoch": 8,
+            "loss": 0.017932981252670288,
+            "validationLoss": 1.0033085346221924,
+            "validationAccuracy": 0.3333333333333333,
+            "macroF1": 0.25
+          },
+          {
+            "epoch": 9,
+            "loss": 0.01487032137811184,
+            "validationLoss": 0.9915192127227783,
+            "validationAccuracy": 0.3333333333333333,
+            "macroF1": 0.25
+          },
+          {
+            "epoch": 10,
+            "loss": 0.01378556527197361,
+            "validationLoss": 0.9669288992881775,
+            "validationAccuracy": 0.3333333333333333,
+            "macroF1": 0.25
+          }
+        ],
+        "validationMetrics": {
+          "count": 6,
+          "correct": 3,
+          "accuracy": 0.5,
+          "macroF1": 0.48571428571428577,
+          "balancedAccuracy": 0.5,
+          "perClass": [
+            {
+              "label": "無袖",
+              "support": 3,
+              "correct": 1,
+              "predicted": 2,
+              "precision": 0.5,
+              "recall": 0.3333333333333333,
+              "f1": 0.4
+            },
+            {
+              "label": "長袖",
+              "support": 3,
+              "correct": 2,
+              "predicted": 4,
+              "precision": 0.5,
+              "recall": 0.6666666666666666,
+              "f1": 0.5714285714285715
+            }
+          ],
+          "missingClasses": []
+        },
+        "validationResults": [
+          {
+            "name": "LINE_ALBUM_上衣更新版_261201_9.jpg",
+            "sha256": "42fd151bcda6a820d6a92fd16b33788d3969622389a2318b2416a20eda4e588e",
+            "group": "42fd151bcda6a820",
+            "expected": "無袖",
+            "predicted": "長袖",
+            "scores": [
+              0.3469555675983429,
+              0.6530444622039795
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_上衣更新版_261201_65.jpg",
+            "sha256": "956061cb11e667840f7950e9b0cb9058ee1b7f9a8074158cc41f7bc19032d226",
+            "group": "956061cb11e66784",
+            "expected": "長袖",
+            "predicted": "無袖",
+            "scores": [
+              0.878020703792572,
+              0.1219792515039444
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_上衣更新版_261202_10.jpg",
+            "sha256": "b0efcf967b5c9074ae5cc570a5c78219afb8f1117cb598db8c255f229f6d298b",
+            "group": "b0efcf967b5c9074",
+            "expected": "無袖",
+            "predicted": "無袖",
+            "scores": [
+              0.5529786944389343,
+              0.44702136516571045
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_上衣更新版_261201_7.jpg",
+            "sha256": "975c172c865fa47a5d41d2d4a3fe4bf48a8d2a605adb856a7d4c8ad22d4116cd",
+            "group": "975c172c865fa47a",
+            "expected": "無袖",
+            "predicted": "長袖",
+            "scores": [
+              0.3605586588382721,
+              0.6394413709640503
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_2026.11.30_261130_67.jpg",
+            "sha256": "521932e9eea04aa702608826f32adf633416bbc86f334181262e0bb3dd7e43c9",
+            "group": "521932e9eea04aa7",
+            "expected": "長袖",
+            "predicted": "長袖",
+            "scores": [
+              0.09326136112213135,
+              0.9067386388778687
+            ]
+          },
+          {
+            "name": "LINE_ALBUM_外套補充_261201_110.jpg",
+            "sha256": "deed41d45e8e00030c853d7400f639ec1aae4bfdf965ef6dbb3fd34c1120673d",
+            "group": "deed41d45e8e0003",
+            "expected": "長袖",
+            "predicted": "長袖",
+            "scores": [
+              0.2801135778427124,
+              0.7198864221572876
+            ]
+          }
+        ],
+        "cacheHits": 28
+      },
+      "test": {
+        "count": 6,
+        "correct": 4,
+        "accuracy": 0.6666666666666666,
+        "macroF1": 0.4,
+        "balancedAccuracy": 0.5,
+        "perClass": [
+          {
+            "label": "無袖",
+            "support": 2,
+            "correct": 0,
+            "predicted": 0,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          {
+            "label": "長袖",
+            "support": 4,
+            "correct": 4,
+            "predicted": 6,
+            "precision": 0.6666666666666666,
+            "recall": 1,
+            "f1": 0.8
+          }
+        ],
+        "missingClasses": []
+      },
+      "results": [
+        {
+          "id": "pilot-06",
+          "name": "LINE_ALBUM_上衣_261130_142.jpg",
+          "expected": "長袖",
+          "predicted": "長袖",
+          "scores": [
+            0.49340060353279114,
+            0.5065994262695312
+          ]
+        },
+        {
+          "id": "pilot-07",
+          "name": "LINE_ALBUM_上衣更新版_261202_7.jpg",
+          "expected": "無袖",
+          "predicted": "長袖",
+          "scores": [
+            0.48314303159713745,
+            0.5168570280075073
+          ]
+        },
+        {
+          "id": "pilot-14",
+          "name": "LINE_ALBUM_鞋子_261202_1.jpg",
+          "expected": "無袖",
+          "predicted": "長袖",
+          "scores": [
+            0.3722418546676636,
+            0.6277581453323364
+          ]
+        },
+        {
+          "id": "pilot-46",
+          "name": "LINE_ALBUM_外套補充_261201_19.jpg",
+          "expected": "長袖",
+          "predicted": "長袖",
+          "scores": [
+            0.2212841957807541,
+            0.7787158489227295
+          ]
+        },
+        {
+          "id": "pilot-47",
+          "name": "LINE_ALBUM_2026.11.30_261130_66.jpg",
+          "expected": "長袖",
+          "predicted": "長袖",
+          "scores": [
+            0.13224366307258606,
+            0.8677564263343811
+          ]
+        },
+        {
+          "id": "pilot-49",
+          "name": "LINE_ALBUM_2026.11.30_261130_77.jpg",
+          "expected": "長袖",
+          "predicted": "長袖",
+          "scores": [
+            0.39024797081947327,
+            0.6097519397735596
+          ]
+        }
+      ],
+      "counts": {
+        "train": 16,
+        "validation": 6,
+        "test": 6
+      },
+      "excluded": {
+        "短袖": 2
+      }
+    }
+  },
+  "limitations": [
+    "Only 50 user-confirmed pilot images, one random split; no robust accuracy estimate",
+    "Global subtype vocabulary covers only six observed composite labels; other outerwear is not a learned fine taxonomy",
+    "Short sleeves have only two examples and are excluded, not converted to long sleeves",
+    "Pilot samples come from existing major-category training pool; not new-source evaluation",
+    "Product identity inferred from earlier conservative groups, not independently verified"
+  ],
+  "testUsedForSelection": false,
+  "siteModelChanged": false
+}

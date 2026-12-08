@@ -1,0 +1,238 @@
+{
+  "sourceBlocks": [
+    {
+      "sourceGroup": "author-d449619badb8fb38",
+      "ids": [
+        "commons-70039313",
+        "commons-70038040",
+        "commons-138406133"
+      ]
+    },
+    {
+      "sourceGroup": "author-0fb9a79e94a1539d",
+      "ids": [
+        "community-42c30a48-5e35-4117-847d-66cad1383955",
+        "community-4338519e-515a-46e2-8443-4d3213426d2e",
+        "community-d748ed88-9bf7-402e-98a9-7a4c65582e48",
+        "community-00149032-3dd6-426e-9bc0-d53032536a42"
+      ]
+    },
+    {
+      "sourceGroup": "author-abe1a25850954996",
+      "ids": [
+        "community-bcce8445-ab0d-4bfa-bd73-9d01a1e99d9e",
+        "community-c8a12997-2e63-4a57-9cb5-68749f5eb816"
+      ]
+    },
+    {
+      "sourceGroup": "author-5bc519030d8f7b45",
+      "ids": [
+        "community-f74442f0-8a20-4b29-9221-38e11365ecb3",
+        "community-bdd8bca9-5f78-42d8-96ca-9cc1b8eed481",
+        "community-8b6de4c0-3f40-476d-bad4-a4ee3275176e",
+        "community-8b8563c5-9eb1-4c44-9d52-acd22a8fe25d"
+      ]
+    },
+    {
+      "sourceGroup": "author-e6668b365858b82c",
+      "ids": [
+        "community-471f46a6-09d5-48c1-a9ea-83617c1fc294",
+        "community-9b4aa622-dab1-4d43-abc5-e736e0f600fc"
+      ]
+    },
+    {
+      "sourceGroup": "author-e12fb64c5c9851f0",
+      "ids": [
+        "community-6829991a-d8ef-49b6-a603-77059fe9f829",
+        "community-665eb04c-f6ca-41b1-93c7-390124f21243"
+      ]
+    },
+    {
+      "sourceGroup": "author-a9453a7c82b2908b",
+      "ids": [
+        "community-f7825b1f-0f9e-4e37-8c93-1cc1c6b82970"
+      ]
+    },
+    {
+      "sourceGroup": "author-d894575674626cda",
+      "ids": [
+        "community-68ff2e07-5cee-42f1-a727-2c7d0b1912bd"
+      ]
+    },
+    {
+      "sourceGroup": "author-e3a2c458f1a504c3",
+      "ids": [
+        "commons-56077474"
+      ]
+    },
+    {
+      "sourceGroup": "author-13d472e5e4888b0e",
+      "ids": [
+        "commons-76242083"
+      ]
+    },
+    {
+      "sourceGroup": "author-6be3f3383302235d",
+      "ids": [
+        "commons-69146484"
+      ]
+    },
+    {
+      "sourceGroup": "author-393b08eba3a44a99",
+      "ids": [
+        "commons-38734835"
+      ]
+    },
+    {
+      "sourceGroup": "author-0f13ac503f5fb0c5",
+      "ids": [
+        "commons-159845178"
+      ]
+    },
+    {
+      "sourceGroup": "author-d0a2e616a1c27fd9",
+      "ids": [
+        "commons-17665271"
+      ]
+    },
+    {
+      "sourceGroup": "author-5da421fa252f9e59",
+      "ids": [
+        "commons-63014698"
+      ]
+    },
+    {
+      "sourceGroup": "author-f59c767bd5ad0ff7",
+      "ids": [
+        "commons-144025039"
+      ]
+    },
+    {
+      "sourceGroup": "author-6ff6a18dd2dd48e1",
+      "ids": [
+        "commons-50742891"
+      ]
+    },
+    {
+      "sourceGroup": "author-50af59a628c95c9e",
+      "ids": [
+        "commons-70751657"
+      ]
+    },
+    {
+      "sourceGroup": "author-2d3eae4131b79749",
+      "ids": [
+        "commons-151472903"
+      ]
+    },
+    {
+      "sourceGroup": "author-0094aef33b7ff79b",
+      "ids": [
+        "commons-67420054"
+      ]
+    },
+    {
+      "sourceGroup": "author-77b43da64dff486f",
+      "ids": [
+        "commons-31281241"
+      ]
+    },
+    {
+      "sourceGroup": "author-6a9fa40a3fd024a1",
+      "ids": [
+        "commons-141240214"
+      ]
+    },
+    {
+      "sourceGroup": "author-8b26481c6bcd5816",
+      "ids": [
+        "commons-86021379"
+      ]
+    },
+    {
+      "sourceGroup": "author-e680105daaf173aa",
+      "ids": [
+        "commons-84832953"
+      ]
+    },
+    {
+      "sourceGroup": "author-c2b70894b48b3518",
+      "ids": [
+        "commons-23128708"
+      ]
+    },
+    {
+      "sourceGroup": "author-3d0bef25035c786f",
+      "ids": [
+        "commons-149529218",
+        "commons-149412466",
+        "commons-149700647"
+      ]
+    },
+    {
+      "sourceGroup": "author-79004bb369fa8643",
+      "ids": [
+        "commons-86010253"
+      ]
+    },
+    {
+      "sourceGroup": "author-a4d645f3c3c0a0e3",
+      "ids": [
+        "commons-31128724"
+      ]
+    },
+    {
+      "sourceGroup": "author-756f7659857bd72f",
+      "ids": [
+        "commons-148028910"
+      ]
+    },
+    {
+      "sourceGroup": "author-6c9003dd5bf841ef",
+      "ids": [
+        "commons-61001660"
+      ]
+    },
+    {
+      "sourceGroup": "author-ac747412c4e33814",
+      "ids": [
+        "commons-70476595"
+      ]
+    },
+    {
+      "sourceGroup": "author-5bb15a03b560831e",
+      "ids": [
+        "commons-136189184"
+      ]
+    },
+    {
+      "sourceGroup": "author-c922cda4ee2d5090",
+      "ids": [
+        "commons-108126041"
+      ]
+    },
+    {
+      "sourceGroup": "author-32436bb5ea847049",
+      "ids": [
+        "commons-149685642"
+      ]
+    },
+    {
+      "sourceGroup": "author-9c8e2ab15b49939c",
+      "ids": [
+        "commons-198017345"
+      ]
+    }
+  ],
+  "visualLinks": [
+    {
+      "ids": [
+        "commons-149412466",
+        "commons-149700647"
+      ],
+      "reason": "Same visible apple cluster; retain as one object group"
+    }
+  ],
+  "nearPairs": [],
+  "note": "Apply shared source and near/object links to the entire merged dataset before recalculating splits. No fixed split is assigned to replacements."
+}

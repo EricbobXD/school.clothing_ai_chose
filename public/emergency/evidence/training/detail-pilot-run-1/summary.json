@@ -1,0 +1,43 @@
+{
+  "tasks": {
+    "subtype": {
+      "counts": {
+        "train": 22,
+        "validation": 9,
+        "test": 9
+      },
+      "testCorrect": 5,
+      "testCount": 9,
+      "macroF1": 0.4222222222222222,
+      "excludedLabels": {
+        "上衣::帽T／大學T": 2,
+        "上衣::其他上衣": 2,
+        "上衣::針織衫": 1
+      },
+      "modelWeightsSha256": "1a9fd3733fbce1aa2a8b792a530dfd23f8a775f5d9ded08d9d8106cf6c048ebd"
+    },
+    "sleeveLength": {
+      "counts": {
+        "train": 16,
+        "validation": 6,
+        "test": 6
+      },
+      "testCorrect": 4,
+      "testCount": 6,
+      "macroF1": 0.4,
+      "excludedLabels": {
+        "短袖": 2
+      },
+      "modelWeightsSha256": "27a594ec4b486f2b323873f4a6d25a857ca4876741dda93eac6c9034e2d79aa9"
+    }
+  },
+  "siteModelChanged": false,
+  "sampleCount": 50,
+  "limitations": [
+    "Only 50 user-confirmed pilot images, one random split; no robust accuracy estimate",
+    "Global subtype vocabulary covers only six observed composite labels; other outerwear is not a learned fine taxonomy",
+    "Short sleeves have only two examples and are excluded, not converted to long sleeves",
+    "Pilot samples come from existing major-category training pool; not new-source evaluation",
+    "Product identity inferred from earlier conservative groups, not independently verified"
+  ]
+}

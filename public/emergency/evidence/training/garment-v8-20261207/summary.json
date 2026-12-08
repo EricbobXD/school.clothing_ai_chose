@@ -1,0 +1,19 @@
+{
+  "candidate": "garment-v8-20261207",
+  "deploymentApproved": false,
+  "validation": {
+    "v7": 0.9221789883268483,
+    "v8": 0.9416342412451362
+  },
+  "validationMacroF1": {
+    "v7": 0.9167608571768474,
+    "v8": 0.940024268502109
+  },
+  "reusedRegression": {
+    "count": 101,
+    "v7Correct": 81,
+    "v8Correct": 79
+  },
+  "candidateDirectory": "D:\\Coding_area\\html\\Clothing\\training\\garment-v8-20261207\\model",
+  "newBlindResultsAvailable": false
+}

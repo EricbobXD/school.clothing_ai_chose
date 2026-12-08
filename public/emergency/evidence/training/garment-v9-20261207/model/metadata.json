@@ -1,0 +1,1 @@
+{"modelName":"yixu-garment-v9-candidate","labels":["Bottom","Shoes","Outer","Top","Accessory"],"imageSize":224,"preprocessing":"tm-center-crop","task":"major-category","temperature":0.9310435683314336,"suggestionMode":"user-confirmation","deploymentApproved":false}

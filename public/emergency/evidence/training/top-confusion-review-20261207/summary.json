@@ -1,0 +1,212 @@
+{
+  "sourceCohortMeaning": "Filename prefix only; not verified source or capture identity",
+  "originalsModified": false,
+  "publicCandidatesUsedForTraining": false,
+  "partitions": {
+    "train": {
+      "Bottom": {
+        "count": 548,
+        "filenameCohorts": {
+          "LINE_ALBUM": 548
+        },
+        "groups": 488
+      },
+      "Shoes": {
+        "count": 64,
+        "filenameCohorts": {
+          "LINE_ALBUM": 64
+        },
+        "groups": 56
+      },
+      "Outer": {
+        "count": 157,
+        "filenameCohorts": {
+          "LINE_ALBUM": 157
+        },
+        "groups": 157
+      },
+      "Top": {
+        "count": 174,
+        "filenameCohorts": {
+          "LINE_ALBUM": 174
+        },
+        "groups": 173
+      },
+      "Accessory": {
+        "count": 256,
+        "filenameCohorts": {
+          "LINE_ALBUM": 256
+        },
+        "groups": 256
+      }
+    },
+    "validation": {
+      "Bottom": {
+        "count": 117,
+        "filenameCohorts": {
+          "LINE_ALBUM": 117
+        },
+        "groups": 117
+      },
+      "Shoes": {
+        "count": 14,
+        "filenameCohorts": {
+          "LINE_ALBUM": 14
+        },
+        "groups": 13
+      },
+      "Outer": {
+        "count": 34,
+        "filenameCohorts": {
+          "LINE_ALBUM": 34
+        },
+        "groups": 33
+      },
+      "Top": {
+        "count": 37,
+        "filenameCohorts": {
+          "LINE_ALBUM": 37
+        },
+        "groups": 37
+      },
+      "Accessory": {
+        "count": 55,
+        "filenameCohorts": {
+          "LINE_ALBUM": 55
+        },
+        "groups": 54
+      }
+    },
+    "calibration": {
+      "Bottom": {
+        "count": 117,
+        "filenameCohorts": {
+          "LINE_ALBUM": 117
+        },
+        "groups": 117
+      },
+      "Shoes": {
+        "count": 14,
+        "filenameCohorts": {
+          "LINE_ALBUM": 14
+        },
+        "groups": 14
+      },
+      "Outer": {
+        "count": 34,
+        "filenameCohorts": {
+          "LINE_ALBUM": 34
+        },
+        "groups": 30
+      },
+      "Top": {
+        "count": 37,
+        "filenameCohorts": {
+          "LINE_ALBUM": 37
+        },
+        "groups": 37
+      },
+      "Accessory": {
+        "count": 55,
+        "filenameCohorts": {
+          "LINE_ALBUM": 55
+        },
+        "groups": 55
+      }
+    },
+    "regression": {
+      "Bottom": {
+        "count": 21,
+        "filenameCohorts": {
+          "other": 21
+        },
+        "groups": 0
+      },
+      "Shoes": {
+        "count": 38,
+        "filenameCohorts": {
+          "images": 6,
+          "LINE_ALBUM": 27,
+          "shopping": 5
+        },
+        "groups": 0
+      },
+      "Outer": {
+        "count": 14,
+        "filenameCohorts": {
+          "衣服": 2,
+          "images": 5,
+          "下載": 7
+        },
+        "groups": 0
+      },
+      "Top": {
+        "count": 22,
+        "filenameCohorts": {
+          "衣服": 8,
+          "images": 4,
+          "下載": 10
+        },
+        "groups": 0
+      },
+      "Accessory": {
+        "count": 6,
+        "filenameCohorts": {
+          "other": 6
+        },
+        "groups": 0
+      }
+    }
+  },
+  "topErrors": {
+    "validation": {
+      "v7": {
+        "count": 37,
+        "predictions": {
+          "Top": 36,
+          "Bottom": 1
+        },
+        "errorsByFilenameCohort": {
+          "LINE_ALBUM": 1
+        }
+      },
+      "v8": {
+        "count": 37,
+        "predictions": {
+          "Top": 35,
+          "Bottom": 2
+        },
+        "errorsByFilenameCohort": {
+          "LINE_ALBUM": 2
+        }
+      }
+    },
+    "regression": {
+      "v7": {
+        "count": 22,
+        "predictions": {
+          "Top": 13,
+          "Accessory": 7,
+          "Outer": 2
+        },
+        "errorsByFilenameCohort": {
+          "衣服": 2,
+          "下載": 7
+        }
+      },
+      "v8": {
+        "count": 22,
+        "predictions": {
+          "Top": 10,
+          "Accessory": 8,
+          "Outer": 4
+        },
+        "errorsByFilenameCohort": {
+          "衣服": 4,
+          "images": 2,
+          "下載": 6
+        }
+      }
+    }
+  }
+}

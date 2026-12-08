@@ -1,0 +1,10 @@
+{
+  "ready": false,
+  "eligibleForBlindComparison": false,
+  "images": 190,
+  "knownHashCount": 1889,
+  "datasetDigest": "01b5eb505dda6c548021d6c4d5793717069de001a00c5852bb9da128257b4658",
+  "errors": [
+    "Independent source/group review has not been confirmed."
+  ]
+}

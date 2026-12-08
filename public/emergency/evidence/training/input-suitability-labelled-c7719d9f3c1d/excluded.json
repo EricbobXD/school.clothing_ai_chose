@@ -1,0 +1,506 @@
+[
+  {
+    "original": {
+      "id": "commons-76489301",
+      "pageId": 76489301,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "incategory:\"Clothes lines\"",
+      "title": "File:1060 1070 Mariahilfer Straße - Junge Wiener Wirtschaft aktiv -opfert ihr letztes Hemd für Wien 2015 IMG 1559.jpg",
+      "relativePath": "photos/commons-76489301.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1060_1070_Mariahilfer_Stra%C3%9Fe_-_Junge_Wiener_Wirtschaft_aktiv_-opfert_ihr_letztes_Hemd_f%C3%BCr_Wien_2015_IMG_1559.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/1060_1070_Mariahilfer_Stra%C3%9Fe_-_Junge_Wiener_Wirtschaft_aktiv_-opfert_ihr_letztes_Hemd_f%C3%BCr_Wien_2015_IMG_1559.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/1060_1070_Mariahilfer_Stra%C3%9Fe_-_Junge_Wiener_Wirtschaft_aktiv_-opfert_ihr_letztes_Hemd_f%C3%BCr_Wien_2015_IMG_1559.jpg/960px-1060_1070_Mariahilfer_Stra%C3%9Fe_-_Junge_Wiener_Wirtschaft_aktiv_-opfert_ihr_letztes_Hemd_f%C3%BCr_Wien_2015_IMG_1559.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Ewald Judt",
+      "credit": "http://austria-forum.org/af/Bilder_und_Videos/Bilder_Wien/1060/",
+      "description": "Junge Wiener Wirtschaft aktiv - opfert ihr letztes Hemd für Wien. Mariahilfer Straße, Wien. UnternehmerInnen haben tagtäglich große Hürden zu überwinden: Zahlreiche Vorschriften, überalterte Normen und endlose Verordnungen erschweren das unternehmerische Handeln und damit ihren Arbeitsalltag, heißt es dazu von der Jungen Wiener Wirtschaft.",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-1186a07c7fb471f8",
+      "productGroups": [
+        "object-commons-76489301"
+      ],
+      "split": null,
+      "phash": "14902126503009997473",
+      "sha256": "95818de580f458de00f690a75743370de439e2a74cdbd23d2aa030722cbb56f2",
+      "bytes": 223528,
+      "humanReviewed": false,
+      "author": "Ewald Judt",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "街道左上方白色上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "街道右上方深色上衣"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-76489301",
+      "sha256": "95818de580f458de00f690a75743370de439e2a74cdbd23d2aa030722cbb56f2",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    }
+  },
+  {
+    "original": {
+      "id": "commons-38856383",
+      "pageId": 38856383,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "incategory:\"Clothing racks\"",
+      "title": "File:Meoradi6.jpg",
+      "relativePath": "photos/commons-38856383.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Meoradi6.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Meoradi6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Meoradi6.jpg/960px-Meoradi6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Catharsis1990",
+      "credit": "Own work",
+      "description": "meoradi",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-f9a5e2cbe6128451",
+      "productGroups": [
+        "object-commons-38856383"
+      ],
+      "split": null,
+      "phash": "11782991623507597465",
+      "sha256": "b360005d65c5686074f705220b600ba39a9358547c3e5814bc5b2c20981bf9c3",
+      "bytes": 201057,
+      "humanReviewed": false,
+      "author": "Catharsis1990",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側白色上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "中央黑色上衣"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-38856383",
+      "sha256": "b360005d65c5686074f705220b600ba39a9358547c3e5814bc5b2c20981bf9c3",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    }
+  },
+  {
+    "original": {
+      "id": "commons-12791966",
+      "pageId": 12791966,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "incategory:\"Clothing racks\"",
+      "title": "File:Garment District NYWTS crop.jpg",
+      "relativePath": "photos/commons-12791966.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Garment_District_NYWTS_crop.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Garment_District_NYWTS_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Garment_District_NYWTS_crop.jpg/960px-Garment_District_NYWTS_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "artist": "New York World-Telegram and the Sun staff photographer; cropped by Beyond My Ken (talk) 02:02, 24 January 2011 (UTC)",
+      "credit": "Library of Congress Prints and Photographs Division. New York World-Telegram and the Sun Newspaper Photograph Collection.  https://hdl.loc.gov/loc.pnp/cph.3c18470",
+      "description": "Men pulling racks of clothing on busy sidewalk in Garment District, New York City  / World Telegram & Sun photo by Al Ravenna.",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-816e1175082dda0e",
+      "productGroups": [
+        "object-commons-12791966"
+      ],
+      "split": null,
+      "phash": "12687153754522920767",
+      "sha256": "f66b5be06538d9b5ccabc3d2beea5fa7ed0d7c9c3a358d76bd2c75a663c4b22d",
+      "bytes": 265430,
+      "humanReviewed": false,
+      "author": "New York World-Telegram and the Sun staff photographer; cropped by Beyond My Ken (talk) 02:02, 24 January 2011 (UTC)",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側人物上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "右側人物上衣"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-12791966",
+      "sha256": "f66b5be06538d9b5ccabc3d2beea5fa7ed0d7c9c3a358d76bd2c75a663c4b22d",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    }
+  },
+  {
+    "original": {
+      "id": "commons-137758167",
+      "pageId": 137758167,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "incategory:\"Clothing racks\"",
+      "title": "File:HalpaHalli Siilinjärvi (2).jpg",
+      "relativePath": "photos/commons-137758167.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:HalpaHalli_Siilinj%C3%A4rvi_(2).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/HalpaHalli_Siilinj%C3%A4rvi_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/HalpaHalli_Siilinj%C3%A4rvi_%282%29.jpg/960px-HalpaHalli_Siilinj%C3%A4rvi_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Niera",
+      "credit": "Own work",
+      "description": "Siilinjärven HalpaHalli-myymälä sisältä",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-00a8066f4364371d",
+      "productGroups": [
+        "object-commons-137758167"
+      ],
+      "split": null,
+      "phash": "16152647294500180606",
+      "sha256": "3fd8fffe280b563d3cb78e0077afe951a420a6571432424a38cdade419f320ca",
+      "bytes": 238674,
+      "humanReviewed": false,
+      "author": "Niera",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前方酒紅色衣物"
+        },
+        {
+          "kind": "garment",
+          "description": "前方黑色衣物"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-137758167",
+      "sha256": "3fd8fffe280b563d3cb78e0077afe951a420a6571432424a38cdade419f320ca",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    }
+  },
+  {
+    "original": {
+      "id": "commons-114632896",
+      "pageId": 114632896,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "incategory:\"Clothing racks\"",
+      "title": "File:Vintage and Antique Stores around Indianapolis - 6797663565.jpg",
+      "relativePath": "photos/commons-114632896.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vintage_and_Antique_Stores_around_Indianapolis_-_6797663565.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Vintage_and_Antique_Stores_around_Indianapolis_-_6797663565.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Vintage_and_Antique_Stores_around_Indianapolis_-_6797663565.jpg/960px-Vintage_and_Antique_Stores_around_Indianapolis_-_6797663565.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Stacie",
+      "credit": "https://www.flickr.com/photos/35754040@N04/6797663565/",
+      "description": "Vintage and Antique Stores around Indianapolis",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-0892f5ba91dd9511",
+      "productGroups": [
+        "object-commons-114632896"
+      ],
+      "split": null,
+      "phash": "12003277322360380912",
+      "sha256": "1be06593f07e08828137d03f319e0817da77b4ba47e120948ceaa89a4543ee99",
+      "bytes": 198340,
+      "humanReviewed": false,
+      "author": "Stacie",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側白色上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "中央紅色上衣"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-114632896",
+      "sha256": "1be06593f07e08828137d03f319e0817da77b4ba47e120948ceaa89a4543ee99",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    }
+  },
+  {
+    "original": {
+      "id": "commons-147123972",
+      "pageId": 147123972,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "intitle:\"laundry hanging\"",
+      "title": "File:Laundry hanging under a porch roof on a cold, wet day in Holmes County Ohio.jpg",
+      "relativePath": "photos/commons-147123972.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Laundry_hanging_under_a_porch_roof_on_a_cold,_wet_day_in_Holmes_County_Ohio.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Laundry_hanging_under_a_porch_roof_on_a_cold%2C_wet_day_in_Holmes_County_Ohio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Laundry_hanging_under_a_porch_roof_on_a_cold%2C_wet_day_in_Holmes_County_Ohio.jpg/960px-Laundry_hanging_under_a_porch_roof_on_a_cold%2C_wet_day_in_Holmes_County_Ohio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Valereee",
+      "credit": "Own work",
+      "description": "Laundry hanging under a porch roof on a cold, wet day in Holmes County Ohio",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-8a054beda572d4c6",
+      "productGroups": [
+        "object-commons-147123972"
+      ],
+      "split": null,
+      "phash": "17282152788684865583",
+      "sha256": "6cb9a6d6f0444ec451943cdb057ba4495513c1d41f2a242b5832ca0a7839c0c6",
+      "bytes": 222630,
+      "humanReviewed": false,
+      "author": "Valereee",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "門廊左側淺色上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "門廊右側深色長褲"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-147123972",
+      "sha256": "6cb9a6d6f0444ec451943cdb057ba4495513c1d41f2a242b5832ca0a7839c0c6",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    }
+  },
+  {
+    "original": {
+      "id": "commons-181465353",
+      "pageId": 181465353,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "intitle:\"laundry hanging\"",
+      "title": "File:Washday at Our House - Laundry hanging indoors, New Orleans.jpg",
+      "relativePath": "photos/commons-181465353.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Washday_at_Our_House_-_Laundry_hanging_indoors,_New_Orleans.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Washday_at_Our_House_-_Laundry_hanging_indoors%2C_New_Orleans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Washday_at_Our_House_-_Laundry_hanging_indoors%2C_New_Orleans.jpg/960px-Washday_at_Our_House_-_Laundry_hanging_indoors%2C_New_Orleans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Bart Everson",
+      "credit": "https://www.flickr.com/photos/editor/55028738577/",
+      "description": "Our dryer conked out.",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-6d0e866d9e071236",
+      "productGroups": [
+        "object-commons-181465353"
+      ],
+      "split": null,
+      "phash": "9624654074883706770",
+      "sha256": "87095c18cf475d3ac66232f310d6388ec74b3ad3d539e1231b5ad50093dd5d60",
+      "bytes": 219710,
+      "humanReviewed": false,
+      "author": "Bart Everson",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側紫色上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "中央紅色上衣"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-181465353",
+      "sha256": "87095c18cf475d3ac66232f310d6388ec74b3ad3d539e1231b5ad50093dd5d60",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    }
+  },
+  {
+    "original": {
+      "id": "commons-109383084",
+      "pageId": 109383084,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "intitle:\"laundry hanging\"",
+      "title": "File:Lowertown laundry hanging out to dry (16426484647).jpg",
+      "relativePath": "photos/commons-109383084.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lowertown_laundry_hanging_out_to_dry_(16426484647).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Lowertown_laundry_hanging_out_to_dry_%2816426484647%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Lowertown_laundry_hanging_out_to_dry_%2816426484647%29.jpg/960px-Lowertown_laundry_hanging_out_to_dry_%2816426484647%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Ross Dunn",
+      "credit": "Lowertown laundry hanging out to dry",
+      "description": "Ottawa ON",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-2343f683bc1f1acf",
+      "productGroups": [
+        "object-commons-109383084"
+      ],
+      "split": null,
+      "phash": "9908466147097583194",
+      "sha256": "7514109894390bc22e3e8e7a743319a524f325a3e91f8cceceaba8600eae53fc",
+      "bytes": 152127,
+      "humanReviewed": false,
+      "author": "Ross Dunn",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左上方白色上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "中央灰色上衣"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-109383084",
+      "sha256": "7514109894390bc22e3e8e7a743319a524f325a3e91f8cceceaba8600eae53fc",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    }
+  },
+  {
+    "original": {
+      "id": "commons-115130411",
+      "pageId": 115130411,
+      "collectionBucket": "MultiGarment",
+      "searchQuery": "intitle:\"laundry hanging\"",
+      "title": "File:Laundry hanging to dry in the sun P1010175.jpg",
+      "relativePath": "photos/commons-115130411.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Laundry_hanging_to_dry_in_the_sun_P1010175.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Laundry_hanging_to_dry_in_the_sun_P1010175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Laundry_hanging_to_dry_in_the_sun_P1010175.jpg/960px-Laundry_hanging_to_dry_in_the_sun_P1010175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "el cajon yacht club",
+      "credit": "https://www.flickr.com/photos/60944636@N00/51352046005/",
+      "description": "Laundry on a clothesline",
+      "restrictions": "",
+      "reviewed": false,
+      "expected": "MultiGarment",
+      "conditions": [
+        "multiGarment",
+        "complexBackground"
+      ],
+      "sourceGroup": "author-40a9b9160b511980",
+      "productGroups": [
+        "object-commons-115130411"
+      ],
+      "split": null,
+      "phash": "15157668164379688932",
+      "sha256": "0bec8c034bed32aa42c04cdb67c6e8f859f6bbf11545139608637cfef9054e3f",
+      "bytes": 281534,
+      "humanReviewed": false,
+      "author": "el cajon yacht club",
+      "intakeOrigin": "new-public",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "中央藍色長褲"
+        },
+        {
+          "kind": "garment",
+          "description": "右側灰色上衣"
+        }
+      ]
+    },
+    "decision": {
+      "id": "commons-115130411",
+      "sha256": "0bec8c034bed32aa42c04cdb67c6e8f859f6bbf11545139608637cfef9054e3f",
+      "expected": "Exclude",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    }
+  }
+]

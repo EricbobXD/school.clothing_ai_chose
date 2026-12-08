@@ -1,0 +1,28 @@
+{
+  "selected": 190,
+  "counts": {
+    "Top": 30,
+    "Bottom": 30,
+    "Outer": 30,
+    "Shoes": 30,
+    "Accessory": 30,
+    "MultiGarment": 20,
+    "NonGarment": 20
+  },
+  "deficits": {
+    "Top": 0,
+    "Bottom": 0,
+    "Outer": 0,
+    "Shoes": 0,
+    "Accessory": 0,
+    "NonGarment": 0,
+    "MultiGarment": 0
+  },
+  "reserves": 42,
+  "cohorts": {
+    "external-public": 117,
+    "untrained-contributor": 73
+  },
+  "trainingNearMatchFlags": [],
+  "eligibleForBlindComparison": false
+}

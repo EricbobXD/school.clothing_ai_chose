@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "purpose": "input-suitability-development",
+  "approvedForTraining": false,
+  "annotationRules": "docs/annotation-rules-input-suitability-v1.json",
+  "note": "No human-labelled independent suitability training data supplied. Existing five-way labels do not establish single/multiple/non-garment labels. Reserved 804 candidates never enter development.",
+  "items": []
+}

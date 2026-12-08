@@ -1,0 +1,20 @@
+{
+  "trainFiles": 1977,
+  "testFiles": 101,
+  "trainUniqueDecodedImages": 1734,
+  "candidateMajorCategoryCounts": {
+    "上衣": 248,
+    "外套": 227,
+    "配件": 366,
+    "下身": 785,
+    "鞋子": 92
+  },
+  "candidateCount": 1718,
+  "testOverlapExcludedGroups": 16,
+  "pendingMajorCategoryConflictGroups": 0,
+  "previousV6SuppressedSuggestions": 36,
+  "correctAmongSuppressed": 35,
+  "testImagesAlreadyInPreviousRegression": 101,
+  "activeModelChanged": false,
+  "trainingStarted": false
+}

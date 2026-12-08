@@ -1,0 +1,274 @@
+[
+  {
+    "split": "train",
+    "folder": "上衣",
+    "name": "LINE_ALBUM_上衣更新版_261201_13.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261201_13.jpg",
+    "sha256": "4f562b705952d4963c60d6d3bd2b6b7d649474fc40115d5681909dbb3fae6014",
+    "size": [
+      756,
+      1000
+    ],
+    "pixelHash": "42e5936741f026b258bb8c51de62780e5578ff2f83b70db4788c14fd50bb3c71",
+    "phash": "10151507850219096445",
+    "label": "Top",
+    "labelIndex": 3,
+    "group": "4f562b705952d496",
+    "url": "/training/garment-v7-20261205/train/Top/4f562b705952d496.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "上衣",
+    "name": "LINE_ALBUM_上衣_261130_144.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣_261130_144.jpg",
+    "sha256": "07f7cba1d831b209921c517e8d38336ad0219207a90e89246bd47b81033461ab",
+    "size": [
+      780,
+      936
+    ],
+    "pixelHash": "1ec971089b05d5629e53912a1b75eba58310a003f11a9195b0ae6daf4b73e09f",
+    "phash": "16322787567688325491",
+    "label": "Top",
+    "labelIndex": 3,
+    "group": "07f7cba1d831b209",
+    "url": "/training/garment-v7-20261205/train/Top/07f7cba1d831b209.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "上衣",
+    "name": "LINE_ALBUM_鞋子更新版_261202_46.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_鞋子更新版_261202_46.jpg",
+    "sha256": "86411009c26f7270cc70a53cacc5e76227636678f1d92280e3df92c81009209f",
+    "size": [
+      750,
+      1000
+    ],
+    "pixelHash": "9a33d9eec550d8338fa05dabf038ca352c2fe7146d0e94d6d463b2c6ad22f1ca",
+    "phash": "13302591670743917042",
+    "label": "Top",
+    "labelIndex": 3,
+    "group": "86411009c26f7270",
+    "url": "/training/garment-v7-20261205/train/Top/86411009c26f7270.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "上衣",
+    "name": "LINE_ALBUM_上衣_261130_10.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣_261130_10.jpg",
+    "sha256": "17568b28865cdd9f46391d69502a042e6076be15009babc3bb702325ce43b331",
+    "size": [
+      780,
+      780
+    ],
+    "pixelHash": "90d85f45e467160f3fc51623c62e0a49635a197e1d78491e42c0eea9aa66e37b",
+    "phash": "16312772996762526562",
+    "label": "Top",
+    "labelIndex": 3,
+    "group": "17568b28865cdd9f",
+    "url": "/training/garment-v7-20261205/train/Top/17568b28865cdd9f.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "上衣",
+    "name": "LINE_ALBUM_上衣_261130_52.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣_261130_52.jpg",
+    "sha256": "55c4d1a78b13c78ead63582213555237bdfe15127d4aefc298cf5bef18007e12",
+    "size": [
+      780,
+      936
+    ],
+    "pixelHash": "44d4d270ffcbd2ebc141b3f85a4699a21270f690a89c979501b237eb15a608af",
+    "phash": "14280676048153942908",
+    "label": "Top",
+    "labelIndex": 3,
+    "group": "55c4d1a78b13c78e",
+    "url": "/training/garment-v7-20261205/train/Top/55c4d1a78b13c78e.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "上衣",
+    "name": "LINE_ALBUM_上衣更新版_261201_22.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261201_22.jpg",
+    "sha256": "47da11bcc8b92ca3c143af3413e30f0f0a7da3e505c1bdb187495e6c9f84865e",
+    "size": [
+      780,
+      936
+    ],
+    "pixelHash": "5be73f5b1d42eb9f93f7e478674706f8cc1d03d0b5097007255bfecb1bf72e8b",
+    "phash": "10826425821183634328",
+    "label": "Top",
+    "labelIndex": 3,
+    "group": "47da11bcc8b92ca3",
+    "url": "/training/garment-v7-20261205/train/Top/47da11bcc8b92ca3.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "上衣",
+    "name": "LINE_ALBUM_上衣更新版_261201_1.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261201_1.jpg",
+    "sha256": "8f3aa4d7ab9a266758eebd32777e46a79e1370be3792384468dfb737f4b6e953",
+    "size": [
+      780,
+      780
+    ],
+    "pixelHash": "995317002eb17182236f8fe232ebaee2a8d7cc08026579491f0b505a348810aa",
+    "phash": "16256471176730215781",
+    "label": "Top",
+    "labelIndex": 3,
+    "group": "8f3aa4d7ab9a2667",
+    "url": "/training/garment-v7-20261205/train/Top/8f3aa4d7ab9a2667.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "上衣",
+    "name": "LINE_ALBUM_上衣更新版_261202_11.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\上衣\\LINE_ALBUM_上衣更新版_261202_11.jpg",
+    "sha256": "0ab75d6cdcc074f8ef7552b193adfe85fc89455bff58a722678060d87d8258e1",
+    "size": [
+      780,
+      936
+    ],
+    "pixelHash": "4753bd51e13e7b7a961ba14a9ce5cb5a95739c440eac74b61c93504dc4cd450c",
+    "phash": "12723687560246866639",
+    "label": "Top",
+    "labelIndex": 3,
+    "group": "0ab75d6cdcc074f8",
+    "url": "/training/garment-v7-20261205/train/Top/0ab75d6cdcc074f8.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "外套",
+    "name": "LINE_ALBUM_鞋子更新版_261201_5.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_鞋子更新版_261201_5.jpg",
+    "sha256": "808a63d7e1bca3fdb7bdfe204ea1edee68e3345eb336e06cf3b176f7378baf31",
+    "size": [
+      900,
+      1080
+    ],
+    "pixelHash": "012e02e7d9eb1d07a42ec33860882b033249b05280a3cf308a449e05bb7a029f",
+    "phash": "12796666958612500390",
+    "label": "Outer",
+    "labelIndex": 2,
+    "group": "808a63d7e1bca3fd",
+    "url": "/training/garment-v7-20261205/train/Outer/808a63d7e1bca3fd.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "外套",
+    "name": "LINE_ALBUM_外套補充_261201_93.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_外套補充_261201_93.jpg",
+    "sha256": "2c01c08496890cc43d24a58d8c0da3555a934b4d03f0955feed47547cceafa07",
+    "size": [
+      900,
+      900
+    ],
+    "pixelHash": "defb50a0ca18cbbd0e77a6acc9ed67fbd5e059504a27f566876f8968b3a7328f",
+    "phash": "16250841548313959643",
+    "label": "Outer",
+    "labelIndex": 2,
+    "group": "2c01c08496890cc4",
+    "url": "/training/garment-v7-20261205/train/Outer/2c01c08496890cc4.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "外套",
+    "name": "LINE_ALBUM_2026.11.30_261130_35.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_2026.11.30_261130_35.jpg",
+    "sha256": "0c6d9cce79d074ba291ba052eeb189b4c280a8a8153674b3020c7083c138a853",
+    "size": [
+      900,
+      900
+    ],
+    "pixelHash": "24b6da7c4760de57e784825e5d40e2477a6494793af26e0e5cdb128f1dc65eb3",
+    "phash": "12711241279733550265",
+    "label": "Outer",
+    "labelIndex": 2,
+    "group": "0c6d9cce79d074ba",
+    "url": "/training/garment-v7-20261205/train/Outer/0c6d9cce79d074ba.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "外套",
+    "name": "LINE_ALBUM_外套補充_261201_82.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_外套補充_261201_82.jpg",
+    "sha256": "1ddf0bcbdbda66fe11b58fbab357e190d796ca43a2ef0a297224fbb074c9e089",
+    "size": [
+      1000,
+      1333
+    ],
+    "pixelHash": "94bc1e82813d294976d1dd8620d2a5201891570f374363d317bc98bfc2cd6342",
+    "phash": "13758979865519396508",
+    "label": "Outer",
+    "labelIndex": 2,
+    "group": "1ddf0bcbdbda66fe",
+    "url": "/training/garment-v7-20261205/train/Outer/1ddf0bcbdbda66fe.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "外套",
+    "name": "LINE_ALBUM_2026.11.30_261130_106.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_2026.11.30_261130_106.jpg",
+    "sha256": "32667f1a9d9c1a836351cdfa9fbeda887ba65d4a466d7fad7ee51633b3927e20",
+    "size": [
+      1000,
+      1500
+    ],
+    "pixelHash": "68a5c6bee76dd4d81caae79d552d2de9903c63151d9b81b8138b95b5523df5fd",
+    "phash": "17713434885733782219",
+    "label": "Outer",
+    "labelIndex": 2,
+    "group": "32667f1a9d9c1a83",
+    "url": "/training/garment-v7-20261205/train/Outer/32667f1a9d9c1a83.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "外套",
+    "name": "LINE_ALBUM_外套補充_261201_95.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_外套補充_261201_95.jpg",
+    "sha256": "d2459641bdbf2ff9f683aa5e3eb612cf4458e4a0660ac077be62747ae7490180",
+    "size": [
+      900,
+      900
+    ],
+    "pixelHash": "5675f9a2cb4aa0d22ba499143c5d1599167a81c4904c86b5dd441ffaeae8ce13",
+    "phash": "12783122741479381657",
+    "label": "Outer",
+    "labelIndex": 2,
+    "group": "d2459641bdbf2ff9",
+    "url": "/training/garment-v7-20261205/train/Outer/d2459641bdbf2ff9.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "外套",
+    "name": "LINE_ALBUM_2026.11.30_261130_91.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_2026.11.30_261130_91.jpg",
+    "sha256": "a484d75bc8805829b6d10c133501338db0b9fa957120db1135ef79fbf4c1a006",
+    "size": [
+      900,
+      900
+    ],
+    "pixelHash": "e6713f8b6705f6d39108cc47e7dc33335eb7886e0072efb861033742c7d1b695",
+    "phash": "12809296295246227087",
+    "label": "Outer",
+    "labelIndex": 2,
+    "group": "a484d75bc8805829",
+    "url": "/training/garment-v7-20261205/train/Outer/a484d75bc8805829.jpg"
+  },
+  {
+    "split": "train",
+    "folder": "外套",
+    "name": "LINE_ALBUM_2026.11.30_261130_102.jpg",
+    "path": "C:\\Users\\eric1\\Downloads\\train\\外套\\LINE_ALBUM_2026.11.30_261130_102.jpg",
+    "sha256": "13560dc41b403d4239d5108b1fe97a066b1b1482a5a58c2dd97cf6680357506b",
+    "size": [
+      853,
+      1280
+    ],
+    "pixelHash": "5863bfc94b23fe91dcda2440fff02814cc3d6ff839686ddd7ad2fd10840c8ffe",
+    "phash": "16262083284762729969",
+    "label": "Outer",
+    "labelIndex": 2,
+    "group": "13560dc41b403d42",
+    "url": "/training/garment-v7-20261205/train/Outer/13560dc41b403d42.jpg"
+  }
+]

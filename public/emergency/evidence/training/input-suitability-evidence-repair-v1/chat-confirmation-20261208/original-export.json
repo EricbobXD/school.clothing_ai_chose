@@ -1,0 +1,35 @@
+{
+  "purpose": "human-input-suitability-review",
+  "source": "suitability-review-manifest.json",
+  "sourceManifestSha256": "0ce626beee51c85df294c36f52411dae43d4000640bf5f779d173dfa00856d07",
+  "independentHumanReviewComplete": false,
+  "decisions": [
+    {
+      "id": "commons-70089086",
+      "sha256": "52171adc3d438904ed800d0b053b8a615270247d5b10bfc274c3b29a8c4215e4",
+      "expected": "Exclude",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-12130294",
+      "sha256": "93e227eadcad53409a0e3ede50f69d21ef521a86eb82e2c66597cc2e1e1d845f",
+      "expected": "Exclude",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": null,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-10701367",
+      "sha256": "80184ee33d56ac202295972ee119ce9e2ccc104abb982eac3dfe270fef555e84",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    }
+  ]
+}

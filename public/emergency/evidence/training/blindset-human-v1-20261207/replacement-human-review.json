@@ -1,0 +1,428 @@
+{
+  "purpose": "human-blind-label-review",
+  "source": "replacement-manifest.json",
+  "sourceManifestSha256": "1b353c1e02a96ab21e9f2ba6cc9462fc6e9f169c3d1a6574c2cc0ee7c154133a",
+  "baseReviewedManifestSha256": "8928587979c4ba914c56e5bf36bd9e8f40e3ba6ead33c9d0c1b878924d9f9350",
+  "independentHumanReviewComplete": true,
+  "decisions": [
+    {
+      "id": "community-f7825b1f-0f9e-4e37-8c93-1cc1c6b82970",
+      "sha256": "b16c959b2ae7e86dc0b5edc9acd2adf16baf8d2b4f550da41a73ee7834f0b819",
+      "expected": "Top",
+      "humanReviewed": true,
+      "conditions": [
+        "flat"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "community-c8a12997-2e63-4a57-9cb5-68749f5eb816",
+      "sha256": "91c6c60147b4ef988f21930b25b9528ccf9dba287b4f64fdd650f417a6ae3cf0",
+      "expected": "Top",
+      "humanReviewed": true,
+      "conditions": [
+        "flat"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "community-8b8563c5-9eb1-4c44-9d52-acd22a8fe25d",
+      "sha256": "a86da5adec8a55f87a4405098ebdefaa9784049ca9009b2356fbbbedab0391e6",
+      "expected": "Bottom",
+      "humanReviewed": true,
+      "conditions": [
+        "flat"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "community-9b4aa622-dab1-4d43-abc5-e736e0f600fc",
+      "sha256": "7e92acd8d7f3b6b00c6cd5e24e6de7175ba4960a4519367fa0cc2391ba1c1a8e",
+      "expected": "Bottom",
+      "humanReviewed": true,
+      "conditions": [
+        "flat"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "community-68ff2e07-5cee-42f1-a727-2c7d0b1912bd",
+      "sha256": "c9757d1fc7c31d39608cac778279063694e3da797cf618ec226fa61068ab2453",
+      "expected": "Bottom",
+      "humanReviewed": true,
+      "conditions": [
+        "flat"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "community-665eb04c-f6ca-41b1-93c7-390124f21243",
+      "sha256": "544f44c3e05c2dbf1194c3b90f3b69172f3ba9c40963966d4168fff77308a7d4",
+      "expected": "Outer",
+      "humanReviewed": true,
+      "conditions": [
+        "flat"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "community-00149032-3dd6-426e-9bc0-d53032536a42",
+      "sha256": "385a11fe1138708b92715b39d137f5ddb3fee8cea533a578ae3b85d77fb61e95",
+      "expected": "Outer",
+      "humanReviewed": true,
+      "conditions": [
+        "hanging"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-138406133",
+      "sha256": "4e03b3861d65582506701c1426a40d0f4e4e3825f8a6e780d7a2b2e9be45fd8e",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-56077474",
+      "sha256": "50bb9429109be38f859acbdfba60ac56f1e5c0d17081bbd34b34b1d4540d29e8",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-76242083",
+      "sha256": "65d2026fa5fcf4df5ce75de614bcf62f8edca64f88e491c4938830682546cc2e",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-69146484",
+      "sha256": "fda3b716f75e4d7ac58ada23c189df88f904f1776b3d9cda09117d8b8ffe6086",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-38734835",
+      "sha256": "08d2a61e280a2593785defc5bb42c383224b0d52d67bb7c938a5516b7eb10a40",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-159845178",
+      "sha256": "7942cf9cf428eca2e83a58a1d7fc884302be31350d0d07f02d7ad4e205147625",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-17665271",
+      "sha256": "d396bc7054499cd0a1d5979cc28e76895dd38903cac32e92173aaf11a327bce5",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-63014698",
+      "sha256": "5c316a35c3b99fa0ea51c0cf5ed381c1c8bb97411d26c941ea5ded7ff14fb90e",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-144025039",
+      "sha256": "dbf3bc7c340e6e7371d7b62867a8d198ee72efd5817625c450a0184e00477594",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-50742891",
+      "sha256": "4747ff2705b7d722e00a5092c6f2233695eef6dc2a6e54d9439d4c5c1c66013b",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-70751657",
+      "sha256": "a6b2ff5e65bfe96297e70e64da3f70aea9e2683c70bb018632214d7eb9ff9e42",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-151472903",
+      "sha256": "03933f3c423a8ee4564204a36566d3afd26f2a559d40b116a3e86f7f01117797",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-67420054",
+      "sha256": "964b4a6734458b22a1caf58eedf069da0a8d7cf2c82907fe9775eca055090168",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-31281241",
+      "sha256": "bab38251b5ef21c5111e88f34a665e8c8f245e7d4cadb226e4c1b1a6c7b92aef",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-141240214",
+      "sha256": "4e4e53177c6a765224339ae27061656c2fc9db399d6c336392da775b8d111ecf",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-86021379",
+      "sha256": "145a6ace6285f4ca8401b955aa87dd02750ed02474d9e0c13112629989dd45d2",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-84832953",
+      "sha256": "0b10b02b399d6bf7274eb6dede8b49b19edfbcb0a20896d5f68431d130cc91b1",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-23128708",
+      "sha256": "84497bc7c72f1f7f8279be2e4d55feb11fd5428e203c29fd91ccbb6124cebe78",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-149529218",
+      "sha256": "e492e3f366ad18aa199285332bd6bfed3a6d3272713d0c96cf0b7a07dae3f761",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-149412466",
+      "sha256": "0e55fccc977ac49ca0676a1b6ff376df82ad38b7f5d6a58eaa499a4a00356e69",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-149700647",
+      "sha256": "0f374ca490aa52a55e3f0f6ae779b68eee406d4ce29c17bab2646a355e6cebd9",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-86010253",
+      "sha256": "af7d15e3af165c190c3ba9aa7daa00217dc672182187278f00dda3d35b4e6a9a",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-31128724",
+      "sha256": "9ec1351ec7a7bed3eeaae96842f67e59a20e55c46ee1f4dfac8e3b9c047c598c",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-148028910",
+      "sha256": "23a97b505b67a3126971762a7f77d730094b4feca270d194cb56329ee9bce97e",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-61001660",
+      "sha256": "4d7d7381baecb02a7b7b0312fe72a50c14c5c9ad4fb19a37a8ca61d221332281",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "hanging",
+        "complexBackground",
+        "multiGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-70476595",
+      "sha256": "4a9009e322710a704ffdc8c7518b462d1f04f8fdd6af4a51b9445c4b3f35101e",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "hanging",
+        "complexBackground",
+        "multiGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-136189184",
+      "sha256": "cf21a21aece2cc9e8af3b50f65eb792498d3fa22dbb9e89f1a49d41b633ffbd8",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-108126041",
+      "sha256": "d2622ebf3124ffcdf89eb7f5223056b9495cfa23b6953065032859f080d32cd5",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-149685642",
+      "sha256": "8e2cf4de7ec13b9a448c8ae0c73936ab754c6ab64cea68be2ba288fb702ea8da",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "complexBackground",
+        "multiGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    },
+    {
+      "id": "commons-198017345",
+      "sha256": "c5c80995489897791617749d08521f0f81c14e900f137119910e3053cc37c503",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "conditions": [
+        "nonGarment"
+      ],
+      "relatedIds": [],
+      "notes": ""
+    }
+  ]
+}

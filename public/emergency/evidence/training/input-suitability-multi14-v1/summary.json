@@ -1,0 +1,17 @@
+{
+  "reviewCount": 14,
+  "confirmedBefore": 49,
+  "multiBefore": 6,
+  "ifAllAccepted": {
+    "total": 63,
+    "SingleGarment": 23,
+    "MultiGarment": 20,
+    "NonGarment": 20
+  },
+  "sourceGroups": 14,
+  "existingNearFlags": [],
+  "blindReservedOverlap": 0,
+  "priorReviewOverlap": 0,
+  "humanReviewed": false,
+  "trained": false
+}
