@@ -375,6 +375,11 @@
     "sha256": "ed0384e7103d9cdb3f0da3f5448e8ac8eae6ee1c3b2caa1997c19462183cd08f"
   },
   {
+    "path": "evidence/docs/verification/camera-model-smoke-20261211.json",
+    "bytes": 1597,
+    "sha256": "c878ffbe74519206805f5edd0c85995824ef4b4758f57b654a92e707555bc0ea"
+  },
+  {
     "path": "evidence/docs/verification/compact-ui-acceptance.md",
     "bytes": 6096,
     "sha256": "bb95fe32242bf2f856859ca16e81961caac8e438844536304032363e92c5d542"
@@ -448,6 +453,11 @@
     "path": "evidence/docs/verification/release-1.6.0-no-model.md",
     "bytes": 2644,
     "sha256": "64d7bfd302fd79690f96d9a1adc3ca2de6419b177de0025afbfddffa987c706a"
+  },
+  {
+    "path": "evidence/docs/verification/release-1.6.1-camera-flow.md",
+    "bytes": 2802,
+    "sha256": "baffb258d251554d2fca68d2b0ac4b282322e0afc66739d4af4037b4df68ec62"
   },
   {
     "path": "evidence/docs/verification/structure-labels-and-supplement-20261207.md",

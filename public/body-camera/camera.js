@@ -67,6 +67,7 @@ async function start(){
   const next=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:$('facing').value},width:{ideal:720},height:{ideal:960}},audio:false});
   if(!running||run!==generation){next.getTracks().forEach(t=>t.stop());return;}
   stream=next;video.srcObject=stream;await video.play();if(!running||run!==generation)return;
+  document.querySelector('.stage').dataset.facing=$('facing').value;
   $('guide').hidden=true;$('camera-state').textContent='僅在此瀏覽器處理';frame(run);
  }catch(error){
   if(run!==generation)return;running=false;release();$('start').disabled=false;

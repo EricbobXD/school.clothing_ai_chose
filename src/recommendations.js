@@ -1,7 +1,7 @@
 import {occasionNotes,isFormalOccasion} from './occasionTaxonomy.js';
 import {bodyPalette,bodyStyleNote} from './bodyStyle.js';
 import {templateGuidance} from './occasionTemplates.js';
-import {interpretBrief} from './stylingBrief.js';
+import {interpretBrief,resolveStyleColorData} from './stylingBrief.js';
 import {selectConsistentItems,outerwearPlan,accessoryRelevant,outfitDifference} from './recommendationPolicy.js';
 import {comfortPlan,matchesWear,comfortExplanation} from './comfortPreferences.js';
 import {matchesPreference,heightGuidance} from './profilePreferences.js';
@@ -12,6 +12,7 @@ function paletteFor(mood, color) {
   return color ? [color,base[1],base[2]] : base;
 }
 export function buildRecommendation(data, fixed, variant, wardrobe = [],options={}) {
+  data=resolveStyleColorData(data);
   const brief=interpretBrief(data);data={...data,occasion:brief.occasion};
   wardrobe=wardrobe.map(normalizeGarment);
   fixed=Array.isArray(fixed)?fixed.map(normalizeGarment):fixed?normalizeGarment(fixed):fixed;

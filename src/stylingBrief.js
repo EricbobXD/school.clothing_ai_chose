@@ -2,7 +2,7 @@ import {positiveBriefText} from './briefLanguage.js';
 import {occasionFromText} from './occasionTaxonomy.js';
 import {templateGuidance} from './occasionTemplates.js';
 import {comfortPlan} from './comfortPreferences.js';
-import {bodyPalette,bodyStyleNote} from './bodyStyle.js';
+import {bodyPalette,bodyStyleNote,hasBodyReference} from './bodyStyle.js';
 // Deliberately bounded keyword rules, not a language model.
 export const themes=[
  {name:'街頭',words:['街頭','嘻哈','street'],types:['T恤','帽T','大學T','運動鞋'],looks:[['寬鬆 T 恤','直筒長褲','休閒鞋'],['帽T','寬鬆長褲','運動鞋']],palette:['#343434','#d8d2c4','#ffffff']},
@@ -23,7 +23,9 @@ export function interpretBrief(data){
  return {theme,occasion,alternatives,summary:source?`文字規則參考：${theme?.name||'未辨識特定風格，沿用預設風格'}；場合採「${occasion}」。`:'',notice:source?'目前依有限關鍵字整理方向；否定句、特殊 dress code 與未辨識需求請自行核對。':''};
 }
 export function briefScore(item,data){return interpretBrief(data).theme?.types.includes(item.subtype)?4:0;}
+export function resolveStyleColorData(data){return hasBodyReference(data)&&interpretBrief(data).theme?.name==='暗黑'?{...data,colorFamily:'mono',colorConstraint:'dark'}:data;}
 export function buildInspiration(data,variant=0){
+ data=resolveStyleColorData(data);
  const brief=interpretBrief(data),theme=brief.theme||(data.mood==='活力亮眼'?themes[0]:data.mood==='俐落自信'?themes[3]:themes[5]);
  const labels=[...theme.looks[variant%2]];
  const comfort=comfortPlan(data),cold=comfort.actualCold;

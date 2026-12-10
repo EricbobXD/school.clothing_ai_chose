@@ -27,3 +27,5 @@
 .body-style-panel.profile-camera-entry{display:block}
 
 @media(min-width:900px){.body-style-panel.profile-camera-entry.is-empty{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;padding:12px 16px}.body-style-panel.is-empty .body-style-heading,.body-style-panel.is-empty>p,.body-style-panel.is-empty>small{grid-column:1}.body-style-panel.is-empty>p{margin:4px 0}.body-style-panel.is-empty .body-style-actions{grid-column:2;grid-row:1/4;align-self:center;margin:0}}
+
+.reference-target{display:block;margin-top:8px;border-left:8px solid;padding-left:8px;overflow-wrap:anywhere}

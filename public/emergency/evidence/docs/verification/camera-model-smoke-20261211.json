@@ -1,0 +1,47 @@
+{
+  "dateTaipei": "2026-12-11",
+  "model": "Pose Landmarker Lite float16 v1",
+  "modelSha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+  "runtime": "Browser WASM CPU worker",
+  "privateCameraOpened": false,
+  "retrained": false,
+  "purpose": "Rejection smoke test only, not accuracy validation",
+  "results": [
+    {
+      "name": "blank",
+      "status": "adjust",
+      "code": "no_person",
+      "message": "找不到完整人物。請後退，讓頭頂與鞋底都進入畫面。",
+      "version": "body-camera-browser-1",
+      "landmarkCount": 0
+    },
+    {
+      "name": "pose.jpg",
+      "status": "adjust",
+      "code": "not_front",
+      "message": "目前可能側身；請正面朝向鏡頭，鏡頭保持水平。",
+      "version": "body-camera-browser-1",
+      "landmarkCount": 33
+    },
+    {
+      "name": "pose_model.png",
+      "status": "adjust",
+      "code": "occluded",
+      "message": "頭部、手腳或關節被遮住。請讓全身清楚入鏡。",
+      "version": "body-camera-browser-1",
+      "landmarkCount": 33
+    }
+  ],
+  "fixtures": [
+    {
+      "file": "pose.jpg",
+      "sha256": "c8a830ed683c0276d713dd5aeda28f415f10cd6291972084a40d0d8b934ed62b",
+      "source": "https://storage.googleapis.com/mediapipe-assets/pose.jpg"
+    },
+    {
+      "file": "pose_model.png",
+      "sha256": "884e822bf3f1585fdfdf1f36c06c47ceec3d745757cc14abac9cacf45353de63",
+      "source": "https://raw.githubusercontent.com/google-ai-edge/mediapipe-samples-web/main/public/pose_model.png"
+    }
+  ]
+}

@@ -16,7 +16,7 @@ import ItemEditor from './ItemEditor.jsx';
 import Results from './Results.jsx';
 import {APP_VERSION,MODEL_VERSION} from './version.js';
 
-import {buildInspiration} from './stylingBrief.js';
+import {buildInspiration,resolveStyleColorData} from './stylingBrief.js';
 
 import {ensureThumbnail,makeThumbnail} from './imageThumbnail.js';
 import {inspectPhoto,assertPhotoDimensions} from './photoLimits.js';
@@ -244,6 +244,7 @@ export default function App({ classifier } = {}) {
     const raw=Object.fromEntries(new FormData(formRef.current));
     const data=Object.fromEntries(['occasion','mood','weather','temperature','environment','height','thermal','wear','shape','styleRange','mode','customActivity','customStyle'].map(k=>[k,String(raw[k]??'')]));
     Object.assign(data,bodyReferenceData(bodyReference));
+    Object.assign(data,resolveStyleColorData(data));
     const fixed = mode==='explore'?[]:anchor.map(id=>wardrobe.find(item=>item.id===id)).filter(Boolean);
     if(context.location){data.location=context.location;data.weatherTime=context.time;}
     const check=outfitEligibility(wardrobe,data,anchor);
