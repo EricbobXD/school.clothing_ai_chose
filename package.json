@@ -1,6 +1,6 @@
 {
   "name": "yixu-styling",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,6 +9,7 @@
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "test": "node --test src/*.test.js",
     "test:e2e": "playwright test",
+    "test:ui:no-model": "playwright test --config playwright.no-model.config.js",
     "test:e2e:update": "playwright test --update-snapshots",
     "test:release": "playwright test --config playwright.release.config.js",
     "audit:quality": "node tools/quality-audit.mjs"

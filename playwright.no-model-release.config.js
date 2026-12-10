@@ -1,0 +1,2 @@
+import {defineConfig} from '@playwright/test';
+export default defineConfig({outputDir:'.tmp/no-model-release',testDir:'./e2e',testMatch:'body-style-release.check.js',workers:1,timeout:90000,use:{baseURL:'http://127.0.0.1:4193/school.clothing_ai_chose/',headless:true},reporter:'list',webServer:{command:'node tools/build-release.mjs && node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4193 --base /school.clothing_ai_chose/',url:'http://127.0.0.1:4193/school.clothing_ai_chose/',reuseExistingServer:false,timeout:120000}});

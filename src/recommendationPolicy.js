@@ -2,6 +2,7 @@ import {matchesOccasion,isFormalOccasion,isActiveOccasion} from './occasionTaxon
 import {briefScore} from './stylingBrief.js';
 import {comfortPlan,matchesWear} from './comfortPreferences.js';
 import {matchesPreference} from './profilePreferences.js';
+import {bodyColorScore} from './bodyStyle.js';
 import {occasionsOf,canCombine} from './garmentSchema.js';
 export function outerwearPlan(data){
  const comfort=comfortPlan(data),temperature=Number(data.temperature);
@@ -33,7 +34,7 @@ export function accessoryRelevant(item,data){
 const rgb=color=>/^#[0-9a-f]{6}$/i.test(color||'')?[1,3,5].map(i=>parseInt(color.slice(i,i+2),16)):[180,170,150];
 const distance=(a,b)=>Math.hypot(...rgb(a).map((v,i)=>v-rgb(b)[i]));
 function itemScore(item,data,palette){
- const comfort=comfortPlan(data);let score=briefScore(item,data)-Math.min(...palette.map(color=>distance(item.color,color)))/100;
+ const comfort=comfortPlan(data);let score=briefScore(item,data)-Math.min(...palette.map(color=>distance(item.color,color)))/100+bodyColorScore(item,data,palette);
  if(item.thickness===comfort.targetThickness)score+=6;
  if(matchesOccasion(occasionsOf(item),data.occasion))score+=5;
  if(!occasionsOf(item).length)score+=1;

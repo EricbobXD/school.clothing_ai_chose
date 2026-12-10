@@ -445,6 +445,11 @@
     "sha256": "9a9103771fa491fe0b24e8b42412f1ef1d5f5046ded2bcab599693385c772005"
   },
   {
+    "path": "evidence/docs/verification/release-1.6.0-no-model.md",
+    "bytes": 2644,
+    "sha256": "64d7bfd302fd79690f96d9a1adc3ca2de6419b177de0025afbfddffa987c706a"
+  },
+  {
     "path": "evidence/docs/verification/structure-labels-and-supplement-20261207.md",
     "bytes": 5672,
     "sha256": "f3fe5590277b0c30c328f9a6b2008c27ed8d711d407adbeacbb7f6d3b4cec16c"
@@ -488,6 +493,11 @@
     "path": "evidence/docs/verification/top-confusion-audit-20261207.md",
     "bytes": 5521,
     "sha256": "40e683d510857286e2ba69b48d50bc451ab9297aa3ebb3bc3c99f20b707c9d70"
+  },
+  {
+    "path": "evidence/docs/verification/ui-reference-photo-exposure-20261211.json",
+    "bytes": 4836,
+    "sha256": "205a107ce1e513b23d25390354aab51efd4b617788ce005038a57628f2a036ff"
   },
   {
     "path": "evidence/training/blind-author-candidates-20261207/candidates.json",

@@ -35,8 +35,9 @@ function points(rows){
 function finish(data){
  result=data;running=false;release();progress(6);$('start').disabled=false;$('start').textContent='再分析一次';
  $('result').hidden=false;$('result-title').textContent=data.title;
+ $('apply-style').textContent='套用比例與配色';
  $('tips').replaceChildren(...data.tips.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));
- $('preference').textContent=`可自行參考的比例偏好：${data.suggestedPreference}（不會自動更改網站設定）`;
+ $('preference').textContent=`可參考的比例偏好：${data.suggestedPreference}。按「套用比例與配色」才會保存粗略輪廓方向，個人偏好仍由你選擇。`;
  $('basis').textContent=data.basis;status('本次建議已完成','鏡頭已自動關閉，影像沒有上傳。','success');
 }
 async function frame(run){
@@ -73,6 +74,13 @@ async function start(){
  }
 }
 $('start').onclick=start;$('stop').onclick=stop;$('again').onclick=start;
+  $('apply-style').onclick=()=>{
+   if(!result||result.status!=='complete'||clothing()!=='close')return;
+   const ratio=result.metrics.outlineRatio,axis=result.metrics.legTorsoRatio;
+   const reference={version:1,source:'browser-pose-outline',confirmed:true,clothingSelfConfirmed:true,createdAt:new Date().toISOString(),outline:ratio>1.12?'upper':ratio<.9?'lower':'balanced',axis:axis<1.2?'shorter':'neutral',colorFamily:'earth'};
+   try{const prior=JSON.parse(localStorage.getItem('yixu-body-style-reference-v1'));if(['earth','blue','mono'].includes(prior?.colorFamily))reference.colorFamily=prior.colorFamily;}catch{}
+   try{localStorage.setItem('yixu-body-style-reference-v1',JSON.stringify(reference));$('apply-style').textContent='已套用，可返回個人設定';status('比例與配色參考已保存','只保存粗略方向，不保存照片或身體尺寸。可在個人設定清除或改選色系。','success');}catch{status('無法保存參考','請檢查瀏覽器儲存空間後重試。','error');}
+  };
 document.querySelectorAll('input[name=clothing]').forEach(input=>input.onchange=()=>{if(running)stop();result=null;samples=[];$('result').hidden=true;progress(0);});
 $('download').onclick=()=>{
  if(!result)return;

@@ -1,0 +1,108 @@
+{
+  "dateTaipei": "2026-12-11",
+  "usage": "public website illustration only; never auto-admit as training or new blind examples",
+  "items": [
+    {
+      "id": "186166041",
+      "label": "深藍T恤",
+      "category": "上衣",
+      "tags": [
+        "T恤",
+        "素色上衣",
+        "輕薄上衣",
+        "透氣上衣"
+      ],
+      "color": "#29404d",
+      "file": "style-references/186166041.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Blue-tshirt.jpg",
+      "author": "Paulinaela",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Blue-tshirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "ff65f5d609cfbf77bf433148f98b3eb2478493d15f6721cf6c3e55222e474ab8",
+      "modification": "Unmodified source-provided thumbnail; CSS object-fit:contain only",
+      "usage": "Website illustration only; not training or blind-test admission"
+    },
+    {
+      "id": "5999345",
+      "label": "卡其長褲",
+      "category": "下身",
+      "tags": [
+        "長褲",
+        "直筒褲"
+      ],
+      "color": "#bfbda4",
+      "file": "style-references/5999345.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chino_pants.jpg",
+      "author": "Kuha455405",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Chino_pants.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "6e7e835f91baa27087d7aa2a4a157baf5593566862282f6ffce358da0ad6e7e1",
+      "modification": "Unmodified source-provided thumbnail; CSS object-fit:contain only",
+      "usage": "Website illustration only; not training or blind-test admission"
+    },
+    {
+      "id": "168767",
+      "label": "藍色牛仔褲",
+      "category": "下身",
+      "tags": [
+        "長褲",
+        "直筒褲"
+      ],
+      "color": "#567da0",
+      "file": "style-references/168767.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jeans.jpg",
+      "author": "uploaded by Juanmak",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jeans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "b316902ad85e8ff46b164ceb7f2c38d3c1424c9d789703e0267e3dfce68fbe1c",
+      "modification": "Unmodified source-provided thumbnail; CSS object-fit:contain only",
+      "usage": "Website illustration only; not training or blind-test admission"
+    },
+    {
+      "id": "186167447",
+      "label": "白色V領T恤",
+      "category": "上衣",
+      "tags": [
+        "T恤",
+        "素色上衣",
+        "輕薄上衣",
+        "透氣上衣"
+      ],
+      "color": "#efefed",
+      "file": "style-references/186167447.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:White-tshirt.jpg",
+      "author": "Paulinaela",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/White-tshirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "f9bc6f54f32f9785e95e47a870edd75d051ea0e0054d818834c0494b6c6f4eea",
+      "modification": "Unmodified source-provided thumbnail; CSS object-fit:contain only",
+      "usage": "Website illustration only; not training or blind-test admission"
+    },
+    {
+      "id": "117600630",
+      "label": "白色休閒運動鞋",
+      "category": "鞋子",
+      "tags": [
+        "休閒鞋",
+        "運動鞋"
+      ],
+      "color": "#ecebee",
+      "file": "style-references/117600630.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:White_sneakers.jpg",
+      "author": "Maksim Sokolov and Melania Sokolova (Toronto)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/White_sneakers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha256": "9f2a244ce62e2962ab9c5febe7bd1a1e2c1af377bd3a91c396e6c8285451cd52",
+      "modification": "Unmodified source-provided thumbnail; CSS object-fit:contain only",
+      "usage": "Website illustration only; not training or blind-test admission"
+    }
+  ],
+  "knownReserved804IdMatches": 0,
+  "sourceRegistryModified": false,
+  "modelsExecuted": false
+}

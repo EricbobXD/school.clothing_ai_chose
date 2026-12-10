@@ -17,3 +17,7 @@
 其他開發依賴依 `package-lock.json` 固定版本及各套件LICENSE處理。Python參考工具的MediaPipe、NumPy、Pillow亦保留各自授權。
 
 MediaPipe官方[程式授權](https://github.com/google-ai-edge/mediapipe/blob/master/LICENSE)及[Web API](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker?tab=Web)可供核對。瀏覽器模型只用於姿態及人物遮罩，不是經驗證的衣物鬆緊或人體測量模型。
+
+## 服飾參考照片
+
+`public/style-references/`的五張原來源縮圖用於網站展示，按每張的CC0、公有領域、CC BY-SA 3.0或CC BY-SA 4.0授權，不由MIT覆蓋。作者、原檔、來源頁、授權連結與SHA保存在[署名清單](public/style-references/ATTRIBUTION.json)，畫面同步顯示署名。照片未換色、裁切或生成試穿；僅以CSS完整縮放顯示。這不是商品庫存或尺寸驗證。

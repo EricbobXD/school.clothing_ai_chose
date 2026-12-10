@@ -1,0 +1,8 @@
+import {BODY_REFERENCE_KEY,COLOR_FAMILIES,bodyPalette,bodyReferenceData,bodyStyleNote} from './bodyStyle.js';
+import {useState} from 'react';
+export default function BodyStylePanel({reference,onChange,shape}){
+ const data={...bodyReferenceData(reference),shape},palette=bodyPalette(data,['#57473d','#c9b28b','#f4eee4']);
+ function update(value){try{value?localStorage.setItem(BODY_REFERENCE_KEY,JSON.stringify(value)):localStorage.removeItem(BODY_REFERENCE_KEY);onChange(value);}catch{setError('無法儲存比例參考，請檢查瀏覽器儲存空間。');}}
+ const [error,setError]=useState('');
+ return <section className={"body-style-panel profile-camera-entry "+(reference?"has-reference":"is-empty")} aria-label="比例與配色參考"><div className="body-style-heading"><h4>比例與配色參考</h4><span>{reference?'已套用鏡頭參考':'尚未完成'}</span></div><p>{reference?bodyStyleNote(data):'先完成鏡頭分析，確認後套用；探索新風格需使用這份參考。衣櫥搭配仍可直接使用。'}</p>{reference&&<><label>偏好的色系<select aria-label="偏好的色系" value={reference.colorFamily} onChange={e=>update({...reference,colorFamily:e.target.value})}>{Object.entries(COLOR_FAMILIES).map(([value,label])=><option key={value} value={value}>{label}</option>)}</select></label><div className="body-color-swatches" aria-label="建議色群">{palette.map((color,i)=><span key={i}><i style={{background:color}}/>{['上衣','下身','鞋／點綴'][i]}<small>{color}</small></span>)}</div><small>參考時間：{new Date(reference.createdAt).toLocaleString('zh-TW')}。換穿法、鏡頭角度或衣物後可重做。</small></>}<small>免安裝；鏡頭影像只在瀏覽器處理，不會保存或上傳。</small><div className="body-style-actions"><a className="quiet" href="./body-camera/index.html" target="_blank" rel="noopener noreferrer">{reference?'重新分析':'開啟鏡頭分析'} ↗</a>{reference&&<button type="button" className="quiet" onClick={()=>update(null)}>清除此參考</button>}</div>{error&&<p role="alert">{error}</p>}</section>;
+}

@@ -1,3 +1,4 @@
+import {readBodyReference,bodyReferenceData} from './bodyStyle.js';
 import PinnedItems from './PinnedItems.jsx';
 import StudioFields from './StudioFields.jsx';
 import ProfileSettings from './ProfileSettings.jsx';
@@ -67,6 +68,8 @@ export default function App({ classifier } = {}) {
   const [anchor, setAnchor] = useState([]);
   const [picking,setPicking]=useState(false),[weatherReset,setWeatherReset]=useState(0);
   const [initialProfile]=useState(()=>(()=>{try{return readProfile(window.localStorage);}catch{return {...PROFILE_DEFAULTS};}})());
+  const [bodyReference,setBodyReference]=useState(()=>{try{return readBodyReference(window.localStorage);}catch{return null;}});
+  useEffect(()=>{const refresh=()=>{try{setBodyReference(readBodyReference(window.localStorage));}catch{setBodyReference(null);}};window.addEventListener('storage',refresh);window.addEventListener('focus',refresh);return()=>{window.removeEventListener('storage',refresh);window.removeEventListener('focus',refresh);};},[]);
   const [shape,setShape]=useState(initialProfile.shape);
   const [styleRange,setStyleRange]=useState(initialProfile.styleRange);
   const [thermal,setThermal]=useState(initialProfile.thermal),[wear,setWear]=useState(initialProfile.wear),[environment,setEnvironment]=useState('一般情境');
@@ -234,11 +237,13 @@ export default function App({ classifier } = {}) {
   }
   async function generate(event) {
     event.preventDefault();
+    if(mode==='explore'&&!bodyReference){setGenerationStatus('探索新風格需先到個人設定完成鏡頭比例參考，並按「套用比例與配色」。');return;}
     const issue=generationIssue({heightValid,weatherReady,busy,eligibility});
     if(issue){publish(issue.text,issue);return;}
     clearTask('generation');
     const raw=Object.fromEntries(new FormData(formRef.current));
     const data=Object.fromEntries(['occasion','mood','weather','temperature','environment','height','thermal','wear','shape','styleRange','mode','customActivity','customStyle'].map(k=>[k,String(raw[k]??'')]));
+    Object.assign(data,bodyReferenceData(bodyReference));
     const fixed = mode==='explore'?[]:anchor.map(id=>wardrobe.find(item=>item.id===id)).filter(Boolean);
     if(context.location){data.location=context.location;data.weatherTime=context.time;}
     const check=outfitEligibility(wardrobe,data,anchor);
@@ -284,9 +289,9 @@ return (<>
 <div hidden={page!=="studio"&&page!=="profile"}>
 
 {styleRange!=="不限"&&<p className="style-range-notice">目前選擇「{styleRange}」：只從已標記且符合範圍的衣物搭配。若缺少選項，請到衣櫥設定衣物款式；未設定不代表男款或女款。</p>}<div className={"workspace dashboard"+(page==='profile'?' profile-route':'')} id="studio"><form id="styling-form" noValidate ref={formRef} onSubmit={event=>{if(page==='profile')event.preventDefault();else generate(event);}} onChange={changeForm}>
-<StudioFields conditions={{occasion,mood,environment,customActivity,customStyle,mode}} context={context} weatherReset={weatherReset} onTemplate={id=>{const next=templateConditions(id);setOccasion(next.occasion);setMood(next.mood);setEnvironment(next.environment);setCustomActivity(next.customActivity);setCustomStyle(next.customStyle);invalidate();}} onMode={value=>{setMode(value);invalidate();}} onActivity={setCustomActivity} onStyle={value=>{setCustomStyle(value);invalidate();}} onWeather={data=>{setContext(data);invalidate();}}/><ProfileSettings visible={page==='profile'} values={personal} temporaryProfile={temporaryProfile} onSaveTemporary={()=>setTemporaryProfile(false)} onReturn={returnToPersonal} wardrobe={wardrobe} loading={loading} mode={mode} onShape={value=>{setShape(value);invalidate();}} impact={impact} heightValid={heightValid} profileStored={profileStored} profileJustSaved={profileJustSaved} profileIsDefault={profileIsDefault} onReset={restoreProfile}/>
+<StudioFields conditions={{occasion,mood,environment,customActivity,customStyle,mode}} context={context} weatherReset={weatherReset} onTemplate={id=>{const next=templateConditions(id);setOccasion(next.occasion);setMood(next.mood);setEnvironment(next.environment);setCustomActivity(next.customActivity);setCustomStyle(next.customStyle);invalidate();}} onMode={value=>{setMode(value);invalidate();}} onActivity={setCustomActivity} onStyle={value=>{setCustomStyle(value);invalidate();}} onWeather={data=>{setContext(data);invalidate();}}/><ProfileSettings visible={page==='profile'} values={personal} temporaryProfile={temporaryProfile} onSaveTemporary={()=>setTemporaryProfile(false)} onReturn={returnToPersonal} wardrobe={wardrobe} loading={loading} mode={mode} onShape={value=>{setShape(value);invalidate();}} impact={impact} heightValid={heightValid} profileStored={profileStored} profileJustSaved={profileJustSaved} profileIsDefault={profileIsDefault} onReset={restoreProfile} bodyReference={bodyReference} onBodyReference={value=>{setBodyReference(value);invalidate();}}/>
 {mode==='wardrobe'&&<PinnedItems disabled={busy} ids={anchor} wardrobe={wardrobe} onRemove={id=>{setAnchor(current=>current.filter(x=>x!==id));invalidate();}} onEdit={()=>setPicking(true)}/>}
-<section className="generation-actions" aria-label="生成穿搭"><a className="quiet" href="#profile">調整個人偏好</a>{mode!=='explore'&&<><button type="button" className="quiet" disabled={busy} onClick={()=>setPicking(true)}>指定單品{anchor.length?` · ${anchor.length} 件`:''}</button>{anchor.length>0&&<button type="button" className="quiet" onClick={()=>{setAnchor([]);invalidate();}}>取消指定</button>}</>}<button type="submit" className="primary" disabled={busy}>{saving?'儲存中…':mode==='explore'?'產生風格靈感':'生成穿搭'}</button><TaskMessage className="generation-message" message={messages.generation} onAction={action=>{if(action==='weather')focusWeather();else if(action==='selection')setPicking(true);}}/></section></form>
+{mode==='explore'&&!bodyReference&&<p className="body-reference-required">探索配色靈感需先完成比例參考。<a href="#profile">前往個人設定 →</a></p>}<section className="generation-actions" aria-label="生成穿搭"><a className="quiet" href="#profile">調整個人偏好</a>{mode!=='explore'&&<><button type="button" className="quiet" disabled={busy} onClick={()=>setPicking(true)}>指定單品{anchor.length?` · ${anchor.length} 件`:''}</button>{anchor.length>0&&<button type="button" className="quiet" onClick={()=>{setAnchor([]);invalidate();}}>取消指定</button>}</>}<button type="submit" className="primary" disabled={busy}>{saving?'儲存中…':mode==='explore'?'產生風格靈感':'生成穿搭'}</button><TaskMessage className="generation-message" message={messages.generation} onAction={action=>{if(action==='weather')focusWeather();else if(action==='selection')setPicking(true);}}/></section></form>
 </div>
 
 </div>

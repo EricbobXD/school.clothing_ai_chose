@@ -1,5 +1,6 @@
 import {categories,dimensions,fitsFor,subtypesFor,occasions,layers} from './garmentSchema.js';
 import {normalizeProfile} from './profileStore.js';
+import {hasBodyReference} from './bodyStyle.js';
 export const HISTORY_LIMIT=10;
 export const HISTORY_KEY='yixu-outfit-history-v1';
 const text=(v,max=4000)=>typeof v==='string'&&v.length<=max;
@@ -19,6 +20,7 @@ export function validHistoryEntry(e){
   if(!record(d)||Object.values(d).some(v=>!text(v,1000))||!['晴朗','陰天','下雨','寒冷'].includes(d.weather)||d.temperature===''||!Number.isFinite(Number(d.temperature))||Number(d.temperature)<-30||Number(d.temperature)>50)return false;
   if(!occasions.includes(d.occasion)||!['放鬆自在','俐落自信','溫柔沉靜','活力亮眼'].includes(d.mood)||!['一般情境','室內冷氣','戶外活動'].includes(d.environment))return false;
   if(d.mode!=null&&!['wardrobe','explore'].includes(d.mode)||['customActivity','customStyle'].some(k=>d[k]!=null&&!text(d[k],200)))return false;
+  if(['bodyOutline','bodyAxis','bodyReferenceAt','bodyReferenceVersion','colorFamily'].some(k=>d[k]!=null)&&!hasBodyReference(d))return false;
   if(d.mode==='explore'&&(r.fixed?.length!==0||r.proposals?.some(p=>p.items?.length!==0||p.pieces?.length<2||p.pieces?.some(x=>x.item!=null))))return false;
   const profile=normalizeProfile(d);if(Object.keys(profile).some(k=>d[k]!==profile[k]))return false;
   if(!record(e.context)||e.context.weather!==d.weather||String(e.context.temperature)!==d.temperature||Object.values(e.context).some(v=>v!==undefined&&!text(v,1000)))return false;
