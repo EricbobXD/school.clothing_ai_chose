@@ -3,3 +3,4 @@
 .stage[data-facing="environment"] video,.stage[data-facing="environment"] canvas{transform:none}.result .primary,.result .quiet{display:inline-block;margin:4px 4px 4px 0}.result .primary{max-width:100%;white-space:normal}@media(max-width:400px){.result .primary{display:block;width:100%}}
 
 button,.result a,.camera-select select{min-height:44px}.choices label{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:740px){body[data-analysis-state="complete"] .camera-panel .stage{display:none}}

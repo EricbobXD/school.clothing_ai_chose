@@ -5,6 +5,7 @@ const clothing=()=>document.querySelector('input[name=clothing]:checked').value;
 function status(title,detail='',kind=''){$('status-title').textContent=title;$('status-detail').textContent=detail;$('status-box').className='status '+kind;}
 function progress(n){$('progress').value=n;$('count').textContent=`${n} / 6`;}
 function release(){
+ document.body.dataset.analysisState='idle';
  stream?.getTracks().forEach(t=>t.stop());stream=null;video.srcObject=null;
  if(worker)worker.terminate();worker=null;
  for(const item of pending.values()){clearTimeout(item.timer);item.reject(new Error('本次分析已停止。'));}pending.clear();
@@ -34,11 +35,13 @@ function points(rows){
 }
 function finish(data){
  result=data;running=false;release();progress(6);$('start').disabled=false;$('start').textContent='再分析一次';
+ document.body.dataset.analysisState='complete';
  $('result').hidden=false;$('result-title').textContent=data.title;
  $('apply-style').textContent='套用比例與配色';
  $('tips').replaceChildren(...data.tips.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));
  $('preference').textContent=`可參考的比例偏好：${data.suggestedPreference}。按「套用比例與配色」才會保存粗略輪廓方向，個人偏好仍由你選擇。`;
  $('basis').textContent=data.basis;status('本次建議已完成','鏡頭已自動關閉，影像沒有上傳。','success');
+ requestAnimationFrame(()=>{if(matchMedia('(max-width:740px)').matches){$('result').tabIndex=-1;$('result').focus({preventScroll:true});$('result').scrollIntoView({block:'start',behavior:'instant'});}});
 }
 async function frame(run){
  if(!running||run!==generation)return;
@@ -60,6 +63,7 @@ async function start(){
  if(running)return;
  if(clothing()!=='close'){status('請先確認衣物輪廓','請換成可看清輪廓的合身衣褲；寬鬆或不確定時暫不分析。','error');return;}
  const run=++generation;running=true;result=null;samples=[];$('result').hidden=true;progress(0);$('start').disabled=true;$('stop').disabled=false;$('facing').disabled=true;
+ document.body.dataset.analysisState='running';
  status('正在載入瀏覽器模型','首次約需下載 17 MB，依網路與裝置可能等待一段時間；不用安裝環境。');
  try{
   await init();if(!running||run!==generation)return;
