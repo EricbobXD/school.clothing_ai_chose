@@ -1,0 +1,48 @@
+{
+  "comparedPairs": 50652,
+  "matches": [
+    {
+      "id": "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+      "reservedId": "commons-148680043",
+      "reasons": [
+        {
+          "kind": "same-account-or-author-profile",
+          "sharedKeys": [
+            "flickr:account:54115831@n07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+      "reservedId": "commons-148680043",
+      "reasons": [
+        {
+          "kind": "same-account-or-author-profile",
+          "sharedKeys": [
+            "flickr:account:54115831@n07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5",
+      "reservedId": "commons-148680043",
+      "reasons": [
+        {
+          "kind": "same-account-or-author-profile",
+          "sharedKeys": [
+            "flickr:account:54115831@n07"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadataSha256": "0b7e2427a80f08d67832bd03b54dafdb3733a1b68ed1d30fe2ebc8f3ec5563ce",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/54115831@N07\">TheUglySweaterShop.com</a> from Fort Worth, TX, USA",
+  "artistAndCreditUrls": [
+    "https://www.flickr.com/people/54115831@N07",
+    "https://www.flickr.com/photos/54115831@N07/15668664251/"
+  ],
+  "limitations": "僅核對現有作者、帳號、網址與既有雜湊；未全面反向搜圖，未重新計算所有pHash。沒有命中不等於來源獨立。"
+}

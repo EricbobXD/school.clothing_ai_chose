@@ -1,0 +1,30 @@
+{
+  "dateTaipei": "2026-12-11",
+  "submissionSha256": "01311a8dfdd49fc71898b3c00c214e138298bd58064a61ea8341ecfd5c609a1a",
+  "records": 63,
+  "structuralConflicts": 0,
+  "originalImagesVerified": 63,
+  "pendingGroupReviews": 63,
+  "fullyReviewedGroups": 0,
+  "sourcePairComparisons": 50652,
+  "strongSourceConflictIds": [
+    "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+    "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+    "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+  ],
+  "sourceHoldCount": 3,
+  "remainingCandidatesNotApproved": 60,
+  "remainingCandidateCounts": {
+    "MultiGarment": 20,
+    "SingleGarment": 20,
+    "NonGarment": 20
+  },
+  "noNewIssues": true,
+  "latestIssues": [
+    7,
+    8
+  ],
+  "modelExecuted": false,
+  "formalSplitsWritten": false,
+  "humanSignoffAdded": false
+}

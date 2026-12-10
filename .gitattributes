@@ -12,3 +12,4 @@ public/emergency/** -text -whitespace
 *.task binary
 public/body-camera/vendor/** -text -whitespace
 collaboration/submissions/** -text -whitespace
+collaboration/intake-group63-20261211/** -text -whitespace

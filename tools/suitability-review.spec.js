@@ -1,10 +1,14 @@
 import {test,expect} from '@playwright/test';
 import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';
-test('公開緊急協作區分離九項待辦與完成封存並標註優先級',async({page})=>{
+test('公開緊急協作區只列九項待辦並以文字及顏色標註優先級',async({page})=>{
  await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);
  await expect(page.locator('article[data-task]')).toHaveCount(9);
  await expect(page.locator('article[data-task="T01"]')).toHaveCount(0);
- await expect(page.locator('#completed')).toContainText('T01');
+ await expect(page.locator('#completed')).toHaveCount(0);
+ await expect(page.locator('article[data-task="T03"]')).toContainText('原圖核對已通過');
+ const colors=await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>({p:x.dataset.priority,color:getComputedStyle(x).borderLeftColor,badge:getComputedStyle(x.querySelector('.priority')).backgroundColor})));
+ expect(new Set(colors.map(x=>x.color)).size).toBe(3);
+ expect(new Set(colors.map(x=>x.badge)).size).toBe(3);
  expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>x.dataset.priority))).toEqual(['P0','P0','P1','P1','P1','P1','P1','P2','P2']);
  await expect(page.locator('article[data-task="T04"]')).toContainText('Issue #7');
  await expect(page.locator('article[data-task="T06"]')).toContainText('Issue #8');

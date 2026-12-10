@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "status": "conservative-source-hold-not-label-change",
+  "catalogueSha256": "c7a2cd16be5172b0ac0c8f7c95db5ccfe511e3feca72d91e73ad512ecbfa9623",
+  "sourceReviewSha256": "01311a8dfdd49fc71898b3c00c214e138298bd58064a61ea8341ecfd5c609a1a",
+  "heldIds": [
+    "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+    "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+    "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+  ],
+  "reason": "與804保留來源共用Flickr作者帳號54115831@N07；暫停開發使用，待維護者確認與歷史曝光追查。",
+  "sameAccountIsNotSameProduct": true,
+  "historicalAdmitted70ExposureIds": [
+    "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+    "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+    "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+  ],
+  "originalRecordsRemoved": false,
+  "formalSplitsWritten": false,
+  "approvedForTraining": false,
+  "remainingCandidateCountsNotApproved": {
+    "MultiGarment": 20,
+    "SingleGarment": 20,
+    "NonGarment": 20
+  }
+}

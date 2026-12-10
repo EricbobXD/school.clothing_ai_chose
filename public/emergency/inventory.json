@@ -1,13 +1,13 @@
 [
   {
     "path": "index.html",
-    "bytes": 5319,
-    "sha256": "9cbd5c3889db832e818baecb2d7788d7db76f4efa4f8458a9f8702803fc5cdeb"
+    "bytes": 5792,
+    "sha256": "2be9c494ac80c9c702742d894e8c78c6d468f6328e8cd56067312793efc5b858"
   },
   {
     "path": "questions.html",
-    "bytes": 1644,
-    "sha256": "204edee9e3156f59a7e1e3e2fae61d10d90753116d50b959fd4a88cab09e7d21"
+    "bytes": 2331,
+    "sha256": "71c6b3b9e92588f4b2f8ccf106f0a06546b1c6b6c82cd932eb84597ad8b8b12a"
   },
   {
     "path": "questions.json",
@@ -16,13 +16,63 @@
   },
   {
     "path": "README.md",
-    "bytes": 4865,
-    "sha256": "673b22c016c87b181a0cd158ea70c98796e78a549bcbf9486d21765a006b6365"
+    "bytes": 4664,
+    "sha256": "8e7b4a703d34cfad79af84cf5ec14bcdfea3832634285c760227527926b95d0d"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 4319,
-    "sha256": "de9bf424af1455ef79036dfc3d9bfc862d6f774dd95628645b355625fcbacc86"
+    "bytes": 3692,
+    "sha256": "5dd2ee623ccee777f6c37f578dc090537497cd5cb8b181207082a56dea3866fd"
+  },
+  {
+    "path": "group63/acceptance.json",
+    "bytes": 815,
+    "sha256": "b0f9dfcdebffc57c66a0f769e637a50cf52440daf2e7d5ac0aaf0d1e485c54ff"
+  },
+  {
+    "path": "group63/audit.json",
+    "bytes": 41929,
+    "sha256": "ee8f9799aee82af76fc180037af98a257b874152e3e9d73946b00095d0652e06"
+  },
+  {
+    "path": "group63/commons-148680043-metadata.json",
+    "bytes": 2313,
+    "sha256": "0b7e2427a80f08d67832bd03b54dafdb3733a1b68ed1d30fe2ebc8f3ec5563ce"
+  },
+  {
+    "path": "group63/conflicts.json",
+    "bytes": 4,
+    "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+  },
+  {
+    "path": "group63/integrity-check.json",
+    "bytes": 131,
+    "sha256": "9e3feb006ca6c9d7f42999f58ef15b9986904d0fe0acb90a127c983778146d33"
+  },
+  {
+    "path": "group63/pending-items.json",
+    "bytes": 37986,
+    "sha256": "6dd68e2425d6dc5a6b85c7cf505c1b7bd5f44a179eba5591dae4d8f280caf896"
+  },
+  {
+    "path": "group63/README.md",
+    "bytes": 1718,
+    "sha256": "6057fcf52c143f6741bf6ca4f4cece8aae2f39337e36a7cd382912b9e588a7e6"
+  },
+  {
+    "path": "group63/requested-review-63.json",
+    "bytes": 143266,
+    "sha256": "01311a8dfdd49fc71898b3c00c214e138298bd58064a61ea8341ecfd5c609a1a"
+  },
+  {
+    "path": "group63/source-holds.json",
+    "bytes": 1023,
+    "sha256": "6c68f8d5a1b2717523996ea59aac898558d89ec6ec9a7f58fbc1787e568530e0"
+  },
+  {
+    "path": "group63/source-relations.json",
+    "bytes": 1520,
+    "sha256": "7322cd9e4c54e6f5a6f6e7d234eba84ee577ec5f8852ef4e15f2988d6991c115"
   },
   {
     "path": "questions/commons-146246564.jpg",
