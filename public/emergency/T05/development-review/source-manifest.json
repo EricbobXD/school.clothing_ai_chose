@@ -1,0 +1,2409 @@
+{
+  "schemaVersion": 1,
+  "purpose": "T05-development-candidate-intake",
+  "approvedForTraining": false,
+  "humanReviewPending": true,
+  "note": "Human confirmation, review of possible aliases/near duplicates, and grouped train/validation/calibration assignment are pending.",
+  "counts": {
+    "SingleGarment": 20,
+    "MultiGarment": 20,
+    "NonGarment": 20
+  },
+  "singleGarmentCounts": {
+    "Shoes": 4,
+    "Top": 4,
+    "Bottom": 4,
+    "Outer": 4,
+    "Accessory": 4
+  },
+  "items": [
+    {
+      "id": "commons-99442553",
+      "relativePath": "photos/commons-99442553.jpg",
+      "sha256": "f0b2d93f42e70e3fb1702dcfd1b969a77fbddd471981e5769d97739604c2feee",
+      "bytes": 2362349,
+      "assetVariant": "original",
+      "originalSha256": "f0b2d93f42e70e3fb1702dcfd1b969a77fbddd471981e5769d97739604c2feee",
+      "phash": "18351255626200953404",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Shoes",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "中央同一雙紅灰配色的 Nike Dunk 球鞋"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "William Mucci",
+      "authorKeys": [
+        "williammucci"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Nike_dunk.jpg",
+      "originalPost": "https://www.flickr.com/photos/191837417@N07/50893101933/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Nike_dunk.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "William Mucci",
+      "sourceGroup": "author-c2ae8d8c84819c0b",
+      "productGroups": [
+        "nike-dunk-red-grey"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-149213495",
+      "relativePath": "photos/commons-149213495.jpg",
+      "sha256": "72518ed223623ee2017ae9bad4e390b0b149d30c84530d98937822346c6b787d",
+      "bytes": 386349,
+      "assetVariant": "original",
+      "originalSha256": "72518ed223623ee2017ae9bad4e390b0b149d30c84530d98937822346c6b787d",
+      "phash": "16050215271734853521",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Shoes",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "鞋盒上紅棕、灰棕色拼接的 New Balance 球鞋"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "LeDroider",
+      "authorKeys": [
+        "ledroider",
+        "ledroideractioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:New_Balance_Numeric_480.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/New_Balance_Numeric_480.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Own work",
+      "sourceGroup": "author-a26f1dbb6990a66e",
+      "productGroups": [
+        "candidate-object-commons-149213495-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-114525695",
+      "relativePath": "photos/commons-114525695.jpg",
+      "sha256": "0952cdb68b48f9c8e1a33a1a88ca8952db59e828488b1024d16d3608f708f990",
+      "bytes": 2094051,
+      "assetVariant": "original",
+      "originalSha256": "0952cdb68b48f9c8e1a33a1a88ca8952db59e828488b1024d16d3608f708f990",
+      "phash": "15326376037821110725",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Shoes",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "磚地上一雙米色橘底球鞋"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Thomas Dahlstrøm Nielsen",
+      "authorKeys": [
+        "thomasdahlstrømnielsen",
+        "tdn70"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:ECCO_BIOM_running_shoe.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/ECCO_BIOM_running_shoe.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-afd65f042a2559ea",
+      "productGroups": [
+        "candidate-object-commons-114525695-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-131493704",
+      "relativePath": "photos/commons-131493704.jpg",
+      "sha256": "f5d7d9bb6bd72d8eac6794ecfa27d8a89b98e883e7b52872e276c93776e065b4",
+      "bytes": 1386022,
+      "assetVariant": "original",
+      "originalSha256": "f5d7d9bb6bd72d8eac6794ecfa27d8a89b98e883e7b52872e276c93776e065b4",
+      "phash": "12732962350898105964",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Shoes",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "木地板上深藍白鞋帶球鞋"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "IsaacGouillart",
+      "authorKeys": [
+        "isaacgouillart",
+        "isaacgouillartactioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Paire_de_Vans_Knu_Skool_Caldrone.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Paire_de_Vans_Knu_Skool_Caldrone.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-34b5f4d6ee0d3e88",
+      "productGroups": [
+        "candidate-object-commons-131493704-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-2080263",
+      "relativePath": "photos/commons-2080263.jpg",
+      "sha256": "68875ec3f91af09b6ab3e1dfb8e1a8c6349841783f3a883f02bb5e188409f5da",
+      "bytes": 316322,
+      "assetVariant": "original",
+      "originalSha256": "68875ec3f91af09b6ab3e1dfb8e1a8c6349841783f3a883f02bb5e188409f5da",
+      "phash": "14138261135303261142",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Top",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "平放的紅橘黃同心圓扎染長袖上衣"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "The original uploader was -jha- at German Wikipedia .",
+      "authorKeys": [
+        "theoriginaluploaderwasjhaatgermanwikipedia",
+        "jha"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Abbindebatik-Sweatshirt-zweifarbig.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Abbindebatik-Sweatshirt-zweifarbig.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "Transferred from de.wikipedia to Commons.",
+      "sourceGroup": "author-ea8dc28583b8f5c5",
+      "productGroups": [
+        "candidate-object-commons-2080263-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-140673215",
+      "relativePath": "photos/commons-140673215.jpg",
+      "sha256": "9caf8b20c8a567c2ee3e7b56b1556942eed6eefa993f65b4d07d2f87bcafd2ad",
+      "bytes": 513955,
+      "assetVariant": "original",
+      "originalSha256": "9caf8b20c8a567c2ee3e7b56b1556942eed6eefa993f65b4d07d2f87bcafd2ad",
+      "phash": "13452974787398569268",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Top",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "灰色背景中央平放的黑色印花連帽上衣"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "YoussefTahoun",
+      "authorKeys": [
+        "yousseftahoun",
+        "yousseftahounactioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Hoodie_m7agar.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Hoodie_m7agar.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Own work",
+      "sourceGroup": "author-311f46d1019d54d0",
+      "productGroups": [
+        "candidate-object-commons-140673215-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-30137107",
+      "relativePath": "photos/commons-30137107.jpg",
+      "sha256": "84cc8db3016502c68b940a99424866fee34f48f3d8508d193cbe3818823193b9",
+      "bytes": 45364,
+      "assetVariant": "original",
+      "originalSha256": "84cc8db3016502c68b940a99424866fee34f48f3d8508d193cbe3818823193b9",
+      "phash": "12609376458168260235",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Top",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "白底中央紫灰漸層的圓領長袖上衣"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "j bizzie from MINNEAPOLIS, USA",
+      "authorKeys": [
+        "jbizziefromminneapolisusa",
+        "58972197n00"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Who_wants_a_starpause_sweatshirt_ootd_(photo_by_j_bizzie).jpg",
+      "originalPost": "https://www.flickr.com/photos/k9d/10558610275/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Who_wants_a_starpause_sweatshirt_ootd_%28photo_by_j_bizzie%29.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "who wants a starpause sweatshirt #ootd Uploaded by clusternote",
+      "sourceGroup": "author-8dcf157583d0a3be",
+      "productGroups": [
+        "candidate-object-commons-30137107-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-121787402",
+      "relativePath": "photos/commons-121787402.jpg",
+      "sha256": "8d965917c7c9968f7d9ceb683e02a166cc8d1e4bcbaf21928025e144569eae9b",
+      "bytes": 2123579,
+      "assetVariant": "original",
+      "originalSha256": "8d965917c7c9968f7d9ceb683e02a166cc8d1e4bcbaf21928025e144569eae9b",
+      "phash": "9775834391771513495",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Top",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "衣架上黑袖白衣身、胸前有大圖案的棒球上衣"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Olinone",
+      "authorKeys": [
+        "olinone",
+        "olinoneactioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_HD_-1_sweat_shirt_W.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Logo_HD_-1_sweat_shirt_W.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-c41be0d650db156a",
+      "productGroups": [
+        "candidate-object-commons-121787402-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-25549560",
+      "relativePath": "photos/commons-25549560.jpg",
+      "sha256": "5dbe681247ee4316cae32ca461d3a8d5194fa04a6f3f4691ffa3e91d295a0d70",
+      "bytes": 2260581,
+      "assetVariant": "original",
+      "originalSha256": "5dbe681247ee4316cae32ca461d3a8d5194fa04a6f3f4691ffa3e91d295a0d70",
+      "phash": "16759446259044632474",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Bottom",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "門上掛著的軍綠色多口袋工裝長褲"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Ocdp",
+      "authorKeys": [
+        "ocdp"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Cargo_pants_002.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Cargo_pants_002.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Own work",
+      "sourceGroup": "author-5811a659f300cc1b",
+      "productGroups": [
+        "candidate-object-commons-25549560-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-92609887",
+      "relativePath": "photos/commons-92609887.jpg",
+      "sha256": "cf82b1146b8f24fc871df114e8c10d1fbeadba33ea4170de685544a54cf09101",
+      "bytes": 927328,
+      "assetVariant": "original",
+      "originalSha256": "cf82b1146b8f24fc871df114e8c10d1fbeadba33ea4170de685544a54cf09101",
+      "phash": "12421405572824091442",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Bottom",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "白底上單獨平放的深色弧形褲管牛仔褲"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "CMFong2",
+      "authorKeys": [
+        "cmfong2",
+        "cmfong2actioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Stretch_Jeans_from_AKINGS.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Stretch_Jeans_from_AKINGS.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-223ee6793bdc865c",
+      "productGroups": [
+        "candidate-object-commons-92609887-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-32324172",
+      "relativePath": "photos/commons-32324172.jpg",
+      "sha256": "cdacd47a85c728544b2fcc7e43cfef30abebbeab32641b18cfe721d0470947e5",
+      "bytes": 1700870,
+      "assetVariant": "original",
+      "originalSha256": "cdacd47a85c728544b2fcc7e43cfef30abebbeab32641b18cfe721d0470947e5",
+      "phash": "10902766807422773082",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Bottom",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "草地上平放、藍色腰頭的鮮黃色短褲"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Vizu",
+      "authorKeys": [
+        "vizu"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D1%83%D1%81%D1%8B_%D0%A1%D0%BF%D0%BE%D1%80%D1%82_%D0%A3%D0%A1%D0%A1%D0%A0.JPG",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/%D0%A2%D1%80%D1%83%D1%81%D1%8B_%D0%A1%D0%BF%D0%BE%D1%80%D1%82_%D0%A3%D0%A1%D0%A1%D0%A0.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-660315cb52ee1d9a",
+      "productGroups": [
+        "candidate-object-commons-32324172-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-9001121",
+      "relativePath": "photos/commons-9001121.jpg",
+      "sha256": "2f7b97f59c825669275a924df85a24f15608ac8a61d11c3d7338698a56de0cfe",
+      "bytes": 68229,
+      "assetVariant": "original",
+      "originalSha256": "2f7b97f59c825669275a924df85a24f15608ac8a61d11c3d7338698a56de0cfe",
+      "phash": "13683290591674583860",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Bottom",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "白底中央平放的深灰色運動短褲"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Oscarin200",
+      "authorKeys": [
+        "oscarin200",
+        "oscarin200actioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Pantaloneta.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Pantaloneta.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-e754d2fea4ad7d02",
+      "productGroups": [
+        "candidate-object-commons-9001121-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-72528019",
+      "relativePath": "photos/commons-72528019.jpg",
+      "sha256": "c8f8d0f361dfe062818ef401db5cd0fbe586bd61d8c62c97c460b26c016e2f36",
+      "bytes": 525591,
+      "assetVariant": "original",
+      "originalSha256": "c8f8d0f361dfe062818ef401db5cd0fbe586bd61d8c62c97c460b26c016e2f36",
+      "phash": "18276664823878618920",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Outer",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "木地板中央平放的深藍色復古丹寧外套"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Dma132",
+      "authorKeys": [
+        "dma132"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Worn_Tender_Co._denim_jacket.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Worn_Tender_Co._denim_jacket.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Dma132",
+      "sourceGroup": "author-4eb397c55ffe8eec",
+      "productGroups": [
+        "tender-co-denim-jacket"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-142946428",
+      "relativePath": "photos/commons-142946428.jpg",
+      "sha256": "a7279590cd37a069a910e76f6e01d39f1f847b7243e0f6a0bf5513344c84ba2c",
+      "bytes": 283690,
+      "assetVariant": "original",
+      "originalSha256": "a7279590cd37a069a910e76f6e01d39f1f847b7243e0f6a0bf5513344c84ba2c",
+      "phash": "17331878563244707780",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Outer",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "人台上的淺藍色刺繡丹寧外套"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Etelä-Karjalan museo",
+      "authorKeys": [
+        "eteläkarjalanmuseo"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:1980s_blue_denim_jacket,_Finland_%E2%80%93_01.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/1980s_blue_denim_jacket%2C_Finland_%E2%80%93_01.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "https://finna.fi/Record/lappeenrannanmuseot.B916E016-7875-4A0C-AEFF-2CD31B14338D?sid=3594949988",
+      "sourceGroup": "author-d48d8965d5ec4249",
+      "productGroups": [
+        "candidate-object-commons-142946428-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-135573729",
+      "relativePath": "photos/commons-135573729.jpg",
+      "sha256": "4e526802d2f7d22fd267c0f450937843e04b8860e1cbeb91ffa9ab11f3d903ed",
+      "bytes": 1471335,
+      "assetVariant": "original",
+      "originalSha256": "4e526802d2f7d22fd267c0f450937843e04b8860e1cbeb91ffa9ab11f3d903ed",
+      "phash": "18078723495274482055",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Outer",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "人台上的棕色飛行外套，領口與下襬是黃色"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Premeditated Chaos",
+      "authorKeys": [
+        "premeditatedchaos",
+        "premeditated"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Orlando_Dugi_-_Gold_Sun_Bomber_Jacket_2022.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Orlando_Dugi_-_Gold_Sun_Bomber_Jacket_2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-aeed93b2db63e782",
+      "productGroups": [
+        "candidate-object-commons-135573729-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-36621655",
+      "relativePath": "photos/commons-36621655.jpg",
+      "sha256": "275dfbc6ee155e5ba758cc0f776890af98517ff6cff6eb8c0f498465787c2152",
+      "bytes": 4081567,
+      "assetVariant": "original",
+      "originalSha256": "275dfbc6ee155e5ba758cc0f776890af98517ff6cff6eb8c0f498465787c2152",
+      "phash": "12251342533977427096",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Outer",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "淺色背景上深灰綠色拉鍊飛行外套"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "DirkF601",
+      "authorKeys": [
+        "dirkf601",
+        "dirkf601actioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Alpha_Ind_CWU_45(N).JPG",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Alpha_Ind_CWU_45%28N%29.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-9cb8cbf381836c7c",
+      "productGroups": [
+        "candidate-object-commons-36621655-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-18356209",
+      "relativePath": "photos/commons-18356209.jpg",
+      "sha256": "945895abcc2af1babd99b1eccefb6353115f1f60bbd26587a880e2bf0df671ac",
+      "bytes": 159400,
+      "assetVariant": "original",
+      "originalSha256": "945895abcc2af1babd99b1eccefb6353115f1f60bbd26587a880e2bf0df671ac",
+      "phash": "17932421953076225565",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Accessory",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "展櫃裡深褐色、圓形布章的棒球帽"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Reptonix free Creative Commons licensed photos",
+      "authorKeys": [
+        "reptonixfreecreativecommonslicensedphotos"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Lee_Trevino%27s_cap_from_the_1969_Ryder_Cup.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Lee_Trevino%27s_cap_from_the_1969_Ryder_Cup.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "http://reptonix.awardspace.co.uk/photos/2012-02-11.htm",
+      "sourceGroup": "author-55b85d996363134c",
+      "productGroups": [
+        "candidate-object-commons-18356209-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-69243035",
+      "relativePath": "photos/commons-69243035.jpg",
+      "sha256": "10e97490347f99728430304aed0619be6167c8e227ebb5f30110f1b4d4761810",
+      "bytes": 6040064,
+      "assetVariant": "original",
+      "originalSha256": "10e97490347f99728430304aed0619be6167c8e227ebb5f30110f1b4d4761810",
+      "phash": "13082634401322747490",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Accessory",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "展示盒裡的黑綠色刺繡棒球帽"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Sandrakservice",
+      "authorKeys": [
+        "sandrakservice",
+        "sandrakserviceactioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Jesse_Vernon%27s_New_York_Jets_cap.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Jesse_Vernon%27s_New_York_Jets_cap.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-30c1dc8072c3308e",
+      "productGroups": [
+        "candidate-object-commons-69243035-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-49018054",
+      "relativePath": "photos/commons-49018054.jpg",
+      "sha256": "86960b26f91b0de8f23c90ee0577ab23b4f4b2fcc065880b4bf368f223481315",
+      "bytes": 11634258,
+      "assetVariant": "original",
+      "originalSha256": "86960b26f91b0de8f23c90ee0577ab23b4f4b2fcc065880b4bf368f223481315",
+      "phash": "14567335168893021587",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Accessory",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "藍天前拋起的一頂棒球帽"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Ryanx7",
+      "authorKeys": [
+        "ryanx7"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Grey_Cap_in_Air.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Grey_Cap_in_Air.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-4d2c5ee8fe69d0c8",
+      "productGroups": [
+        "candidate-object-commons-49018054-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-120122119",
+      "relativePath": "photos/commons-120122119.jpg",
+      "sha256": "50a7bfaaf936f707a163a6b48a1689cb6e89c38a1563e6f3d126bc7cc71207de",
+      "bytes": 280968,
+      "assetVariant": "original",
+      "originalSha256": "50a7bfaaf936f707a163a6b48a1689cb6e89c38a1563e6f3d126bc7cc71207de",
+      "phash": "12421369479035902741",
+      "phashVariant": "original",
+      "expected": "SingleGarment",
+      "singleGarmentType": "Accessory",
+      "targetCount": 1,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "綠葉中間深藍色燈芯絨棒球帽"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Vanman88",
+      "authorKeys": [
+        "vanman88",
+        "vanman88actioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:0fdvew.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/0fdvew.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-bf2d6ecb3ec6d0cc",
+      "productGroups": [
+        "candidate-object-commons-120122119-1"
+      ],
+      "conditions": [
+        "singleGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-61803092",
+      "relativePath": "photos/commons-61803092.jpg",
+      "sha256": "31a7ca2138f559420f30d5cff164aee4eca38dc71fea99841544f3e586c67854",
+      "bytes": 7245252,
+      "assetVariant": "original",
+      "originalSha256": "31a7ca2138f559420f30d5cff164aee4eca38dc71fea99841544f3e586c67854",
+      "phash": "15176451407585999148",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左上方黑白細條紋上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "中央一雙黑白拼色球鞋"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Toa Heftiba heftiba",
+      "authorKeys": [
+        "toaheftibaheftiba"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Outfit_(Unsplash).jpg",
+      "originalPost": "https://unsplash.com/photos/KQ1n6HzSahY",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Outfit_%28Unsplash%29.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Toa Heftiba heftiba",
+      "sourceGroup": "author-feeaefa6938e6a3c",
+      "productGroups": [
+        "outfit-flatlay-striped-top",
+        "outfit-flatlay-sneakers"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-165857640",
+      "relativePath": "photos/commons-165857640.jpg",
+      "sha256": "a3f0c82f7cd6fc83dff0a1a2c6b6a978c4a19132c735d227728734ee34adbb53",
+      "bytes": 1356678,
+      "assetVariant": "original",
+      "originalSha256": "a3f0c82f7cd6fc83dff0a1a2c6b6a978c4a19132c735d227728734ee34adbb53",
+      "phash": "15314324773775263788",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "上半身印有黑色字樣的灰色連帽上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身黑色長褲"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Jaromir Zelazny",
+      "authorKeys": [
+        "jaromirzelazny"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:VancouverWomanStreetwear2014.jpg",
+      "originalPost": "https://www.flickr.com/photos/jarofmir/12242301623/in/album-72157640368922884",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/VancouverWomanStreetwear2014.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Jaromir Zelazny",
+      "sourceGroup": "author-7876bca00d12f040",
+      "productGroups": [
+        "vancouver-hoodie",
+        "vancouver-black-pants"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-76058116",
+      "relativePath": "photos/commons-76058116.jpg",
+      "sha256": "887ef81872ae54641facbf9e5075fe45632fb0b41748efd5b8a332a64678b7b9",
+      "bytes": 50382,
+      "assetVariant": "original",
+      "originalSha256": "887ef81872ae54641facbf9e5075fe45632fb0b41748efd5b8a332a64678b7b9",
+      "phash": "12955910165035240729",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "人物頭上黑色帽子"
+        },
+        {
+          "kind": "garment",
+          "description": "上半身白色短袖上衣"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Ines 2019",
+      "authorKeys": [
+        "ines2019",
+        "ines2019actioneditredlink1",
+        "ines"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Street_fashion_2019_.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Street_fashion_2019_.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Beauty Forum",
+      "sourceGroup": "author-f0fd2ab02e21e4e5",
+      "productGroups": [
+        "candidate-object-commons-76058116-1",
+        "candidate-object-commons-76058116-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-165470238",
+      "relativePath": "photos/commons-165470238.jpg",
+      "sha256": "df0ff0f269202a15e47bca173d75c62ac634319b225cabde5f6e7a23c203df38",
+      "bytes": 538712,
+      "assetVariant": "original",
+      "originalSha256": "df0ff0f269202a15e47bca173d75c62ac634319b225cabde5f6e7a23c203df38",
+      "phash": "10946678819375838660",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側人物穿著的深色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "右側人物穿著的淺灰色花紋連身裙"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Sam valadi",
+      "authorKeys": [
+        "samvaladi",
+        "132084522n05"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:TwoWomenInNewYorkFashion2015.jpg",
+      "originalPost": "https://www.flickr.com/photos/132084522@N05/16748393419/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/TwoWomenInNewYorkFashion2015.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Pretty Girls - New York",
+      "sourceGroup": "author-10caf1abf41b8941",
+      "productGroups": [
+        "candidate-object-commons-165470238-1",
+        "candidate-object-commons-165470238-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-30465107",
+      "relativePath": "photos/commons-30465107.jpg",
+      "sha256": "a816dc83f6faf06e0badfb04a923027f9b81a6bca704476b35ab501f9ac5d22b",
+      "bytes": 488342,
+      "assetVariant": "original",
+      "originalSha256": "a816dc83f6faf06e0badfb04a923027f9b81a6bca704476b35ab501f9ac5d22b",
+      "phash": "17590329329441620421",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "人物上半身酒紅色白點上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身紅色裙子"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Giorgio Montersino from Milan, Italy",
+      "authorKeys": [
+        "giorgiomontersinofrommilanitaly",
+        "39442289n00"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Chiara_Ferragni_-_Giorgio_Armani_Show_-_Milan_Fashion_Week_-_23_Sept._2013.jpg",
+      "originalPost": "https://www.flickr.com/photos/novecentino/9906012935/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Chiara_Ferragni_-_Giorgio_Armani_Show_-_Milan_Fashion_Week_-_23_Sept._2013.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "Chiara Ferragni at Milan Fashion Week 2013 Giorgio Armani",
+      "sourceGroup": "author-d538f643b3a67755",
+      "productGroups": [
+        "candidate-object-commons-30465107-1",
+        "candidate-object-commons-30465107-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-51158255",
+      "relativePath": "photos/commons-51158255.jpg",
+      "sha256": "988135d2799903266b3a9a317e532e4928e85c94d2bde41a2f650c247aa1d9a7",
+      "bytes": 255978,
+      "assetVariant": "original",
+      "originalSha256": "988135d2799903266b3a9a317e532e4928e85c94d2bde41a2f650c247aa1d9a7",
+      "phash": "15231146641117815369",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "人物頭上紅色帽子"
+        },
+        {
+          "kind": "garment",
+          "description": "身上深色白點連帽外套"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "ZoAmichi Kai",
+      "authorKeys": [
+        "zoamichikai",
+        "31094668n06"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%85%B0%E3%83%91%E3%83%B3_2010_(4632049450).jpg",
+      "originalPost": "https://www.flickr.com/photos/zoamichi/4632049450/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/%E8%85%B0%E3%83%91%E3%83%B3_2010_%284632049450%29.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "DSC_1731",
+      "sourceGroup": "author-493cc53366465a97",
+      "productGroups": [
+        "candidate-object-commons-51158255-1",
+        "candidate-object-commons-51158255-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-15271485",
+      "relativePath": "photos/commons-15271485.jpg",
+      "sha256": "3ad6299804ce914bfd24b1beb1acdd0375a0650dd5ded9a003da7bac0f344ff9",
+      "bytes": 210093,
+      "assetVariant": "original",
+      "originalSha256": "3ad6299804ce914bfd24b1beb1acdd0375a0650dd5ded9a003da7bac0f344ff9",
+      "phash": "11511447186300727382",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "坐著的人上身深色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "腿上深藍牛仔長褲"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Jack Newton",
+      "authorKeys": [
+        "jacknewton",
+        "41401996n00"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Man_in_front_of_former_Mass_Ave_surface_station,_October_2010.jpg",
+      "originalPost": "https://www.flickr.com/photos/41401996@N00/5118655851",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Man_in_front_of_former_Mass_Ave_surface_station%2C_October_2010.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "Flickr : Hipster",
+      "sourceGroup": "author-58fd11a5cecb4741",
+      "productGroups": [
+        "candidate-object-commons-15271485-1",
+        "candidate-object-commons-15271485-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-23344817",
+      "relativePath": "photos/commons-23344817.jpg",
+      "sha256": "514868fe1439fa6c3fbf82156edab4c7d3e73438918e8358e4d3f534b0047492",
+      "bytes": 3709432,
+      "assetVariant": "original",
+      "originalSha256": "514868fe1439fa6c3fbf82156edab4c7d3e73438918e8358e4d3f534b0047492",
+      "phash": "16760366366878832583",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側人物黑底白點襯衫"
+        },
+        {
+          "kind": "garment",
+          "description": "左側人物的淺卡其短褲"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Todd Dwyer",
+      "authorKeys": [
+        "todddwyer",
+        "36813683n03"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Bludgeoning_Irony_-_Hipster_Girls_-_SXSW_2009.jpg",
+      "originalPost": "https://www.flickr.com/photos/36813683@N03/3390254177",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bludgeoning_Irony_-_Hipster_Girls_-_SXSW_2009.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "Flickr : Bludgeoning Irony - Hipster Girls - SXSW 2009",
+      "sourceGroup": "author-70271031eb5922ec",
+      "productGroups": [
+        "candidate-object-commons-23344817-1",
+        "candidate-object-commons-23344817-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-54881876",
+      "relativePath": "photos/commons-54881876.jpg",
+      "sha256": "b22685e4030c28b7c874e6a89ba8a45995dd1ca454f25ca7ffdae0d6056a27c4",
+      "bytes": 4006399,
+      "assetVariant": "original",
+      "originalSha256": "b22685e4030c28b7c874e6a89ba8a45995dd1ca454f25ca7ffdae0d6056a27c4",
+      "phash": "10578832142870109441",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前景人物上半身深色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "同一人物腳上的黑色短靴"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Philafrenzy",
+      "authorKeys": [
+        "philafrenzy"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:London_Fashion_Week_Men%27s_Strand_January_2017_05.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/London_Fashion_Week_Men%27s_Strand_January_2017_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-7896ee70e6ebee2d",
+      "productGroups": [
+        "candidate-object-commons-54881876-1",
+        "candidate-object-commons-54881876-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-83775285",
+      "relativePath": "photos/commons-83775285.jpg",
+      "sha256": "6bd46375941b49b5d9b868edb4a1246983b71e6e92503cc132296f81b81255e6",
+      "bytes": 2817081,
+      "assetVariant": "original",
+      "originalSha256": "6bd46375941b49b5d9b868edb4a1246983b71e6e92503cc132296f81b81255e6",
+      "phash": "17217281848348150969",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "頭上鮮紅針織帽"
+        },
+        {
+          "kind": "garment",
+          "description": "外層黑色外套"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Isaacbaboki",
+      "authorKeys": [
+        "isaacbaboki",
+        "isaacbabokiactioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:068A1233.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/068A1233.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-3f3c64dd8db3d4d1",
+      "productGroups": [
+        "candidate-object-commons-83775285-1",
+        "candidate-object-commons-83775285-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-47900149",
+      "relativePath": "photos/commons-47900149.jpg",
+      "sha256": "0953202de516a73d38fe2b670cdb9441bd5889409f3bd839987f0d6cafce604b",
+      "bytes": 151751,
+      "assetVariant": "original",
+      "originalSha256": "0953202de516a73d38fe2b670cdb9441bd5889409f3bd839987f0d6cafce604b",
+      "phash": "11137966373045649278",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "上半身鮮黃色大衣"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身深藍長褲"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "KCOMUNICATION",
+      "authorKeys": [
+        "kcomunication",
+        "kcomunicationactioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Blogger_Alan_Cari%C3%B1o_attending_Par%C3%ADs_Fashion_Week..jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Blogger_Alan_Cari%C3%B1o_attending_Par%C3%ADs_Fashion_Week..jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-8a906dfd025cfa62",
+      "productGroups": [
+        "candidate-object-commons-47900149-1",
+        "candidate-object-commons-47900149-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-61831981",
+      "relativePath": "photos/commons-61831981.jpg",
+      "sha256": "3d5ad763b4f3d33348a0b601d7aa68ccc6fd9484dbd9f8d66fa0592a94ae7432",
+      "bytes": 8969437,
+      "assetVariant": "original",
+      "originalSha256": "3d5ad763b4f3d33348a0b601d7aa68ccc6fd9484dbd9f8d66fa0592a94ae7432",
+      "phash": "14768174868396100812",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "胸前黑色短版印字上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身淺色丹寧短褲"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Aaron Burson aaronburson",
+      "authorKeys": [
+        "aaronbursonaaronburson",
+        "aaronburson"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Upcycle_(Unsplash).jpg",
+      "originalPost": "https://unsplash.com/photos/30tQvCV5snU",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Upcycle_%28Unsplash%29.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "https://unsplash.com/photos/30tQvCV5snU archive copy at the Wayback Machine Image at the Wayback Machine",
+      "sourceGroup": "author-0eb862498267414b",
+      "productGroups": [
+        "candidate-object-commons-61831981-1",
+        "candidate-object-commons-61831981-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-93008927",
+      "relativePath": "photos/commons-93008927.jpg",
+      "sha256": "1f2064ae7f540b6fb208e0cdbf8c6fd1dabbc199bc3ac15b8248a98dd7a6c87d",
+      "bytes": 182348,
+      "assetVariant": "original",
+      "originalSha256": "1f2064ae7f540b6fb208e0cdbf8c6fd1dabbc199bc3ac15b8248a98dd7a6c87d",
+      "phash": "12906270111843202928",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "上半身深色短袖上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身淺藍色長褲"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Bollywood Hungama",
+      "authorKeys": [
+        "bollywoodhungama"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Kartik_Aaryan_depart_for_All_Stars_Football_match_in_Delhi.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kartik_Aaryan_depart_for_All_Stars_Football_match_in_Delhi.jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "Bollywood Hungama",
+      "sourceGroup": "author-e196d30b6451bf1a",
+      "productGroups": [
+        "candidate-object-commons-93008927-1",
+        "candidate-object-commons-93008927-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-36869733",
+      "relativePath": "photos/commons-36869733.jpg",
+      "sha256": "c7009ca6dddd4caa88e891387224bf70e3f0860b6899f5929f36f6378bf054dc",
+      "bytes": 6510679,
+      "assetVariant": "original",
+      "originalSha256": "c7009ca6dddd4caa88e891387224bf70e3f0860b6899f5929f36f6378bf054dc",
+      "phash": "16395325759356831762",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "中央人物上身黑色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身黑白直條紋裙"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Joe Mabel on Flickr as Joe Mabel from Seattle, US",
+      "authorKeys": [
+        "joemabelonflickrasjoemabelfromseattleus",
+        "jmabel",
+        "7943225n02"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Harajuku_-_Takeshita_Street_08_(15554753977).jpg",
+      "originalPost": "https://www.flickr.com/photos/jmabel/15554753977/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Harajuku_-_Takeshita_Street_08_%2815554753977%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Harajuku - Takeshita Street 08",
+      "sourceGroup": "author-29fbd73a9e1b880e",
+      "productGroups": [
+        "candidate-object-commons-36869733-1",
+        "candidate-object-commons-36869733-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-109495941",
+      "relativePath": "photos/commons-109495941.jpg",
+      "sha256": "e256923c4cbc648014e8204db22a2aae7d71f6da604a1287326948009039ae1a",
+      "bytes": 3439528,
+      "assetVariant": "original",
+      "originalSha256": "e256923c4cbc648014e8204db22a2aae7d71f6da604a1287326948009039ae1a",
+      "phash": "13596891722902134856",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前方人物頭上的淺色棒球帽"
+        },
+        {
+          "kind": "garment",
+          "description": "上半身淺米色印字 T 恤"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Alessia Vernazza (re: Jane Owen PR)",
+      "authorKeys": [
+        "alessiavernazzarejaneowenpr",
+        "janeowenprlaactioneditredlink1",
+        "janeowenprla"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Alessia_Essential_styled_in_public.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Alessia_Essential_styled_in_public.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-fb3b6e912fcd0eff",
+      "productGroups": [
+        "candidate-object-commons-109495941-1",
+        "candidate-object-commons-109495941-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-79372081",
+      "relativePath": "photos/commons-79372081.jpg",
+      "sha256": "2946216213a7f68168ffddc48259a397fb56fdb02054f08b0a49ab2223971d19",
+      "bytes": 2482409,
+      "assetVariant": "original",
+      "originalSha256": "2946216213a7f68168ffddc48259a397fb56fdb02054f08b0a49ab2223971d19",
+      "phash": "13557953675725401453",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前景人物的黑色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "腳上白底多色厚底球鞋"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Abigail1714",
+      "authorKeys": [
+        "abigail1714",
+        "abigail1714actioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Balenciaga.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Balenciaga.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-410466330596f3b2",
+      "productGroups": [
+        "candidate-object-commons-79372081-1",
+        "candidate-object-commons-79372081-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-24986138",
+      "relativePath": "photos/commons-24986138.jpg",
+      "sha256": "b7d63258aac18f6706901666f325aac89c91cf3f9a293938c9189078ad8a5d63",
+      "bytes": 1897132,
+      "assetVariant": "original",
+      "originalSha256": "b7d63258aac18f6706901666f325aac89c91cf3f9a293938c9189078ad8a5d63",
+      "phash": "9672680025475748447",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "最左人物黑色印花短袖上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "右側人物白色和平標誌短袖上衣"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Fiona McKinlay",
+      "authorKeys": [
+        "fionamckinlay",
+        "29103849n00"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:One_Direction_2013.jpg",
+      "originalPost": "https://www.flickr.com/photos/donkeyjacket45/8514764260/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/One_Direction_2013.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "JuanDirection",
+      "sourceGroup": "author-7c3461546d5db08e",
+      "productGroups": [
+        "candidate-object-commons-24986138-1",
+        "candidate-object-commons-24986138-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-31872039",
+      "relativePath": "photos/commons-31872039.jpg",
+      "sha256": "0849cb3def14a80c059999af835252844937be9096fb1b4dc269b0d1a338f6da",
+      "bytes": 627826,
+      "assetVariant": "original",
+      "originalSha256": "0849cb3def14a80c059999af835252844937be9096fb1b4dc269b0d1a338f6da",
+      "phash": "13727224539016835181",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "人物身上的淺灰上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "腳上的亮藍綠球鞋"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Dirk Vorderstraße",
+      "authorKeys": [
+        "dirkvorderstraße",
+        "107086296n08"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Sport-Fashion-Show_(10584498974).jpg",
+      "originalPost": "https://www.flickr.com/photos/dirkvorderstrasse/10584498974/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Sport-Fashion-Show_%2810584498974%29.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Sport-Fashion-Show",
+      "sourceGroup": "author-6e3c9713d0a50b6b",
+      "productGroups": [
+        "candidate-object-commons-31872039-1",
+        "candidate-object-commons-31872039-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-118825080",
+      "relativePath": "photos/commons-118825080.jpg",
+      "sha256": "989a874705174b27ab6a920416763f6af92cdb4a2cc52e0a5247b856242caca4",
+      "bytes": 4721160,
+      "assetVariant": "original",
+      "originalSha256": "989a874705174b27ab6a920416763f6af92cdb4a2cc52e0a5247b856242caca4",
+      "phash": "12507822810052516393",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "最上方印有 POLO SPORT 的深藍短袖"
+        },
+        {
+          "kind": "garment",
+          "description": "最下方帶 BRONCOS 字樣的藍色圓領衣物"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Jackson2424",
+      "authorKeys": [
+        "jackson2424",
+        "jackson2424actioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Hayes_Vintage_Wear.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Hayes_Vintage_Wear.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-efae0b1a956818f1",
+      "productGroups": [
+        "candidate-object-commons-118825080-1",
+        "candidate-object-commons-118825080-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-111476285",
+      "relativePath": "photos/commons-111476285.jpg",
+      "sha256": "919bc4e64b6a65fc3fe117f579dff7258f0255f247bd16db4126826e937d4042",
+      "bytes": 2492412,
+      "assetVariant": "original",
+      "originalSha256": "919bc4e64b6a65fc3fe117f579dff7258f0255f247bd16db4126826e937d4042",
+      "phash": "13679229470875599903",
+      "phashVariant": "original",
+      "expected": "MultiGarment",
+      "singleGarmentType": null,
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側深紫色印花連帽上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "右側米白色印花連帽上衣"
+        }
+      ],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Lear 21",
+      "authorKeys": [
+        "lear21",
+        "lear"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Humsweat.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Humsweat.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-24baf9ff1de4fc64",
+      "productGroups": [
+        "candidate-object-commons-111476285-1",
+        "candidate-object-commons-111476285-2"
+      ],
+      "conditions": [
+        "multiGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-127203566",
+      "relativePath": "photos/commons-127203566.jpg",
+      "sha256": "c8fbf3528e98048bfdeff324124e253c40264d40e02198fcb415bf1aeef73aa5",
+      "bytes": 2126571,
+      "assetVariant": "original",
+      "originalSha256": "c8fbf3528e98048bfdeff324124e253c40264d40e02198fcb415bf1aeef73aa5",
+      "phash": "13035400692547897487",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Leonardo Alcahuamán",
+      "authorKeys": [
+        "leonardoalcahuamán"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Skateboardtrescruces.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Skateboardtrescruces.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Leonardo Alcahuamán",
+      "sourceGroup": "author-b750b5dc82323e94",
+      "productGroups": [
+        "candidate-shot-commons-127203566"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-173475463",
+      "relativePath": "photos/commons-173475463.webp",
+      "sha256": "6276e7e338fb2ee8d216910da91da9c409a863b64ff41cf28ee3efbd21ef67c4",
+      "bytes": 4085180,
+      "assetVariant": "original",
+      "originalSha256": "6276e7e338fb2ee8d216910da91da9c409a863b64ff41cf28ee3efbd21ef67c4",
+      "phash": "9265169257940840680",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Wikideas1",
+      "authorKeys": [
+        "wikideas1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Skate_park.webp",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Skate_park.webp",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Wikideas1",
+      "sourceGroup": "author-f7fff68f1913d486",
+      "productGroups": [
+        "candidate-shot-commons-173475463"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-110882541",
+      "relativePath": "photos/commons-110882541.jpg",
+      "sha256": "29d2ddac84cf52853e49d39efc8902704b73ecfbbc8bf1c387d98388ef790729",
+      "bytes": 5388800,
+      "assetVariant": "original",
+      "originalSha256": "29d2ddac84cf52853e49d39efc8902704b73ecfbbc8bf1c387d98388ef790729",
+      "phash": "12387402020286814813",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Singlespeedfahrer",
+      "authorKeys": [
+        "singlespeedfahrer"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:JBL_Boombox_2_1v2.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/JBL_Boombox_2_1v2.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Own work",
+      "sourceGroup": "author-94b1f7f232e8d1e7",
+      "productGroups": [
+        "candidate-shot-commons-110882541"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-160838653",
+      "relativePath": "photos/commons-160838653.jpg",
+      "sha256": "9502415bcffbd97fc9e9f8e43c01e2f3f21c745d5aaf8446f4725143b1d15bfb",
+      "bytes": 70360,
+      "assetVariant": "original",
+      "originalSha256": "9502415bcffbd97fc9e9f8e43c01e2f3f21c745d5aaf8446f4725143b1d15bfb",
+      "phash": "13757083830194374672",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Plaretyagain",
+      "authorKeys": [
+        "plaretyagain",
+        "plaretyagainactioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Alba_black_boombox.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Alba_black_boombox.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-f1eec29fef327429",
+      "productGroups": [
+        "candidate-shot-commons-160838653"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-136539733",
+      "relativePath": "photos/commons-136539733.jpg",
+      "sha256": "beaef4e576472e786921b6f4a840bd06fe06282313116e9ec1148d7a80489e76",
+      "bytes": 3301444,
+      "assetVariant": "original",
+      "originalSha256": "beaef4e576472e786921b6f4a840bd06fe06282313116e9ec1148d7a80489e76",
+      "phash": "13230077441594572981",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Binarysequence",
+      "authorKeys": [
+        "binarysequence"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Sharp_GF-7600_Boombox_Front_View.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sharp_GF-7600_Boombox_Front_View.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-98e04af8399052e0",
+      "productGroups": [
+        "candidate-shot-commons-136539733"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-134956937",
+      "relativePath": "photos/commons-134956937.jpg",
+      "sha256": "afca1726bc7fd92e3a87667d6320f521b70754887d75661790875c534c836e33",
+      "bytes": 1648830,
+      "assetVariant": "original",
+      "originalSha256": "afca1726bc7fd92e3a87667d6320f521b70754887d75661790875c534c836e33",
+      "phash": "17164838183990073931",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "James Case from Philadelphia, Mississippi, U.S.A.",
+      "authorKeys": [
+        "jamescasefromphiladelphiamississippiusa",
+        "7467877n07"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:AKAI_CE2300_-_AM-FM_CD_Stereo_Boombox_-_angled_right,_white_background.jpg",
+      "originalPost": "https://www.flickr.com/photos/capcase/14326764726/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/AKAI_CE2300_-_AM-FM_CD_Stereo_Boombox_-_angled_right%2C_white_background.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Akai CE2300",
+      "sourceGroup": "author-7f61973117e8af7d",
+      "productGroups": [
+        "candidate-shot-commons-134956937"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-127842492",
+      "relativePath": "photos/commons-127842492.jpg",
+      "sha256": "e84a08ed3df480664726d9de542c7ac9c20059157ab3fb326f0f8a117937b742",
+      "bytes": 3295520,
+      "assetVariant": "original",
+      "originalSha256": "e84a08ed3df480664726d9de542c7ac9c20059157ab3fb326f0f8a117937b742",
+      "phash": "10052303126068113889",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Imageuploader2614",
+      "authorKeys": [
+        "imageuploader2614"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:JVC_cassette-cd_boombox.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/JVC_cassette-cd_boombox.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-682ae6cfcc307bc1",
+      "productGroups": [
+        "candidate-shot-commons-127842492"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-127856654",
+      "relativePath": "photos/commons-127856654.jpg",
+      "sha256": "24a10391423027f9b6ae7293719161244bc9641e129ec702a5afb6fae6d34629",
+      "bytes": 2444822,
+      "assetVariant": "original",
+      "originalSha256": "24a10391423027f9b6ae7293719161244bc9641e129ec702a5afb6fae6d34629",
+      "phash": "16975685932878082078",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Nesnad",
+      "authorKeys": [
+        "nesnad"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Sharp_GF-999_Boombox_-_Exhibit_at_Edo_Tokyo_Museum_(edited).jpeg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Sharp_GF-999_Boombox_-_Exhibit_at_Edo_Tokyo_Museum_%28edited%29.jpeg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-6449c9e8d7c13f5e",
+      "productGroups": [
+        "candidate-shot-commons-127856654"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-130396393",
+      "relativePath": "photos/commons-130396393.jpg",
+      "sha256": "1382ec181385d9db0871ada58cc5dbfb60e54f8e59390852a915eb811722e51b",
+      "bytes": 12181341,
+      "assetVariant": "original",
+      "originalSha256": "1382ec181385d9db0871ada58cc5dbfb60e54f8e59390852a915eb811722e51b",
+      "phash": "13804905895928005564",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Dominic Nelson",
+      "authorKeys": [
+        "dominicnelson",
+        "bigdom"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Cardiff_Bay_Skate_Park,_Mar_2023_(4).jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Cardiff_Bay_Skate_Park%2C_Mar_2023_%284%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-0fe908de2c56a9cd",
+      "productGroups": [
+        "candidate-shot-commons-130396393"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-137916125",
+      "relativePath": "photos/commons-137916125.jpg",
+      "sha256": "f60a68682d7915572ecfb768067cd634afbc868e39c254fb1e499bb04a28ed04",
+      "bytes": 915830,
+      "assetVariant": "original",
+      "originalSha256": "f60a68682d7915572ecfb768067cd634afbc868e39c254fb1e499bb04a28ed04",
+      "phash": "9300354872478678676",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Mertbiol",
+      "authorKeys": [
+        "mertbiol",
+        "mertbiolactioneditredlink1"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Victoria_Skate_Park,_Newbury,_Berkshire_04.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Victoria_Skate_Park%2C_Newbury%2C_Berkshire_04.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "attribution": "Own work",
+      "sourceGroup": "author-5217f585d569367f",
+      "productGroups": [
+        "candidate-shot-commons-137916125"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-79352595",
+      "relativePath": "photos/commons-79352595.jpg",
+      "sha256": "8c9a0e2db041ecb2eafe0c38b3ebbdace914fa97275f6c6248387a4e7532eef4",
+      "bytes": 3076270,
+      "assetVariant": "original",
+      "originalSha256": "8c9a0e2db041ecb2eafe0c38b3ebbdace914fa97275f6c6248387a4e7532eef4",
+      "phash": "17064506745840377190",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "David Adam Kess",
+      "authorKeys": [
+        "davidadamkess",
+        "david"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Skate_park_(Parque_La_Carolina)_pic.b097.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Skate_park_%28Parque_La_Carolina%29_pic.b097.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-50eadad230b4119a",
+      "productGroups": [
+        "candidate-shot-commons-79352595"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-147096828",
+      "relativePath": "photos/commons-147096828.jpg",
+      "sha256": "410170b4d21414466d6c4c9df8288f4b1c9d868979d8efdd062995c838355a29",
+      "bytes": 4744944,
+      "assetVariant": "original",
+      "originalSha256": "410170b4d21414466d6c4c9df8288f4b1c9d868979d8efdd062995c838355a29",
+      "phash": "16472451313283215699",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Pequeño mar",
+      "authorKeys": [
+        "pequeñomar",
+        "pequeño"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Skate_park_de_la_Paz,_Baja_California_Sur_05.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Skate_park_de_la_Paz%2C_Baja_California_Sur_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-4fef33bef29e3c59",
+      "productGroups": [
+        "candidate-shot-commons-147096828"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-93422668",
+      "relativePath": "photos/commons-93422668.jpg",
+      "sha256": "9a8b1cedd522a22df3acbf5734cb7add80a303f00d9b4308e9416cf143a6ca61",
+      "bytes": 8631022,
+      "assetVariant": "original",
+      "originalSha256": "9a8b1cedd522a22df3acbf5734cb7add80a303f00d9b4308e9416cf143a6ca61",
+      "phash": "17443881076085334766",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "RoySmith",
+      "authorKeys": [
+        "roysmith"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Allerton_Skate_Park_12.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Allerton_Skate_Park_12.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-579e2d6cf25be4f9",
+      "productGroups": [
+        "candidate-shot-commons-93422668"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-56380235",
+      "relativePath": "photos/commons-56380235.jpg",
+      "sha256": "6275b36ae4774ba3649c5fd0ac152ddf327d84e450ae6642564d1610518da74f",
+      "bytes": 2949855,
+      "assetVariant": "original",
+      "originalSha256": "6275b36ae4774ba3649c5fd0ac152ddf327d84e450ae6642564d1610518da74f",
+      "phash": "15464992953167524452",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Daniel X. O'Neil from USA",
+      "authorKeys": [
+        "danielxoneilfromusa",
+        "36521980095n01"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Logan_Square_Skate_Park_(3418873206).jpg",
+      "originalPost": "https://www.flickr.com/photos/juggernautco/3418873206/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Logan_Square_Skate_Park_%283418873206%29.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Logan Square Skate Park",
+      "sourceGroup": "author-5b5f0128ca149fdc",
+      "productGroups": [
+        "candidate-shot-commons-56380235"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-32440759",
+      "relativePath": "photos/commons-32440759.jpg",
+      "sha256": "7c53afa6752c422ea456eca4aae152e6f58a5b2381d43c73cf11b89dcb44781a",
+      "bytes": 3018047,
+      "assetVariant": "original",
+      "originalSha256": "7c53afa6752c422ea456eca4aae152e6f58a5b2381d43c73cf11b89dcb44781a",
+      "phash": "14189906792240208926",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Joe Allen",
+      "authorKeys": [
+        "joeallen",
+        "28359281n07"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Kuwahara_brand_bmx_bike_2010.jpg",
+      "originalPost": "https://www.flickr.com/photos/28359281@N07/5250155765",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Kuwahara_brand_bmx_bike_2010.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Flickr : Finished #3",
+      "sourceGroup": "author-a028264fe36839a2",
+      "productGroups": [
+        "candidate-shot-commons-32440759"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-60534973",
+      "relativePath": "photos/commons-60534973.jpg",
+      "sha256": "7fac46610d6289bdf6953801a6c67307c49b4e163b9958aa6e16430aecd039f8",
+      "bytes": 1350615,
+      "assetVariant": "original",
+      "originalSha256": "7fac46610d6289bdf6953801a6c67307c49b4e163b9958aa6e16430aecd039f8",
+      "phash": "12297783937434625486",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "User:Iorek85",
+      "authorKeys": [
+        "useriorek85",
+        "iorek85"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Freestyle_BMX_bike.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Freestyle_BMX_bike.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution": "own work by the original uploader",
+      "sourceGroup": "author-9ab8a90c0b8cdbc0",
+      "productGroups": [
+        "candidate-shot-commons-60534973"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "ov-63881e66-f52e-4595-9140-da0c8aedc20f",
+      "relativePath": "photos/ov-63881e66-f52e-4595-9140-da0c8aedc20f.jpg",
+      "sha256": "8bb81ed65dea60966cd275597d75b8a3b7d48da51a50575f228c3f1c5181a59d",
+      "bytes": 142657,
+      "assetVariant": "original",
+      "originalSha256": "8bb81ed65dea60966cd275597d75b8a3b7d48da51a50575f228c3f1c5181a59d",
+      "phash": "11154651664229491048",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Desiree Kane",
+      "authorKeys": [
+        "desireekane",
+        "httpswwwflickrcomphotos37487060n06",
+        "37487060n06",
+        "httpswwwflickrcomphotos37487060n068249094939"
+      ],
+      "source": "https://www.flickr.com/photos/37487060@N06/8249094939",
+      "originalPost": "https://www.flickr.com/photos/37487060@N06/8249094939",
+      "originalUrl": "https://live.staticflickr.com/8483/8249094939_5e54a47efc.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "attribution": "\"Charlotte, NC - Shred Charlotte, Street Art\" by Desiree Kane is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "sourceGroup": "author-75809cd49a0f3f7d",
+      "productGroups": [
+        "candidate-shot-ov-63881e66-f52e-4595-9140-da0c8aedc20f"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "ov-c7296abd-2392-4c06-ad11-1627d1d0d449",
+      "relativePath": "photos/ov-c7296abd-2392-4c06-ad11-1627d1d0d449.jpg",
+      "sha256": "a4baae185547178ec0264ca6a2eb617aab68d20e56895528faef3ca4d33cf548",
+      "bytes": 268221,
+      "assetVariant": "original",
+      "originalSha256": "a4baae185547178ec0264ca6a2eb617aab68d20e56895528faef3ca4d33cf548",
+      "phash": "9780444158094881715",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Daquella manera",
+      "authorKeys": [
+        "daquellamanera",
+        "httpswwwflickrcomphotos62518311n00",
+        "62518311n00",
+        "httpswwwflickrcomphotos62518311n003865136109"
+      ],
+      "source": "https://www.flickr.com/photos/62518311@N00/3865136109",
+      "originalPost": "https://www.flickr.com/photos/62518311@N00/3865136109",
+      "originalUrl": "https://live.staticflickr.com/2624/3865136109_816e8662e3_b.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "attribution": "\"Skating\" by Daquella manera is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "sourceGroup": "author-47786b1e1e47335f",
+      "productGroups": [
+        "candidate-shot-ov-c7296abd-2392-4c06-ad11-1627d1d0d449"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-45837578",
+      "relativePath": "photos/commons-45837578.jpg",
+      "sha256": "b56cd4b0399ac5970ccc00ff77cda2f40d5fb8835908976c972f96718b45a610",
+      "bytes": 4041474,
+      "assetVariant": "original",
+      "originalSha256": "b56cd4b0399ac5970ccc00ff77cda2f40d5fb8835908976c972f96718b45a610",
+      "phash": "13494421030578653105",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Joe Haupt from USA",
+      "authorKeys": [
+        "joehauptfromusa",
+        "51764518n02"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Vintage_Yashica_35mm_SLR_Film_Camera,_Model_FX-2,_Made_In_Japan_(16873299796).jpg",
+      "originalPost": "https://www.flickr.com/photos/51764518@N02/16873299796/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Vintage_Yashica_35mm_SLR_Film_Camera%2C_Model_FX-2%2C_Made_In_Japan_%2816873299796%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "Vintage Yashica 35mm SLR Film Camera, Model FX-2, Made In Japan",
+      "sourceGroup": "author-c98565ad4b84efab",
+      "productGroups": [
+        "candidate-shot-commons-45837578"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    },
+    {
+      "id": "commons-23031288",
+      "relativePath": "photos/commons-23031288.jpg",
+      "sha256": "3852017e048978807997a36e0a8a4a8325b27ab028a8686716ae1565ee73fc02",
+      "bytes": 1008781,
+      "assetVariant": "original",
+      "originalSha256": "3852017e048978807997a36e0a8a4a8325b27ab028a8686716ae1565ee73fc02",
+      "phash": "18055640648924414521",
+      "phashVariant": "original",
+      "expected": "NonGarment",
+      "singleGarmentType": null,
+      "targetCount": 0,
+      "targetEvidence": [],
+      "reviewProvenance": "AI image inspection and source checks. Independent human confirmation is pending.",
+      "author": "Uberprutser",
+      "authorKeys": [
+        "uberprutser"
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Rolleimatic_35mm_film_camera_2.jpg",
+      "originalPost": null,
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Rolleimatic_35mm_film_camera_2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "attribution": "Own work",
+      "sourceGroup": "author-500f1eecf76befb2",
+      "productGroups": [
+        "candidate-shot-commons-23031288"
+      ],
+      "conditions": [
+        "nonGarment"
+      ],
+      "humanReviewed": false,
+      "split": null
+    }
+  ]
+}

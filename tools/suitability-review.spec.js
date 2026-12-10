@@ -1,8 +1,13 @@
 import {test,expect} from '@playwright/test';
 import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';
-test('公開緊急協作區具有十項任務與可用覆核圖片',async({page})=>{
+test('公開緊急協作區分離九項待辦與完成封存並標註優先級',async({page})=>{
  await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);
- await expect(page.locator('article')).toHaveCount(10);
+ await expect(page.locator('article[data-task]')).toHaveCount(9);
+ await expect(page.locator('article[data-task="T01"]')).toHaveCount(0);
+ await expect(page.locator('#completed')).toContainText('T01');
+ expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>x.dataset.priority))).toEqual(['P0','P0','P1','P1','P1','P1','P1','P2','P2']);
+ await expect(page.locator('article[data-task="T04"]')).toContainText('Issue #7');
+ await expect(page.locator('article[data-task="T06"]')).toContainText('Issue #8');
  const hrefs=await page.locator('article a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')));
  for(const href of hrefs)expect(fs.existsSync(path.resolve('public/emergency',href))).toBe(true);
  await page.goto(pathToFileURL(path.resolve('public/emergency/review-11/review-11.html')).href);

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "reviewedDateTaipei": "2026-12-09",
+  "issues": [
+    {
+      "number": 4,
+      "title": "[協作 T02] 兩張封存照片標註疑義覆核",
+      "body": "任務 ID：T02\n負責人：@peterlee96928\n狀態：覆核完成，待裁決\n\n## 結果\n\n- **`commons-38289086`：建議判為單件。** 畫面中只看得到同一件襯衫的兩個袖子，衣身和袖子的色調一致。領口內沒有看到另一件衣物的布料或輪廓，只有襯衫本身的標籤，因此未辨識到第二件獨立衣物。\n- **`commons-146246564`：建議判為單件。** 畫面中只看得到一件襯衫的輪廓。領口內可見的是衣架，未看到另一件衣物的領口、布料邊緣或其他內搭痕跡。",
+      "html_url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/4",
+      "created_at": "2026-12-08T18:18:22Z",
+      "updated_at": "2026-12-08T18:18:22Z",
+      "author": "peterlee96928"
+    },
+    {
+      "number": 5,
+      "title": "[協作 T03] 11 張候選照片的同款與來源核對",
+      "body": "任務 ID：T03\n負責人：@peterlee96928\n狀態：初步核對完成，來源關聯待確認\n\n## 結果\n\n- 同款：已檢視 T01 的 11 張候選照片。雖然多張照片都有西裝，但款式可辨，外觀未發現明顯同款。\n- 來源：11 筆 Flickr 連結的帳號 ID 與照片 ID 均不同。10 個來源頁成功開啟，`ov-7677ab07-e5d5-492c-b9ae-125700d7e87e` 的來源頁載入逾時。\n- 待確認：作者別名、跨帳號轉載及同系列連拍。\n\n[11 張照片及其來源連結](https://ericbobxd.github.io/school.clothing_ai_chose/emergency/review-11/review-11.html)",
+      "html_url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/5",
+      "created_at": "2026-12-08T18:33:33Z",
+      "updated_at": "2026-12-08T18:33:33Z",
+      "author": "peterlee96928"
+    }
+  ],
+  "sourceRecheck": {
+    "source": "https://www.flickr.com/photos/8136496@N05/1594326774",
+    "checkedAt": "2026-12-08T18:45:26.1340389Z",
+    "status": "reachable",
+    "httpStatus": 200,
+    "photoIdPresent": true,
+    "declaredLicensePresent": true,
+    "pageSha256": "32fa6056a8dd3a9856bb7941907606db13e482dc5bb58bc67a355de11ebdfb58"
+  },
+  "new11SourceIdCheck": {
+    "rows": 11,
+    "uniqueFlickrAccounts": 11,
+    "uniqueFlickrPhotoIds": 11,
+    "aliasesRepostsAndBurstGroupsFullyResolved": false
+  },
+  "annotationDecision": "pending-maintainer-adjudication",
+  "frozenManifestSha256": "185f3748a8ec4a73f047edf146d98a056e0595999b17fd13894802dcca351ea0",
+  "frozenAnnotationsModified": false,
+  "scoresRecomputed": false,
+  "trainingPerformed": false,
+  "websiteModel": "v7",
+  "confirmedCatalogue": "training/input-suitability-labelled-78022c6a25bb/catalogue.json",
+  "confirmedCount": 63
+}

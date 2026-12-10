@@ -1,0 +1,37 @@
+{
+  "reviewImages": 60,
+  "reviewImageHashErrors": [],
+  "counts": {
+    "SingleGarment": 20,
+    "MultiGarment": 20,
+    "NonGarment": 20
+  },
+  "singleTypeCounts": {
+    "Shoes": 4,
+    "Top": 4,
+    "Bottom": 4,
+    "Outer": 4,
+    "Accessory": 4
+  },
+  "matchesLocalKnownExposureCount": 0,
+  "localKnownExposureHashes": 1819,
+  "exactImageHits": [],
+  "declaredOriginalPhashCandidatesAt12": [],
+  "internalDeclaredPhashCandidatesAt12": [],
+  "originalFilesLocallyVerified": 0,
+  "originalFilesPresentInZip": 0,
+  "originalBytesDeclared": 155505487,
+  "humanReviewPending": true,
+  "approvedForTraining": false,
+  "identityAndReferenceCandidates": [],
+  "reviewHtmlReplacementCharacters": 0,
+  "scriptTags": 1,
+  "scriptCloseTags": 1,
+  "issue": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6",
+  "developmentZipSha256": "743567129169d5eb76111acc61b2d335dd149f73f2c3c25a6d8a3e2d612adcc8",
+  "blind30ZipSha256ReportedBySubmitter": "a4979723d37cc52e3fa07359bc7d5ae62b43b8e1de6242562c258d7c1e52cb22",
+  "blind30ArchiveReceivedOrOpened": false,
+  "attachedScriptsExecuted": false,
+  "modelExecuted": false,
+  "independentHumanReviewPerformed": false
+}
