@@ -44,6 +44,13 @@ tasks[5]=('P1','結構規則草案與分析報告待驗收','verification-queue.
 task_states={1:'已完成',2:'待裁決',3:'驗收通過・群組待核清',4:'交件待驗收',5:'待人工覆核',6:'交件待驗收',7:'待實機驗收',8:'持續回歸',9:'待人工評分',10:'受前置條件阻擋'}
 for p in (R/'collaboration/intake-group63-20261211').glob('*'):
  if p.is_file():cp(p,O/'group63'/p.name)
+for dirname,dest in [('issues-7-8-acceptance-20261211','issues78'),('group-batches-63-20261211','group-batches')]:
+ for p in (R/'collaboration'/dirname).rglob('*'):
+  if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc':cp(p,O/dest/p.relative_to(R/'collaboration'/dirname))
+tasks[2]=('P0','63筆群組小批任務 G01–G13','group-batches/index.html','三張依使用者確認維持暫隔離。G01補三張歷史／來源證據；G02–G13各5張，已知同源不拆。領取批號後只改本批，交回完整63筆；其餘資料不變，不切分、不跑模型。')
+tasks[3]=('P1','授權欄位與群組代號修訂證據','issues78/README.md','Issue #7的數據核對已完成，不再重做。剩三張授權文字矛盾、兩張community查核方法及14張雙群代號的對應說明待補；不能用舊52張缺額當新任務。')
+tasks[5]=('P1','規則草案裁決與拍攝欄位補證','issues78/README.md','Issue #8歷史數據核對完成。frontOpening與襯衫例外的優先序、配件不適用欄位、拍攝證據及實驗評估規則仍待裁決；v2維持現行，不啟用草案或實驗。')
+task_states[3]='13批待接手';task_states[4]='稽核已驗收・修訂待補證';task_states[6]='數據已驗收・草案待裁決'
 tasks[0]=('—',*tasks[0][1:])
 queue='''# 核實任務欄（2026-12-09）
 
@@ -111,6 +118,21 @@ queue=queue[:start]+'''## T03：來源暫隔離與群組核清
 start=queue.index('## 撤出待辦、保留封存')
 end=queue.index('優先級：',start)
 queue=queue[:start]+queue[end:]
+queue=queue.replace('確認[三張來源暫隔離清單](group63/source-holds.json)與歷史admitted-70曝光處置。覆蓋層已暫停三張開發使用，不刪除原63筆、不改封存標註；永久排除仍待裁決。','三張已由使用者確認維持暫隔離；只追查歷史admitted-70曝光與來源證據，不再重複請求確認暫隔離。')
+queue=queue.replace('核清63筆群組疑義並補人工簽認，目前完整核清群組0；缺別名、轉載、連拍或同物件證據的繼續待查。','領取[小批覆核任務G01–G13](group-batches/index.html)，G01為暫隔離3張，其餘每批5張。核清群組並補人工簽認；缺別名、轉載、連拍或同物件證據繼續待查。只改本批，交回完整63筆。')
+start=queue.index('## P1：新增交件驗收與版本對齊')
+end=queue.index('優先級：',start)
+queue=queue[:start]+'''## P1：驗收後剩餘工作
+
+Issues #7／#8附件已登錄SHA，27項可重現數據檢查通過、1項文字分布另列觀測；詳見[驗收報告](issues78/README.md)。已完成數字核對不再派工。
+
+- [ ] **P1 / T04** 補三張授權待審文字與已驗證旗標矛盾、兩張community方法誤稱Commons、14張product/object群代號的對應證據；不改封存資料。
+- [ ] **P1 / T06** 裁決rules-v3前襟開口與襯衫例外的優先序、配件frontOpening不適用及待審邊界；現行仍為v2。
+- [ ] **P1 / T06** 補拍攝方式與前襟證據，先確認欄位適用性；實驗計畫的checkpoint規則、同權重波動原因及配對統計標準需修訂後另行批准，不跑模型。
+- [ ] **P1 / T02** 依Issue #4意見裁決兩張舊封存標註，保留原答案與裁決證據，不影響T05小批交件。
+
+'''+queue[end:]
+queue=queue.replace('新增#7舊52張報告與#8結構分析及規則草案，皆為待裁決交件，不等於驗收完成。','#7／#8數據稽核已驗收；授權修訂、規則與實驗草案仍待裁決，不等於放行資料或訓練。')
 (O/'verification-queue.md').write_text(queue,'utf-8')
 out=['# 緊急協作專區\n\n更新：2026-12-09。網站仍為 v7；本區是協作資料，不會自動回傳或訓練。\n\n## 接手方法\n\n1. 在 GitHub Issue 留言領取任務 ID，註明負責人，避免重複。\n2. T01已由Issue #3完成；接著核對群組與原圖，不寫正式切分。隊友各自匯出，不直接改已封存資料。\n3. 將結果 JSON 透過 PR 放到 `collaboration/submissions/<姓名>/`，或附在協作 Issue；疑義寫明 ID、位置、理由與來源。\n4. 分歧交由維護者裁決後再匯入，完成標記不等於准許訓練。\n\n## 當前狀態\n\n63張已確認（單件23／多件20／非衣物20）；Issue #3的11張已匯入，尚未核准訓練。2張舊盲測疑義獨立處理。舊排除資料不恢復。原始訓練私人照片不公開；本區提供最新公開候選圖片、來源授權與完整研究清單／報告。舊報告的「下一步」是當時狀態，以本清單為準。\n\n## 任務清單\n']
 for i,(priority,title,link,desc) in enumerate(tasks,1):
@@ -124,7 +146,7 @@ style+='article[data-priority="P0"]{border-left:6px solid #a12632}article[data-p
 cards='<p>更新：2026-12-11 · 9項待辦。已完成項目直接撤下。</p><div class="legend" aria-label="優先級說明"><span class="p0">P0 紅色・先解除阻塞</span><span class="p1">P1 琥珀色・接著驗收</span><span class="p2">P2 藍色・後續改善</span></div>'
 cards+=''.join(f'<article data-task="T{i:02}" data-priority="{p}"><small>T{i:02} · <strong>{p}</strong> · {task_states[i]}</small><h2><a href="{l}">{t}</a></h2><p>{d}</p></article>' for i,(p,t,l,d) in sorted(enumerate(tasks,1),key=lambda x:(x[1][0],x[0])) if i!=1)
 cards=cards.replace('<strong>P0</strong>','<strong class="priority">P0</strong>').replace('<strong>P1</strong>','<strong class="priority">P1</strong>').replace('<strong>P2</strong>','<strong class="priority">P2</strong>')
-cards='<aside><h2><a href="verification-queue.md">本批核實清單與交件規則</a></h2><p>先人工覆核10張；原圖驗證、盲測保管與來源隔離分開驗收。新回交未等於已簽認。</p></aside>'+cards
+cards='<aside><h2><a href="verification-queue.md">本批核實清單與交件規則</a></h2><p>先領取群組小批任務；數據驗收、人工簽認與規則裁決分開處理。T05開發覆核及盲測保管維持獨立。</p></aside>'+cards
 (O/'index.html').write_text(f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>緊急協作專區｜衣序</title><style>{style}</style><h1>緊急協作專區</h1><p>63筆回交格式與原圖核對通過；三張來源暫隔離，群組仍待核清。網站維持 v7。</p><p><a href="README.md">交接規則</a> · <a href="https://github.com/EricbobXD/school.clothing_ai_chose/issues">GitHub 領取／回報</a> · <a href="../">返回衣序</a></p><p>本批先完成來源衝突處置與群組核清，不切分、不跑模型。覆核結果匯出後請透過 PR 或 Issue 交回。</p>{cards}</html>','utf-8')
 qc=''.join(f'<article><h2>{x["id"]}</h2><img src="{x["photo"]}" alt="待釐清衣物照片"><p>封存：MultiGarment；請描述第二件獨立衣物的位置與外觀，或提出不同意見及理由。禁止直接改封存標註。</p><p>作者：{html.escape(str(x["artist"]))} · <a href="{html.escape(str(x["source"]),quote=True)}">原來源</a> · <a href="{html.escape(str(x["licenseUrl"]),quote=True)}">{html.escape(str(x["license"]))}</a></p></article>' for x in questions)
 (O/'questions.html').write_text(f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>封存標註疑義</title><style>{style}</style><a href="index.html">返回協作區</a><h1>2 張標註疑義</h1><p>這是已觀察的盲測，僅補充證據，不回流訓練。請依 ID 在 GitHub 回報第二主體描述。</p>{qc}</html>','utf-8')

@@ -13,3 +13,5 @@ public/emergency/** -text -whitespace
 public/body-camera/vendor/** -text -whitespace
 collaboration/submissions/** -text -whitespace
 collaboration/intake-group63-20261211/** -text -whitespace
+collaboration/issues-7-8-acceptance-20261211/** -text -whitespace
+collaboration/group-batches-63-20261211/** -text -whitespace

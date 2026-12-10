@@ -1,0 +1,14 @@
+{
+  "status": "accepted-as-audit-with-corrections-not-rule-approval",
+  "checksVerified": 27,
+  "corrections": [],
+  "rulesApproved": false,
+  "experimentsApproved": false,
+  "modelExecuted": false,
+  "splitAssigned": false,
+  "limitations": [
+    "既有pHash與歷史預測只讀核對，未重算影像或推論。",
+    "來源獨立與照片內容未因無雜湊命中而自動確認。",
+    "只驗收可重現數據；報告中的因果解釋及同權重波動原因未獲證明。"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "version": "3.0.0-draft",
+  "status": "草案，待維護者裁決；裁決前 annotation-rules-v2.json 仍是現行規則，未回寫任何舊標註",
+  "basedOn": "docs/annotation-rules-v2.json",
+  "scope": "Top／Outer／Accessory 的結構判定、必填證據與評測使用規則；其他類別沿用 v2",
+  "decisionPrinciple": "依指定目標衣物本身的結構判定，不依穿著方式、資料夾名稱、檔名或模型預測判定；照片看不到判定所需的結構時，進入待審，不猜標。",
+  "categoryRules": {
+    "Top": {
+      "definition": "前身沒有從領口到下襬的完整開口的上身衣物。",
+      "includes": [
+        "T恤、Polo、球衣、背心、無袖套頭針織背心",
+        "套頭針織、套頭大學T、套頭帽T",
+        "亨利領、半開襟、1/4 拉鍊等只開到胸口的套頭款",
+        "襯衫（前開扣、襯衫領、輕薄襯衫布料）：不論扣上、敞開或穿在外層都歸 Top"
+      ]
+    },
+    "Outer": {
+      "definition": "前身有從領口到下襬的完整開口（鈕扣或拉鍊），設計上罩穿在其他上衣外的衣物。",
+      "includes": [
+        "全開襟針織（開襟毛衣）：扣上或敞開都歸 Outer",
+        "全拉鍊帽T、全拉鍊運動外套",
+        "夾克、風衣、大衣、西裝外套、鋪棉／羽絨外套",
+        "全開襟的外層背心（羽絨背心、西裝背心）"
+      ]
+    },
+    "Accessory": {
+      "definition": "只限正面列舉的品項：帽、包、腰帶、圍巾、眼鏡、首飾、頭飾、頸飾。",
+      "excludes": "任何上身或下身衣物都不能因為面積小、平拍、吊掛、只拍局部或看不出款式而歸 Accessory；Accessory 不是未知或場景照片的預設類別。"
+    }
+  },
+  "openingTest": {
+    "field": "frontOpening",
+    "values": ["none", "partial", "full", "unknown"],
+    "rule": "full 才可判 Outer；partial（亨利領、半拉鍊）判 Top；照片沒拍到完整前身（裁切、折疊、被手臂或其他衣物遮住）時填 unknown 並送待審。",
+    "evidenceRequired": "改標為 Outer 或保留 Top 時，在 annotationEvidence 寫出看到的開口起訖位置。"
+  },
+  "ambiguous": [
+    "襯衫式外套（shacket）、厚襯衫：布料與口袋看起來像外套但結構是襯衫時，不強判，送待審。",
+    "敞開外層與內層上衣同樣顯著、沒有指定主體的穿著照：依輸入適用性規則屬多件，不進五類訓練。",
+    "同一商品多色或多件並列的展示圖：保留同款群組，但不進單一目標訓練。",
+    "曬衣場、市場、衣架整排等場景照：沒有單一目標，隔離。"
+  ],
+  "wornAndLayered": {
+    "rule": "穿著照要記錄 targetDesignation（指定的是哪一層）；有指定且目標清楚的穿著照保留，不因有人穿著而排除。",
+    "fields": ["targetDesignation", "layered"]
+  },
+  "requiredEvidence": {
+    "allNewRecords": ["source", "author", "sourceProductGroup", "categoryLabel", "reviewStatus", "captureMode", "background", "targetCount", "occlusion"],
+    "TopAndOuter": ["frontOpening", "layered", "targetDesignation"],
+    "captureModes": ["flat", "hanger", "worn", "mannequin", "product-multi", "scene", "detail", "unknown"],
+    "unknownSource": "來源或作者無法核驗時明確填 unknown；檔名前綴（LINE_ALBUM、下載、images）只代表檔案批次，不算來源。"
+  },
+  "backfillBeforeExperiment": {
+    "rule": "下一次對照實驗前，validation 與 calibration 的 Top、Outer、Accessory 必須補齊 captureMode 與 frontOpening，才能分層報告。",
+    "currentGap": "目前只有 Top 270 張與 70 張補圖有拍攝構圖紀錄；Outer validation 34 張、calibration 34 張與全部 Accessory 都沒有。"
+  },
+  "sourcePolicy": {
+    "rule": "同作者、同商品、同拍攝批次整組放同一分區；已知盲測作者的照片不得進訓練或開發。",
+    "authorAliases": "作者比對除了名稱字串，也要比對平台帳號 ID（例如 Flickr NSID），因為同一帳號在 Commons 和 Openverse 的署名寫法可能不同。"
+  },
+  "evaluationPolicy": {
+    "regression101": "既有 101 張回歸只在預先固定的實驗全部訓練完後各跑一次並報告；不得用來選 checkpoint、設定、種子、門檻、補圖內容或標註決議，也不得看了結果再重跑。",
+    "labelChangeReporting": "標註修訂後，baseline 與候選都要用同一版答案重評；被改標的照片另外列出結果，不把改答案造成的分數變化當成模型進步。"
+  }
+}

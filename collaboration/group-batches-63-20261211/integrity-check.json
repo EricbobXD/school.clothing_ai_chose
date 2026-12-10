@@ -1,0 +1,9 @@
+{
+  "records": 63,
+  "batches": 13,
+  "allIdsExactlyOnce": true,
+  "knownGroupsKeptTogether": true,
+  "heldCount": 3,
+  "modelsExecuted": false,
+  "splitsAssigned": false
+}

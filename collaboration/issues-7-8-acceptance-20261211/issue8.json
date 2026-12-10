@@ -1,0 +1,148 @@
+{
+  "taskId": "T06",
+  "priority": "P1",
+  "title": "上衣／配件／外套錯誤與結構標註",
+  "reviewer": "王奐詠（以 Claude 協助逐筆比對）",
+  "date": "2026-12-10",
+  "sourceVersions": {
+    "audit": "docs/verification/top-confusion-audit-20261207.md",
+    "rulesInForce": "docs/annotation-rules-v2.json",
+    "dataVersion": "training/structure-labels-v3-20261207/manifest-supplement-70.json（1,772 筆＋101 回歸）",
+    "decisions": "training/structure-labels-v3-20261207/decisions.json",
+    "captureReview": "training/top-confusion-review-20261207/capture-review.json",
+    "v9Report": "training/garment-v9-20261207/training-report.json"
+  },
+  "scope": {
+    "relabelled": false,
+    "rulesChanged": false,
+    "modelTrained": false,
+    "regression101UsedForSelection": false,
+    "note": "只做核對、規則草案與實驗預先登記。圖片與模型在維護者本機忽略版控的 training/，這次沒有訓練或推論。"
+  },
+  "labelCheck": {
+    "decisions": { "total": 29, "TopToOuter": 17, "retainHenleyTop": 1, "sceneQuarantine": 2, "targetReview": 9 },
+    "correctionsByPartition": { "train": 8, "validation": 7, "calibration": 2 },
+    "manifestMatchesDecisions": true,
+    "folderVsLabelMismatches": "只有「上衣→Outer」17 筆，與決議一致；其餘資料夾和標籤一致。",
+    "groupCrossPartition": 0,
+    "nearDuplicateTrainVsValCal_hammingLE4": 0,
+    "regressionExactOrNearInTraining_hammingLE6": 0,
+    "nearImageConflictQuarantine": 5,
+    "regressionLabelsChanged": false
+  },
+  "sourceDistribution": {
+    "legacy1702": "全部檔名為 LINE_ALBUM，沒有可核驗的原始來源或作者。",
+    "supplement70": "全部只放 train：Top 50、Outer 10（開襟針織）、Accessory 10（只有帽子）；captureMode 全為 unworn-single-product。",
+    "validationCalibration": "100% LINE_ALBUM，沒有任何補圖來源。",
+    "regression101": {
+      "Top": "22 張全是無人商品照（下載 10、衣服 8、images 4）",
+      "Outer": "14 張全部非 LINE_ALBUM（下載 7、images 5、衣服 2）",
+      "Accessory": "6 張全是帽子",
+      "Shoes": "LINE_ALBUM 27、images 6、shopping 5",
+      "Bottom": "21 張，非 LINE_ALBUM"
+    },
+    "TopCaptureByPartition": {
+      "train": { "worn": 123, "product": 37, "detail": 1, "supplementProduct": 50 },
+      "validation": { "worn": 25, "product": 4 },
+      "calibration": { "worn": 23, "product": 7 },
+      "regression": { "product": 22 }
+    },
+    "OuterCaptureByPartition": {
+      "train": { "unrecorded": 157, "worn": 4, "product": 4, "supplementProduct": 10 },
+      "validation": { "unrecorded": 34, "worn": 5, "product": 2 },
+      "calibration": { "unrecorded": 34, "worn": 1, "product": 1 }
+    }
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "high",
+      "title": "驗證集量不到回歸集那種照片",
+      "detail": "回歸上衣全是無人商品照，但驗證上衣只有 4 張商品照（25 張穿著照），而且驗證與校準全來自 LINE_ALBUM。用驗證 macro F1 選 checkpoint，只能挑出擅長 LINE_ALBUM 穿著照的模型，這和「驗證進步、回歸退步」的現象一致（尚非因果證明）。"
+    },
+    {
+      "id": "F2",
+      "severity": "high",
+      "title": "v9 的驗證進步有一部分來自改標",
+      "detail": "7 張改成 Outer 的驗證照片：v7 0/7、v9 2/7（2 張商品照）。5 張穿著的開襟針織 v7 和 v9 都判成 Top。Top＋Outer 合計只從 57 進到 58，其餘 +3 來自其他類別。補的 10 張開襟針織全是無人商品照，沒有穿著的開襟針織。"
+    },
+    {
+      "id": "F3",
+      "severity": "high",
+      "title": "補圖含已知盲測作者",
+      "detail": "v9 訓練用的 3 張 Openverse 上衣（ov-1652ca5d、ov-6405362e、ov-ad3d567e）作者為 Flickr 54115831@N07，與保留盲測 commons-148680043 同一帳號（T04 已回報）。v9 之後不能在含該作者的盲測上公平評估；下一輪補圖組需先排除。"
+    },
+    {
+      "id": "F4",
+      "severity": "medium",
+      "title": "Top→Accessory 錯誤和配件資料不對稱",
+      "detail": "回歸上衣錯成配件：v7 7 張、v9 6 張；配件精確率 31.6%→37.5%。訓練配件 266 張多為首飾／頸飾／腰飾／頭飾等 LINE_ALBUM 照片，補圖只加帽子；回歸配件 6 張全是帽子。現行規則沒寫「衣物不能因面積小或平拍歸配件」，規則草案已補上。"
+    },
+    {
+      "id": "F5",
+      "severity": "medium",
+      "title": "必填證據沒有落實",
+      "detail": "rules-v2 要求 captureMode、background、targetCount、occlusion，但 1,702 筆舊資料都沒有這些欄位。只有 Top 270 張做過構圖紀錄，Outer validation／calibration 各 34 張沒紀錄，Accessory 全沒有，無法分層報告。"
+    },
+    {
+      "id": "F6",
+      "severity": "medium",
+      "title": "v9 不是單純的「修標＋補圖」組",
+      "detail": "現有只有 v8（舊標註、無補圖）和 v9（修標＋補圖，單一種子）。缺少「僅修標」組，所以無法拆開標註與補圖的效果；而且同一 v7 權重兩次重跑就差 3 張（240 vs 237），單一種子的 1～2 張差距在雜訊範圍內。"
+    }
+  ],
+  "rulesRevision": {
+    "file": "annotation-rules-v3-draft.json",
+    "status": "草案，待維護者裁決",
+    "keyChanges": [
+      "以 frontOpening（none／partial／full／unknown）判定 Top 與 Outer，只有 full 才是 Outer",
+      "襯衫不論穿法都歸 Top；shacket 與看不到完整前身者送待審",
+      "Accessory 改為只限正面列舉品項，衣物不得因面積小、平拍或局部歸配件",
+      "穿著照記錄 targetDesignation 與 layered",
+      "實驗前補齊 validation／calibration 中 Top、Outer、Accessory 的 captureMode 與 frontOpening",
+      "作者比對加入平台帳號 ID",
+      "101 張回歸只在全部訓練完成後各跑一次並報告"
+    ]
+  },
+  "predeclaredComparison": {
+    "status": "已預先登記，尚未執行；需維護者在本機依此執行，執行前不得修改",
+    "orderOfWork": [
+      "1. 裁決並採用 rules-v3，依新規則覆核標註，產生 structure-v4 資料版本並封存 SHA",
+      "2. 補齊 validation／calibration 的 captureMode 與 frontOpening",
+      "3. 封存本計畫與 structure-v4 SHA 後，才開始訓練"
+    ],
+    "fixedPipeline": "凍結 v7 特徵骨幹、tm-center-crop、只加水平翻轉；設定沿用 v9：units 100、dropout 0.15、L2 0.00005、lr 0.0005、maxEpochs 60、patience 10",
+    "seeds": [20261207, 20261208, 20261209, 20261210, 20261211],
+    "arms": {
+      "A": "凍結 v7（不重訓），以 structure-v4 答案重評",
+      "O": "舊標註（garment-v7 manifest）重訓分類頭；同 v8 條件，作為未修標參考",
+      "B": "僅修標：structure-v4 基底，不加補圖",
+      "C": "修標＋補圖：B 再加 67 張補圖（70 張扣除 F3 的 3 張已知盲測作者照片），全放 train"
+    },
+    "selection": "每組每個種子都只用 validation macro F1 選 checkpoint，用 calibration 擬合溫度；不看回歸結果。",
+    "primaryMetrics": [
+      "validation macro F1（5 種子平均與範圍）",
+      "Top、Outer、Accessory 逐類精確率／召回率",
+      "Top→Accessory、Top→Outer、Outer→Top 混淆數",
+      "依 captureMode（worn／product）分層的 Top、Outer 召回率",
+      "被改標照片另列結果"
+    ],
+    "effects": {
+      "labelEffect": "B − O",
+      "supplementEffect": "C − B"
+    },
+    "decisionRule": "差距須在 5 個種子都同方向，且平均差大於種子間範圍，才記為效果；否則記為「未證明」。",
+    "regression101": "5 種子 × 4 組全部完成後，各跑一次並報告；不據此重跑、改設定、改補圖或改標註。v9（70 張補圖、單種子）只列為歷史參考，不與本對照混比。",
+    "knownLimits": [
+      "validation 上衣商品照只有 4 張，商品照的結論只能當線索",
+      "validation／calibration 已被多次查看，不是新盲測",
+      "部署判斷仍要等新來源保留盲測與拒判評估"
+    ]
+  },
+  "recommendedNextSteps": [
+    "維護者裁決 rules-v3 草案",
+    "從補圖組移除 3 張 TheUglySweaterShop 照片，並將 Flickr 54115831@N07 加入已知作者別名",
+    "下一批補圖優先收穿著的開襟針織、全拉鍊帽T，以及包包與圍巾，不只是無人商品照",
+    "依預先登記的計畫在本機執行 A／O／B／C 對照"
+  ]
+}

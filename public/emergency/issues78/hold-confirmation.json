@@ -1,0 +1,14 @@
+{
+  "dateTaipei": "2026-12-11",
+  "decision": "user-confirmed-maintain-temporary-source-hold",
+  "heldIds": [
+    "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+    "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+    "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+  ],
+  "originalHoldSha256": "6c68f8d5a1b2717523996ea59aac898558d89ec6ec9a7f58fbc1787e568530e0",
+  "permanentExclusionApproved": false,
+  "sourceRecordsModified": false,
+  "splitAssigned": false,
+  "modelExecuted": false
+}

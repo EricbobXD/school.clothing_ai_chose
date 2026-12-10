@@ -1,0 +1,97 @@
+{
+  "taskId": "T04",
+  "priority": "P1",
+  "title": "52 張確認資料與切分準備（群組、來源、配額檢查）",
+  "reviewer": "王奐詠（以 Claude 協助逐筆比對）",
+  "date": "2026-12-10",
+  "sourceVersion": {
+    "catalogue": "training/input-suitability-labelled-5f5d01808ac2/catalogue.json",
+    "sourceReviewSha256": "5f5d01808ac2785457660a6a21a6c396bf6482a5e9050b6d557b0da324f7f451",
+    "sourceManifestSha256": "27ec6716b2694b46c2248e6e23b4f588c1fa6ac394fdd0d3df8fc9c3ddd9fdd6",
+    "parentCatalogue": "training/input-suitability-labelled-9f15e96c9d2f/catalogue.json",
+    "parentCatalogueSha256Verified": true
+  },
+  "scope": {
+    "relabelled": false,
+    "splitAssigned": false,
+    "approvedForTraining": false,
+    "note": "只做檢查與切分可行性評估；未修改任何 expected 標籤、未填 split、未訓練、未推論。"
+  },
+  "mergeIntegrity": {
+    "items": 52,
+    "counts": { "SingleGarment": 23, "MultiGarment": 9, "NonGarment": 20 },
+    "matchesSummaryJson": true,
+    "parentItems": 49,
+    "addedThisRound": ["commons-118281867", "commons-29879327", "commons-96179437"],
+    "removedFromParent": [],
+    "labelChangedVsParent": [],
+    "duplicateSha256": [],
+    "nearDuplicatePhashWithin52_hammingLE14": [],
+    "allHumanReviewed": true,
+    "allSplitNull": true,
+    "pendingEvidence": 0
+  },
+  "groupCheck": {
+    "multiItemSourceGroups": [
+      { "sourceGroup": "author-5d63400f1c3dac4b", "items": ["commons-24979262", "commons-24979268"], "label": "SingleGarment", "requirement": "兩張必須同一分區" },
+      { "sourceGroup": "author-9fb1e4081c35a218", "items": ["ov-1652ca5d-b29e-4414-bd55-039fd4f97950", "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7", "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"], "label": "SingleGarment", "requirement": "見 blockers[0]" }
+    ],
+    "sharedProductGroups": [],
+    "crossGroupSameAuthor": "以 Commons 作者欄位與 Flickr 使用者 ID 交叉比對，未發現不同 sourceGroup 實為同一作者。",
+    "groupsPerClass": { "SingleGarment": 20, "MultiGarment": 9, "NonGarment": 20 }
+  },
+  "blockers": [
+    {
+      "id": "B1-reserved-author",
+      "severity": "high",
+      "items": ["ov-1652ca5d-b29e-4414-bd55-039fd4f97950", "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7", "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"],
+      "finding": "三張 Openverse 照片作者為 Flickr 54115831@N07（TheUglySweaterShop）。docs/verification/blind-reserve-registry.json 的保留盲測 commons-148680043 作者顯示為「TheUglySweaterShop.com from Fort Worth, TX, USA」，其 Commons 來源頁指向同一 Flickr 帳號 54115831@N07。作者字串不同，所以 sourceGroup 雜湊與精確字串比對都沒擋下。",
+      "rule": "annotation-rules-input-suitability-v1.json sourcePolicy：舊盲測候選及其已知作者禁止用於開發與全新盲測。",
+      "suggestion": "交由維護者裁決；裁決前不得放入任何開發分區。若排除，SingleGarment 變為 20 張／19 群組。"
+    },
+    {
+      "id": "B2-multi-quota",
+      "severity": "high",
+      "finding": "MultiGarment 只有 9 張、9 個獨立群組。計畫要求校準每類至少 10 張，即使 9 張全放校準也不足，且 train/validation 會是 0。距標註試做目標 20 張仍缺 11 張。",
+      "suggestion": "目前不建立 train/validation/calibration 切分；先補多件照（依 multi14 匯入文件的篩選準則）。"
+    }
+  ],
+  "sourceAndConfoundRisks": [
+    {
+      "id": "R1-label-source-confound",
+      "finding": "intakeOrigin 與類別高度綁定：existing-major-training 14 張全為 SingleGarment；MultiGarment 9 張與 NonGarment 20 張全為 new-public Commons。provider：Single = commons 18／openverse 3／clothing-community 2；Multi、Non = commons 全部。",
+      "risk": "模型可能學到來源或拍攝風格而非單件／多件判斷。"
+    },
+    {
+      "id": "R2-condition-confound",
+      "finding": "conditions：SingleGarment 20 張 flat、3 張 complexBackground；MultiGarment 9 張全為 complexBackground；NonGarment 全為 nonGarment。",
+      "risk": "背景複雜度幾乎等於類別標籤，容易成為捷徑特徵；需補背景複雜的單件與背景簡單的多件。"
+    },
+    {
+      "id": "R3-downstream-seen",
+      "finding": "14 張 existing-major-training（partition=train）已用於既有五類模型訓練。",
+      "risk": "可作前置判定開發 train，但若放入 validation/calibration 並做端到端評估，下游分類器已見過這些圖，結果會偏樂觀；建議優先放 train。"
+    }
+  ],
+  "metadataInconsistencies": [
+    { "items": ["ov-1652ca5d-b29e-4414-bd55-039fd4f97950", "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7", "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"], "finding": "licenseEvidence 寫「source-page license review pending」，但 licenseReview.verifiedAtSource=true 並附頁面 SHA；兩欄應統一。" },
+    { "items": ["community-73724d60-78b2-4bdd-84b0-a25d8c772beb", "community-b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276"], "finding": "licenseEvidence 為 publisher CC0 release，但 licenseReview.method 寫「Current first-party Commons file metadata」，方法描述不符來源。" },
+    { "items": "14 張 existing-major-training", "finding": "同時有 productGroup（product-…）與 productGroups（object-…）兩種識別碼；切分工具應只用一種，或確認兩者等價。" },
+    { "items": ["commons-118281867", "commons-83604066", "commons-53578481", "commons-41747029", "commons-79087369", "commons-10701367", "commons-35193947"], "finding": "collectionBucket（搜尋來源桶）與 expected 不同。這是收集時的搜尋分類，不是標籤錯誤；切分與訓練只應使用 expected。" },
+    { "items": ["commons-10701367", "commons-35193947", "commons-93642798"], "finding": "humanReview.previousLabel=MultiGarment、expected=SingleGarment，為前幾輪人工決議（本輪 modifiedLabels=0），依任務要求不重標，只記錄。" }
+  ],
+  "quotaFeasibility": {
+    "requirements": "每類 20 張標註試做；校準每類至少 10 張；整個作者／商品／拍攝群組不得跨分區；三類需涵蓋多來源、背景與拍攝方式。",
+    "SingleGarment": { "items": 23, "groups": 20, "ifB1Excluded": { "items": 20, "groups": 19 }, "pilotDeficit": 0 },
+    "MultiGarment": { "items": 9, "groups": 9, "pilotDeficit": 11, "calibrationFeasible": false },
+    "NonGarment": { "items": 20, "groups": 20, "pilotDeficit": 0 },
+    "splitReady": false
+  },
+  "recommendedNextSteps": [
+    "維護者裁決 B1（TheUglySweaterShop 三張）；建議排除，並把 Flickr 54115831@N07 加入已知作者別名。",
+    "切分工具的作者比對增加 Flickr 使用者 ID／來源帳號比對，不只比對 author 字串雜湊。",
+    "補 MultiGarment 至少 11 張，優先收背景簡單的多件照；也補背景複雜的單件照和非 Commons 來源的多件／非衣物，降低 R1、R2。",
+    "多件照達標後再以群組為單位分區：24979262 與 24979268 綁在一起；existing-major-training 優先放 train。",
+    "在 split 填入且稽核 ready=true 前，approvedForTraining 維持 false。"
+  ]
+}

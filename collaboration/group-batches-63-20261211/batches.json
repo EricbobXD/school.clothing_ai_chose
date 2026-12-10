@@ -1,0 +1,200 @@
+{
+  "baseSha256": "01311a8dfdd49fc71898b3c00c214e138298bd58064a61ea8341ecfd5c609a1a",
+  "tasks": [
+    {
+      "id": "G01",
+      "priority": "P0",
+      "ids": [
+        "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+        "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+        "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+      ],
+      "count": 3,
+      "sourceHold": true,
+      "status": "待接手",
+      "deliverable": "group-review-G01-full63.json"
+    },
+    {
+      "id": "G02",
+      "priority": "P0",
+      "ids": [
+        "commons-24979262",
+        "commons-24979268",
+        "commons-10261493",
+        "commons-10701367",
+        "commons-111602651"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G02-full63.json"
+    },
+    {
+      "id": "G03",
+      "priority": "P0",
+      "ids": [
+        "commons-114062975",
+        "commons-115130406",
+        "commons-118281867",
+        "commons-11943401",
+        "commons-12215988"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G03-full63.json"
+    },
+    {
+      "id": "G04",
+      "priority": "P0",
+      "ids": [
+        "commons-123185329",
+        "commons-12605017",
+        "commons-126307732",
+        "commons-133735278",
+        "commons-137580162"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G04-full63.json"
+    },
+    {
+      "id": "G05",
+      "priority": "P0",
+      "ids": [
+        "commons-142120234",
+        "commons-143642683",
+        "commons-158137607",
+        "commons-15882317",
+        "commons-158858832"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G05-full63.json"
+    },
+    {
+      "id": "G06",
+      "priority": "P0",
+      "ids": [
+        "commons-160536971",
+        "commons-16572977",
+        "commons-186166041",
+        "commons-190813222",
+        "commons-22412779"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G06-full63.json"
+    },
+    {
+      "id": "G07",
+      "priority": "P0",
+      "ids": [
+        "commons-268478",
+        "commons-29332775",
+        "commons-29879327",
+        "commons-34163363",
+        "commons-35193947"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G07-full63.json"
+    },
+    {
+      "id": "G08",
+      "priority": "P0",
+      "ids": [
+        "commons-41747029",
+        "commons-41765969",
+        "commons-41906483",
+        "commons-4986767",
+        "commons-53578481"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G08-full63.json"
+    },
+    {
+      "id": "G09",
+      "priority": "P0",
+      "ids": [
+        "commons-57752833",
+        "commons-60732162",
+        "commons-74232130",
+        "commons-74576930",
+        "commons-79087369"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G09-full63.json"
+    },
+    {
+      "id": "G10",
+      "priority": "P0",
+      "ids": [
+        "commons-81691638",
+        "commons-8293761",
+        "commons-83604066",
+        "commons-93642798",
+        "commons-96179437"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G10-full63.json"
+    },
+    {
+      "id": "G11",
+      "priority": "P0",
+      "ids": [
+        "commons-97692673",
+        "commons-97855635",
+        "community-73724d60-78b2-4bdd-84b0-a25d8c772beb",
+        "community-b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276",
+        "ov-0e86bae5-13df-4c3a-83f5-7f4f40d3de4b"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G11-full63.json"
+    },
+    {
+      "id": "G12",
+      "priority": "P0",
+      "ids": [
+        "ov-195869b3-7025-4342-8a86-13727c4b80de",
+        "ov-22acf373-ae21-4c46-bef9-f073040b6795",
+        "ov-7677ab07-e5d5-492c-b9ae-125700d7e87e",
+        "ov-7bb9851c-8fcc-4b0f-b702-03e7298f78f4",
+        "ov-81ad2c7a-9ac5-4abf-8dd4-9921a0c3fd91"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G12-full63.json"
+    },
+    {
+      "id": "G13",
+      "priority": "P0",
+      "ids": [
+        "ov-b97eb5af-3f16-469e-80f1-928300bb30f5",
+        "ov-bd060309-d7b8-4d20-a2f4-854d20f6a9a2",
+        "ov-d6f52e5b-5250-4a90-85f1-909457ce171d",
+        "ov-ee103b34-b00f-416e-ad00-0d03465675cb",
+        "ov-fc7a5a2b-f095-4c11-8930-c8eedfdb21c8"
+      ],
+      "count": 5,
+      "sourceHold": false,
+      "status": "待接手",
+      "deliverable": "group-review-G13-full63.json"
+    }
+  ],
+  "total": 63,
+  "splitAssigned": false
+}

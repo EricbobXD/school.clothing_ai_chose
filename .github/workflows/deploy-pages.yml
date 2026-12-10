@@ -33,7 +33,7 @@ jobs:
           emergency_only=false
           if [[ "$EVENT_NAME" == push && "$BEFORE" =~ ^[0-9a-f]{40}$ && ! "$BEFORE" =~ ^0+$ ]]; then
             git diff --name-only "$BEFORE" HEAD > changed-paths.txt
-            if [[ -s changed-paths.txt ]] && ! grep -Ev '^(public/emergency/|collaboration/intake-group63-20261211/|collaboration/group-audit-63-20261209-01311a8dfdd4/|tools/(accept-group63-return\.py|build-emergency-hub\.py|suitability-review\.spec\.js)$|\.github/workflows/deploy-pages\.yml$|\.gitattributes$)' changed-paths.txt; then
+            if [[ -s changed-paths.txt ]] && ! grep -Ev '^(public/emergency/|collaboration/intake-group63-20261211/|collaboration/issues-7-8-acceptance-20261211/|collaboration/group-batches-63-20261211/|collaboration/group-audit-63-20261209-01311a8dfdd4/|tools/(accept-group63-return\.py|build-emergency-hub\.py|suitability-review\.spec\.js|prepare-issues78-batches\.py|group-batch-review\.spec\.js|test_group_batch_return\.py|blind-review-check\.config\.js)$|\.github/workflows/deploy-pages\.yml$|\.gitattributes$)' changed-paths.txt; then
               emergency_only=true
             fi
           fi
@@ -60,7 +60,7 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Verify static emergency without model execution
         if: needs.scope.outputs.emergency_only == 'true'
-        run: npx playwright test --config tools/blind-review-check.config.js tools/suitability-review.spec.js -g '公開緊急協作區'
+        run: npx playwright test --config tools/blind-review-check.config.js tools/suitability-review.spec.js tools/group-batch-review.spec.js -g '公開緊急協作區|群組小批'
       - run: npm run build
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5

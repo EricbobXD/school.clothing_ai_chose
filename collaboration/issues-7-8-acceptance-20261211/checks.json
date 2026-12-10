@@ -1,0 +1,302 @@
+[
+  {
+    "issue": 7,
+    "claim": "52張分類數",
+    "actual": {
+      "MultiGarment": 9,
+      "SingleGarment": 23,
+      "NonGarment": 20
+    },
+    "submitted": {
+      "SingleGarment": 23,
+      "MultiGarment": 9,
+      "NonGarment": 20
+    },
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "父版本SHA",
+    "actual": "bb6fd0779f80ca177361e9efad8e5c052eef620421abbd05a4c1a3d1db4fe396",
+    "submitted": "bb6fd0779f80ca177361e9efad8e5c052eef620421abbd05a4c1a3d1db4fe396",
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "新增3張",
+    "actual": [
+      "commons-118281867",
+      "commons-29879327",
+      "commons-96179437"
+    ],
+    "submitted": [
+      "commons-118281867",
+      "commons-29879327",
+      "commons-96179437"
+    ],
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "未刪父版本",
+    "actual": 0,
+    "submitted": 0,
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "舊標籤未變",
+    "actual": 0,
+    "submitted": 0,
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "52張皆人工確認且split空白",
+    "actual": true,
+    "submitted": true,
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "SHA重複",
+    "actual": 0,
+    "submitted": 0,
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "既有pHash距離≤14候選",
+    "actual": 0,
+    "submitted": 0,
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "各類已知來源群數",
+    "actual": {
+      "SingleGarment": 20,
+      "MultiGarment": 9,
+      "NonGarment": 20
+    },
+    "submitted": {
+      "SingleGarment": 20,
+      "MultiGarment": 9,
+      "NonGarment": 20
+    },
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "歷史已曝光來源數",
+    "actual": 14,
+    "submitted": 14,
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "授權待審文字與已驗證旗標並存",
+    "actual": 3,
+    "submitted": 3,
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "community授權查核方法誤稱Commons",
+    "actual": 2,
+    "submitted": 2,
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "兩套商品群代號並存",
+    "actual": 14,
+    "submitted": 14,
+    "status": "verified"
+  },
+  {
+    "issue": 7,
+    "claim": "拍攝條件分布",
+    "actual": {
+      "SingleGarment": {
+        "complexBackground": 3,
+        "flat": 20
+      },
+      "MultiGarment": {
+        "complexBackground": 9,
+        "multiGarment": 9
+      },
+      "NonGarment": {
+        "nonGarment": 20
+      }
+    },
+    "submitted": "文字敘述，見原交件",
+    "status": "observed-not-directly-comparable"
+  },
+  {
+    "issue": 8,
+    "claim": "基底／補圖後筆數",
+    "actual": [
+      1702,
+      1772
+    ],
+    "submitted": [
+      1702,
+      1772
+    ],
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "決議總數與改標數",
+    "actual": [
+      29,
+      17
+    ],
+    "submitted": [
+      29,
+      17
+    ],
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "改標分區",
+    "actual": {
+      "train": 8,
+      "validation": 7,
+      "calibration": 2
+    },
+    "submitted": {
+      "train": 8,
+      "validation": 7,
+      "calibration": 2
+    },
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "17筆改標均落在新manifest",
+    "actual": true,
+    "submitted": true,
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "已知群跨分區",
+    "actual": 0,
+    "submitted": 0,
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "既有pHash train對validation/calibration距離≤4",
+    "actual": 0,
+    "submitted": 0,
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "既有pHash train對101回歸距離≤6",
+    "actual": 0,
+    "submitted": 0,
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "基底LINE_ALBUM檔名前綴",
+    "actual": 1702,
+    "submitted": 1702,
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "70補圖類別",
+    "actual": {
+      "Top": 50,
+      "Outer": 10,
+      "Accessory": 10
+    },
+    "submitted": {
+      "Top": 50,
+      "Outer": 10,
+      "Accessory": 10
+    },
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "補圖皆在train",
+    "actual": true,
+    "submitted": true,
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "上衣構圖紀錄",
+    "actual": {
+      "train": {
+        "worn": 123,
+        "product": 37,
+        "detail": 1
+      },
+      "validation": {
+        "product": 4,
+        "worn": 25
+      },
+      "calibration": {
+        "worn": 23,
+        "product": 7
+      }
+    },
+    "submitted": {
+      "train": {
+        "worn": 123,
+        "product": 37,
+        "detail": 1
+      },
+      "validation": {
+        "worn": 25,
+        "product": 4
+      },
+      "calibration": {
+        "worn": 23,
+        "product": 7
+      }
+    },
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "回歸Top→Accessory既有結果",
+    "actual": [
+      7,
+      6
+    ],
+    "submitted": [
+      7,
+      6
+    ],
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "舊資料缺captureMode/background",
+    "actual": 1702,
+    "submitted": 1702,
+    "status": "verified"
+  },
+  {
+    "issue": 8,
+    "claim": "7筆改標validation舊結果",
+    "actual": [
+      0,
+      2
+    ],
+    "submitted": [
+      0,
+      2
+    ],
+    "status": "verified"
+  }
+]

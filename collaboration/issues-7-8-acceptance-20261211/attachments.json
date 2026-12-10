@@ -1,0 +1,29 @@
+[
+  {
+    "file": "issue7.zip",
+    "sha256": "4155f768dd09d0de0bdd5a08ec0bbfb7835911d528e11389685da377e80dfe53",
+    "entry": "T04-τÄïσÑÉΦ⌐á-20261210.json",
+    "jsonSha256": "07c3aabaa917705762080a5df1b179b3cd9e8065654bbadd39c7675db4111472",
+    "ignoredMacMetadataEntries": 1,
+    "sourceUrl": "https://github.com/user-attachments/files/36148830/T04-.-20261210.json.zip",
+    "issueUrl": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/7"
+  },
+  {
+    "file": "issue8.zip",
+    "sha256": "e93db72fd83cb5d009d190f3847587713985840bfc192beeea264b3be05d8360",
+    "entry": "T06-τÄïσÑÉΦ⌐á-20261210.json",
+    "jsonSha256": "9e5da30f8f84d9236765092e3243b714c41227536835f37b136dbc06d045d18d",
+    "ignoredMacMetadataEntries": 1,
+    "sourceUrl": "https://github.com/user-attachments/files/36149657/T06-.-20261210.json.zip",
+    "issueUrl": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/8"
+  },
+  {
+    "file": "rules-v3.zip",
+    "sha256": "3b75f9d5928de5c9e22223df720f6bede55752acfb17c1835744235d51c884b7",
+    "entry": "annotation-rules-v3-draft.json",
+    "jsonSha256": "c16b20bfa299c91d37a7202cce95288bab3ae650ba418570dba66aa139b5efd5",
+    "ignoredMacMetadataEntries": 1,
+    "sourceUrl": "https://github.com/user-attachments/files/36149665/annotation-rules-v3-draft.json.zip",
+    "issueUrl": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/8"
+  }
+]

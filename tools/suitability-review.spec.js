@@ -5,7 +5,7 @@ test('公開緊急協作區只列九項待辦並以文字及顏色標註優先�
  await expect(page.locator('article[data-task]')).toHaveCount(9);
  await expect(page.locator('article[data-task="T01"]')).toHaveCount(0);
  await expect(page.locator('#completed')).toHaveCount(0);
- await expect(page.locator('article[data-task="T03"]')).toContainText('原圖核對已通過');
+ await expect(page.locator('article[data-task="T03"]')).toContainText('已知同源不拆');
  const colors=await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>({p:x.dataset.priority,color:getComputedStyle(x).borderLeftColor,badge:getComputedStyle(x.querySelector('.priority')).backgroundColor})));
  expect(new Set(colors.map(x=>x.color)).size).toBe(3);
  expect(new Set(colors.map(x=>x.badge)).size).toBe(3);
