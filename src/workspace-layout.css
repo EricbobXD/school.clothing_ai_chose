@@ -1,0 +1,47 @@
+/* Page structure: permanent navigation on wide screens, existing mobile shell below. */
+.desktop-workspace-nav,.desktop-page-title { display:none; }
+.workspace-group-title { margin:0 0 16px; font-size:14px; font-weight:600; color:#65543e; }
+.comfort-segments > .workspace-group-title { grid-column:1/-1; margin-bottom:0; }
+.studio-columns > [role=group] { min-width:0; }
+.studio-columns > .daily-layout { border-left:1px solid #e3dace; padding-left:24px; }
+.studio-brief .brief-preview { border-top:1px solid #e3dace; padding-top:14px; }
+.daily-panel .panel-heading h3 { font-size:20px; }
+@media(min-width:1200px) {
+ :root { --workspace-rail:184px; --workspace-gutter:24px; }
+ #root > .command-header { top:0; left:0; right:0; transform:none; width:100%; height:72px; border-radius:0; padding:12px 24px; border-width:0 0 1px; box-shadow:0 2px 12px #493a2510; }
+ .command-header .brand-toggle,.command-header .header-tabs { display:none; }
+ .command-header .desktop-brand { flex:none; }
+ .desktop-page-title { display:block; margin-right:auto; padding-left:16px; border-left:1px solid #d8cbb7; color:#6c5b44; font-size:14px; }
+ .desktop-workspace-nav { display:flex; position:fixed; top:72px; bottom:0; left:0; width:var(--workspace-rail); padding:24px 12px; box-sizing:border-box; flex-direction:column; gap:8px; border-right:1px solid #e0d7ca; background:#f7f3eceb; z-index:30; }
+ .desktop-workspace-nav a { display:flex; align-items:center; gap:12px; min-height:48px; padding:0 14px; color:#675640; text-decoration:none; border:1px solid transparent; border-radius:12px; font-size:14px; }
+ .desktop-workspace-nav a > span:first-child { width:22px; text-align:center; font-size:20px; }
+ .desktop-workspace-nav a[aria-current=page] { color:#493923; background:#eaddc5; border-color:#d9c7aa; font-weight:600; }
+ .desktop-workspace-nav a:hover { background:#eee5d7; }
+ .desktop-workspace-nav small { margin-top:auto; padding:16px 14px 0; font-size:12px; color:#746550; }
+ #root > main { width:calc(100% - var(--workspace-rail)); max-width:1800px; margin-left:var(--workspace-rail); margin-right:0; padding:96px var(--workspace-gutter) 24px; }
+ #root > .site-footer { width:calc(100% - var(--workspace-rail)); margin-left:var(--workspace-rail); padding:20px var(--workspace-gutter); margin-top:auto; }
+ .profile-route .profile-content { grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr); gap:24px; }
+ .profile-route .profile-settings .comfort-segments { grid-template-columns:minmax(0,1fr); gap:16px; }
+ .profile-route .profile-content > .body-style-panel { grid-column:3; grid-row:1; align-self:start; }
+ .profile-route .body-style-panel.profile-camera-entry.is-empty { display:block; padding:16px; }
+ .profile-route .body-style-panel.is-empty .body-style-actions { margin-top:12px; }
+ .profile-route .profile-effects { border-left:1px solid #e3dace; padding-left:24px; }
+ .profile-route .proportion-flip { display:block; }
+ .profile-route .flip-help { margin-top:12px; }
+ .profile-route .flip-help .proportion-preview { display:grid; grid-template-columns:72px minmax(0,1fr); gap:4px 12px; padding:12px; }
+ .profile-route .proportion-preview svg { grid-row:1/3; width:72px; height:100px; }
+ .profile-route .proportion-preview figcaption,.profile-route .proportion-preview small { grid-column:2; }
+ .closet-page .closet-organization { grid-template-columns:minmax(0,1fr); }
+ .closet-page .closet-search-row { grid-template-columns:minmax(0,1fr) 180px auto; }
+ .closet-page .closet-grid { grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); }
+ .support-layout { grid-template-columns:minmax(220px,.65fr) minmax(0,1.6fr); gap:24px; }
+ .trash-trigger { left:calc(var(--workspace-rail) + 20px); }
+}
+@media(min-width:1600px) {
+ :root { --workspace-rail:208px; --workspace-gutter:32px; }
+ .closet-page .closet-organization { grid-template-columns:minmax(0,1fr) minmax(440px,1fr); }
+ .studio-columns { gap:32px; }
+}
+@media(max-width:900px) {
+ .studio-columns > .daily-layout { border-left:0; border-top:1px solid #e3dace; padding:20px 0 0; }
+}

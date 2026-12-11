@@ -59,7 +59,7 @@ export default function App({ classifier } = {}) {
   const selectedItems=wardrobe.filter(x=>selectedIds.includes(x.id));
   function toggleSelected(id){setSelectedIds(ids=>ids.includes(id)?ids.filter(x=>x!==id):[...ids,id]);}
 
-  useEffect(()=>{const change=()=>{routeScroll.remember();const update=()=>flushSync(()=>setPage(routeFromHash()));if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.startViewTransition(update).finished.catch(()=>{});else update();};window.addEventListener("hashchange",change);return()=>window.removeEventListener("hashchange",change);},[]);
+  useEffect(()=>{const change=()=>{routeScroll.remember();const update=()=>flushSync(()=>setPage(routeFromHash()));if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const transition=document.startViewTransition(update);transition.ready.catch(()=>{});transition.finished.catch(()=>{});}else update();};window.addEventListener("hashchange",change);return()=>window.removeEventListener("hashchange",change);},[]);
   const [loading,setLoading]=useState(true);
   const routeScroll=useRouteScroll(page,loading);
   const [saving,setSaving]=useState(false);

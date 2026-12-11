@@ -53,6 +53,14 @@ tasks[5]=('P1','規則草案裁決與拍攝欄位補證','issues78/README.md','I
 task_states[3]='13批待接手';task_states[4]='稽核已驗收・修訂待補證';task_states[6]='數據已驗收・草案待裁決'
 tasks[6]=('P1','真人鏡頭與 iOS／Android 實機驗收','device-acceptance/index.html','分領T07-IOS／T07-ANDROID，各20項：真人結果、比例套用、配色、參考照片、保存、鍵盤與VoiceOver／TalkBack。操作與回報模板已備妥，兩平台均未執行；自動測試不算實機通過。')
 task_states[7]='iOS未測・Android未測'
+task_states[5]='Issue #9回交・待驗收'
+task_states[8]='Issue #10畫面差異待核對'
+task_states[9]='6組已交評分・24組待評'
+tasks[4]=('P0','T05：首批10張回交待驗收','https://github.com/EricbobXD/school.clothing_ai_chose/issues/9','Issue #9已附完整60筆、其中10筆簽認的回交檔。先驗證SHA、配額與主體證據；不能直接視為已匯入。60原圖仍待維護者獨立驗證，30盲測僅收保管摘要。')
+tasks[7]=('P1','網站操作與畫面差異複核','https://github.com/EricbobXD/school.clothing_ai_chose/issues/10','Issue #10交回31通過、7截圖差異、1跳過；差異補跑操作通過不等於畫面驗收。本批新布局另核對，舊7組證據與原基準保留，不自動結案。')
+tasks[8]=('P2','推薦品質：6組已評、24組待評','https://github.com/EricbobXD/school.clothing_ai_chose/issues/11','Issue #11留言已交6組人工評分；3組僅換鞋且差異不足，另有場合與配色疑慮。先核對附件，再續評其他24組；無法判斷不計通過，不在UI批次改推薦規則。')
+tasks[9]=('P2','模型實驗前置條件待裁決','https://github.com/EricbobXD/school.clothing_ai_chose/issues/12','Issue #12已交v7檔案與歷史指標核對，新的評測仍空白。先核清來源、群組、原圖與實驗門檻，網站保持v7，不切分、不跑模型。')
+
 tasks[0]=('—',*tasks[0][1:])
 queue='''# 核實任務欄（2026-12-09）
 
@@ -136,6 +144,22 @@ Issues #7／#8附件已登錄SHA，27項可重現數據檢查通過、1項文字
 '''+queue[end:]
 queue=queue.replace('新增#7舊52張報告與#8結構分析及規則草案，皆為待裁決交件，不等於驗收完成。','#7／#8數據稽核已驗收；授權修訂、規則與實驗草案仍待裁決，不等於放行資料或訓練。')
 queue+='\n## T07：真人鏡頭與實機驗收（P1，尚未執行）\n\n- [ ] **P1 / T07-IOS** 實體iPhone＋Safari＋VoiceOver，完成[20項操作](device-acceptance/index.html)。\n- [ ] **P1 / T07-ANDROID** 實體Android＋Chrome＋TalkBack，完成相同20項操作。\n- [ ] **P1 / T07** 每台交回[Markdown](device-acceptance/report-template.md)或[JSON模板](device-acceptance/report-template.json)，填實際步驟、觀察、失敗／受阻原因；維護者核對後才結案。\n\n兩平台目前0/20；不以模擬鏡頭或桌面縮小代替真機。先測真人→明確套用→色群→照片→紀錄，清除參考最後做。不要上傳原始身材照片；不切分、不重訓。\n'
+start=queue.index('## T05：先交10張進度')
+end=queue.index('## 30張新盲測',start)
+queue=queue[:start]+'''## T05：Issue #9首批10張回交待驗收
+
+- [ ] **P0 / T05** 核對[Issue #9](https://github.com/EricbobXD/school.clothing_ai_chose/issues/9)附件，驗證完整60筆、僅10筆簽認與3／4／3配額、manifest SHA及主體證據；其餘50筆不視為簽認。不要求隊友重做已回交10筆。
+- [ ] **P0 / T05** 60原圖仍待維護者獨立驗證SHA、pHash與作者／同款隔離；閱圖副本與交件者自查不能代替此項。
+
+'''+queue[end:]
+queue+='''
+## 新增Issues資源（2026-12-11，尚未全數驗收）
+
+- [ ] **P1 / T08** [#10](https://github.com/EricbobXD/school.clothing_ai_chose/issues/10)：保留7組原畫面差異附件與基準，操作補跑通過不等於視覺通過；新布局另做回歸。
+- [ ] **P2 / T09** [#11](https://github.com/EricbobXD/school.clothing_ai_chose/issues/11)：6組人工評分已交，先核對附件；24組未評，3組僅換鞋差異不足，場合／配色疑慮待處理。本批不改推薦規則。
+- [ ] **P2 / T10** [#12](https://github.com/EricbobXD/school.clothing_ai_chose/issues/12)：v7檔案核對及舊指標已交，發布門檻、群組與新實驗仍待裁決；不開盲測、不切分、不跑模型。
+'''
+queue=queue.replace('Issues目前共8則','Issues目前共12則')
 (O/'verification-queue.md').write_text(queue,'utf-8')
 out=['# 緊急協作專區\n\n更新：2026-12-09。網站仍為 v7；本區是協作資料，不會自動回傳或訓練。\n\n## 接手方法\n\n1. 在 GitHub Issue 留言領取任務 ID，註明負責人，避免重複。\n2. T01已由Issue #3完成；接著核對群組與原圖，不寫正式切分。隊友各自匯出，不直接改已封存資料。\n3. 將結果 JSON 透過 PR 放到 `collaboration/submissions/<姓名>/`，或附在協作 Issue；疑義寫明 ID、位置、理由與來源。\n4. 分歧交由維護者裁決後再匯入，完成標記不等於准許訓練。\n\n## 當前狀態\n\n63張已確認（單件23／多件20／非衣物20）；Issue #3的11張已匯入，尚未核准訓練。2張舊盲測疑義獨立處理。舊排除資料不恢復。原始訓練私人照片不公開；本區提供最新公開候選圖片、來源授權與完整研究清單／報告。舊報告的「下一步」是當時狀態，以本清單為準。\n\n## 任務清單\n']
 for i,(priority,title,link,desc) in enumerate(tasks,1):

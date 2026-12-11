@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 5941,
-    "sha256": "9e23522388e480fc4aac4d342d5b0e4f6df4aad8dbf1dcc5b59ef07add573c8b"
+    "bytes": 6097,
+    "sha256": "76324e4ba5f907770f0dfa5eef55f0fd1ef596795029af0bf1d97b210a14cba5"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 4793,
-    "sha256": "59d40faecb1184799510dba5d19649a06380d8bbe88e347c277b82f9243a2eff"
+    "bytes": 4964,
+    "sha256": "8e0090ffa9b6462a95effa151e0b268e56db667aec44602911f868b70a2b1acb"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 4255,
-    "sha256": "f95db54c1cf25728e52a7da377f4774c6176f7296cee490fc9beee1fce51ced4"
+    "bytes": 4524,
+    "sha256": "f67b4942646de5b013a9aa5228b81f4cf492065645199bf33beffc06b5843018"
   },
   {
     "path": "device-acceptance/cases.json",

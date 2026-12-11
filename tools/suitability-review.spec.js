@@ -13,7 +13,9 @@ test('公開緊急協作區只列九項待辦並以文字及顏色標註優先�
  await expect(page.locator('article[data-task="T04"]')).toContainText('Issue #7');
  await expect(page.locator('article[data-task="T06"]')).toContainText('Issue #8');
  const hrefs=await page.locator('article a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')));
- for(const href of hrefs)expect(fs.existsSync(path.resolve('public/emergency',href))).toBe(true);
+ for(const href of hrefs){if(href.startsWith('https:'))expect(href).toMatch(/^https:\/\/github\.com\/EricbobXD\/school\.clothing_ai_chose\/issues\/\d+$/);else expect(fs.existsSync(path.resolve('public/emergency',href))).toBe(true);}
+ await expect(page.locator('article[data-task="T05"]')).toContainText('Issue #9');
+ await expect(page.locator('article[data-task="T09"]')).toContainText('24組待評');
  await page.goto(pathToFileURL(path.resolve('public/emergency/review-11/review-11.html')).href);
  await expect(page.locator('main article')).toHaveCount(11);
  expect(await page.locator('main img').evaluateAll(async xs=>(await Promise.all(xs.map(async x=>{x.loading='eager';try{await x.decode();return false}catch{return true}}))).some(Boolean))).toBe(false);
