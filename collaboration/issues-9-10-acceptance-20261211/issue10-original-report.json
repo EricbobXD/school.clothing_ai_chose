@@ -1,0 +1,76 @@
+{
+  "task": "T08",
+  "date": "2026-12-11",
+  "commit": "19b8e0343338c9fe92aca75b00a466e0bf5e9063",
+  "environment": "Windows / Playwright 1.65.2 / Chromium headless / local fixtures",
+  "matchedPagesAssets": [
+    {
+      "file": "index-ECF-2apS.css",
+      "Hash": "76F64A67C0744444D5D0B8940D7D6FE784941B6BC7C0A13A7AB6410E9750F9B4"
+    },
+    {
+      "file": "index-XJAAykts.js",
+      "Hash": "20420DC65EA46606E0E3ABF8DFE0BF2C860BC4D4F5C1F902B7CC5AC88DDD383D"
+    }
+  ],
+  "unitPassed": 204,
+  "subpathReleaseCase": "模型、備份與版本通過",
+  "officialCaseResults": [
+    "  ok  1 [chromium] › e2e\\body-camera.spec.js:10:1 › 個人設定免安裝鏡頭入口與手機排版，不預先下載模型或使用鏡頭 (4.9s)",
+    "  ok  2 [chromium] › e2e\\body-camera.spec.js:20:1 › 瀏覽器鏡頭先確認衣物，拒判後連續六張完成，沒有影像上傳 (4.8s)",
+    "  ok  3 [chromium] › e2e\\body-camera.spec.js:28:1 › 模型載入失敗不開鏡頭，提示可重試 (363ms)",
+    "  ok  4 [chromium] › e2e\\body-camera.spec.js:32:1 › 真實瀏覽器 WASM 模型在 worker 拒判空白影像，正式子路徑相對資源完整 (742ms)",
+    "  ok  5 [chromium] › e2e\\body-style.spec.js:5:1 › 無模型：探索要求參考，套用模擬結果後顯示照片與配色並保存歷史 (1.7s)",
+    "  ok  6 [chromium] › e2e\\body-style.spec.js:14:1 › 無模型：鏡頭模擬結果須明確按套用，拒判不保存且沒有影像上傳 (5.4s)",
+    "  ok  7 [chromium] › e2e\\body-style.spec.js:22:31 › 跨頁完整鏈路：鏡頭套用、照片篩選與歷史保存 390 (5.7s)",
+    "  ok  8 [chromium] › e2e\\body-style.spec.js:22:31 › 跨頁完整鏈路：鏡頭套用、照片篩選與歷史保存 1280 (5.5s)",
+    "  ok  9 [chromium] › e2e\\body-style.spec.js:35:1 › 鏡頭套用遇儲存失敗可重試，不顯示假成功 (3.8s)",
+    "  ok 10 [chromium] › e2e\\body-style.spec.js:41:1 › 暗黑風格優先深色，不以其他色照片冒充；歷史保留本次覆寫 (870ms)",
+    "  -  11 [chromium] › e2e\\camera-model-auto.spec.js:2:1 › 實際WASM模型：空白與公開姿態素材應拒判，不保存比例",
+    "  ok 12 [chromium] › e2e\\workflows.spec.js:29:1 › 完整閉環：改色不確認、明確確認、生成替換、重新整理、套用所有參數 (4.6s)",
+    "  ok 13 [chromium] › e2e\\workflows.spec.js:47:1 › 儲存失敗不確認分類，解除後重試成功 (2.0s)",
+    "  ok 14 [chromium] › e2e\\workflows.spec.js:55:1 › 壞紀錄略過；歷史保留改標籤快照與已刪除占位 (3.6s)",
+    "  ok 15 [chromium] › e2e\\workflows.spec.js:65:1 › 兩個分頁連續修改不同欄位，不覆蓋彼此資料 (1.4s)",
+    "  ok 16 [chromium] › e2e\\workflows.spec.js:74:1 › Modal 限制焦點、Escape 返回原入口；主要頁面無嚴重 axe 違規 (2.1s)",
+    "  x  17 [chromium] › e2e\\workflows.spec.js:80:95 › 手機布局與縮小可視區 390 (1.2s)",
+    "  x  18 [chromium] › e2e\\workflows.spec.js:80:95 › 手機布局與縮小可視區 844 (1.4s)",
+    "  x  19 [chromium] › e2e\\workflows.spec.js:80:95 › 手機布局與縮小可視區 657 (1.5s)",
+    "  ok 20 [chromium] › e2e\\workflows.spec.js:92:1 › 紀錄寫入失敗保留畫面可重試，重試後重新整理仍存在 (2.6s)",
+    "  ok 21 [chromium] › e2e\\workflows.spec.js:98:1 › 設定與生成頁面 axe 檢查及手機底部操作不被導覽覆蓋 (2.9s)",
+    "  ok 22 [chromium] › e2e\\workflows.spec.js:104:1 › 完整備份跨全新儲存區還原衣物、偏好與紀錄 (4.5s)",
+    "  x  23 [chromium] › e2e\\workflows.spec.js:116:1 › 情境範本先預覽、可改寫，保留天氣與個人偏好並完整存回歷史 (1.6s)",
+    "  x  24 [chromium] › e2e\\workflows.spec.js:130:31 › 回饋頁預覽、修改、長內容與無障礙 1280 (1.2s)",
+    "  x  25 [chromium] › e2e\\workflows.spec.js:130:31 › 回饋頁預覽、修改、長內容與無障礙 390 (991ms)",
+    "  ok 26 [chromium] › e2e\\workflows.spec.js:140:1 › 意圖解析與上學範本對齊，新的場合可以保存回看 (1.3s)",
+    "  ok 27 [chromium] › e2e\\workflows.spec.js:147:1 › 比例偏好跨範圍、刪衣與刷新保留；中性探索保留裙款 (3.9s)",
+    "  ok 28 [chromium] › e2e\\workflows.spec.js:157:1 › 同欄位跨分頁衝突不覆寫，保留文字草稿並可明確載入最新版本 (2.0s)",
+    "  ok 29 [chromium] › e2e\\workflows.spec.js:162:1 › 兩頁同時生成歷史不遺失；同筆替換拒絕過期版本 (2.2s)",
+    "  x  30 [chromium] › e2e\\workflows.spec.js:167:1 › 展示優先、十筆回顧、固定 Header、搜尋與獨立個人設定 (2.0s)",
+    "  ok 31 [chromium] › e2e\\workflows.spec.js:177:1 › 精簡介面保留入口、缺失 Toast 可重試、回收區還原與明確永久刪除 (9.8s)",
+    "  ok 32 [chromium] › e2e\\workflows.spec.js:189:1 › 回收區容量不足時清空整批保留；個人設定錯誤可由生成入口回報 (2.3s)",
+    "  ok 33 [chromium] › e2e\\workflows.spec.js:195:1 › 訊息依任務分流，修正入口精準且衣櫥管理支援鍵盤收合 (2.5s)",
+    "  ok 34 [chromium] › e2e\\workflows.spec.js:203:1 › 清空失敗直接顯示於彈窗，重試不丟資料 (1.0s)",
+    "  ok 35 [chromium] › e2e\\workflows.spec.js:209:1 › 返回衣櫥保留篩選與捲動位置，搜尋指定衣物則開新查詢 (2.7s)",
+    "  ok 36 [chromium] › e2e\\workflows.spec.js:215:1 › 單件移除失敗直接留在衣物詳情，修復後可重試 (2.0s)",
+    "  ok 37 [chromium] › e2e\\workflows.spec.js:219:1 › 桌面優先利用寬度：工作室雙欄、個人設定展寬、工具列橫排，手機正常收欄 (2.9s)",
+    "  ok 38 [chromium] › e2e\\workflows.spec.js:230:1 › 四件穿搭在手機以二乘二展示，照片與替換操作完整保留 (1.6s)",
+    "  ok 39 [chromium] › e2e\\workflows.spec.js:235:1 › 以這件搭配保留固定縮圖，兩套與重新生成／歷史還原沿用指定單品 (2.9s)"
+  ],
+  "functionalRetryOnly": [
+    "  ok 1 [chromium] › e2e\\workflows.spec.js:80:95 › 手機布局與縮小可視區 390 (2.1s)",
+    "  ok 2 [chromium] › e2e\\workflows.spec.js:80:95 › 手機布局與縮小可視區 844 (1.3s)",
+    "  ok 3 [chromium] › e2e\\workflows.spec.js:80:95 › 手機布局與縮小可視區 657 (1.3s)",
+    "  ok 4 [chromium] › e2e\\workflows.spec.js:116:1 › 情境範本先預覽、可改寫，保留天氣與個人偏好並完整存回歷史 (3.2s)",
+    "  ok 5 [chromium] › e2e\\workflows.spec.js:130:31 › 回饋頁預覽、修改、長內容與無障礙 1280 (3.1s)",
+    "  ok 6 [chromium] › e2e\\workflows.spec.js:130:31 › 回饋頁預覽、修改、長內容與無障礙 390 (2.6s)",
+    "  ok 7 [chromium] › e2e\\workflows.spec.js:167:1 › 展示優先、十筆回顧、固定 Header、搜尋與獨立個人設定 (3.5s)"
+  ],
+  "reproduce": [
+    "npm ci",
+    "npx playwright install chromium",
+    "npx playwright test --update-snapshots=none",
+    "npx playwright test --ignore-snapshots --grep \"手機布局與縮小|情境範本先|回饋頁預覽|展示優先\""
+  ],
+  "notes": "本機直接以 node 啟動 Vite。首輪依逐項結果統計，程序未正常結束。補測不判定畫面通過。未做實機或人工簽核。",
+  "pending": "請維護者比對 expected、actual、diff，核對字型與基準環境再裁決。"
+}

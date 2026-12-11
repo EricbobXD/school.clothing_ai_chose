@@ -1,0 +1,188 @@
+{
+  "issue": 10,
+  "status": "seven_historical_comparisons_reviewed",
+  "originalCommit": "19b8e03",
+  "attachmentSha256": "db5758b78235ade43086fe10be19d31c93c48f19e394e8cca188e6201bd612e7",
+  "comparisons": [
+    {
+      "case": "wardrobe-390",
+      "size": [
+        171,
+        377
+      ],
+      "sameDimensions": true,
+      "differentPixels": 458,
+      "diffBoundingBox": [
+        15,
+        176,
+        150,
+        300
+      ],
+      "historicalExpectedMatches19b8e03": true,
+      "expectedSha256": "ddb1a8472dbc1976aeed94c9c12aaeedc68b33157a217beaba0a40b22ea99f23",
+      "actualSha256": "03e54c4897c68c63ca062fda0603aba4b6b09bf4c91604099a3d6c2eb29eacec",
+      "decision": "accepted_nonblocking_historical_visual_difference",
+      "observation": "字形／字重及抗鋸齒細節不同；照片輪廓、欄位與操作位置未見實質改動。PNG本身不能證明使用了哪個字型。"
+    },
+    {
+      "case": "wardrobe-657",
+      "size": [
+        305,
+        494
+      ],
+      "sameDimensions": true,
+      "differentPixels": 454,
+      "diffBoundingBox": [
+        15,
+        310,
+        283,
+        416
+      ],
+      "historicalExpectedMatches19b8e03": true,
+      "expectedSha256": "148a6b92e0d9b52c81d034134d77d183531c0e77f076a5945015697297baab16",
+      "actualSha256": "ceec19f1f47465fbc3a56397b8f6722a953d0cf859fb241d0bdd35f6f0caf9b3",
+      "decision": "accepted_nonblocking_historical_visual_difference",
+      "observation": "字形／字重及抗鋸齒細節不同；照片輪廓、欄位與操作位置未見實質改動。PNG本身不能證明使用了哪個字型。"
+    },
+    {
+      "case": "wardrobe-844",
+      "size": [
+        248,
+        440
+      ],
+      "sameDimensions": true,
+      "differentPixels": 486,
+      "diffBoundingBox": [
+        15,
+        254,
+        227,
+        362
+      ],
+      "historicalExpectedMatches19b8e03": true,
+      "expectedSha256": "423b7288feb5ba663303ee7833a14d623d20d9036b53934c45639add82991174",
+      "actualSha256": "2c1ad002ff02926d110e1decb2b315511ff43d9327e4e73714b49ac3f00c7454",
+      "decision": "accepted_nonblocking_historical_visual_difference",
+      "observation": "字形／字重及抗鋸齒細節不同；照片輪廓、欄位與操作位置未見實質改動。PNG本身不能證明使用了哪個字型。"
+    },
+    {
+      "case": "occasion-template-mobile",
+      "size": [
+        318,
+        553
+      ],
+      "sameDimensions": true,
+      "differentPixels": 7404,
+      "diffBoundingBox": [
+        15,
+        19,
+        303,
+        523
+      ],
+      "historicalExpectedMatches19b8e03": true,
+      "expectedSha256": "0374bb8779302a8222325df08e020d1147fd75dc0b9dfb7abaa2da7e8c35f7e9",
+      "actualSha256": "f16e8c8e12713e89f77681428c6ffafc931c4e18629f3406a635d2015ec08ac4",
+      "decision": "accepted_nonblocking_historical_visual_difference",
+      "observation": "actual呈現戶外散步已選中的卡其底，符合已點選的操作；expected未顯示選中。1.7.0已以明確選中畫面更新基準。"
+    },
+    {
+      "case": "feedback-390",
+      "size": [
+        358,
+        808
+      ],
+      "sameDimensions": true,
+      "differentPixels": 1608,
+      "diffBoundingBox": [
+        0,
+        6,
+        345,
+        781
+      ],
+      "historicalExpectedMatches19b8e03": true,
+      "expectedSha256": "60d53e0157d6ff900cc1ee8f9e24da7fe321568850fbd1df591aaa14fe9ec0b9",
+      "actualSha256": "0e7eecf5a9b68cd0ae2138c1d757b23eb8712ba75be29f83bb364bf3e0fd24de",
+      "decision": "accepted_nonblocking_historical_visual_difference",
+      "observation": "字形／字重及抗鋸齒細節不同；照片輪廓、欄位與操作位置未見實質改動。PNG本身不能證明使用了哪個字型。"
+    },
+    {
+      "case": "feedback-1280",
+      "size": [
+        878,
+        782
+      ],
+      "sameDimensions": true,
+      "differentPixels": 1729,
+      "diffBoundingBox": [
+        1,
+        6,
+        846,
+        755
+      ],
+      "historicalExpectedMatches19b8e03": true,
+      "expectedSha256": "19b0e5ba0b4d2028fec9614b5cc83030b64b4229d34701b9910c597cb05b979f",
+      "actualSha256": "0aaf5430da78722f432ff4cc2972ca25087e52cc111871826fba7007cf82aa4f",
+      "decision": "accepted_nonblocking_historical_visual_difference",
+      "observation": "字形／字重及抗鋸齒細節不同；照片輪廓、欄位與操作位置未見實質改動。PNG本身不能證明使用了哪個字型。 1.7.0桌面側欄已改變可用寬度，現以新版布局基準及操作測試驗證，舊附件保留。"
+    },
+    {
+      "case": "two-outfits-desktop",
+      "size": [
+        1216,
+        711
+      ],
+      "sameDimensions": true,
+      "differentPixels": 3800,
+      "diffBoundingBox": [
+        3,
+        8,
+        1186,
+        669
+      ],
+      "historicalExpectedMatches19b8e03": true,
+      "expectedSha256": "70d04220a26b9bc41884ee69ae8a325a53645ee3eaea7c3ad9228b7677d7dce1",
+      "actualSha256": "30243ff25fa19e9d706a56f9c401226d5af3a94b7fb7ca19055a58fe81d0ef4d",
+      "decision": "accepted_nonblocking_historical_visual_difference",
+      "observation": "字形／字重及抗鋸齒細節不同；照片輪廓、欄位與操作位置未見實質改動。PNG本身不能證明使用了哪個字型。 1.7.0桌面側欄已改變可用寬度，現以新版布局基準及操作測試驗證，舊附件保留。"
+    }
+  ],
+  "freshRegressionRequired": false,
+  "freshRegression": {
+    "date": "2026-12-11",
+    "version": "1.7.1",
+    "passed": true,
+    "unitTests": 207,
+    "workflowTests": 28,
+    "noModelUiTests": 10,
+    "productionSubpathTests": 1,
+    "sourceSha256": {
+      "src/App.jsx": "0ac8f5362add91659b4a7a4e909e70b4dbae833019507f96966144a47c78dc40",
+      "src/TrashPage.jsx": "f0d5bfbd47a47229abf0cbdb0ee8a42ab89a53b7fab0da95186818f44be6d5d4",
+      "src/NavigationShell.jsx": "53b72677cfa29ee5c5ea0bc9256d7ef2dfee99af1a2bb402b1da9c8d499940bb",
+      "src/wardrobeStore.js": "30df2977b271de97b4b0cbb1b2cb916d8f44e65309c88b819991c11625ed44d0",
+      "src/trash-page.css": "09ce0250ed0c24e04a63c1a8142408f42b46065bfae51053eb476291f242d30b",
+      "src/wardrobe-layout.css": "930fd667450d4358e2bd73a66998112c4e86ef0f92f6ed4320f4565051d82fc8",
+      "src/version.js": "e651d9c78e0ff664161678d9520ded1d9671f1203430b7c0fc098355d326f802",
+      "src/application.css": "08cd42ae1dc419cac19035d1a0861ad535f26514854d5242ff15aa7adaad62a1",
+      "src/compact-layout.css": "28f7cac61569645501f76b74a54a4fb5a0849f4adf422d091eb651c5ac5b0a98",
+      "src/workspace-layout.css": "447662a1d867438f5a3c291e2d5d08cf17edcd6b23a72bbc2cc9ba10c0dd5d5c",
+      "e2e/workflows.spec.js": "107d39f66110f46af2c5de3408ba1130635ef3ea798c4ec375132de659aae448",
+      "e2e/trash-page.spec.js": "f7263a31f6d760b8ecd06ac02b2c35e39d9f6fc84304c052707c198312ee6393",
+      "e2e/workspace-layout.spec.js": "85fef28a6ffc57d614a150e9c4ee090f3585043697812cdc93c0d231048c7c90",
+      "playwright.no-model.config.js": "a16049b52968fa5e55e191e326aa3f38c064bd9b0bc546d0a2723bd6ac121b26",
+      "package-lock.json": "b4d79ecb65884a653b0691b4da5fafd795ee48f201ac64ce5605a12ed1d6935e"
+    },
+    "modelExecuted": false,
+    "physicalDeviceAcceptance": false,
+    "humanCameraUsed": false,
+    "splitWritten": false,
+    "testEnvironment": "Windows Chromium Playwright 1.65.2; test fixtures only",
+    "note": "首輪並行測試共用輸出目錄造成trace收尾衝突；已分離no-model-ui目錄，最終整輪28項與10項均通過。",
+    "sourceHashNormalization": "LF"
+  },
+  "physicalDeviceAcceptance": false,
+  "modelExecuted": false,
+  "remaining": [
+    "真人鏡頭與iOS/Android實機仍未執行，轉T07"
+  ],
+  "notes": "裁決只針對提供的7組圖片；不重播舊報告中的模型測試，不把未正常收尾的程序或跳過案例計為通過。"
+}

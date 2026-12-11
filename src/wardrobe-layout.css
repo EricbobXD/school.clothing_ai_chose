@@ -916,7 +916,7 @@ dialog.sidebar-dialog {
   color: #a33b2c;
 }
 @media(max-width:767px) {
-  body:has(input:focus,textarea:focus) .mobile-tab-bar {
+  body:has(input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=color]):focus,textarea:focus) .mobile-tab-bar {
     visibility: hidden;
     pointer-events: none;
   }

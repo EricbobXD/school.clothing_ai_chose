@@ -35,7 +35,6 @@
  .closet-page .closet-search-row { grid-template-columns:minmax(0,1fr) 180px auto; }
  .closet-page .closet-grid { grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); }
  .support-layout { grid-template-columns:minmax(220px,.65fr) minmax(0,1.6fr); gap:24px; }
- .trash-trigger { left:calc(var(--workspace-rail) + 20px); }
 }
 @media(min-width:1600px) {
  :root { --workspace-rail:208px; --workspace-gutter:32px; }

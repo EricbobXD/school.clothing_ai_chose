@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 6097,
-    "sha256": "76324e4ba5f907770f0dfa5eef55f0fd1ef596795029af0bf1d97b210a14cba5"
+    "bytes": 5758,
+    "sha256": "ae6196ee00bb050006f800a0f85275f8ece905fee3dd2f60b08f3378cfd1a2b2"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 4964,
-    "sha256": "8e0090ffa9b6462a95effa151e0b268e56db667aec44602911f868b70a2b1acb"
+    "bytes": 4697,
+    "sha256": "863d51a398c4c68661cc8ec70a0213c6a13f208ce119cf5a04d9f4c03f4551b7"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 4524,
-    "sha256": "f67b4942646de5b013a9aa5228b81f4cf492065645199bf33beffc06b5843018"
+    "bytes": 4714,
+    "sha256": "34f4682630e5703ba0859a1e175a28875966425d838e5c308e4f64d67f360377"
   },
   {
     "path": "device-acceptance/cases.json",
@@ -208,6 +208,151 @@
     "path": "issues78/rules-v3.zip",
     "bytes": 3155,
     "sha256": "3b75f9d5928de5c9e22223df720f6bede55752acfb17c1835744235d51c884b7"
+  },
+  {
+    "path": "issues910/feedback-1280-actual.png",
+    "bytes": 95658,
+    "sha256": "0aaf5430da78722f432ff4cc2972ca25087e52cc111871826fba7007cf82aa4f"
+  },
+  {
+    "path": "issues910/feedback-1280-diff.png",
+    "bytes": 62432,
+    "sha256": "af01decf9d2dd00418918b18120ae4281cdaa4d52d87d41528d7066e2be97aed"
+  },
+  {
+    "path": "issues910/feedback-1280-expected.png",
+    "bytes": 95434,
+    "sha256": "19b0e5ba0b4d2028fec9614b5cc83030b64b4229d34701b9910c597cb05b979f"
+  },
+  {
+    "path": "issues910/feedback-390-actual.png",
+    "bytes": 72421,
+    "sha256": "0e7eecf5a9b68cd0ae2138c1d757b23eb8712ba75be29f83bb364bf3e0fd24de"
+  },
+  {
+    "path": "issues910/feedback-390-diff.png",
+    "bytes": 47477,
+    "sha256": "a1c9268c19dc3cd501757a311ce6c0cf9499edc0fc788118176800cd8c21d8cd"
+  },
+  {
+    "path": "issues910/feedback-390-expected.png",
+    "bytes": 72285,
+    "sha256": "60d53e0157d6ff900cc1ee8f9e24da7fe321568850fbd1df591aaa14fe9ec0b9"
+  },
+  {
+    "path": "issues910/index.html",
+    "bytes": 7491,
+    "sha256": "5928a1367567cc6447a862962948cab2403d8575e6965406bcf7693431dc2ea5"
+  },
+  {
+    "path": "issues910/issue10-original-report.json",
+    "bytes": 7577,
+    "sha256": "002d00556f53358893b6ab478b746bafcc6766f2e9589fec4f829503f7026e65"
+  },
+  {
+    "path": "issues910/issue10-original.zip",
+    "bytes": 1075965,
+    "sha256": "db5758b78235ade43086fe10be19d31c93c48f19e394e8cca188e6201bd612e7"
+  },
+  {
+    "path": "issues910/issue10-receipt.json",
+    "bytes": 8017,
+    "sha256": "b2d55bb7199d16243ce949c0065e458be629d7973378ed6b5fb7691789550012"
+  },
+  {
+    "path": "issues910/issue9-human-return.json",
+    "bytes": 20518,
+    "sha256": "7f566ebf7ae800810abed79f1fcc7f244c06a95fa38823de81c60650ca10e1d6"
+  },
+  {
+    "path": "issues910/issue9-original.zip",
+    "bytes": 5068,
+    "sha256": "d310243d9a490b9dd6b28def920bea1b1ea875c504aa446c016806eb86b28002"
+  },
+  {
+    "path": "issues910/issue9-receipt.json",
+    "bytes": 14683,
+    "sha256": "135dd27199468a50395a1f199c174c29eb3e9d1a6997d4e46f05a22de4756fcf"
+  },
+  {
+    "path": "issues910/occasion-template-mobile-actual.png",
+    "bytes": 55610,
+    "sha256": "f16e8c8e12713e89f77681428c6ffafc931c4e18629f3406a635d2015ec08ac4"
+  },
+  {
+    "path": "issues910/occasion-template-mobile-diff.png",
+    "bytes": 44644,
+    "sha256": "795cb48eb40406d78d4b3c8150cb6a561390cd081ec935ec691c249104e8b93a"
+  },
+  {
+    "path": "issues910/occasion-template-mobile-expected.png",
+    "bytes": 55480,
+    "sha256": "0374bb8779302a8222325df08e020d1147fd75dc0b9dfb7abaa2da7e8c35f7e9"
+  },
+  {
+    "path": "issues910/release-validation.json",
+    "bytes": 2040,
+    "sha256": "cb2b9b2aac7e9b2e8bbebdf44fbed3735c6f3ffc1de7bbe72b31441f800b5daf"
+  },
+  {
+    "path": "issues910/two-outfits-desktop-actual.png",
+    "bytes": 162592,
+    "sha256": "30243ff25fa19e9d706a56f9c401226d5af3a94b7fb7ca19055a58fe81d0ef4d"
+  },
+  {
+    "path": "issues910/two-outfits-desktop-diff.png",
+    "bytes": 98995,
+    "sha256": "5067ca47ced50a5c03db83d05bd1614658a04c12a9c7aa89233f09d5e3464b2c"
+  },
+  {
+    "path": "issues910/two-outfits-desktop-expected.png",
+    "bytes": 162520,
+    "sha256": "70d04220a26b9bc41884ee69ae8a325a53645ee3eaea7c3ad9228b7677d7dce1"
+  },
+  {
+    "path": "issues910/wardrobe-390-actual.png",
+    "bytes": 16570,
+    "sha256": "03e54c4897c68c63ca062fda0603aba4b6b09bf4c91604099a3d6c2eb29eacec"
+  },
+  {
+    "path": "issues910/wardrobe-390-diff.png",
+    "bytes": 10188,
+    "sha256": "eeba9b74a7ea2d2a7aef24fac2e64237a96b1349640e742ccab21e573d56d69a"
+  },
+  {
+    "path": "issues910/wardrobe-390-expected.png",
+    "bytes": 16476,
+    "sha256": "ddb1a8472dbc1976aeed94c9c12aaeedc68b33157a217beaba0a40b22ea99f23"
+  },
+  {
+    "path": "issues910/wardrobe-657-actual.png",
+    "bytes": 22916,
+    "sha256": "ceec19f1f47465fbc3a56397b8f6722a953d0cf859fb241d0bdd35f6f0caf9b3"
+  },
+  {
+    "path": "issues910/wardrobe-657-diff.png",
+    "bytes": 12107,
+    "sha256": "e71d8f9cf183e67c992497f2f895f911f033e686b1dfb9ab8ca37123b8bdd661"
+  },
+  {
+    "path": "issues910/wardrobe-657-expected.png",
+    "bytes": 22833,
+    "sha256": "148a6b92e0d9b52c81d034134d77d183531c0e77f076a5945015697297baab16"
+  },
+  {
+    "path": "issues910/wardrobe-844-actual.png",
+    "bytes": 20212,
+    "sha256": "2c1ad002ff02926d110e1decb2b315511ff43d9327e4e73714b49ac3f00c7454"
+  },
+  {
+    "path": "issues910/wardrobe-844-diff.png",
+    "bytes": 11232,
+    "sha256": "cb85cfd5c90ef4666a10350cef6f5bf7990f2a08bcb432fa72236c0327fbf8cd"
+  },
+  {
+    "path": "issues910/wardrobe-844-expected.png",
+    "bytes": 20076,
+    "sha256": "423b7288feb5ba663303ee7833a14d623d20d9036b53934c45639add82991174"
   },
   {
     "path": "questions/commons-146246564.jpg",
@@ -2031,8 +2176,8 @@
   },
   {
     "path": "T05/development-review/review.html",
-    "bytes": 86550,
-    "sha256": "34d24b57cafaf137cec9bf9cb3a15b738677ee8d8da46f99bc54cd78b671dfaa"
+    "bytes": 86624,
+    "sha256": "3a31e97199671f9e73b1013a425b7af0b3afc4b3e9127aedab65e2f8f33af595"
   },
   {
     "path": "T05/development-review/source-manifest.json",

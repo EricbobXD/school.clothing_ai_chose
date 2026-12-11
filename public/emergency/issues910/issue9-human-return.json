@@ -1,0 +1,728 @@
+{
+  "purpose": "human-input-suitability-review",
+  "source": "manifest.json",
+  "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+  "independentHumanReviewComplete": false,
+  "decisions": [
+    {
+      "id": "commons-99442553",
+      "sha256": "a042bb40ee8f6ea1d6821a998e4d321f85586064938b245a3797d7d5106da6fb",
+      "expected": "SingleGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-149213495",
+      "sha256": "0c0d09ca389176e92f29d25719d22a57dc2e86e735f1ce4a31245629d1f415b2",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-114525695",
+      "sha256": "5b843c111d572c44a560580d5208f073916eed51dd41b214a56904d0b777d7f4",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-131493704",
+      "sha256": "b4880dd578942f4128ec3f3859b0f8f55c5efe29a2f2642bcacf7410d4de9240",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-2080263",
+      "sha256": "79e090594a01a8f69f9c787290f074c719225e4168e4197b6645c6516da6effa",
+      "expected": "SingleGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-140673215",
+      "sha256": "9e16355e27e708fc1d70393d1afaff5cecac7b11f390390a451e8b19e37c42ac",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-30137107",
+      "sha256": "38a7c3cc916e5d355fb324b535a2c409753a38bdc43338d7d1fabbbba8a276c5",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-121787402",
+      "sha256": "be5669a4ffbd38cbdb4ec69d02c93ed8a6209c4affd50e6ca5e93ce1ff921666",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-25549560",
+      "sha256": "51e6ac005b39e25784528b0c98d5d616fb70a7b7e261c5828653c174ab05705b",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-92609887",
+      "sha256": "d718cf4c345d9bd2035eaeff0e580f145de7b5d33c0a34f799297306394a902b",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-32324172",
+      "sha256": "fe8391bbe77f73882f9a48497b2b14b7a29e1564e860e02961fee29ba9363c61",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-9001121",
+      "sha256": "d9f87b82267270216392e18dbc73436c5d8b15d25400b0378426e577f18dbda1",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-72528019",
+      "sha256": "0e2d8c57e823f4d98d252cc18fe07df759a8fce7667513bbef52d746033b6d7f",
+      "expected": "SingleGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-142946428",
+      "sha256": "9b7970cc6e3a6716c0f5c49a92919586210084449a61ee0c61901cfbe835b0ec",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-135573729",
+      "sha256": "f53a4fbd942162a4ae7ee1d7701cfd6eee9d1925e9a168c9884d18c64dc4bb82",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-36621655",
+      "sha256": "8e5d15349b1e51bdc9fca252eb093756e4e5451e53f5db2774a2fbc9a6c7d899",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-18356209",
+      "sha256": "9cba0ed8641231f01ee43b5b458fb2e934bf0b930123946f23219288dde97e62",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-69243035",
+      "sha256": "916ca93a8e957ef0b6465f272a4fed11915c3c1e5fda15088d77aee0cc9006da",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-49018054",
+      "sha256": "652c21089484293adf0f8c3fe7ac6040f1034d84f2fa39ff799837b18a3efe53",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-120122119",
+      "sha256": "8e92ed0d5c891e671fca3f3f10d6e40adef4201e408366adaf6bad9cb4f7f5d8",
+      "expected": "SingleGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 1,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-61803092",
+      "sha256": "6a63d25ea8b9cf8b93eaedace25bd6fef3d9f5162306c325a844775a6c015015",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左上方黑白細條紋上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "中央一雙黑白拼色球鞋"
+        }
+      ]
+    },
+    {
+      "id": "commons-165857640",
+      "sha256": "65424c143dbfae0901fa9e18477925d3b9fcb427f34429643feea468111b33b9",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "上半身印有黑色字樣的灰色連帽上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身黑色長褲"
+        }
+      ]
+    },
+    {
+      "id": "commons-76058116",
+      "sha256": "d8721075b9dc2a1b4f26873bc520ecf23d442114737b256f8ce3a4343800e0c0",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "人物頭上黑色帽子"
+        },
+        {
+          "kind": "garment",
+          "description": "上半身白色短袖上衣"
+        }
+      ]
+    },
+    {
+      "id": "commons-165470238",
+      "sha256": "354565e5407c926a5205236d02263113560e8ecfc6a0403f96b2c0cf66bbadfc",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側人物穿著的深色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "右側人物穿著的淺灰色花紋連身裙"
+        }
+      ]
+    },
+    {
+      "id": "commons-30465107",
+      "sha256": "fd5eef51c726d78e6e92e3ecd782c9890f3ea6701e7fa81c05d4034ad4b85c74",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "人物上半身酒紅色白色心形上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身紅色裙子"
+        }
+      ]
+    },
+    {
+      "id": "commons-51158255",
+      "sha256": "fbab24989a4e3132b2e5fe9a7d631e83cba467175b22d8cabc8bec3dc9b7b9f6",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "人物頭上紅色帽子"
+        },
+        {
+          "kind": "garment",
+          "description": "身上深色淺卡其色圖案外套"
+        }
+      ]
+    },
+    {
+      "id": "commons-15271485",
+      "sha256": "0340437e085be107402047762f893b2eb81d14ee93fba58d7fb2ad636b7da24b",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "坐著的人上身深色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "腿上深藍牛仔長褲"
+        }
+      ]
+    },
+    {
+      "id": "commons-23344817",
+      "sha256": "b83fbe2e01d8669db2be4d619f5c63847b133dc919dbe8bebcdb764db8a7324d",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側人物黑底白點襯衫"
+        },
+        {
+          "kind": "garment",
+          "description": "左側人物的淺卡其短褲"
+        }
+      ]
+    },
+    {
+      "id": "commons-54881876",
+      "sha256": "1a7bd95f8b9b6774ebb36068e8a7114f368e197553e361c4aa021df6b193d8df",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前景人物上半身深色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "同一人物腳上的黑色短靴"
+        }
+      ]
+    },
+    {
+      "id": "commons-83775285",
+      "sha256": "2303aaa76e4e5e27901f9ca5ebcf4660ec6511387e069ac8266bc28aefd0f7d6",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "頭上鮮紅針織帽"
+        },
+        {
+          "kind": "garment",
+          "description": "外層黑色外套"
+        }
+      ]
+    },
+    {
+      "id": "commons-47900149",
+      "sha256": "cbab2ede60f7aa1c70f265875bba14c0e7aeba29034ae38fa77ae2dec29b9d05",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "上半身鮮黃色大衣"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身深藍長褲"
+        }
+      ]
+    },
+    {
+      "id": "commons-61831981",
+      "sha256": "e36965464703754780f9fba4cc97df15a210a0828e83539182f7582e6cdede63",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "胸前黑色短版印字上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身淺色丹寧短褲"
+        }
+      ]
+    },
+    {
+      "id": "commons-93008927",
+      "sha256": "cd6ef68fbb1548be410946f3a5ae4b5d119835098a4a92462581fa3846f3baab",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "上半身深色短袖上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身淺藍色長褲"
+        }
+      ]
+    },
+    {
+      "id": "commons-36869733",
+      "sha256": "b767145b9918728495314cb93c8ab8d600161fa4e6b196e97a4a567fd937c735",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "中央人物上身黑色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "下半身黑白直條紋裙"
+        }
+      ]
+    },
+    {
+      "id": "commons-109495941",
+      "sha256": "deeb8b459c96e3adad0bf26efe8ada7bc0da5290ce18c20e0b0d7c7eba0793b2",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前方人物頭上的淺綠色棒球帽"
+        },
+        {
+          "kind": "garment",
+          "description": "上半身淺卡其色印字 T 恤"
+        }
+      ]
+    },
+    {
+      "id": "commons-79372081",
+      "sha256": "d2352600aa30077585832038c8eaf67068cc636d4b638659ae4b699fb9be7a02",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "前景人物的黑色外套"
+        },
+        {
+          "kind": "garment",
+          "description": "腳上白底多色厚底球鞋"
+        }
+      ]
+    },
+    {
+      "id": "commons-24986138",
+      "sha256": "55fce715ed5b4f09cf892d9519467170a3d670b076a4c09027151785bb630e48",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "最左人物黑色印花短袖上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "右側人物白色和平標誌短袖上衣"
+        }
+      ]
+    },
+    {
+      "id": "commons-31872039",
+      "sha256": "aa339858bcc4b6a98de373590e4c4a4b02cd85b32768119f24345c999e6a0b72",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "人物身上的淺灰上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "腳上的亮藍綠球鞋"
+        }
+      ]
+    },
+    {
+      "id": "commons-118825080",
+      "sha256": "15b8ee79e059a3b4e082a7f397ae0766f2869fad96e1981ed459f6e9aecd5bcb",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "最上方印有 POLO SPORT 的深藍短袖"
+        },
+        {
+          "kind": "garment",
+          "description": "最下方帶 BRONCOS 字樣的藍色圓領衣物"
+        }
+      ]
+    },
+    {
+      "id": "commons-111476285",
+      "sha256": "3c401320d39facf0442f708a10223f638d946977c39333bd2a757b84bf9e0b06",
+      "expected": "MultiGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左側深紫色印花連帽上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "右側米白色印花連帽上衣"
+        }
+      ]
+    },
+    {
+      "id": "commons-127203566",
+      "sha256": "0141f0d84d74c8cae14b24c65dea4df738fab81887b1e89efac563c7c0c098fe",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-173475463",
+      "sha256": "06883b196952e38c78c6ada9cff5374296aab8aaed7dfb7f50bcaa63d32cea63",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-110882541",
+      "sha256": "a400a8d6381bcc846f386f51236454f74545963104bb1daf54eb99b8f7a2336a",
+      "expected": "NonGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-160838653",
+      "sha256": "cc1b9eb946e110e89b5171eb2127df0fc7454ec0a9bf31450ca22c6b55cd593d",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-136539733",
+      "sha256": "13c24ab8319c897367f7851082afd8a96ea0996e5c13c8cee9e157ac83493bc2",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-134956937",
+      "sha256": "19d6c8a3dc94209daeb28d2fd670c4d8ea04654d1b9c3d47145fc9442e400e4f",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-127842492",
+      "sha256": "cc16fce82fc09a0b057b5a1bd995cea28413c33c6af3a7cf174cc5a7c38fba70",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-127856654",
+      "sha256": "11308ff4a1cc86a6f6110d5487957dbc133aef7ad216381e6f0338ee839b2bf8",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-130396393",
+      "sha256": "311cc571d564eaa0ac57a22980f6ed5716803795be22e4bd6dd47408f8df6d7f",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-137916125",
+      "sha256": "0ee97a2edfaa475d3dc938ab37da94dbadbbd8cfcf7cbc60085e243e2ad23e6a",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-79352595",
+      "sha256": "8d4f7f0c72d0a3b31940f1ddf6134c6b93ded622b2c4821ca02b30bda67591ea",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-147096828",
+      "sha256": "3d24070d774dedcc8da4235dcd62987ef572514ca1945cf9ab482528e5cccfee",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-93422668",
+      "sha256": "f3b708bb08f9a6f72ee4cf7df9345be34df549cd2fe52129d6a3303141a013ef",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-56380235",
+      "sha256": "89d56adde27d7faa50363c9c561dcfef5b1830973ef0dd0d1217c228587ef180",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-32440759",
+      "sha256": "3788188ecf6d9eaa9d04ffe6b9779c05815509e9fca127ed4e06bf3ff4a5f7f1",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-60534973",
+      "sha256": "053229aa006bf3fd855ad467851e8c5db1c96f8630258449b4b523ba6774746a",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "ov-63881e66-f52e-4595-9140-da0c8aedc20f",
+      "sha256": "a2c510a0176e6e2b20d9dfa57dfe4fc8caf56ab7831d48ee9a280bad624efabf",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "ov-c7296abd-2392-4c06-ad11-1627d1d0d449",
+      "sha256": "a9fa9424718bcf6762154912efb38240f0e1d4b35a7b6ad17ca1eb05970f0269",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-45837578",
+      "sha256": "af1cb623059b54cd28fc782e113f1e5361c52f8579fd9c4fc02a09d8827bc5f5",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    },
+    {
+      "id": "commons-23031288",
+      "sha256": "e7bd4344ff4ff63b6626d9f9c3e9e9c7db59242a782912802fbd6575306debca",
+      "expected": "NonGarment",
+      "humanReviewed": false,
+      "notes": "",
+      "targetCount": 0,
+      "targetEvidence": []
+    }
+  ]
+}

@@ -1,15 +1,15 @@
 import {test,expect} from '@playwright/test';
 import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';
-test('公開緊急協作區只列九項待辦並以文字及顏色標註優先級',async({page})=>{
+test('公開緊急協作區只列八項待辦並以文字及顏色標註優先級',async({page})=>{
  await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);
- await expect(page.locator('article[data-task]')).toHaveCount(9);
+ await expect(page.locator('article[data-task]')).toHaveCount(8);
  await expect(page.locator('article[data-task="T01"]')).toHaveCount(0);
  await expect(page.locator('#completed')).toHaveCount(0);
  await expect(page.locator('article[data-task="T03"]')).toContainText('已知同源不拆');
  const colors=await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>({p:x.dataset.priority,color:getComputedStyle(x).borderLeftColor,badge:getComputedStyle(x.querySelector('.priority')).backgroundColor})));
  expect(new Set(colors.map(x=>x.color)).size).toBe(3);
  expect(new Set(colors.map(x=>x.badge)).size).toBe(3);
- expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>x.dataset.priority))).toEqual(['P0','P0','P1','P1','P1','P1','P1','P2','P2']);
+ expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>x.dataset.priority))).toEqual(['P0','P0','P1','P1','P1','P1','P2','P2']);
  await expect(page.locator('article[data-task="T04"]')).toContainText('Issue #7');
  await expect(page.locator('article[data-task="T06"]')).toContainText('Issue #8');
  const hrefs=await page.locator('article a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')));
@@ -105,4 +105,21 @@ test('實機驗收包提供20項操作與未執行回報模板',async({page})=>{
  }
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  expect(errors).toEqual([]);expect(modelRequests).toEqual([]);
+});
+
+test('Issues9/10驗收保留原始證據、10筆簽認與7組差異',async({page})=>{
+ const base=path.resolve('public/emergency/issues910'),nine=JSON.parse(fs.readFileSync(path.join(base,'issue9-receipt.json'),'utf8')),ten=JSON.parse(fs.readFileSync(path.join(base,'issue10-receipt.json'),'utf8'));
+ expect(nine.checks.every(x=>x.pass)).toBe(true);expect(nine.acceptedReviewedCount).toBe(10);expect(nine.unsignedCount).toBe(50);expect(nine.exporterOmittedSingleEvidenceIds).toHaveLength(20);expect(nine.originalsIndependentlyVerified).toBe(0);expect(nine.approvedForTraining).toBe(false);expect(nine.splitWritten).toBe(false);
+ expect(ten.comparisons).toHaveLength(7);expect(ten.comparisons.every(x=>x.historicalExpectedMatches19b8e03&&x.sameDimensions)).toBe(true);expect(ten.modelExecuted).toBe(false);
+ await page.goto(pathToFileURL(path.join(base,'index.html')).href);await expect(page.locator('.comparison')).toHaveCount(7);
+ expect(await page.locator('img').evaluateAll(async xs=>(await Promise.all(xs.map(async x=>{x.loading='eager';try{await x.decode();return true}catch{return false}}))).every(Boolean))).toBe(true);
+ await page.setViewportSize({width:390,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);await expect(page.locator('[data-task="T08"]')).toHaveCount(0);
+});
+
+test('Issues9/10驗收修正單件主體證據匯出，不自動簽認其他照片',async({page})=>{
+ const base=path.resolve('public/emergency/T05/development-review'),manifest=JSON.parse(fs.readFileSync(path.join(base,'manifest.json'),'utf8'));
+ await page.goto(pathToFileURL(path.join(base,'review.html')).href);const card=page.locator('main article').first();await card.locator('input[type=checkbox]').check();
+ const next=page.waitForEvent('download');await page.locator('#export').click();const data=JSON.parse(fs.readFileSync(await(await next).path(),'utf8'));
+ expect(data.decisions[0].targetEvidence).toEqual(manifest.items[0].targetEvidence);expect(data.decisions.filter(x=>x.humanReviewed)).toHaveLength(1);expect(data.decisions).toHaveLength(60);
 });

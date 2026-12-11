@@ -7,10 +7,10 @@ test('主要頁面：固定桌面導覽、並排分組與手機操作',async({pa
  page.on('request',r=>{if(/weights\.bin|\.task|\.wasm/.test(r.url()))models.push(r.url());});
  for(const width of [390,767,1024,1280,1669]){
   await page.setViewportSize({width,height:900});
-  for(const route of ['studio','closet','outfits','profile','support']){
+  for(const route of ['studio','closet','outfits','profile','trash','support']){
    await page.goto('/e2e/harness.html#'+route);
    await expect(page.locator('main')).toBeVisible();
-   await expect(page.locator({'studio':'.daily-panel','closet':'.closet-page','outfits':'.outfit-history-page','profile':'.profile-route','support':'.support-layout'}[route])).toBeVisible();
+   await expect(page.locator({'studio':'.daily-panel','closet':'.closet-page','outfits':'.outfit-history-page','profile':'.profile-route','support':'.support-layout','trash':'.trash-page'}[route])).toBeVisible();
    await page.evaluate(()=>Promise.all(document.getAnimations().filter(a=>Number.isFinite(a.effect?.getTiming().iterations)).map(a=>a.finished.catch(()=>{}))));
    if([390,1669].includes(width))await page.screenshot({path:'.tmp/workspace-'+route+'-'+width+'.png',fullPage:true});
    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

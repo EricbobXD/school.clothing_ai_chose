@@ -1,0 +1,608 @@
+{
+  "issue": 9,
+  "status": "partial_return_accepted",
+  "reviewerAsDeclared": "王奐詠",
+  "attachmentSha256": "7f566ebf7ae800810abed79f1fcc7f244c06a95fa38823de81c60650ca10e1d6",
+  "attachmentZipSha256": "d310243d9a490b9dd6b28def920bea1b1ea875c504aa446c016806eb86b28002",
+  "manifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+  "checks": [
+    {
+      "check": "attachment JSON SHA matches Issue #9",
+      "pass": true
+    },
+    {
+      "check": "purpose/source",
+      "pass": true
+    },
+    {
+      "check": "source manifest SHA",
+      "pass": true
+    },
+    {
+      "check": "60 unique IDs, original order",
+      "pass": true
+    },
+    {
+      "check": "partial review remains incomplete",
+      "pass": true
+    },
+    {
+      "check": "10 signed, quota 3/4/3",
+      "pass": true
+    },
+    {
+      "check": "other 50 explicitly unsigned",
+      "pass": true
+    },
+    {
+      "check": "no extra decision fields",
+      "pass": true
+    },
+    {
+      "check": "commons-99442553 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-99442553 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-149213495 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-149213495 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-114525695 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-114525695 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-131493704 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-131493704 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-2080263 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-2080263 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-140673215 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-140673215 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-30137107 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-30137107 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-121787402 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-121787402 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-25549560 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-25549560 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-92609887 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-92609887 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-32324172 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-32324172 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-9001121 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-9001121 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-72528019 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-72528019 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-142946428 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-142946428 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-135573729 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-135573729 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-36621655 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-36621655 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-18356209 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-18356209 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-69243035 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-69243035 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-49018054 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-49018054 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-120122119 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-120122119 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-61803092 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-61803092 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-61803092 independent garment evidence",
+      "pass": true
+    },
+    {
+      "check": "commons-165857640 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-165857640 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-76058116 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-76058116 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-165470238 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-165470238 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-30465107 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-30465107 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-30465107 independent garment evidence",
+      "pass": true
+    },
+    {
+      "check": "commons-51158255 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-51158255 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-51158255 independent garment evidence",
+      "pass": true
+    },
+    {
+      "check": "commons-15271485 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-15271485 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-23344817 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-23344817 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-54881876 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-54881876 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-83775285 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-83775285 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-47900149 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-47900149 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-61831981 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-61831981 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-93008927 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-93008927 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-36869733 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-36869733 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-109495941 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-109495941 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-109495941 independent garment evidence",
+      "pass": true
+    },
+    {
+      "check": "commons-79372081 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-79372081 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-24986138 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-24986138 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-31872039 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-31872039 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-118825080 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-118825080 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-111476285 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-111476285 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-127203566 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-127203566 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-173475463 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-173475463 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-110882541 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-110882541 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-160838653 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-160838653 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-136539733 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-136539733 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-134956937 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-134956937 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-127842492 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-127842492 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-127856654 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-127856654 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-130396393 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-130396393 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-137916125 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-137916125 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-79352595 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-79352595 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-147096828 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-147096828 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-93422668 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-93422668 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-56380235 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-56380235 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-32440759 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-32440759 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-60534973 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-60534973 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "ov-63881e66-f52e-4595-9140-da0c8aedc20f review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "ov-63881e66-f52e-4595-9140-da0c8aedc20f copy SHA",
+      "pass": true
+    },
+    {
+      "check": "ov-c7296abd-2392-4c06-ad11-1627d1d0d449 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "ov-c7296abd-2392-4c06-ad11-1627d1d0d449 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-45837578 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-45837578 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "commons-23031288 review SHA/category/targetCount",
+      "pass": true
+    },
+    {
+      "check": "commons-23031288 copy SHA",
+      "pass": true
+    },
+    {
+      "check": "only 3 signed multi descriptions changed",
+      "pass": true
+    },
+    {
+      "check": "20 single evidence omissions explained by original exporter",
+      "pass": true
+    },
+    {
+      "check": "no formal split or admission",
+      "pass": true
+    }
+  ],
+  "acceptedReviewedCount": 10,
+  "reviewedCounts": {
+    "SingleGarment": 3,
+    "MultiGarment": 4,
+    "NonGarment": 3
+  },
+  "unsignedCount": 50,
+  "signedIds": [
+    "commons-99442553",
+    "commons-2080263",
+    "commons-72528019",
+    "commons-61803092",
+    "commons-30465107",
+    "commons-51158255",
+    "commons-109495941",
+    "commons-127203566",
+    "commons-173475463",
+    "commons-110882541"
+  ],
+  "changedEvidenceIds": [
+    "commons-30465107",
+    "commons-51158255",
+    "commons-109495941"
+  ],
+  "exporterOmittedSingleEvidenceIds": [
+    "commons-99442553",
+    "commons-149213495",
+    "commons-114525695",
+    "commons-131493704",
+    "commons-2080263",
+    "commons-140673215",
+    "commons-30137107",
+    "commons-121787402",
+    "commons-25549560",
+    "commons-92609887",
+    "commons-32324172",
+    "commons-9001121",
+    "commons-72528019",
+    "commons-142946428",
+    "commons-135573729",
+    "commons-36621655",
+    "commons-18356209",
+    "commons-69243035",
+    "commons-49018054",
+    "commons-120122119"
+  ],
+  "exporterFinding": "舊覆核頁update把非MultiGarment的targetEvidence設為空陣列，因此20筆單件來源描述未輸出；不是人工刪標。原manifest證據保留，原回交不修改，新版匯出已修正。",
+  "visualCrosscheck": "10閱圖副本已檢視；四張多件可見至少兩件獨立衣物，單雙鞋為一件。三張非衣物為滑板、滑板場及喇叭。",
+  "originalsIndependentlyVerified": 0,
+  "approvedForTraining": false,
+  "formalLabelsModified": false,
+  "splitWritten": false,
+  "modelExecuted": false,
+  "remaining": [
+    "其餘50筆人工簽認",
+    "60原圖獨立SHA/pHash與作者同款隔離",
+    "30盲測保管者、位置、封存SHA及隔離摘要；不開圖或答案"
+  ]
+}

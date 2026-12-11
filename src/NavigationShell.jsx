@@ -1,5 +1,5 @@
 import {useEffect,useRef,useState} from 'react';
-const pages=[['studio','搭配設定','✦'],['closet','我的衣櫥','▦'],['outfits','穿搭紀錄','◇'],['profile','個人設定','◎'],['support','關於與回饋','i']];
+const pages=[['studio','搭配設定','✦'],['closet','我的衣櫥','▦'],['outfits','穿搭紀錄','◇'],['profile','個人設定','◎'],['trash','垃圾桶','♲'],['support','關於與回饋','i']];
 export default function NavigationShell({page,wardrobe,onFindGarment,onReset,disabled}){
  const drawer=useRef(null),search=useRef(null),searchInput=useRef(null),[query,setQuery]=useState('');const title=pages.find(x=>x[0]===page)?.[1]||'衣序';
  function openSearch(){if(search.current?.open)return;setQuery('');search.current.showModal();requestAnimationFrame(()=>searchInput.current?.focus());}

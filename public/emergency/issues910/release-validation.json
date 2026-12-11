@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "version": "1.7.1",
+  "passed": true,
+  "unitTests": 207,
+  "workflowTests": 28,
+  "noModelUiTests": 10,
+  "productionSubpathTests": 1,
+  "sourceSha256": {
+    "src/App.jsx": "0ac8f5362add91659b4a7a4e909e70b4dbae833019507f96966144a47c78dc40",
+    "src/TrashPage.jsx": "f0d5bfbd47a47229abf0cbdb0ee8a42ab89a53b7fab0da95186818f44be6d5d4",
+    "src/NavigationShell.jsx": "53b72677cfa29ee5c5ea0bc9256d7ef2dfee99af1a2bb402b1da9c8d499940bb",
+    "src/wardrobeStore.js": "30df2977b271de97b4b0cbb1b2cb916d8f44e65309c88b819991c11625ed44d0",
+    "src/trash-page.css": "09ce0250ed0c24e04a63c1a8142408f42b46065bfae51053eb476291f242d30b",
+    "src/wardrobe-layout.css": "930fd667450d4358e2bd73a66998112c4e86ef0f92f6ed4320f4565051d82fc8",
+    "src/version.js": "e651d9c78e0ff664161678d9520ded1d9671f1203430b7c0fc098355d326f802",
+    "src/application.css": "08cd42ae1dc419cac19035d1a0861ad535f26514854d5242ff15aa7adaad62a1",
+    "src/compact-layout.css": "28f7cac61569645501f76b74a54a4fb5a0849f4adf422d091eb651c5ac5b0a98",
+    "src/workspace-layout.css": "447662a1d867438f5a3c291e2d5d08cf17edcd6b23a72bbc2cc9ba10c0dd5d5c",
+    "e2e/workflows.spec.js": "107d39f66110f46af2c5de3408ba1130635ef3ea798c4ec375132de659aae448",
+    "e2e/trash-page.spec.js": "f7263a31f6d760b8ecd06ac02b2c35e39d9f6fc84304c052707c198312ee6393",
+    "e2e/workspace-layout.spec.js": "85fef28a6ffc57d614a150e9c4ee090f3585043697812cdc93c0d231048c7c90",
+    "playwright.no-model.config.js": "a16049b52968fa5e55e191e326aa3f38c064bd9b0bc546d0a2723bd6ac121b26",
+    "package-lock.json": "b4d79ecb65884a653b0691b4da5fafd795ee48f201ac64ce5605a12ed1d6935e"
+  },
+  "modelExecuted": false,
+  "physicalDeviceAcceptance": false,
+  "humanCameraUsed": false,
+  "splitWritten": false,
+  "testEnvironment": "Windows Chromium Playwright 1.65.2; test fixtures only",
+  "note": "首輪並行測試共用輸出目錄造成trace收尾衝突；已分離no-model-ui目錄，最終整輪28項與10項均通過。",
+  "sourceHashNormalization": "LF"
+}

@@ -53,6 +53,23 @@ export async function patchItem(id,patch,{expected}={}){
 
 export async function loadTrash(){const db=await openDatabase();return new Promise((resolve,reject)=>{const tx=db.transaction('trash','readonly'),r=tx.objectStore('trash').getAll();tx.oncomplete=()=>{db.close();resolve(r.result);};tx.onabort=tx.onerror=()=>{db.close();reject(tx.error);};});}
 export const TRASH_LIMIT=100;
+// A selection is a snapshot: a moved-again or restored record must not be acted on silently.
+async function mutateTrashBatch(selection,action){
+ if(!Array.isArray(selection)||!selection.length||new Set(selection.map(x=>x.id)).size!==selection.length||selection.some(x=>!x.id||typeof x.deletedAt!=='string'))throw Error('請重新選取回收區衣物。');
+ const db=await openDatabase();return new Promise((resolve,reject)=>{
+  const tx=db.transaction(['items','trash'],'readwrite'),items=tx.objectStore('items'),trash=tx.objectStore('trash');let changed=[],failure;
+  const request=trash.getAll();request.onsuccess=()=>{const wardrobe=items.getAllKeys();wardrobe.onsuccess=()=>{
+   try{
+    const current=new Map(request.result.map(x=>[x.id,x])),existing=new Set(wardrobe.result);
+    for(const snapshot of selection){const row=current.get(snapshot.id);if(!row||(row.deletedAt!==snapshot.deletedAt||(row.revision||0)!==(snapshot.revision||0)))throw Error('選取衣物已在其他分頁變更，這次未處理任何衣物；請重新讀取後再選。');if(action==='restore'&&existing.has(row.id))throw Error('衣櫥已有相同識別碼，這次未復原任何衣物。');}
+    for(const snapshot of selection){const row=current.get(snapshot.id);if(action==='restore'){const {deletedAt,...item}=row;const restored={...item,revision:(item.revision||0)+1,updatedAt:new Date().toISOString()};items.add(restored);changed.push(restored);}else changed.push(row);trash.delete(row.id);}
+   }catch(error){failure=error;tx.abort();}
+  };};
+  tx.oncomplete=()=>{db.close();resolve(changed);};tx.onabort=tx.onerror=()=>{db.close();reject(failure||tx.error||Error('回收區操作未完成，請重試。'));};
+ });
+}
+export const restoreTrashBatch=selection=>mutateTrashBatch(selection,'restore');
+export const deleteTrashBatch=selection=>mutateTrashBatch(selection,'delete');
 export async function deleteTrash(id){const db=await openDatabase();return new Promise((resolve,reject)=>{const tx=db.transaction('trash','readwrite');tx.objectStore('trash').delete(id);tx.oncomplete=()=>{db.close();resolve();};tx.onabort=tx.onerror=()=>{db.close();reject(tx.error||Error('永久刪除失敗'));};});}
 export async function moveToTrash(ids){
  const db=await openDatabase();return new Promise((resolve,reject)=>{
