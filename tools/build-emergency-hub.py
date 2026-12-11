@@ -51,7 +51,7 @@ tasks[2]=('P0','63筆群組小批任務 G01–G13','group-batches/index.html','�
 tasks[3]=('P1','授權欄位與群組代號修訂證據','issues78/README.md','Issue #7的數據核對已完成，不再重做。剩三張授權文字矛盾、兩張community查核方法及14張雙群代號的對應說明待補；不能用舊52張缺額當新任務。')
 tasks[5]=('P1','規則草案裁決與拍攝欄位補證','issues78/README.md','Issue #8歷史數據核對完成。frontOpening與襯衫例外的優先序、配件不適用欄位、拍攝證據及實驗評估規則仍待裁決；v2維持現行，不啟用草案或實驗。')
 task_states[3]='13批待接手';task_states[4]='稽核已驗收・修訂待補證';task_states[6]='數據已驗收・草案待裁決'
-tasks[6]=('P1','真人鏡頭與 iOS／Android 實機驗收','device-acceptance/index.html','分領T07-IOS／T07-ANDROID，各20項（增測預覽不分析與指定鏡頭）：真人結果、比例套用、配色、參考照片、保存、鍵盤與VoiceOver／TalkBack。操作與回報模板已備妥，兩平台均未執行；自動測試不算實機通過。')
+tasks[6]=('P1','真人鏡頭與 iOS／Android 實機驗收','device-acceptance/index.html','分領T07-IOS／T07-ANDROID，各20項（增測預覽不分析、指定鏡頭與關節點顯示）：真人結果、比例套用、配色、參考照片、保存、鍵盤與VoiceOver／TalkBack。操作與回報模板已備妥，兩平台均未執行；自動測試不算實機通過。')
 task_states[7]='iOS未測・Android未測'
 task_states[5]='Issue #9回交・待驗收'
 task_states[8]='Issue #10畫面差異待核對'
@@ -65,7 +65,7 @@ task_states[5]='10筆已驗收・50筆待簽認'
 task_states[8]='7組差異已裁決'
 tasks[4]=('P0','T05：續簽50筆、原圖與保管查核','issues910/index.html','Issue #9首批10筆回交已通過135項檢查與閱圖副本核對，不重做。其餘50筆待人工簽認；60原圖仍待獨立SHA/pHash與作者同款隔離，30盲測只收保管摘要。舊匯出器單件證據遺漏已修正，原manifest與回交原檔保留。')
 task_states[9]='6組已驗收・新結果待重評'
-tasks[8]=('P2','推薦評分：24組未評、新6組待重評','issue11/index.html','Issue #11六組回交54欄已驗收，缺件欄未填維持未知。規則複測30組只換鞋由11降為0；5組低溫因同等保暖替換不足維持相同，不犧牲保暖或固定件。新結果沒有套用舊人工分數，需重評6組並續評24組；分開記錄規則、偏好與衣櫥限制。')
+tasks[8]=('P2','推薦評分：24組未評、新6組待重評','issue11/review.html','人工重評頁已備妥：先評修正後1、9、12、20、22、28六組，原版24組可切換續評。原54欄與缺件未知狀態保留；兩輪分開暫存、完整JSON匯出交回Issue #11，不自動簽認。分開記錄規則、偏好與衣櫥限制。')
 tasks[0]=('—',*tasks[0][1:])
 queue='''# 核實任務欄（2026-12-09）
 
@@ -161,7 +161,7 @@ queue+='''
 ## 新增Issues資源（2026-12-11，尚未全數驗收）
 
 - [ ] **P1 / T08** [#10](https://github.com/EricbobXD/school.clothing_ai_chose/issues/10)：保留7組原畫面差異附件與基準，操作補跑通過不等於視覺通過；新布局另做回歸。
-- [ ] **P2 / T09** [#11](https://github.com/EricbobXD/school.clothing_ai_chose/issues/11)：[六組回交54欄已驗收](issue11/index.html)，原文字及矛盾保留。剩24組未評、本批改動後6組需重評；規則輸出改善不視為人工評分通過。
+- [ ] **P2 / T09** [#11](https://github.com/EricbobXD/school.clothing_ai_chose/issues/11)：[六組回交54欄已驗收](issue11/index.html)，原文字及矛盾保留。[開啟人工重評頁](issue11/review.html)：先評新版6組，再切換原版24組；填覆核者並匯出完整JSON附回Issue #11。原評分保留，未評不算通過。
 - [ ] **P2 / T10** [#12](https://github.com/EricbobXD/school.clothing_ai_chose/issues/12)：v7檔案核對及舊指標已交，發布門檻、群組與新實驗仍待裁決；不開盲測、不切分、不跑模型。
 '''
 queue=queue.replace('Issues目前共8則','Issues目前共12則')

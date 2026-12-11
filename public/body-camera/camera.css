@@ -6,3 +6,4 @@ button,.result a,.camera-select select{min-height:44px}.choices label{display:in
 @media(max-width:740px){body[data-analysis-state="complete"] .camera-panel .stage{display:none}}
 
 .actions{flex-wrap:wrap}.actions button{min-width:130px} .camera-select{margin-bottom:12px}
+.stage canvas{pointer-events:none}.landmark-state{position:absolute;top:12px;left:12px;right:12px;width:fit-content;max-width:calc(100% - 24px);background:#17242ae8;color:#fff;padding:8px 12px;border-radius:10px;font-size:13px;line-height:1.5;pointer-events:none}.point-toggle{display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px;margin-top:8px}.point-toggle input{width:18px;height:18px;accent-color:var(--accent)}

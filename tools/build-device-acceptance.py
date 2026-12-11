@@ -9,7 +9,7 @@ def case(id,title,steps,expected,record,area):
  cases.append(dict(id=id,title=title,priority='P1',area=area,required=True,steps=steps,expected=expected,record=record))
 case('D01','測試環境與版本',[
  '使用測試裝置或測試用瀏覽器設定檔，從正式HTTPS網址開啟網站；已有資料請先備份並記下原偏好。鏡頭參考不包含在完整備份中，清除參考應留到最後。',
- '記錄頁尾網站版本（本包基準1.8.0）、手機型號、OS／瀏覽器版本、網路與螢幕方向。先以一般模式測試；私密模式需另開一份回報。',
+ '記錄頁尾網站版本（本包基準1.8.1）、手機型號、OS／瀏覽器版本、網路與螢幕方向。先以一般模式測試；私密模式需另開一份回報。',
  '在個人設定暫用體感一般、穿著不限、比例不特別指定；原設定另外記錄，以便測後恢復。'],
  '確認是在實體手機；尺寸模擬、遠端桌面或桌面瀏覽器不能算實機。記下實際版本，不假定版本等同本包基準。',
  '型號、OS、瀏覽器、網站版本、日期、一般／私密模式、網路、是否有協助者。','環境')
@@ -40,7 +40,7 @@ case('C04','完成後鏡頭停止與結果可達',[
  '完成後顯示鏡頭已關閉，系統指示應在合理延遲後消失；結果和套用操作可達。重新分析可恢復預覽，關閉後停止，不在背景繼續擷取。',
  '系統指示、結果位置、重新分析／關閉行為及是否有遮擋。','手機操作')
 case('C05','前後鏡頭、指定裝置與預覽方向',[
- '先按「開啟鏡頭預覽」核對畫面，未按開始檢查不應有比例結果。切換前／後鏡頭或指定裝置後需重新開預覽；電腦若有USB鏡頭可另測指定裝置。用遮住對應鏡頭核對實際來源，不只看選單文字。',
+ '先按「開啟鏡頭預覽」核對畫面，此時無點位或比例結果；按開始檢查等模型就緒後確認關節點跟隨人體、前後鏡頭疊圖對齊，關閉顯示再開啟，無人時不殘留舊點。切換前／後鏡頭或指定裝置後需重新開預覽；電腦若有USB鏡頭可另測指定裝置。用遮住對應鏡頭核對實際來源，不只看選單文字。',
  '觀察前鏡頭的鏡像、後鏡頭非鏡像，以及骨架是否跟隨同一人物。'],
  '切換確實生效，前鏡頭採鏡像、後鏡頭不鏡像，骨架與畫面對齊。裝置缺鏡頭或瀏覽器無法切換時列受阻，寫原因，不算通過。',
  '前／後實際鏡頭、選單、方向、骨架對齊，不能只填「選到後鏡頭」。','手機操作')
@@ -114,7 +114,7 @@ case('X01','VoiceOver／TalkBack',[
 assert len(cases)==20 and len({x['id'] for x in cases})==20
 guide='''# 真人鏡頭與 iOS／Android 實機驗收
 
-狀態：**尚未執行**。本包基準網站1.8.0，衣物模型v7；不重訓、不改權重或姿態門檻。既有桌面自動化與WASM拒判測試不能替代真人正向流程或實體手機。
+狀態：**尚未執行**。本包基準網站1.8.1，衣物模型v7；不重訓、不改權重或姿態門檻。既有桌面自動化與WASM拒判測試不能替代真人正向流程或實體手機。
 
 ## 領取與準備
 
@@ -143,7 +143,7 @@ guide+='''
 整站衣物加入、Modal焦點、備份／復原等仍見device-acceptance.md總表。此包不改動既有研究資料；遇問題先回報重現，不自行修標、調參或重訓。
 '''
 (D/'live-camera-device-acceptance.md').write_text(guide,encoding='utf-8')
-template={'schemaVersion':1,'taskId':'T07','platformTaskId':'','baselineAppVersion':'1.8.0','executionType':'real-device-human','overallStatus':'not_executed','testerAlias':'','runDateTaipei':'','device':{'physicalDeviceConfirmed':False,'platform':'','model':'','osVersion':'','browser':'','browserVersion':'','mode':'regular','network':''},'appVersionObserved':'','realPersonCameraUsed':False,'participantConsentConfirmed':False,'assistiveTechnology':{'tested':False,'name':'','version':''},'cameraAttempts':[],'results':[{'caseId':c['id'],'status':'pending','testedAt':'','actualSteps':'','observed':'','evidence':[],'issuePriority':None,'blockerOrFailureReason':'','retestResult':''} for c in cases],'review':{'maintainerVerified':False,'verifiedBy':'','verifiedAt':''},'modelRetrainingPerformed':False}
+template={'schemaVersion':1,'taskId':'T07','platformTaskId':'','baselineAppVersion':'1.8.1','executionType':'real-device-human','overallStatus':'not_executed','testerAlias':'','runDateTaipei':'','device':{'physicalDeviceConfirmed':False,'platform':'','model':'','osVersion':'','browser':'','browserVersion':'','mode':'regular','network':''},'appVersionObserved':'','realPersonCameraUsed':False,'participantConsentConfirmed':False,'assistiveTechnology':{'tested':False,'name':'','version':''},'cameraAttempts':[],'results':[{'caseId':c['id'],'status':'pending','testedAt':'','actualSteps':'','observed':'','evidence':[],'issuePriority':None,'blockerOrFailureReason':'','retestResult':''} for c in cases],'review':{'maintainerVerified':False,'verifiedBy':'','verifiedAt':''},'modelRetrainingPerformed':False}
 write=lambda p,v:p.write_text(json.dumps(v,ensure_ascii=False,indent=2),encoding='utf-8')
 write(D/'live-camera-report-template.json',template)
 report='''# T07 實機驗收回報
@@ -199,9 +199,9 @@ report+='''
 '''
 (D/'live-camera-report-template.md').write_text(report,encoding='utf-8')
 for name,src in [('README.md','live-camera-device-acceptance.md'),('report-template.md','live-camera-report-template.md'),('report-template.json','live-camera-report-template.json')]:shutil.copyfile(D/src,O/name)
-write(O/'cases.json',{'schemaVersion':1,'baselineAppVersion':'1.8.0','cases':cases})
+write(O/'cases.json',{'schemaVersion':1,'baselineAppVersion':'1.8.1','cases':cases})
 write(O/'status.json',{'status':'not_executed','physicalDevicesVerified':0,'humanCameraRunsVerified':0,'platforms':[{'taskId':'T07-IOS','priority':'P1','device':'實體iPhone','browser':'Safari','screenReader':'VoiceOver','status':'not_executed','passedCases':0,'requiredCases':20},{'taskId':'T07-ANDROID','priority':'P1','device':'實體Android手機','browser':'Chrome','screenReader':'TalkBack','status':'not_executed','passedCases':0,'requiredCases':20}],'automaticTestsAreNotDeviceAcceptance':True,'retrainingAuthorized':False})
 esc=html.escape
 cards=''.join(f'<details data-case="{c["id"]}"><summary>{esc(c["id"])} · {esc(c["title"])}</summary><ol>'+''.join(f'<li>{esc(s)}</li>' for s in c['steps'])+f'</ol><p><strong>通過條件：</strong>{esc(c["expected"])}</p><p><strong>記錄：</strong>{esc(c["record"])}</p></details>' for c in cases)
-(O/'index.html').write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>真人鏡頭與實機驗收｜衣序</title><style>body{{font:16px system-ui;max-width:1050px;margin:24px auto;padding:0 18px;background:#f5f2ec;color:#302a23}}h1{{font-size:27px}}p,li{{line-height:1.75;overflow-wrap:anywhere}}a{{color:#72502d}}.actions{{display:flex;gap:10px;flex-wrap:wrap}}.actions a{{display:inline-block;padding:10px 14px;border:1px solid #c9bcaa;border-radius:8px;background:white}}section,details{{background:white;padding:16px;border:1px solid #ddd5c8;border-radius:12px;margin:12px 0}}summary{{cursor:pointer;min-height:28px;font-weight:600}}.pending{{background:#fff0d5;color:#774400;padding:5px 10px;border-radius:6px;display:inline-block}}small{{display:block}}@media(max-width:450px){{h1{{font-size:23px}}}}</style><h1>真人鏡頭與 iOS／Android 實機驗收</h1><p class="pending">P1 · 尚未實測 · iOS 0/20、Android 0/20</p><p>基準1.8.0。文件準備完成不代表實機通過。領取一個平台任務，每裝置各交一份報告；不重訓。</p><nav class="actions"><a href="README.md">完整操作指南</a><a href="report-template.md" download>下載Markdown回報表</a><a href="report-template.json" download>下載JSON回報表</a><a href="https://ericbobxd.github.io/school.clothing_ai_chose/#profile" target="_blank" rel="noopener noreferrer">開啟個人設定 ↗</a><a href="../index.html">返回emergency</a></nav><section><h2>先領取任務</h2><p><strong>T07-IOS：</strong>實體iPhone／Safari／VoiceOver。<br><strong>T07-ANDROID：</strong>實體Android／Chrome／TalkBack。</p><p>先記版本與環境 → 權限及拒判 → 真人正向 → 套用、色群、照片、歷史 → 最後清除參考 → 直橫向、鍵盤、大字、朗讀。下方每列均須實測；不能把桌面模擬勾成通過。</p><p>回報以具體文字為主，截圖先遮蔽人像與個資，不附原始人像或衣櫥備份。未測、受阻與待判定都保留，不自行改參數。</p></section><h2>20項操作案例</h2>{cards}<section><h2>如何交回</h2><p>使用回報模板，寫批號、測試者代號、裝置、實際版本、每案時間與觀察，附回協作Issue。失敗另列預期／實際、重現及重試。維護者核對後才結案；上傳報告不會自動通過。</p><p><a href="cases.json">案例清單JSON</a> · <a href="status.json">平台待測狀態</a></p></section></html>''',encoding='utf-8')
+(O/'index.html').write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>真人鏡頭與實機驗收｜衣序</title><style>body{{font:16px system-ui;max-width:1050px;margin:24px auto;padding:0 18px;background:#f5f2ec;color:#302a23}}h1{{font-size:27px}}p,li{{line-height:1.75;overflow-wrap:anywhere}}a{{color:#72502d}}.actions{{display:flex;gap:10px;flex-wrap:wrap}}.actions a{{display:inline-block;padding:10px 14px;border:1px solid #c9bcaa;border-radius:8px;background:white}}section,details{{background:white;padding:16px;border:1px solid #ddd5c8;border-radius:12px;margin:12px 0}}summary{{cursor:pointer;min-height:28px;font-weight:600}}.pending{{background:#fff0d5;color:#774400;padding:5px 10px;border-radius:6px;display:inline-block}}small{{display:block}}@media(max-width:450px){{h1{{font-size:23px}}}}</style><h1>真人鏡頭與 iOS／Android 實機驗收</h1><p class="pending">P1 · 尚未實測 · iOS 0/20、Android 0/20</p><p>基準1.8.1。文件準備完成不代表實機通過。領取一個平台任務，每裝置各交一份報告；不重訓。</p><nav class="actions"><a href="README.md">完整操作指南</a><a href="report-template.md" download>下載Markdown回報表</a><a href="report-template.json" download>下載JSON回報表</a><a href="https://ericbobxd.github.io/school.clothing_ai_chose/#profile" target="_blank" rel="noopener noreferrer">開啟個人設定 ↗</a><a href="../index.html">返回emergency</a></nav><section><h2>先領取任務</h2><p><strong>T07-IOS：</strong>實體iPhone／Safari／VoiceOver。<br><strong>T07-ANDROID：</strong>實體Android／Chrome／TalkBack。</p><p>先記版本與環境 → 權限及拒判 → 真人正向 → 套用、色群、照片、歷史 → 最後清除參考 → 直橫向、鍵盤、大字、朗讀。下方每列均須實測；不能把桌面模擬勾成通過。</p><p>回報以具體文字為主，截圖先遮蔽人像與個資，不附原始人像或衣櫥備份。未測、受阻與待判定都保留，不自行改參數。</p></section><h2>20項操作案例</h2>{cards}<section><h2>如何交回</h2><p>使用回報模板，寫批號、測試者代號、裝置、實際版本、每案時間與觀察，附回協作Issue。失敗另列預期／實際、重現及重試。維護者核對後才結案；上傳報告不會自動通過。</p><p><a href="cases.json">案例清單JSON</a> · <a href="status.json">平台待測狀態</a></p></section></html>''',encoding='utf-8')
 print(json.dumps({'cases':len(cases),'platforms':2,'verifiedDevices':0,'cameraOpened':False,'modelExecuted':False}))

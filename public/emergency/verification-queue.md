@@ -49,5 +49,5 @@ Issues #7／#8附件已登錄SHA，27項可重現數據檢查通過、1項文字
 ## 新增Issues資源（2026-12-11，尚未全數驗收）
 
 [#10七組歷史畫面差異已逐組裁決](issues910/index.html)，已從待辦撤下。原始ZIP、expected／actual／diff與SHA保留；新版操作回歸另行執行，真人與實機仍由T07驗收。
-- [ ] **P2 / T09** [#11](https://github.com/EricbobXD/school.clothing_ai_chose/issues/11)：[六組回交54欄已驗收](issue11/index.html)，原文字及矛盾保留。剩24組未評、本批改動後6組需重評；規則輸出改善不視為人工評分通過。
+- [ ] **P2 / T09** [#11](https://github.com/EricbobXD/school.clothing_ai_chose/issues/11)：[六組回交54欄已驗收](issue11/index.html)，原文字及矛盾保留。[開啟人工重評頁](issue11/review.html)：先評新版6組，再切換原版24組；填覆核者並匯出完整JSON附回Issue #11。原評分保留，未評不算通過。
 - [ ] **P2 / T10** [#12](https://github.com/EricbobXD/school.clothing_ai_chose/issues/12)：v7檔案核對及舊指標已交，發布門檻、群組與新實驗仍待裁決；不開盲測、不切分、不跑模型。

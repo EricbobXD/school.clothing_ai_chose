@@ -1,7 +1,9 @@
-import {summarize} from './rules.mjs?v=2';
+import {summarize} from './rules.mjs?v=3';
+import {drawPose} from './overlay.mjs?v=1';
 const $=id=>document.getElementById(id),video=$('video'),overlay=$('overlay');
 const analysisAvailable=Boolean(globalThis.Worker&&globalThis.OffscreenCanvas&&globalThis.createImageBitmap&&globalThis.WebAssembly);
 let worker=null,serial=0,pending=new Map(),stream=null,running=false,previewing=false,generation=0,result=null,samples=[];
+let lastPoints=[];
 const clothing=()=>document.querySelector('input[name=clothing]:checked').value;
 function status(title,detail='',kind=''){$('status-title').textContent=title;$('status-detail').textContent=detail;$('status-box').className='status '+kind;}
 function progress(n){$('progress').value=n;$('count').textContent=`${n} / 6`;}
@@ -10,7 +12,7 @@ function release(){
  stream?.getTracks().forEach(t=>t.stop());stream=null;video.srcObject=null;
  if(worker)worker.terminate();worker=null;
  for(const item of pending.values()){clearTimeout(item.timer);item.reject(new Error('本次分析已停止。'));}pending.clear();
- overlay.getContext('2d').clearRect(0,0,overlay.width,overlay.height);
+ lastPoints=[];drawPose(overlay);$('landmark-state').textContent='點位尚未偵測';
  $('camera-state').textContent='鏡頭已關閉';$('stop').disabled=true;$('facing').disabled=false;$('device').disabled=false;$('preview').disabled=false;previewing=false;$('guide').hidden=false;
 }
 function stop(){generation++;running=false;release();samples=[];progress(0);$('start').disabled=!analysisAvailable;status('已停止','影像未保存，可重新開始。');}
@@ -29,7 +31,7 @@ async function openCamera(run){
 async function preview(){
  if(running||previewing)return;result=null;samples=[];$('result').hidden=true;progress(0);previewing=true;const run=++generation;$('preview').disabled=true;$('start').disabled=true;$('stop').disabled=false;$('facing').disabled=true;$('device').disabled=true;document.body.dataset.analysisState='preview';
  status('正在開啟鏡頭','只開預覽，不載入分析模型、不保存比例結果。');
- try{if(!await openCamera(run))return;status('鏡頭預覽中',analysisAvailable?'確認選對鏡頭，再確認衣物並按開始檢查。尚未進行比例分析。':'目前僅支援預覽；比例分析需更新瀏覽器，仍可手動選擇穿搭偏好。');}
+ try{if(!await openCamera(run))return;$('landmark-state').textContent='僅預覽：按「開始檢查」才會偵測點位';status('鏡頭預覽中',analysisAvailable?'目前不偵測點位；確認選對鏡頭與衣物，再按「開始檢查」。':'目前僅支援預覽；比例分析需更新瀏覽器，仍可手動選擇穿搭偏好。');}
  catch(error){if(run!==generation)return;release();status('無法開啟鏡頭',cameraError(error),'error');}
  finally{if(run===generation){previewing=false;$('start').disabled=!analysisAvailable;$('preview').disabled=false;$('facing').disabled=false;$('device').disabled=false;}}
 }
@@ -41,18 +43,17 @@ function call(type,extra={},transfer=[]){
  });
 }
 async function init(){
- worker=new Worker(new URL('./pose-worker.js?v=2',import.meta.url));
+ worker=new Worker(new URL('./pose-worker.js?v=3',import.meta.url));
  worker.onmessage=({data})=>{const task=pending.get(data.id);if(!task)return;pending.delete(data.id);clearTimeout(task.timer);data.error?task.reject(new Error(data.error)):task.resolve(data.result);};
  worker.onerror=()=>{for(const task of pending.values()){clearTimeout(task.timer);task.reject(new Error('瀏覽器模型無法執行，請更新瀏覽器後重試。'));}pending.clear();};
  await call('init');
 }
 function points(rows){
- overlay.width=video.videoWidth;overlay.height=video.videoHeight;const ctx=overlay.getContext('2d');if(!rows?.length)return;
- ctx.strokeStyle='#f0d3a3';ctx.lineWidth=3;
- for(const [a,b] of [[11,12],[11,23],[12,24],[23,24],[11,13],[13,15],[12,14],[14,16],[23,25],[25,27],[24,26],[26,28]]){
-  ctx.beginPath();ctx.moveTo(rows[a].x*overlay.width,rows[a].y*overlay.height);ctx.lineTo(rows[b].x*overlay.width,rows[b].y*overlay.height);ctx.stroke();
- }
+ lastPoints=Array.isArray(rows)?rows:[];overlay.width=video.videoWidth;overlay.height=video.videoHeight;
+ const count=drawPose(overlay,$('show-points').checked?lastPoints:[]);
+ $('landmark-state').textContent=!$('show-points').checked?'點位已隱藏（分析仍進行）':count?`已標示 ${count} 個關節點 · 不代表比例已通過`:'尚無可信點位，請依右側提示調整';
 }
+$('show-points').onchange=()=>{if(running)points(lastPoints);};
 function finish(data){
  result=data;running=false;release();progress(6);$('start').disabled=false;$('start').textContent='再分析一次';
  document.body.dataset.analysisState='complete';

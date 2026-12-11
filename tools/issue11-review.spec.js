@@ -1,0 +1,14 @@
+import {test,expect} from '@playwright/test';import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';
+const dir=path.resolve('public/emergency/issue11'),url=pathToFileURL(path.join(dir,'review.html')).href;
+test('Issue11重評分離兩輪、保留原54欄與24組，部分匯出及續接',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto(url);await expect(page.locator('article')).toHaveCount(6);await expect(page.locator('#count')).toContainText('0 / 6');
+ await page.locator('#reviewer').fill('自動測試，非人工簽認');const first=page.locator('article').first();await first.locator('[data-key=humanReviewed]').click();await expect(first.locator('[data-key=humanReviewed]')).not.toBeChecked();
+ for(const select of await first.locator('select').all()){const key=await select.getAttribute('data-key');await select.selectOption(key==='差異'?'無法判斷':key==='缺件判斷'?'無法判斷':key==='問題歸因'?'混合／無法判斷':'無法判斷');}
+ await first.locator('[data-key=搭配問題]').fill('僅為匯出格式測試，不代表人工核可。');await first.locator('[data-key=humanReviewed]').check();await expect(page.locator('#count')).toContainText('1 / 6');
+ const downloadPromise=page.waitForEvent('download');await page.locator('#export').click();const download=await downloadPromise,json=JSON.parse(fs.readFileSync(await download.path(),'utf8'));
+ expect(json.originalAcceptedRatings).toEqual(JSON.parse(fs.readFileSync(path.join(dir,'original-human-ratings.json'),'utf8')).humanRatings);expect(json.sourceData.original.rows).toHaveLength(30);expect(json.sourceData.revised.rows).toHaveLength(30);expect(json.summary.original.pending).toHaveLength(24);expect(json.ratings.original).toEqual({});expect(Object.keys(json.ratings.revised)).toEqual(['1']);expect(json.sourceData.revised.humanRatings).toBeNull();
+ await page.locator('#round').selectOption('original');await expect(page.locator('article')).toHaveCount(24);await expect(page.locator('#count')).toContainText('0 / 24');expect(await page.locator('article').evaluateAll(xs=>xs.map(x=>Number(x.dataset.id)))).not.toContain(1);
+ await page.reload();await expect(page.locator('#count')).toContainText('1 / 6');await page.setViewportSize({width:390,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:'.tmp/issue11-rereview-mobile.png'});
+ const wrong=structuredClone(json);wrong.sourceHashes['new-rule-results.json']='wrong';await page.locator('#import').setInputFiles({name:'wrong.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(wrong))});await expect(page.locator('#message')).toContainText('來源版本或原評分不一致');await expect(page.locator('#count')).toContainText('1 / 6');
+ page.on('dialog',d=>d.accept());await page.locator('#import').setInputFiles({name:'resume.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(json))});await expect(page.locator('#count')).toContainText('1 / 6');expect(errors).toEqual([]);
+});

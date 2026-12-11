@@ -1,4 +1,15 @@
 import {test,expect} from '@playwright/test';
+test('關節圓點與骨架對齊，預覽不假裝偵測，遮擋與無人清除舊點',async({page})=>{
+ const models=[];page.on('request',r=>{if(/\.task|\.wasm/.test(r.url()))models.push(r.url());});
+ await page.route('**/pose-worker.js*',r=>r.fulfill({contentType:'application/javascript',body:`let n=0;onmessage=({data:d})=>{if(d.type==='init'){postMessage({id:d.id,result:{ready:true}});return;}d.bitmap.close();n++;const points=Array.from({length:33},()=>({x:.5,y:.5,visibility:1,presence:1}));points[0]={x:.5,y:.12};points[11]={x:.35,y:.3};points[12]={x:.65,y:.3};points[15]={x:.15,y:.5,visibility:.1};postMessage({id:d.id,result:{status:'adjust',message:n<5?'調整站姿':'找不到人物',points:n<5?points:[]}});};`}));
+ await page.addInitScript(()=>{navigator.mediaDevices.getUserMedia=async()=>{const c=document.createElement('canvas');c.width=480;c.height=640;c.getContext('2d').fillRect(0,0,480,640);return c.captureStream(10);};});
+ await page.goto('/body-camera/index.html');await page.locator('#preview').click();await expect(page.locator('#landmark-state')).toContainText('僅預覽');expect(await page.locator('#overlay').evaluate(c=>c.getContext('2d').getImageData(0,0,c.width,c.height).data.some(x=>x!==0))).toBe(false);
+ await page.locator('input[value=close]').check();await page.locator('#start').click();await expect(page.locator('#landmark-state')).toContainText('16 個關節點');
+ expect(await page.locator('#overlay').evaluate(c=>{const ctx=c.getContext('2d');return ctx.getImageData(Math.round(.35*c.width),Math.round(.3*c.height),1,1).data[3]>0&&ctx.getImageData(Math.round(.15*c.width),Math.round(.5*c.height),1,1).data[3]===0;})).toBe(true);
+ await page.setViewportSize({width:390,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:'.tmp/camera-landmarks-mobile.png'});
+ await page.locator('#show-points').uncheck();await expect(page.locator('#landmark-state')).toContainText('已隱藏');expect(await page.locator('#overlay').evaluate(c=>c.getContext('2d').getImageData(0,0,c.width,c.height).data.some(x=>x!==0))).toBe(false);
+ await page.locator('#show-points').check();await expect(page.locator('#landmark-state')).toContainText('尚無可信點位',{timeout:10000});expect(await page.locator('#overlay').evaluate(c=>c.getContext('2d').getImageData(0,0,c.width,c.height).data.some(x=>x!==0))).toBe(false);await page.locator('#stop').click();expect(models).toEqual([]);
+});
 test('鏡頭預覽直接使用裝置、不載入模型；停止與指定USB鏡頭',async({page})=>{
  const modelRequests=[];page.on('request',r=>{if(/pose-worker|\.wasm|\.task/.test(r.url()))modelRequests.push(r.url());});
  await page.addInitScript(()=>{window.calls=[];window.tracks=[];navigator.mediaDevices.enumerateDevices=async()=>[{kind:'videoinput',deviceId:'usb-test',label:'USB test camera'}];navigator.mediaDevices.getUserMedia=async constraints=>{window.calls.push(constraints);const c=document.createElement('canvas');c.width=480;c.height=640;c.getContext('2d').fillRect(0,0,480,640);const s=c.captureStream(8);window.tracks.push(...s.getTracks());return s;};});

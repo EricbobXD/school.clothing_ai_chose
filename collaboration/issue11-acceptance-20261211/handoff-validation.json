@@ -1,0 +1,17 @@
+{
+  "appVersion": "1.8.1",
+  "scope": "human review handoff and pose overlay UI",
+  "unitTestsPassed": 211,
+  "noModelUiTestsPassed": 16,
+  "emergencyTestsPassed": 8,
+  "productionSubpathTestsPassed": 1,
+  "reviewChecks": ["original 54 fields unchanged", "six revised and 24 original pending separated", "partial export and resume", "source mismatch rejected", "mobile overflow absent"],
+  "cameraChecks": ["simulated stream and worker only", "visible joint centers align with normalized video coordinates", "low confidence point hidden", "no person clears previous points", "preview is not analysis", "device release on stop"],
+  "newHumanRatingsAccepted": 0,
+  "physicalDevicesVerified": 0,
+  "realCameraOpened": false,
+  "modelExecuted": false,
+  "splitWritten": false,
+  "modelRetrained": false,
+  "garmentModel": "v7"
+}

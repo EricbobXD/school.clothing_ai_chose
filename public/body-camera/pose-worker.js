@@ -3,7 +3,7 @@ let analyzer;
 self.onmessage=async({data})=>{
  try{
   if(data.type==='init'){
-   const {createAnalyzer}=await import('./engine.mjs?v=2');analyzer=await createAnalyzer();
+   const {createAnalyzer}=await import('./engine.mjs?v=3');analyzer=await createAnalyzer();
    self.postMessage({id:data.id,result:{ready:true}});
   }else if(data.type==='frame'){
    if(!analyzer)throw new Error('模型尚未就緒。');

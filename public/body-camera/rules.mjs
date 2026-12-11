@@ -7,7 +7,7 @@ export function assess(poses,s,{clothing='unknown',sharpness=100,brightness=128}
  if(poses.length!==1)return blocked('multiple_people','畫面中偵測到多個人，請只留一人。');
  const p=poses[0],required=[0,11,12,13,14,15,16,23,24,25,26,27,28,29,30,31,32];
  if(!Array.isArray(p)||p.length!==33||p.some(r=>!r||!Number.isFinite(r.screen_x)||!Number.isFinite(r.y))||required.some(i=>['x','screen_x','y','z','visibility','presence'].some(k=>!Number.isFinite(p[i]?.[k]))||['visibility','presence'].some(k=>p[i][k]<0||p[i][k]>1)))return blocked('invalid_pose','姿態資料不完整，請重新站定位。');
- const overlay=p.map(r=>({x:r.screen_x,y:r.y}));
+ const overlay=p.map(r=>({x:r.screen_x,y:r.y,visibility:r.visibility,presence:r.presence}));
  if(required.some(i=>p[i].screen_x<0||p[i].screen_x>1||p[i].y<0||p[i].y>1))return blocked('cropped','關鍵部位超出畫面，請讓全身完整入鏡。',overlay);
  if(required.some(i=>Math.min(p[i].visibility,p[i].presence)<.65))return blocked('occluded','頭部、手腳或關節被遮住。請讓全身清楚入鏡。',overlay);
  if(!s||['left','right','top','bottom','upper','hip'].some(k=>!Number.isFinite(s[k]))||s.left>=s.right||s.top>=s.bottom)return blocked('silhouette_missing','輪廓不清楚，請換成與衣物有對比的背景。',overlay);

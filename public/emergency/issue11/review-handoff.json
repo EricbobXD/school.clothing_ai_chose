@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "task": "T09-issue11-review",
+  "sourceHashes": {
+    "original-results.json": "a73dd889c2e55ee9f1ed0d76819fa36ccaf2a12135988626b2ac55e02670e49b",
+    "original-human-ratings.json": "198d8d53556ca6cd707f2f0aa7a2b114f953878d8255e51874f08297c464d728",
+    "new-rule-results.json": "48b609b2f99328477fd8d4eed20d21d1da7858877ee6ef8ec3ddca15eb1f071d"
+  },
+  "revisedSix": [
+    1,
+    9,
+    12,
+    20,
+    22,
+    28
+  ],
+  "originalUnrated": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    30
+  ],
+  "humanReviewComplete": false,
+  "modelExecuted": false,
+  "splitWritten": false,
+  "steps": [
+    "先填覆核者，重評新版6組，不能沿用原分數",
+    "可分批交件；未完成維持待評，匯出完整JSON",
+    "原版24組另分頁續評，與新版評分分開保存",
+    "缺件、規則與個人偏好分開描述；無實照無法判斷可明選",
+    "將T09-issue11-human-review.json附回Issue #11，由維護者驗收，不自動匯入"
+  ]
+}
