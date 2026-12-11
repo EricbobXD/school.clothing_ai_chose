@@ -1,6 +1,7 @@
-import {summarize} from './rules.mjs';
+import {summarize} from './rules.mjs?v=2';
 const $=id=>document.getElementById(id),video=$('video'),overlay=$('overlay');
-let worker=null,serial=0,pending=new Map(),stream=null,running=false,generation=0,result=null,samples=[];
+const analysisAvailable=Boolean(globalThis.Worker&&globalThis.OffscreenCanvas&&globalThis.createImageBitmap&&globalThis.WebAssembly);
+let worker=null,serial=0,pending=new Map(),stream=null,running=false,previewing=false,generation=0,result=null,samples=[];
 const clothing=()=>document.querySelector('input[name=clothing]:checked').value;
 function status(title,detail='',kind=''){$('status-title').textContent=title;$('status-detail').textContent=detail;$('status-box').className='status '+kind;}
 function progress(n){$('progress').value=n;$('count').textContent=`${n} / 6`;}
@@ -10,9 +11,28 @@ function release(){
  if(worker)worker.terminate();worker=null;
  for(const item of pending.values()){clearTimeout(item.timer);item.reject(new Error('本次分析已停止。'));}pending.clear();
  overlay.getContext('2d').clearRect(0,0,overlay.width,overlay.height);
- $('camera-state').textContent='鏡頭已關閉';$('stop').disabled=true;$('facing').disabled=false;
+ $('camera-state').textContent='鏡頭已關閉';$('stop').disabled=true;$('facing').disabled=false;$('device').disabled=false;$('preview').disabled=false;previewing=false;$('guide').hidden=false;
 }
-function stop(){generation++;running=false;release();samples=[];progress(0);$('start').disabled=false;status('已停止','影像未保存，可重新開始。');}
+function stop(){generation++;running=false;release();samples=[];progress(0);$('start').disabled=!analysisAvailable;status('已停止','影像未保存，可重新開始。');}
+function cameraError(error){return error.name==='NotAllowedError'?'鏡頭權限被拒絕，請在網站權限允許後重試。':error.name==='NotFoundError'?'找不到鏡頭，請確認電腦或手機鏡頭可用。':error.name==='NotReadableError'?'鏡頭可能被其他程式占用，請關閉其他視訊程式後重試。':error.name==='OverconstrainedError'?'指定鏡頭無法使用，請改選自動或另一個鏡頭。':error.message;}
+async function openCamera(run){
+ if(stream?.getVideoTracks().some(t=>t.readyState==='live'))return true;
+ const device=$('device').value;
+ const next=await navigator.mediaDevices.getUserMedia({video:{...(device?{deviceId:{exact:device}}:{facingMode:{ideal:$('facing').value}}),width:{ideal:720},height:{ideal:960}},audio:false});
+ if(run!==generation){next.getTracks().forEach(t=>t.stop());return false;}
+ stream=next;video.srcObject=stream;await video.play();if(run!==generation)return false;
+ document.querySelector('.stage').dataset.facing=stream.getVideoTracks()[0]?.getSettings?.().facingMode||$('facing').value;
+ $('guide').hidden=true;$('camera-state').textContent='鏡頭已開啟 · 僅在本機處理';
+ try{const devices=(await navigator.mediaDevices.enumerateDevices()).filter(x=>x.kind==='videoinput');const selected=$('device').value;$('device').replaceChildren(new Option('自動（依鏡頭方向）',''),...devices.map((x,i)=>new Option(x.label||`鏡頭 ${i+1}`,x.deviceId)));$('device').value=selected;}catch{ /* Facing mode remains usable if enumeration is unavailable. */ }
+ return run===generation&&Boolean(stream?.getVideoTracks().some(t=>t.readyState==='live'));
+}
+async function preview(){
+ if(running||previewing)return;result=null;samples=[];$('result').hidden=true;progress(0);previewing=true;const run=++generation;$('preview').disabled=true;$('start').disabled=true;$('stop').disabled=false;$('facing').disabled=true;$('device').disabled=true;document.body.dataset.analysisState='preview';
+ status('正在開啟鏡頭','只開預覽，不載入分析模型、不保存比例結果。');
+ try{if(!await openCamera(run))return;status('鏡頭預覽中',analysisAvailable?'確認選對鏡頭，再確認衣物並按開始檢查。尚未進行比例分析。':'目前僅支援預覽；比例分析需更新瀏覽器，仍可手動選擇穿搭偏好。');}
+ catch(error){if(run!==generation)return;release();status('無法開啟鏡頭',cameraError(error),'error');}
+ finally{if(run===generation){previewing=false;$('start').disabled=!analysisAvailable;$('preview').disabled=false;$('facing').disabled=false;$('device').disabled=false;}}
+}
 function call(type,extra={},transfer=[]){
  const id=++serial;
  return new Promise((resolve,reject)=>{
@@ -21,7 +41,7 @@ function call(type,extra={},transfer=[]){
  });
 }
 async function init(){
- worker=new Worker(new URL('./pose-worker.js',import.meta.url));
+ worker=new Worker(new URL('./pose-worker.js?v=2',import.meta.url));
  worker.onmessage=({data})=>{const task=pending.get(data.id);if(!task)return;pending.delete(data.id);clearTimeout(task.timer);data.error?task.reject(new Error(data.error)):task.resolve(data.result);};
  worker.onerror=()=>{for(const task of pending.values()){clearTimeout(task.timer);task.reject(new Error('瀏覽器模型無法執行，請更新瀏覽器後重試。'));}pending.clear();};
  await call('init');
@@ -62,23 +82,21 @@ async function frame(run){
 async function start(){
  if(running)return;
  if(clothing()!=='close'){status('請先確認衣物輪廓','請換成可看清輪廓的合身衣褲；寬鬆或不確定時暫不分析。','error');return;}
- const run=++generation;running=true;result=null;samples=[];$('result').hidden=true;progress(0);$('start').disabled=true;$('stop').disabled=false;$('facing').disabled=true;
+ const run=++generation;running=true;result=null;samples=[];$('result').hidden=true;progress(0);$('start').disabled=true;$('preview').disabled=true;$('stop').disabled=false;$('facing').disabled=true;$('device').disabled=true;
  document.body.dataset.analysisState='running';
  status('正在載入瀏覽器模型','首次約需下載 17 MB，依網路與裝置可能等待一段時間；不用安裝環境。');
  try{
   await init();if(!running||run!==generation)return;
   status('正在開啟鏡頭','允許後，請退至全身完整入鏡。');
-  const next=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:$('facing').value},width:{ideal:720},height:{ideal:960}},audio:false});
-  if(!running||run!==generation){next.getTracks().forEach(t=>t.stop());return;}
-  stream=next;video.srcObject=stream;await video.play();if(!running||run!==generation)return;
-  document.querySelector('.stage').dataset.facing=$('facing').value;
+  if(!await openCamera(run)||!running||run!==generation)return;
   $('guide').hidden=true;$('camera-state').textContent='僅在此瀏覽器處理';frame(run);
  }catch(error){
   if(run!==generation)return;running=false;release();$('start').disabled=false;
-  status('無法開始分析',error.name==='NotAllowedError'?'鏡頭權限被拒絕。請在網址列允許，再按開始。':error.name==='NotFoundError'?'找不到鏡頭，請確認裝置。':error.message,'error');
+  status('無法開始分析',cameraError(error),'error');
  }
 }
-$('start').onclick=start;$('stop').onclick=stop;$('again').onclick=start;
+$('start').onclick=start;$('preview').onclick=preview;$('stop').onclick=stop;$('again').onclick=start;
+$('facing').onchange=()=>{if(stream||running||previewing)stop();$('device').value='';};$('device').onchange=()=>{if(stream||running||previewing)stop();};
   $('apply-style').onclick=()=>{
    if(!result||result.status!=='complete'||clothing()!=='close')return;
    const ratio=result.metrics.outlineRatio,axis=result.metrics.legTorsoRatio;
@@ -92,7 +110,7 @@ $('download').onclick=()=>{
  const blob=new Blob([JSON.stringify({...result,createdAt:new Date().toISOString(),clothingSelfConfirmed:true},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='yixu-proportion-advice.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 };
 addEventListener('pagehide',()=>{generation++;running=false;release();});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&running)stop();});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&(running||stream||previewing))stop();});
 if(!isSecureContext||!navigator.mediaDevices?.getUserMedia){status('需要安全連線與鏡頭支援','請以最新版瀏覽器開啟 HTTPS 網站；內網 HTTP 無法請求鏡頭。','error');}
-else if(!globalThis.Worker||!globalThis.OffscreenCanvas||!globalThis.createImageBitmap||!globalThis.WebAssembly){status('瀏覽器功能不足','請更新 Chrome、Edge 或 Safari 後重試，仍可手動選擇比例偏好。','error');}
-else {$('start').disabled=false;status('準備好了','確認衣物狀態後按開始，才會載入模型及請求鏡頭。');}
+else if(!analysisAvailable){$('preview').disabled=false;status('此瀏覽器僅支援預覽','可開啟鏡頭預覽；比例分析需更新 Chrome、Edge 或 Safari，仍可手動選擇穿搭偏好。','error');}
+else {$('start').disabled=false;$('preview').disabled=false;status('準備好了','可先開啟電腦／手機鏡頭預覽；確認衣物後按開始檢查才載入模型。');}

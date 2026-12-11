@@ -15,7 +15,7 @@ test('公開緊急協作區只列八項待辦並以文字及顏色標註優先�
  const hrefs=await page.locator('article a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')));
  for(const href of hrefs){if(href.startsWith('https:'))expect(href).toMatch(/^https:\/\/github\.com\/EricbobXD\/school\.clothing_ai_chose\/issues\/\d+$/);else expect(fs.existsSync(path.resolve('public/emergency',href))).toBe(true);}
  await expect(page.locator('article[data-task="T05"]')).toContainText('Issue #9');
- await expect(page.locator('article[data-task="T09"]')).toContainText('24組待評');
+ await expect(page.locator('article[data-task="T09"]')).toContainText('24組未評');
  await page.goto(pathToFileURL(path.resolve('public/emergency/review-11/review-11.html')).href);
  await expect(page.locator('main article')).toHaveCount(11);
  expect(await page.locator('main img').evaluateAll(async xs=>(await Promise.all(xs.map(async x=>{x.loading='eager';try{await x.decode();return false}catch{return true}}))).some(Boolean))).toBe(false);
@@ -122,4 +122,12 @@ test('Issues9/10驗收修正單件主體證據匯出，不自動簽認其他照�
  await page.goto(pathToFileURL(path.join(base,'review.html')).href);const card=page.locator('main article').first();await card.locator('input[type=checkbox]').check();
  const next=page.waitForEvent('download');await page.locator('#export').click();const data=JSON.parse(fs.readFileSync(await(await next).path(),'utf8'));
  expect(data.decisions[0].targetEvidence).toEqual(manifest.items[0].targetEvidence);expect(data.decisions.filter(x=>x.humanReviewed)).toHaveLength(1);expect(data.decisions).toHaveLength(60);
+});
+
+test('Issue11驗收保留6組原始評分、24組未評，新結果不冒用舊評分',async({page})=>{
+ const base=path.resolve('public/emergency/issue11'),receipt=JSON.parse(fs.readFileSync(path.join(base,'receipt.json'),'utf8')),original=JSON.parse(fs.readFileSync(path.join(base,'original-results.json'),'utf8')),human=JSON.parse(fs.readFileSync(path.join(base,'original-human-ratings.json'),'utf8')),next=JSON.parse(fs.readFileSync(path.join(base,'new-rule-results.json'),'utf8'));
+ const {humanRatings,...rest}=human,{humanRatings:unused,...before}=original;expect(rest).toEqual(before);
+ expect(receipt.acceptedCaseIds).toEqual([1,9,12,20,22,28]);expect(receipt.requiredFieldsVerified).toBe(54);expect(receipt.unratedCases).toBe(24);expect(receipt.shortageAnswersUnknown).toBe(6);expect(receipt.modelExecuted).toBe(false);expect(receipt.splitWritten).toBe(false);
+ expect(next.humanRatings).toBeNull();expect(next.rows).toHaveLength(30);expect(next.rows.every(x=>x.newHumanRating===null)).toBe(true);expect(receipt.comparison.afterShoeOnlyCases).toHaveLength(0);expect(receipt.comparison.afterIdenticalCases).toEqual([11,12,13,14,15]);
+ await page.goto(pathToFileURL(path.join(base,'index.html')).href);await expect(page.getByRole('heading',{name:/情境 \d/})).toHaveCount(6);await page.setViewportSize({width:390,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });

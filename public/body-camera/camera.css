@@ -4,3 +4,5 @@
 
 button,.result a,.camera-select select{min-height:44px}.choices label{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:740px){body[data-analysis-state="complete"] .camera-panel .stage{display:none}}
+
+.actions{flex-wrap:wrap}.actions button{min-width:130px} .camera-select{margin-bottom:12px}

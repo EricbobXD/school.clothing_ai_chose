@@ -4,11 +4,12 @@
 
 1. 到「個人設定 → 鏡頭比例參考」，或[直接開啟工具](https://ericbobxd.github.io/school.clothing_ai_chose/body-camera/index.html)。不需安裝Python或其他環境。
 2. 穿可看清輪廓的合身衣褲，選擇衣物狀態；寬鬆／長裙或不確定時先不分析，不必脫衣。
-3. 按開始，瀏覽器才下載約17 MB的模型及WASM，接著請求鏡頭。首次等待依網路與裝置而異，失敗可重試。
-4. 正面站直、頭頂與鞋底完整入鏡，鏡頭約腰高並保持水平，手臂稍離身體。無人、多人、遮擋、模糊或輪廓疑慮會提示調整。
-5. 六張連續穩定畫面後提供粗略穿法並關閉鏡頭，可自行下載文字JSON。關頁、切到背景或按關閉也會停止鏡頭與背景Worker。
+3. 可先按「開啟鏡頭預覽」，直接使用電腦內建／USB鏡頭或手機前後鏡頭；此時不下載模型、不分析或保存比例。允許權限後可用「指定裝置」選鏡頭，切換時停止舊串流，再按預覽。
+4. 確認衣物狀態後按「開始檢查」，才下載約17 MB模型及WASM；已有預覽會沿用串流，不重複請求權限。首次等待依網路而異，失敗可重試。
+5. 正面站直、頭頂與鞋底完整入鏡，鏡頭約腰高並保持水平，手臂稍離身體。無人、多人、遮擋、模糊或輪廓疑慮會提示調整。
+6. 六張連續穩定畫面後提供粗略穿法並關閉鏡頭，可自行下載文字JSON。關頁、切到背景或按關閉也會停止鏡頭與背景Worker。
 
-請用支援鏡頭、WebAssembly、Worker、OffscreenCanvas及ImageBitmap的新版瀏覽器。使用HTTPS或localhost；手機開內網HTTP網址通常不能請求鏡頭。舊裝置或不支援的瀏覽器仍可手動選偏好，不會假裝分析成功。真實iOS／Android相容性尚待實機驗收。
+分析需支援鏡頭、WebAssembly、Worker、OffscreenCanvas及ImageBitmap的新版瀏覽器；缺少分析功能但可存取鏡頭時，仍可使用預覽。使用HTTPS或localhost；手機開內網HTTP網址通常不能請求鏡頭。舊裝置或不支援的瀏覽器仍可手動選偏好，不會假裝分析成功。真實iOS／Android相容性尚待實機驗收。
 
 ## 資料與能力範圍
 
@@ -44,3 +45,9 @@ npx playwright test e2e/body-camera.spec.js
 ```
 
 衣物分類仍使用v7，沒有因加入姿態模型而更換衣物分類權重。
+
+## 本批模型選擇與判定補強
+
+目前使用BlazePose系列的MediaPipe Pose Landmarker Lite，並未換權重或加入TensorFlow.js第二套執行環境。先驗證裝置存取、資料完整性與拒判規則，不能用更換框架代替真人準確度評估。非有限品質數值、缺少關鍵點、反向遮罩範圍與不完整穩定樣本會拒判；原有可信度、站位、光線與輪廓門檻未調低。
+
+[官方模型說明](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker) · [瀏覽器鏡頭權限](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia)。真人與iOS/Android仍依T07實機驗收，不能以模擬串流通過代替。

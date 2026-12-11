@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "taskId": "T07",
   "platformTaskId": "",
-  "baselineAppVersion": "1.6.1",
+  "baselineAppVersion": "1.8.0",
   "executionType": "real-device-human",
   "overallStatus": "not_executed",
   "testerAlias": "",

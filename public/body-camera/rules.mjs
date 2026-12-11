@@ -1,17 +1,19 @@
 // Experimental visible-outline rules; matches the optional Python reference.
-export const VERSION='body-camera-browser-1';
+export const VERSION='body-camera-browser-2';
 const blocked=(code,message,points=[])=>({status:'adjust',code,message,points,version:VERSION});
 export function assess(poses,s,{clothing='unknown',sharpness=100,brightness=128}={}){
+ if(!Array.isArray(poses))return blocked('invalid_pose','姿態資料不完整，請重新開始分析。');
  if(!poses.length)return blocked('no_person','找不到完整人物。請後退，讓頭頂與鞋底都進入畫面。');
  if(poses.length!==1)return blocked('multiple_people','畫面中偵測到多個人，請只留一人。');
  const p=poses[0],required=[0,11,12,13,14,15,16,23,24,25,26,27,28,29,30,31,32];
- if(p.length!==33||required.some(i=>['x','y','z','visibility','presence'].some(k=>!Number.isFinite(p[i][k]))))return blocked('invalid_pose','姿態資料不完整，請重新站定位。');
+ if(!Array.isArray(p)||p.length!==33||p.some(r=>!r||!Number.isFinite(r.screen_x)||!Number.isFinite(r.y))||required.some(i=>['x','screen_x','y','z','visibility','presence'].some(k=>!Number.isFinite(p[i]?.[k]))||['visibility','presence'].some(k=>p[i][k]<0||p[i][k]>1)))return blocked('invalid_pose','姿態資料不完整，請重新站定位。');
  const overlay=p.map(r=>({x:r.screen_x,y:r.y}));
+ if(required.some(i=>p[i].screen_x<0||p[i].screen_x>1||p[i].y<0||p[i].y>1))return blocked('cropped','關鍵部位超出畫面，請讓全身完整入鏡。',overlay);
  if(required.some(i=>Math.min(p[i].visibility,p[i].presence)<.65))return blocked('occluded','頭部、手腳或關節被遮住。請讓全身清楚入鏡。',overlay);
- if(!s||['left','right','top','bottom','upper','hip'].some(k=>!Number.isFinite(s[k])))return blocked('silhouette_missing','輪廓不清楚，請換成與衣物有對比的背景。',overlay);
+ if(!s||['left','right','top','bottom','upper','hip'].some(k=>!Number.isFinite(s[k]))||s.left>=s.right||s.top>=s.bottom)return blocked('silhouette_missing','輪廓不清楚，請換成與衣物有對比的背景。',overlay);
  if(s.top<.025||s.bottom>.975||s.left<.025||s.right>.975)return blocked('cropped','人物貼近畫面邊緣，可能被截斷；請後退並置中。',overlay);
  if(s.bottom-s.top<.53||s.bottom-s.top>.94)return blocked('distance','請調整距離，讓全身約佔畫面高度的六至九成。',overlay);
- if(brightness<40||brightness>225||sharpness<18)return blocked('image_quality','畫面太暗、過曝或模糊。請補光、擦拭鏡頭並保持不動。',overlay);
+ if(!Number.isFinite(brightness)||!Number.isFinite(sharpness)||brightness<40||brightness>225||sharpness<18)return blocked('image_quality','畫面太暗、過曝或模糊。請補光、擦拭鏡頭並保持不動。',overlay);
  const shoulder=Math.hypot(p[11].x-p[12].x,p[11].y-p[12].y),hips=Math.hypot(p[23].x-p[24].x,p[23].y-p[24].y);
  const sy=(p[11].y+p[12].y)/2,hy=(p[23].y+p[24].y)/2,torso=hy-sy,leg=(p[27].y+p[28].y)/2-hy;
  if(shoulder<=0||hips<=0||torso<=0||leg<=0)return blocked('posture','請站直並正面朝向鏡頭。',overlay);
@@ -31,7 +33,7 @@ export function assess(poses,s,{clothing='unknown',sharpness=100,brightness=128}
 }
 const median=a=>{const s=[...a].sort((x,y)=>x-y),n=s.length;return (s[Math.floor((n-1)/2)]+s[Math.floor(n/2)])/2;};
 export function summarize(samples){
- if(samples.length<6||samples.some(s=>s.status!=='sample'))return blocked('insufficient','請保持姿態，重新收集連續畫面。');
+ if(!Array.isArray(samples)||samples.length<6||samples.some(s=>s?.status!=='sample'||!s.metrics||!Number.isFinite(s.metrics.outlineRatio)||!Number.isFinite(s.metrics.legTorsoRatio)))return blocked('insufficient','請保持姿態，重新收集連續畫面。');
  const ratios=samples.map(s=>s.metrics.outlineRatio),axes=samples.map(s=>s.metrics.legTorsoRatio);
  if([...ratios,...axes].some(x=>!Number.isFinite(x))||Math.max(...ratios)-Math.min(...ratios)>.12||Math.max(...axes)-Math.min(...axes)>.2)return blocked('unstable','輪廓仍在變動，請保持不動並確認衣物沒有飄動。');
  const ratio=median(ratios),axis=median(axes);let title,suggestedPreference='自然',tips;

@@ -1,4 +1,4 @@
-import {assess} from './rules.mjs';
+import {assess} from './rules.mjs?v=2';
 export async function createAnalyzer(){
  const {FilesetResolver,PoseLandmarker}=await import('./vendor/vision_bundle.mjs');
  const response=await fetch(new URL('./models/pose_landmarker_lite.task',import.meta.url));

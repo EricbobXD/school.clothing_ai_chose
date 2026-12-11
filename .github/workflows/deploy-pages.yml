@@ -68,7 +68,7 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Verify static emergency without model execution
         if: needs.scope.outputs.emergency_only == 'true' || needs.scope.outputs.no_model == 'true'
-        run: npx playwright test --config tools/blind-review-check.config.js tools/suitability-review.spec.js tools/group-batch-review.spec.js -g '公開緊急協作區|群組小批|實機驗收包|Issues9/10驗收'
+        run: npx playwright test --config tools/blind-review-check.config.js tools/suitability-review.spec.js tools/group-batch-review.spec.js -g '公開緊急協作區|群組小批|實機驗收包|Issues9/10驗收|Issue11驗收'
       - name: Verify UI using camera and classifier test doubles only
         if: needs.scope.outputs.no_model == 'true'
         run: npm run test:ui:no-model

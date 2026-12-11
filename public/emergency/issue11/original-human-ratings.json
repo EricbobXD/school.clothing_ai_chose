@@ -1,0 +1,1464 @@
+{
+  "task": "T09",
+  "commit": "19b8e0343338c9fe92aca75b00a466e0bf5e9063",
+  "synthetic": true,
+  "recognition": "not tested",
+  "pin": "4",
+  "checks": 60,
+  "closet": [
+    {
+      "id": "0",
+      "name": "白T恤",
+      "subtype": "T恤",
+      "category": "上衣",
+      "color": "#f9f7ef",
+      "thickness": "輕薄",
+      "fit": "自然",
+      "reviewed": true
+    },
+    {
+      "id": "1",
+      "name": "藍襯衫",
+      "subtype": "襯衫",
+      "category": "上衣",
+      "color": "#42648c",
+      "thickness": "適中",
+      "fit": "寬鬆",
+      "reviewed": true
+    },
+    {
+      "id": "2",
+      "name": "酒紅針織衫",
+      "subtype": "針織衫",
+      "category": "上衣",
+      "color": "#88394a",
+      "thickness": "保暖",
+      "fit": "合身",
+      "reviewed": true
+    },
+    {
+      "id": "3",
+      "name": "黑T恤",
+      "subtype": "T恤",
+      "category": "上衣",
+      "color": "#26292f",
+      "thickness": "輕薄",
+      "fit": "寬鬆",
+      "reviewed": true
+    },
+    {
+      "id": "4",
+      "name": "深灰長褲",
+      "subtype": "長褲",
+      "category": "下身",
+      "color": "#393e48",
+      "thickness": "適中",
+      "fit": "自然",
+      "reviewed": true
+    },
+    {
+      "id": "5",
+      "name": "米短褲",
+      "subtype": "短褲",
+      "category": "下身",
+      "color": "#d8c4a0",
+      "thickness": "輕薄",
+      "fit": "寬鬆",
+      "reviewed": true
+    },
+    {
+      "id": "6",
+      "name": "牛仔藍長褲",
+      "subtype": "長褲",
+      "category": "下身",
+      "color": "#405c78",
+      "thickness": "保暖",
+      "fit": "寬鬆",
+      "reviewed": true
+    },
+    {
+      "id": "7",
+      "name": "橄欖綠風衣",
+      "subtype": "風衣",
+      "category": "外套",
+      "color": "#677456",
+      "thickness": "適中",
+      "fit": "寬鬆",
+      "reviewed": true
+    },
+    {
+      "id": "8",
+      "name": "深藍羽絨／鋪棉",
+      "subtype": "羽絨／鋪棉",
+      "category": "外套",
+      "color": "#24304a",
+      "thickness": "保暖",
+      "fit": "自然",
+      "reviewed": true
+    },
+    {
+      "id": "9",
+      "name": "白休閒鞋",
+      "subtype": "休閒鞋",
+      "category": "鞋子",
+      "color": "#f8f6f0",
+      "thickness": "適中",
+      "fit": "自然",
+      "reviewed": true
+    },
+    {
+      "id": "10",
+      "name": "黑皮鞋",
+      "subtype": "皮鞋",
+      "category": "鞋子",
+      "color": "#272227",
+      "thickness": "適中",
+      "fit": "自然",
+      "reviewed": true
+    }
+  ],
+  "rows": [
+    {
+      "id": 1,
+      "d": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "10"
+      ]
+    },
+    {
+      "id": 2,
+      "d": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、白休閒鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": 3,
+      "d": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "10"
+      ]
+    },
+    {
+      "id": 4,
+      "d": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "10"
+      ]
+    },
+    {
+      "id": 5,
+      "d": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3"
+      ]
+    },
+    {
+      "id": 6,
+      "d": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "10"
+      ]
+    },
+    {
+      "id": 7,
+      "d": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、白休閒鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "9"
+      ]
+    },
+    {
+      "id": 8,
+      "d": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "10"
+      ]
+    },
+    {
+      "id": 9,
+      "d": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "10"
+      ]
+    },
+    {
+      "id": 10,
+      "d": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3"
+      ]
+    },
+    {
+      "id": 11,
+      "d": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 藍襯衫；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "1"
+      ]
+    },
+    {
+      "id": 12,
+      "d": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "10"
+      ]
+    },
+    {
+      "id": 13,
+      "d": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 藍襯衫；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "1"
+      ]
+    },
+    {
+      "id": 14,
+      "d": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 藍襯衫；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "1"
+      ]
+    },
+    {
+      "id": 15,
+      "d": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 藍襯衫；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "1"
+      ]
+    },
+    {
+      "id": 16,
+      "d": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "7",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。"
+          ]
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "7",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。",
+            "與提案一相比，更換 黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "10"
+      ]
+    },
+    {
+      "id": 17,
+      "d": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "7",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。"
+          ]
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "7",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。",
+            "與提案一相比，更換 白休閒鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "9"
+      ]
+    },
+    {
+      "id": 18,
+      "d": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "7",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。"
+          ]
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "7",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。",
+            "與提案一相比，更換 黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "10"
+      ]
+    },
+    {
+      "id": 19,
+      "d": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "7",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。"
+          ]
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "7",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。",
+            "與提案一相比，更換 黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "10"
+      ]
+    },
+    {
+      "id": 20,
+      "d": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "7",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。"
+          ]
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "7",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。",
+            "與提案一相比，更換 黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "10"
+      ]
+    },
+    {
+      "id": 21,
+      "d": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、橄欖綠風衣、黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "7",
+        "10"
+      ]
+    },
+    {
+      "id": 22,
+      "d": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "8",
+            "10"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、橄欖綠風衣、白休閒鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "7",
+        "9"
+      ]
+    },
+    {
+      "id": 23,
+      "d": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、橄欖綠風衣、黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "7",
+        "10"
+      ]
+    },
+    {
+      "id": 24,
+      "d": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、橄欖綠風衣、黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "7",
+        "10"
+      ]
+    },
+    {
+      "id": 25,
+      "d": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "8",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑T恤、橄欖綠風衣；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "3",
+        "7"
+      ]
+    },
+    {
+      "id": 26,
+      "d": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "10"
+      ]
+    },
+    {
+      "id": 27,
+      "d": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "10"
+      ]
+    },
+    {
+      "id": 28,
+      "d": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "10"
+      ]
+    },
+    {
+      "id": 29,
+      "d": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "10"
+      ]
+    },
+    {
+      "id": 30,
+      "d": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "pair": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "9"
+          ],
+          "missing": [],
+          "warnings": []
+        },
+        {
+          "ids": [
+            "1",
+            "4",
+            "10"
+          ],
+          "missing": [],
+          "warnings": [
+            "與提案一相比，更換 黑皮鞋；保留指定單品與較合適的衣物。"
+          ]
+        }
+      ],
+      "changed": [
+        "10"
+      ]
+    }
+  ],
+  "humanRatings": {
+    "1": {
+      "0場合": "合適",
+      "0配色": "合適",
+      "0厚薄": "合適",
+      "0輪廓": "合適",
+      "1場合": "不合適",
+      "1配色": "合適",
+      "1厚薄": "無法判斷",
+      "1輪廓": "無法判斷",
+      "差異": "明顯",
+      "搭配不合理": "黑皮鞋不會日常穿 主要是大場合 舞會或婚禮",
+      "衣櫥缺件": null
+    },
+    "9": {
+      "0場合": "合適",
+      "0配色": "合適",
+      "0厚薄": "合適",
+      "0輪廓": "合適",
+      "1場合": "合適",
+      "1配色": "合適",
+      "1厚薄": "無法判斷",
+      "1輪廓": "無法判斷",
+      "差異": "明顯",
+      "搭配不合理": "黑皮鞋在一般約會場合還是太突兀了 自然點比較好",
+      "衣櫥缺件": null
+    },
+    "12": {
+      "0場合": "合適",
+      "0配色": "合適",
+      "0厚薄": "合適",
+      "0輪廓": "合適",
+      "1場合": "合適",
+      "1配色": "合適",
+      "1厚薄": "合適",
+      "1輪廓": "合適",
+      "差異": "幾乎相同",
+      "搭配不合理": "酒紅色針織衫要看上班的地點 一般戶外活動通勤可以 但如果上班場合偏正式 顏色要換比較好 ",
+      "衣櫥缺件": null
+    },
+    "20": {
+      "0場合": "合適",
+      "0配色": "不合適",
+      "0厚薄": "合適",
+      "0輪廓": "合適",
+      "1場合": "合適",
+      "1配色": "不合適",
+      "1厚薄": "合適",
+      "1輪廓": "合適",
+      "差異": "幾乎相同",
+      "搭配不合理": "下雨天怎麼會穿皮鞋 還有這顏色搭配較特別不一定每個人都喜歡",
+      "衣櫥缺件": null
+    },
+    "22": {
+      "0場合": "合適",
+      "0配色": "合適",
+      "0厚薄": "合適",
+      "0輪廓": "合適",
+      "1場合": "合適",
+      "1配色": "合適",
+      "1厚薄": "合適",
+      "1輪廓": "合適",
+      "差異": "明顯",
+      "搭配不合理": "這搭配不錯",
+      "衣櫥缺件": null
+    },
+    "28": {
+      "0場合": "合適",
+      "0配色": "合適",
+      "0厚薄": "合適",
+      "0輪廓": "合適",
+      "1場合": "合適",
+      "1配色": "合適",
+      "1厚薄": "合適",
+      "1輪廓": "合適",
+      "差異": "幾乎相同",
+      "搭配不合理": "主要還是皮鞋問題 ",
+      "衣櫥缺件": null
+    }
+  }
+}

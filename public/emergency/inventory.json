@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 5758,
-    "sha256": "ae6196ee00bb050006f800a0f85275f8ece905fee3dd2f60b08f3378cfd1a2b2"
+    "bytes": 5869,
+    "sha256": "b5fd4e944598f186b2cac408f0b4b11fad44abc0f4c327f8535e37cbb34a7b8c"
   },
   {
     "path": "questions.html",
@@ -16,38 +16,38 @@
   },
   {
     "path": "README.md",
-    "bytes": 4697,
-    "sha256": "863d51a398c4c68661cc8ec70a0213c6a13f208ce119cf5a04d9f4c03f4551b7"
+    "bytes": 4814,
+    "sha256": "6fdbe23cc5fd46e30d0ec973fa41777fd8c1670dfb9fa8abfe75664a1cbf1920"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 4714,
-    "sha256": "34f4682630e5703ba0859a1e175a28875966425d838e5c308e4f64d67f360377"
+    "bytes": 4743,
+    "sha256": "b0863c6e7353604e78cfc6cabe72f68c46c0ea13f56c72f9a05259a895b08645"
   },
   {
     "path": "device-acceptance/cases.json",
-    "bytes": 15491,
-    "sha256": "5ee51745fc64e3e33301dee94e12ce290024de1950127ceb8547bf8214759100"
+    "bytes": 15608,
+    "sha256": "cd14c8af813e196cb5402c16b24aeea3d26aa54ceaa892d5fae885ed77067414"
   },
   {
     "path": "device-acceptance/index.html",
-    "bytes": 16474,
-    "sha256": "d007bd482fd6fe412dc052127354b5922b56c5f01a10460cd0bf39946ace7535"
+    "bytes": 16591,
+    "sha256": "04c1461907cb7f4a06fe62a806491a5a372e18af2f82cb6a70bd55b28b10dfce"
   },
   {
     "path": "device-acceptance/README.md",
-    "bytes": 14672,
-    "sha256": "44d4488633c41050816d1f7d090956f6c6e2661a2d2ef617dabfd76c2f693fe1"
+    "bytes": 14789,
+    "sha256": "fe032730459466ea06d336ab9c3573de39195f935f8851c45dff926789997492"
   },
   {
     "path": "device-acceptance/report-template.json",
     "bytes": 5919,
-    "sha256": "4b0a8fa78c9786060b484dd38a818ce1e38e3d2431172b759226d2e07084c847"
+    "sha256": "8a1fee69705706ecda37b0b7216dd58be0b8b2973ab64a5571f9234580864e99"
   },
   {
     "path": "device-acceptance/report-template.md",
-    "bytes": 2690,
-    "sha256": "69089c01a3cfbc24adeb1a19af9eacc45fedf5f78ef78548ae6c8cc751e99d0b"
+    "bytes": 2705,
+    "sha256": "e8c57f85d5be19b26de76ad87efb7848ae6be3d7e82b0098a683710d8c342476"
   },
   {
     "path": "device-acceptance/status.json",
@@ -148,6 +148,41 @@
     "path": "group63/source-relations.json",
     "bytes": 1520,
     "sha256": "7322cd9e4c54e6f5a6f6e7d234eba84ee577ec5f8852ef4e15f2988d6991c115"
+  },
+  {
+    "path": "issue11/index.html",
+    "bytes": 11284,
+    "sha256": "6f2b04b5d7e91e12e0cd3f1412b09ff40c1ceda2186f4cde91c7470d6b14c356"
+  },
+  {
+    "path": "issue11/new-rule-results.json",
+    "bytes": 174960,
+    "sha256": "48b609b2f99328477fd8d4eed20d21d1da7858877ee6ef8ec3ddca15eb1f071d"
+  },
+  {
+    "path": "issue11/original-human-ratings.json",
+    "bytes": 31798,
+    "sha256": "198d8d53556ca6cd707f2f0aa7a2b114f953878d8255e51874f08297c464d728"
+  },
+  {
+    "path": "issue11/original-results.json",
+    "bytes": 29472,
+    "sha256": "a73dd889c2e55ee9f1ed0d76819fa36ccaf2a12135988626b2ac55e02670e49b"
+  },
+  {
+    "path": "issue11/original-review.zip",
+    "bytes": 7392,
+    "sha256": "5d1db4ee79d8fc393892719e2408f1a2aec34784c233a456c971fa3cce65f642"
+  },
+  {
+    "path": "issue11/receipt.json",
+    "bytes": 5123,
+    "sha256": "dec8f835c1624194209dad5ddca0ace918bd2a5c7ca41ff00078f9341fec9769"
+  },
+  {
+    "path": "issue11/release-validation.json",
+    "bytes": 2661,
+    "sha256": "c5961350820be379f80c9581ad8e3a1f99855cd77ae87ebf99d8e492576987f0"
   },
   {
     "path": "issues78/acceptance.json",
@@ -416,8 +451,8 @@
   },
   {
     "path": "evidence/docs/body-camera.md",
-    "bytes": 3424,
-    "sha256": "d32868a486cb2b7d9367ccbb95ce57400f4d9237cb1019a17469332fd44035d8"
+    "bytes": 4547,
+    "sha256": "e39b0666e436ad26418158d2a1d811ae2201fa38ec2c2212212bfceac3b2fe11"
   },
   {
     "path": "evidence/docs/detail-taxonomy.json",
@@ -606,18 +641,18 @@
   },
   {
     "path": "evidence/docs/verification/live-camera-device-acceptance.md",
-    "bytes": 14672,
-    "sha256": "44d4488633c41050816d1f7d090956f6c6e2661a2d2ef617dabfd76c2f693fe1"
+    "bytes": 14789,
+    "sha256": "fe032730459466ea06d336ab9c3573de39195f935f8851c45dff926789997492"
   },
   {
     "path": "evidence/docs/verification/live-camera-report-template.json",
     "bytes": 5919,
-    "sha256": "4b0a8fa78c9786060b484dd38a818ce1e38e3d2431172b759226d2e07084c847"
+    "sha256": "8a1fee69705706ecda37b0b7216dd58be0b8b2973ab64a5571f9234580864e99"
   },
   {
     "path": "evidence/docs/verification/live-camera-report-template.md",
-    "bytes": 2690,
-    "sha256": "69089c01a3cfbc24adeb1a19af9eacc45fedf5f78ef78548ae6c8cc751e99d0b"
+    "bytes": 2705,
+    "sha256": "e8c57f85d5be19b26de76ad87efb7848ae6be3d7e82b0098a683710d8c342476"
   },
   {
     "path": "evidence/docs/verification/pinned-outfits.md",

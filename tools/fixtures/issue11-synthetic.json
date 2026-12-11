@@ -1,0 +1,567 @@
+{
+  "closet": [
+    {
+      "id": "0",
+      "name": "白T恤",
+      "subtype": "T恤",
+      "category": "上衣",
+      "color": "#f9f7ef",
+      "thickness": "輕薄",
+      "fit": "自然",
+      "reviewed": true
+    },
+    {
+      "id": "1",
+      "name": "藍襯衫",
+      "subtype": "襯衫",
+      "category": "上衣",
+      "color": "#42648c",
+      "thickness": "適中",
+      "fit": "寬鬆",
+      "reviewed": true
+    },
+    {
+      "id": "2",
+      "name": "酒紅針織衫",
+      "subtype": "針織衫",
+      "category": "上衣",
+      "color": "#88394a",
+      "thickness": "保暖",
+      "fit": "合身",
+      "reviewed": true
+    },
+    {
+      "id": "3",
+      "name": "黑T恤",
+      "subtype": "T恤",
+      "category": "上衣",
+      "color": "#26292f",
+      "thickness": "輕薄",
+      "fit": "寬鬆",
+      "reviewed": true
+    },
+    {
+      "id": "4",
+      "name": "深灰長褲",
+      "subtype": "長褲",
+      "category": "下身",
+      "color": "#393e48",
+      "thickness": "適中",
+      "fit": "自然",
+      "reviewed": true
+    },
+    {
+      "id": "5",
+      "name": "米短褲",
+      "subtype": "短褲",
+      "category": "下身",
+      "color": "#d8c4a0",
+      "thickness": "輕薄",
+      "fit": "寬鬆",
+      "reviewed": true
+    },
+    {
+      "id": "6",
+      "name": "牛仔藍長褲",
+      "subtype": "長褲",
+      "category": "下身",
+      "color": "#405c78",
+      "thickness": "保暖",
+      "fit": "寬鬆",
+      "reviewed": true
+    },
+    {
+      "id": "7",
+      "name": "橄欖綠風衣",
+      "subtype": "風衣",
+      "category": "外套",
+      "color": "#677456",
+      "thickness": "適中",
+      "fit": "寬鬆",
+      "reviewed": true
+    },
+    {
+      "id": "8",
+      "name": "深藍羽絨／鋪棉",
+      "subtype": "羽絨／鋪棉",
+      "category": "外套",
+      "color": "#24304a",
+      "thickness": "保暖",
+      "fit": "自然",
+      "reviewed": true
+    },
+    {
+      "id": "9",
+      "name": "白休閒鞋",
+      "subtype": "休閒鞋",
+      "category": "鞋子",
+      "color": "#f8f6f0",
+      "thickness": "適中",
+      "fit": "自然",
+      "reviewed": true
+    },
+    {
+      "id": "10",
+      "name": "黑皮鞋",
+      "subtype": "皮鞋",
+      "category": "鞋子",
+      "color": "#272227",
+      "thickness": "適中",
+      "fit": "自然",
+      "reviewed": true
+    }
+  ],
+  "pin": "4",
+  "cases": [
+    {
+      "id": 1,
+      "data": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 2,
+      "data": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 3,
+      "data": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 4,
+      "data": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 5,
+      "data": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 6,
+      "data": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 7,
+      "data": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 8,
+      "data": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 9,
+      "data": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 10,
+      "data": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 11,
+      "data": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 12,
+      "data": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 13,
+      "data": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 14,
+      "data": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 15,
+      "data": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 16,
+      "data": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 17,
+      "data": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 18,
+      "data": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 19,
+      "data": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 20,
+      "data": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 21,
+      "data": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 22,
+      "data": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 23,
+      "data": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 24,
+      "data": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 25,
+      "data": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 26,
+      "data": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 27,
+      "data": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 28,
+      "data": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 29,
+      "data": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    },
+    {
+      "id": 30,
+      "data": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import ReferenceImages from './ReferenceImages.jsx';
 import {bodyStyleNote} from './bodyStyle.js';
-import {outfitDifference} from './recommendationPolicy.js';
+import {outfitDifference,differenceMessage} from './recommendationPolicy.js';
 import {outfitReferenceSearches} from './outfitReferences.js';
 import {interpretBrief} from './stylingBrief.js';
 import {dimensionFields,occasionsOf} from './garmentSchema.js';
@@ -9,5 +9,5 @@ function Outfit({proposal:p,index,onReplace,fixedIds=[],differenceNotice,bodyDat
 }
 export default function Results({result,onChangeItems,onReplace}){
  const {data,fixed,proposals}=result;const references=outfitReferenceSearches(data,fixed);
- return <section className="two-outfits" aria-label="兩套穿搭"><div className="results-heading"><div><h2>今天的兩種可能</h2><p>{data.weather} · {data.temperature}°C · {interpretBrief(data).occasion}</p></div><button type="button" className="quiet" onClick={()=>onChangeItems(proposals[0].items)}>調整這次條件</button></div><nav className="outfit-references" aria-label="穿搭參考搜尋">{references.map(link=><a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>)}<span>外部圖片搜尋，未驗證商品或解析商品網址。</span></nav><div className="proposal-grid">{proposals.map((p,i)=><Outfit key={i} proposal={p} index={i} bodyData={data} fixedIds={fixed.map(x=>x.id)} differenceNotice={i===1&&p.items.length?(()=>{const d=outfitDifference(proposals[0].items,p.items,fixed.map(x=>x.id));return !d.changed?'目前可用衣物或限制下，兩套使用相同衣物。':d.color<.15&&d.shape===0?'單品有替換，但已標記的配色與輪廓相近，兩套視覺差異有限。':`更換 ${d.changed} 件非固定單品，搭配不同配色或輪廓。`;})():''} onReplace={onReplace?item=>onReplace(item,i):undefined}/>)}</div></section>;
+ return <section className="two-outfits" aria-label="兩套穿搭"><div className="results-heading"><div><h2>今天的兩種可能</h2><p>{data.weather} · {data.temperature}°C · {interpretBrief(data).occasion}</p></div><button type="button" className="quiet" onClick={()=>onChangeItems(proposals[0].items)}>調整這次條件</button></div><nav className="outfit-references" aria-label="穿搭參考搜尋">{references.map(link=><a key={link.label} href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>)}<span>外部圖片搜尋，未驗證商品或解析商品網址。</span></nav><div className="proposal-grid">{proposals.map((p,i)=><Outfit key={i} proposal={p} index={i} bodyData={data} fixedIds={fixed.map(x=>x.id)} differenceNotice={i===1&&p.items.length?(()=>{const d=outfitDifference(proposals[0].items,p.items,fixed.map(x=>x.id));return differenceMessage(d);})():''} onReplace={onReplace?item=>onReplace(item,i):undefined}/>)}</div></section>;
 }

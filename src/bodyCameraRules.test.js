@@ -15,3 +15,10 @@ test('瀏覽器建議需六張穩定畫面，不以不足或變動輪廓給結�
  const changed={...sample,metrics:{...sample.metrics,outlineRatio:1.5}};assert.equal(summarize([...Array(5).fill(sample),changed]).code,'unstable');
  const result=summarize(Array(6).fill(sample));assert.equal(result.title,'可見上下輪廓較接近');assert.match(result.basis,/非體脂/);
 });
+test('不完整或非有限資料不會繞過鏡頭判定',()=>{
+ const {p,s}=fixture();assert.equal(assess(null,s).code,'invalid_pose');assert.equal(assess([null],s).code,'invalid_pose');const incomplete=structuredClone(p);incomplete[7]=null;assert.equal(assess([incomplete],s).code,'invalid_pose');
+ assert.equal(assess([p],s,{clothing:'close',brightness:NaN}).code,'image_quality');assert.equal(assess([p],s,{clothing:'close',sharpness:Infinity}).code,'image_quality');
+ assert.equal(assess([p],{...s,left:.8,right:.2},{clothing:'close'}).code,'silhouette_missing');
+ const off=structuredClone(p);off[0].screen_x=-.1;assert.equal(assess([off],s,{clothing:'close'}).code,'cropped');
+ assert.equal(summarize(Array(6).fill({status:'sample'})).code,'insufficient');
+});

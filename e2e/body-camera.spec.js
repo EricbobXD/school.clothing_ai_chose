@@ -1,7 +1,7 @@
 import {test,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 async function fakeModel(page,fail=false){
- await page.route('**/pose-worker.js',r=>r.fulfill({contentType:'application/javascript',body:`let count=0;onmessage=({data:d})=>{if(d.type==='init'){postMessage({id:d.id,${fail?"error:'模型下載失敗'":"result:{ready:true}"}});return;}d.bitmap.close();count++;postMessage({id:d.id,result:count===1?{status:'adjust',message:'全身未入鏡，請後退。'}:{status:'sample',message:'保持不動。',points:[],metrics:{outlineRatio:.98,legTorsoRatio:1.5}}});};`}));
+ await page.route('**/pose-worker.js*',r=>r.fulfill({contentType:'application/javascript',body:`let count=0;onmessage=({data:d})=>{if(d.type==='init'){postMessage({id:d.id,${fail?"error:'模型下載失敗'":"result:{ready:true}"}});return;}d.bitmap.close();count++;postMessage({id:d.id,result:count===1?{status:'adjust',message:'全身未入鏡，請後退。'}:{status:'sample',message:'保持不動。',points:[],metrics:{outlineRatio:.98,legTorsoRatio:1.5}}});};`}));
  await page.addInitScript(()=>{
   window.cameraCalls=0;window.cameraTracks=[];
   navigator.mediaDevices.getUserMedia=async()=>{window.cameraCalls++;const c=document.createElement('canvas');c.width=480;c.height=640;c.getContext('2d').fillRect(0,0,480,640);const s=c.captureStream(10);window.cameraTracks=s.getTracks();return s;};

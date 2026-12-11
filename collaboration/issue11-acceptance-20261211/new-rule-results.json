@@ -1,0 +1,5497 @@
+{
+  "rulesVersion": "rules-v4",
+  "synthetic": true,
+  "rows": [
+    {
+      "id": 1,
+      "input": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 2,
+      "input": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 3,
+      "input": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 4,
+      "input": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 5,
+      "input": {
+        "temperature": 32,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 6,
+      "input": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 7,
+      "input": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 8,
+      "input": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 9,
+      "input": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 10,
+      "input": {
+        "temperature": 25,
+        "weather": "晴朗",
+        "environment": "一般情境",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 11,
+      "input": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "2",
+              "name": "酒紅針織衫",
+              "subtype": "針織衫",
+              "category": "上衣",
+              "color": "#88394a",
+              "thickness": "保暖",
+              "fit": "合身",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "8",
+              "name": "深藍羽絨／鋪棉",
+              "subtype": "羽絨／鋪棉",
+              "category": "外套",
+              "color": "#24304a",
+              "thickness": "保暖",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 6
+        },
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "2",
+              "name": "酒紅針織衫",
+              "subtype": "針織衫",
+              "category": "上衣",
+              "color": "#88394a",
+              "thickness": "保暖",
+              "fit": "合身",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "8",
+              "name": "深藍羽絨／鋪棉",
+              "subtype": "羽絨／鋪棉",
+              "category": "外套",
+              "color": "#24304a",
+              "thickness": "保暖",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。",
+            "目前衣櫥或限制下沒有同等合適的不同組合，兩套使用相同衣物。",
+            "目前符合天氣、場合與固定條件的替換不足，兩套使用相同衣物。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 6
+        }
+      ],
+      "difference": {
+        "changed": 0,
+        "coreChanged": 0,
+        "onlyShoes": false,
+        "color": 0,
+        "shape": 0,
+        "score": 0
+      },
+      "notice": "目前符合天氣、場合與固定條件的替換不足，兩套使用相同衣物。",
+      "diagnosis": "符合天氣、固定件與品質條件的替換不足；不等於衣櫥完全沒有其他衣物。",
+      "newHumanRating": null
+    },
+    {
+      "id": 12,
+      "input": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "2",
+              "name": "酒紅針織衫",
+              "subtype": "針織衫",
+              "category": "上衣",
+              "color": "#88394a",
+              "thickness": "保暖",
+              "fit": "合身",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "8",
+              "name": "深藍羽絨／鋪棉",
+              "subtype": "羽絨／鋪棉",
+              "category": "外套",
+              "color": "#24304a",
+              "thickness": "保暖",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 6
+        },
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "2",
+              "name": "酒紅針織衫",
+              "subtype": "針織衫",
+              "category": "上衣",
+              "color": "#88394a",
+              "thickness": "保暖",
+              "fit": "合身",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "8",
+              "name": "深藍羽絨／鋪棉",
+              "subtype": "羽絨／鋪棉",
+              "category": "外套",
+              "color": "#24304a",
+              "thickness": "保暖",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。",
+            "目前衣櫥或限制下沒有同等合適的不同組合，兩套使用相同衣物。",
+            "目前符合天氣、場合與固定條件的替換不足，兩套使用相同衣物。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 6
+        }
+      ],
+      "difference": {
+        "changed": 0,
+        "coreChanged": 0,
+        "onlyShoes": false,
+        "color": 0,
+        "shape": 0,
+        "score": 0
+      },
+      "notice": "目前符合天氣、場合與固定條件的替換不足，兩套使用相同衣物。",
+      "diagnosis": "符合天氣、固定件與品質條件的替換不足；不等於衣櫥完全沒有其他衣物。",
+      "newHumanRating": null
+    },
+    {
+      "id": 13,
+      "input": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "2",
+              "name": "酒紅針織衫",
+              "subtype": "針織衫",
+              "category": "上衣",
+              "color": "#88394a",
+              "thickness": "保暖",
+              "fit": "合身",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "8",
+              "name": "深藍羽絨／鋪棉",
+              "subtype": "羽絨／鋪棉",
+              "category": "外套",
+              "color": "#24304a",
+              "thickness": "保暖",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 6
+        },
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "2",
+              "name": "酒紅針織衫",
+              "subtype": "針織衫",
+              "category": "上衣",
+              "color": "#88394a",
+              "thickness": "保暖",
+              "fit": "合身",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "8",
+              "name": "深藍羽絨／鋪棉",
+              "subtype": "羽絨／鋪棉",
+              "category": "外套",
+              "color": "#24304a",
+              "thickness": "保暖",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。",
+            "目前衣櫥或限制下沒有同等合適的不同組合，兩套使用相同衣物。",
+            "目前符合天氣、場合與固定條件的替換不足，兩套使用相同衣物。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 6
+        }
+      ],
+      "difference": {
+        "changed": 0,
+        "coreChanged": 0,
+        "onlyShoes": false,
+        "color": 0,
+        "shape": 0,
+        "score": 0
+      },
+      "notice": "目前符合天氣、場合與固定條件的替換不足，兩套使用相同衣物。",
+      "diagnosis": "符合天氣、固定件與品質條件的替換不足；不等於衣櫥完全沒有其他衣物。",
+      "newHumanRating": null
+    },
+    {
+      "id": 14,
+      "input": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "2",
+              "name": "酒紅針織衫",
+              "subtype": "針織衫",
+              "category": "上衣",
+              "color": "#88394a",
+              "thickness": "保暖",
+              "fit": "合身",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "8",
+              "name": "深藍羽絨／鋪棉",
+              "subtype": "羽絨／鋪棉",
+              "category": "外套",
+              "color": "#24304a",
+              "thickness": "保暖",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 6
+        },
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "2",
+              "name": "酒紅針織衫",
+              "subtype": "針織衫",
+              "category": "上衣",
+              "color": "#88394a",
+              "thickness": "保暖",
+              "fit": "合身",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "8",
+              "name": "深藍羽絨／鋪棉",
+              "subtype": "羽絨／鋪棉",
+              "category": "外套",
+              "color": "#24304a",
+              "thickness": "保暖",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。",
+            "目前衣櫥或限制下沒有同等合適的不同組合，兩套使用相同衣物。",
+            "目前符合天氣、場合與固定條件的替換不足，兩套使用相同衣物。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 6
+        }
+      ],
+      "difference": {
+        "changed": 0,
+        "coreChanged": 0,
+        "onlyShoes": false,
+        "color": 0,
+        "shape": 0,
+        "score": 0
+      },
+      "notice": "目前符合天氣、場合與固定條件的替換不足，兩套使用相同衣物。",
+      "diagnosis": "符合天氣、固定件與品質條件的替換不足；不等於衣櫥完全沒有其他衣物。",
+      "newHumanRating": null
+    },
+    {
+      "id": 15,
+      "input": {
+        "temperature": 10,
+        "weather": "寒冷",
+        "environment": "戶外活動",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "2",
+              "name": "酒紅針織衫",
+              "subtype": "針織衫",
+              "category": "上衣",
+              "color": "#88394a",
+              "thickness": "保暖",
+              "fit": "合身",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "8",
+              "name": "深藍羽絨／鋪棉",
+              "subtype": "羽絨／鋪棉",
+              "category": "外套",
+              "color": "#24304a",
+              "thickness": "保暖",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 6
+        },
+        {
+          "ids": [
+            "2",
+            "4",
+            "8",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "2",
+              "name": "酒紅針織衫",
+              "subtype": "針織衫",
+              "category": "上衣",
+              "color": "#88394a",
+              "thickness": "保暖",
+              "fit": "合身",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "8",
+              "name": "深藍羽絨／鋪棉",
+              "subtype": "羽絨／鋪棉",
+              "category": "外套",
+              "color": "#24304a",
+              "thickness": "保暖",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。",
+            "目前衣櫥或限制下沒有同等合適的不同組合，兩套使用相同衣物。",
+            "目前符合天氣、場合與固定條件的替換不足，兩套使用相同衣物。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 6
+        }
+      ],
+      "difference": {
+        "changed": 0,
+        "coreChanged": 0,
+        "onlyShoes": false,
+        "color": 0,
+        "shape": 0,
+        "score": 0
+      },
+      "notice": "目前符合天氣、場合與固定條件的替換不足，兩套使用相同衣物。",
+      "diagnosis": "符合天氣、固定件與品質條件的替換不足；不等於衣櫥完全沒有其他衣物。",
+      "newHumanRating": null
+    },
+    {
+      "id": 16,
+      "input": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。",
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.3333333333333333,
+        "shape": 0.3333333333333333,
+        "score": 3.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 17,
+      "input": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。",
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.3333333333333333,
+        "shape": 0.3333333333333333,
+        "score": 3.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 18,
+      "input": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。",
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.3333333333333333,
+        "shape": 0.3333333333333333,
+        "score": 3.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 19,
+      "input": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。",
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.3333333333333333,
+        "shape": 0.3333333333333333,
+        "score": 3.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 20,
+      "input": {
+        "temperature": 22,
+        "weather": "下雨",
+        "environment": "一般情境",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "外套分類不代表防水，請依商品資訊確認防潑水能力。",
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.3333333333333333,
+        "shape": 0.3333333333333333,
+        "score": 3.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 21,
+      "input": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.3333333333333333,
+        "shape": 0.3333333333333333,
+        "score": 3.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 22,
+      "input": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.3333333333333333,
+        "shape": 0.3333333333333333,
+        "score": 3.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 23,
+      "input": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.3333333333333333,
+        "shape": 0.3333333333333333,
+        "score": 3.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 24,
+      "input": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.3333333333333333,
+        "shape": 0.3333333333333333,
+        "score": 3.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 25,
+      "input": {
+        "temperature": 27,
+        "weather": "晴朗",
+        "environment": "室內冷氣",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "0",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "3",
+              "name": "黑T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#26292f",
+              "thickness": "輕薄",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "7",
+              "name": "橄欖綠風衣",
+              "subtype": "風衣",
+              "category": "外套",
+              "color": "#677456",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 黑T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.3333333333333333,
+        "shape": 0.3333333333333333,
+        "score": 3.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 26,
+      "input": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "日常出門",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "1",
+              "name": "藍襯衫",
+              "subtype": "襯衫",
+              "category": "上衣",
+              "color": "#42648c",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 白T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 27,
+      "input": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "上班通勤",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "1",
+              "name": "藍襯衫",
+              "subtype": "襯衫",
+              "category": "上衣",
+              "color": "#42648c",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 白T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 28,
+      "input": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "朋友聚會",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "1",
+              "name": "藍襯衫",
+              "subtype": "襯衫",
+              "category": "上衣",
+              "color": "#42648c",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 白T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 29,
+      "input": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "約會時光",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "1",
+              "name": "藍襯衫",
+              "subtype": "襯衫",
+              "category": "上衣",
+              "color": "#42648c",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 白T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    },
+    {
+      "id": 30,
+      "input": {
+        "temperature": 22,
+        "weather": "陰天",
+        "environment": "戶外活動",
+        "occasion": "戶外走走",
+        "mood": "放鬆自在",
+        "shape": "自然",
+        "wear": "不限",
+        "thermal": "一般",
+        "styleRange": "不限",
+        "mode": "wardrobe"
+      },
+      "proposals": [
+        {
+          "ids": [
+            "1",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "1",
+              "name": "藍襯衫",
+              "subtype": "襯衫",
+              "category": "上衣",
+              "color": "#42648c",
+              "thickness": "適中",
+              "fit": "寬鬆",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        },
+        {
+          "ids": [
+            "0",
+            "4",
+            "9"
+          ],
+          "items": [
+            {
+              "id": "0",
+              "name": "白T恤",
+              "subtype": "T恤",
+              "category": "上衣",
+              "color": "#f9f7ef",
+              "thickness": "輕薄",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "4",
+              "name": "深灰長褲",
+              "subtype": "長褲",
+              "category": "下身",
+              "color": "#393e48",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            },
+            {
+              "id": "9",
+              "name": "白休閒鞋",
+              "subtype": "休閒鞋",
+              "category": "鞋子",
+              "color": "#f8f6f0",
+              "thickness": "適中",
+              "fit": "自然",
+              "reviewed": true,
+              "styleCategory": "未設定",
+              "silhouette": "未設定",
+              "waist": "未設定",
+              "topLength": "未設定",
+              "sleeveLength": "未設定",
+              "bottomLength": "未設定",
+              "hood": "未設定",
+              "schemaVersion": 2
+            }
+          ],
+          "warnings": [
+            "與提案一相比，更換 白T恤；保留指定單品與較合適的衣物。",
+            "更換 1 件非固定主件，請比較照片與已填標籤確認差異。"
+          ],
+          "missing": [],
+          "colorPreferenceContrast": 0
+        }
+      ],
+      "difference": {
+        "changed": 1,
+        "coreChanged": 1,
+        "onlyShoes": false,
+        "color": 0.5,
+        "shape": 0.5,
+        "score": 4.4
+      },
+      "notice": "更換 1 件非固定主件，請比較照片與已填標籤確認差異。",
+      "diagnosis": "已改變非固定主件；合理性仍需重新人工評分。",
+      "newHumanRating": null
+    }
+  ],
+  "humanRatings": null
+}
