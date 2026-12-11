@@ -44,13 +44,15 @@ tasks[5]=('P1','結構規則草案與分析報告待驗收','verification-queue.
 task_states={1:'已完成',2:'待裁決',3:'驗收通過・群組待核清',4:'交件待驗收',5:'待人工覆核',6:'交件待驗收',7:'待實機驗收',8:'持續回歸',9:'待人工評分',10:'受前置條件阻擋'}
 for p in (R/'collaboration/intake-group63-20261211').glob('*'):
  if p.is_file():cp(p,O/'group63'/p.name)
-for dirname,dest in [('issues-7-8-acceptance-20261211','issues78'),('group-batches-63-20261211','group-batches')]:
+for dirname,dest in [('issues-7-8-acceptance-20261211','issues78'),('group-batches-63-20261211','group-batches'),('device-acceptance-20261211','device-acceptance')]:
  for p in (R/'collaboration'/dirname).rglob('*'):
   if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc':cp(p,O/dest/p.relative_to(R/'collaboration'/dirname))
 tasks[2]=('P0','63筆群組小批任務 G01–G13','group-batches/index.html','三張依使用者確認維持暫隔離。G01補三張歷史／來源證據；G02–G13各5張，已知同源不拆。領取批號後只改本批，交回完整63筆；其餘資料不變，不切分、不跑模型。')
 tasks[3]=('P1','授權欄位與群組代號修訂證據','issues78/README.md','Issue #7的數據核對已完成，不再重做。剩三張授權文字矛盾、兩張community查核方法及14張雙群代號的對應說明待補；不能用舊52張缺額當新任務。')
 tasks[5]=('P1','規則草案裁決與拍攝欄位補證','issues78/README.md','Issue #8歷史數據核對完成。frontOpening與襯衫例外的優先序、配件不適用欄位、拍攝證據及實驗評估規則仍待裁決；v2維持現行，不啟用草案或實驗。')
 task_states[3]='13批待接手';task_states[4]='稽核已驗收・修訂待補證';task_states[6]='數據已驗收・草案待裁決'
+tasks[6]=('P1','真人鏡頭與 iOS／Android 實機驗收','device-acceptance/index.html','分領T07-IOS／T07-ANDROID，各20項：真人結果、比例套用、配色、參考照片、保存、鍵盤與VoiceOver／TalkBack。操作與回報模板已備妥，兩平台均未執行；自動測試不算實機通過。')
+task_states[7]='iOS未測・Android未測'
 tasks[0]=('—',*tasks[0][1:])
 queue='''# 核實任務欄（2026-12-09）
 
@@ -133,6 +135,7 @@ Issues #7／#8附件已登錄SHA，27項可重現數據檢查通過、1項文字
 
 '''+queue[end:]
 queue=queue.replace('新增#7舊52張報告與#8結構分析及規則草案，皆為待裁決交件，不等於驗收完成。','#7／#8數據稽核已驗收；授權修訂、規則與實驗草案仍待裁決，不等於放行資料或訓練。')
+queue+='\n## T07：真人鏡頭與實機驗收（P1，尚未執行）\n\n- [ ] **P1 / T07-IOS** 實體iPhone＋Safari＋VoiceOver，完成[20項操作](device-acceptance/index.html)。\n- [ ] **P1 / T07-ANDROID** 實體Android＋Chrome＋TalkBack，完成相同20項操作。\n- [ ] **P1 / T07** 每台交回[Markdown](device-acceptance/report-template.md)或[JSON模板](device-acceptance/report-template.json)，填實際步驟、觀察、失敗／受阻原因；維護者核對後才結案。\n\n兩平台目前0/20；不以模擬鏡頭或桌面縮小代替真機。先測真人→明確套用→色群→照片→紀錄，清除參考最後做。不要上傳原始身材照片；不切分、不重訓。\n'
 (O/'verification-queue.md').write_text(queue,'utf-8')
 out=['# 緊急協作專區\n\n更新：2026-12-09。網站仍為 v7；本區是協作資料，不會自動回傳或訓練。\n\n## 接手方法\n\n1. 在 GitHub Issue 留言領取任務 ID，註明負責人，避免重複。\n2. T01已由Issue #3完成；接著核對群組與原圖，不寫正式切分。隊友各自匯出，不直接改已封存資料。\n3. 將結果 JSON 透過 PR 放到 `collaboration/submissions/<姓名>/`，或附在協作 Issue；疑義寫明 ID、位置、理由與來源。\n4. 分歧交由維護者裁決後再匯入，完成標記不等於准許訓練。\n\n## 當前狀態\n\n63張已確認（單件23／多件20／非衣物20）；Issue #3的11張已匯入，尚未核准訓練。2張舊盲測疑義獨立處理。舊排除資料不恢復。原始訓練私人照片不公開；本區提供最新公開候選圖片、來源授權與完整研究清單／報告。舊報告的「下一步」是當時狀態，以本清單為準。\n\n## 任務清單\n']
 for i,(priority,title,link,desc) in enumerate(tasks,1):

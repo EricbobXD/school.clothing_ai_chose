@@ -38,3 +38,11 @@ Issues #7／#8附件已登錄SHA，27項可重現數據檢查通過、1項文字
 - [ ] **P1 / T02** 依Issue #4意見裁決兩張舊封存標註，保留原答案與裁決證據，不影響T05小批交件。
 
 優先級：P0＝先解除資料來源與封存可信度阻塞；P1＝接著驗收，可並行的工作不必等待資料任務；P2＝品質評分與後續實驗。優先級不代表已批准執行模型。
+
+## T07：真人鏡頭與實機驗收（P1，尚未執行）
+
+- [ ] **P1 / T07-IOS** 實體iPhone＋Safari＋VoiceOver，完成[20項操作](device-acceptance/index.html)。
+- [ ] **P1 / T07-ANDROID** 實體Android＋Chrome＋TalkBack，完成相同20項操作。
+- [ ] **P1 / T07** 每台交回[Markdown](device-acceptance/report-template.md)或[JSON模板](device-acceptance/report-template.json)，填實際步驟、觀察、失敗／受阻原因；維護者核對後才結案。
+
+兩平台目前0/20；不以模擬鏡頭或桌面縮小代替真機。先測真人→明確套用→色群→照片→紀錄，清除參考最後做。不要上傳原始身材照片；不切分、不重訓。

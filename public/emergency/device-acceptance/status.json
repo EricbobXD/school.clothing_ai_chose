@@ -1,0 +1,29 @@
+{
+  "status": "not_executed",
+  "physicalDevicesVerified": 0,
+  "humanCameraRunsVerified": 0,
+  "platforms": [
+    {
+      "taskId": "T07-IOS",
+      "priority": "P1",
+      "device": "實體iPhone",
+      "browser": "Safari",
+      "screenReader": "VoiceOver",
+      "status": "not_executed",
+      "passedCases": 0,
+      "requiredCases": 20
+    },
+    {
+      "taskId": "T07-ANDROID",
+      "priority": "P1",
+      "device": "實體Android手機",
+      "browser": "Chrome",
+      "screenReader": "TalkBack",
+      "status": "not_executed",
+      "passedCases": 0,
+      "requiredCases": 20
+    }
+  ],
+  "automaticTestsAreNotDeviceAcceptance": true,
+  "retrainingAuthorized": false
+}

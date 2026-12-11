@@ -25,7 +25,7 @@
 
 - [ ] **T06 P1 · 數據已驗收・草案待裁決 · 規則草案裁決與拍攝欄位補證** — [規則草案裁決與拍攝欄位補證](issues78/README.md)。Issue #8歷史數據核對完成。frontOpening與襯衫例外的優先序、配件不適用欄位、拍攝證據及實驗評估規則仍待裁決；v2維持現行，不啟用草案或實驗。
 
-- [ ] **T07 P1 · 待實機驗收 · 真實 iOS／Android 驗收** — [真實 iOS／Android 驗收](evidence/docs/verification/device-acceptance.md)。填機型、瀏覽器與版本；實測鍵盤、安全區、觸控、VoiceOver／TalkBack、彈窗焦點與橫向。
+- [ ] **T07 P1 · iOS未測・Android未測 · 真人鏡頭與 iOS／Android 實機驗收** — [真人鏡頭與 iOS／Android 實機驗收](device-acceptance/index.html)。分領T07-IOS／T07-ANDROID，各20項：真人結果、比例套用、配色、參考照片、保存、鍵盤與VoiceOver／TalkBack。操作與回報模板已備妥，兩平台均未執行；自動測試不算實機通過。
 
 - [ ] **T08 P1 · 持續回歸 · 網站操作與畫面複查** — [網站操作與畫面複查](evidence/docs/verification/compact-ui-acceptance.md)。加入→改色仍待確認→確認→手動天氣→生成→替換→刷新→紀錄→套用；另測失敗、跨分頁、長文字及手機遮擋。問題附步驟與截圖。
 

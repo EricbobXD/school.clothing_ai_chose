@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 5825,
-    "sha256": "e0076cd88594123611494dec451d731613261550f178def7fb9ae7541e2c8ee6"
+    "bytes": 5941,
+    "sha256": "9e23522388e480fc4aac4d342d5b0e4f6df4aad8dbf1dcc5b59ef07add573c8b"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,43 @@
   },
   {
     "path": "README.md",
-    "bytes": 4662,
-    "sha256": "ccedfbf5ca969db9c1cb1927f708faa04a65a7d47e015ff16616c531b4cd7ff2"
+    "bytes": 4793,
+    "sha256": "59d40faecb1184799510dba5d19649a06380d8bbe88e347c277b82f9243a2eff"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 3554,
-    "sha256": "a3d6038ca72a23c5c03e0b6d68acba42f662eeb55b5729e8d9ac8c95ecd8321d"
+    "bytes": 4255,
+    "sha256": "f95db54c1cf25728e52a7da377f4774c6176f7296cee490fc9beee1fce51ced4"
+  },
+  {
+    "path": "device-acceptance/cases.json",
+    "bytes": 15491,
+    "sha256": "5ee51745fc64e3e33301dee94e12ce290024de1950127ceb8547bf8214759100"
+  },
+  {
+    "path": "device-acceptance/index.html",
+    "bytes": 16474,
+    "sha256": "d007bd482fd6fe412dc052127354b5922b56c5f01a10460cd0bf39946ace7535"
+  },
+  {
+    "path": "device-acceptance/README.md",
+    "bytes": 14672,
+    "sha256": "44d4488633c41050816d1f7d090956f6c6e2661a2d2ef617dabfd76c2f693fe1"
+  },
+  {
+    "path": "device-acceptance/report-template.json",
+    "bytes": 5919,
+    "sha256": "4b0a8fa78c9786060b484dd38a818ce1e38e3d2431172b759226d2e07084c847"
+  },
+  {
+    "path": "device-acceptance/report-template.md",
+    "bytes": 2690,
+    "sha256": "69089c01a3cfbc24adeb1a19af9eacc45fedf5f78ef78548ae6c8cc751e99d0b"
+  },
+  {
+    "path": "device-acceptance/status.json",
+    "bytes": 714,
+    "sha256": "0c1dbd10d058a9e8cc65b569501776ed959e9525598d5f4872086f5cac931371"
   },
   {
     "path": "group-batches/base-63.json",
@@ -386,8 +416,8 @@
   },
   {
     "path": "evidence/docs/verification/device-acceptance.md",
-    "bytes": 1375,
-    "sha256": "e119d300f2980c35c02fe780f256b4a8c0fbea5a3a769da0221f57c47d542616"
+    "bytes": 1580,
+    "sha256": "6d035d2bea6aa8070c3181b77bbddc406ae1461a7dcc70da41fb0eba2f4c3397"
   },
   {
     "path": "evidence/docs/verification/frozen-v7.json",
@@ -428,6 +458,21 @@
     "path": "evidence/docs/verification/known-exposure-hashes.json",
     "bytes": 131116,
     "sha256": "fcd44823d4403d22d315d5245b6b164d9774ef3ed91fa54881c63d6459d00761"
+  },
+  {
+    "path": "evidence/docs/verification/live-camera-device-acceptance.md",
+    "bytes": 14672,
+    "sha256": "44d4488633c41050816d1f7d090956f6c6e2661a2d2ef617dabfd76c2f693fe1"
+  },
+  {
+    "path": "evidence/docs/verification/live-camera-report-template.json",
+    "bytes": 5919,
+    "sha256": "4b0a8fa78c9786060b484dd38a818ce1e38e3d2431172b759226d2e07084c847"
+  },
+  {
+    "path": "evidence/docs/verification/live-camera-report-template.md",
+    "bytes": 2690,
+    "sha256": "69089c01a3cfbc24adeb1a19af9eacc45fedf5f78ef78548ae6c8cc751e99d0b"
   },
   {
     "path": "evidence/docs/verification/pinned-outfits.md",

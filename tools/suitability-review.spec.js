@@ -79,3 +79,28 @@ test('14張多件補量頁保持未確認並匯出獨立來源版本',async({pag
  expect(download.suggestedFilename()).toBe('input-suitability-multi14-human-review.json');const data=JSON.parse(fs.readFileSync(await download.path(),'utf8'));
  expect(data.decisions).toHaveLength(14);expect(data.independentHumanReviewComplete).toBe(false);
 });
+test('實機驗收包提供20項操作與未執行回報模板',async({page})=>{
+ const base=path.resolve('public/emergency/device-acceptance');
+ const cases=JSON.parse(fs.readFileSync(path.join(base,'cases.json'),'utf8')).cases;
+ const report=JSON.parse(fs.readFileSync(path.join(base,'report-template.json'),'utf8'));
+ const status=JSON.parse(fs.readFileSync(path.join(base,'status.json'),'utf8'));
+ expect(cases).toHaveLength(20);
+ expect(report.results.map(x=>x.caseId)).toEqual(cases.map(x=>x.id));
+ expect(report.results.every(x=>x.status==='pending')).toBe(true);
+ expect(report.overallStatus).toBe('not_executed');
+ expect(report.device.physicalDeviceConfirmed).toBe(false);
+ expect(report.realPersonCameraUsed).toBe(false);
+ expect(report.review.maintainerVerified).toBe(false);
+ expect(status.platforms).toHaveLength(2);
+ expect(status.platforms.every(x=>x.passedCases===0&&x.requiredCases===20&&x.status==='not_executed')).toBe(true);
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const modelRequests=[];page.on('request',r=>{if(/\.wasm|\.task|weights\.bin/.test(r.url()))modelRequests.push(r.url())});
+ await page.setViewportSize({width:390,height:844});
+ await page.goto(pathToFileURL(path.join(base,'index.html')).href);
+ await expect(page.locator('details[data-case]')).toHaveCount(20);
+ for(const href of await page.locator('a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')))){
+  if(href&&!/^(https?:|#)/.test(href))expect(fs.existsSync(path.resolve(base,href))).toBe(true);
+ }
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ expect(errors).toEqual([]);expect(modelRequests).toEqual([]);
+});

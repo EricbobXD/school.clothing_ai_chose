@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "taskId": "T07",
+  "platformTaskId": "",
+  "baselineAppVersion": "1.6.1",
+  "executionType": "real-device-human",
+  "overallStatus": "not_executed",
+  "testerAlias": "",
+  "runDateTaipei": "",
+  "device": {
+    "physicalDeviceConfirmed": false,
+    "platform": "",
+    "model": "",
+    "osVersion": "",
+    "browser": "",
+    "browserVersion": "",
+    "mode": "regular",
+    "network": ""
+  },
+  "appVersionObserved": "",
+  "realPersonCameraUsed": false,
+  "participantConsentConfirmed": false,
+  "assistiveTechnology": {
+    "tested": false,
+    "name": "",
+    "version": ""
+  },
+  "cameraAttempts": [],
+  "results": [
+    {
+      "caseId": "D01",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "P01",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "C01",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "C02",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "C03",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "C04",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "C05",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "C06",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "A01",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "A02",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "S01",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "S02",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "I01",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "I02",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "H01",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "R01",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "M01",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "M02",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "M03",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    },
+    {
+      "caseId": "X01",
+      "status": "pending",
+      "testedAt": "",
+      "actualSteps": "",
+      "observed": "",
+      "evidence": [],
+      "issuePriority": null,
+      "blockerOrFailureReason": "",
+      "retestResult": ""
+    }
+  ],
+  "review": {
+    "maintainerVerified": false,
+    "verifiedBy": "",
+    "verifiedAt": ""
+  },
+  "modelRetrainingPerformed": false
+}
