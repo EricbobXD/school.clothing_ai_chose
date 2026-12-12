@@ -75,3 +75,5 @@
 - 線上量測與本機表格相同：範本套用後桌面564px、手機長內容1557px；仍需後續高度改善。
 
 證據：[五流程JSON](studio-1.9.0-evidence/five-flows-live.json)、[版面JSON](studio-1.9.0-evidence/live-layout.json)、[桌面](studio-1.9.0-evidence/live-layout-1440.png)、[手機](studio-1.9.0-evidence/live-layout-390.png)。這些是自動化模擬，不是真實手機鍵盤或真人辨識驗收。
+
+既有範本與歷史回看兩項回歸亦通過（15.3秒）；範本視覺基準已依整合面板核對更新，歷史測試改為明確定位「實際採用場合」，避免新增的備用場合列造成誤報。
