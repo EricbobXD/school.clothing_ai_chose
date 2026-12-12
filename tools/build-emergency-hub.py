@@ -183,6 +183,7 @@ queue=queue[:start]+'''## T05：10筆已驗收，剩餘50筆與原圖核實
 
 '''+queue[end:]
 queue=queue.replace('- [ ] **P1 / T08** [#10](https://github.com/EricbobXD/school.clothing_ai_chose/issues/10)：保留7組原畫面差異附件與基準，操作補跑通過不等於視覺通過；新布局另做回歸。','[#10七組歷史畫面差異已逐組裁決](issues910/index.html)，已從待辦撤下。原始ZIP、expected／actual／diff與SHA保留；新版操作回歸另行執行，真人與實機仍由T07驗收。')
+if 2 in removed_tasks:queue='\n'.join(line for line in queue.splitlines() if not line.startswith('- [ ] **P1 / T02**'))+'\n'
 (O/'verification-queue.md').write_text(queue,'utf-8')
 out=['# 緊急協作專區\n\n更新：2026-12-09。網站仍為 v7；本區是協作資料，不會自動回傳或訓練。\n\n## 接手方法\n\n1. 在 GitHub Issue 留言領取任務 ID，註明負責人，避免重複。\n2. T01已由Issue #3完成；接著核對群組與原圖，不寫正式切分。隊友各自匯出，不直接改已封存資料。\n3. 將結果 JSON 透過 PR 放到 `collaboration/submissions/<姓名>/`，或附在協作 Issue；疑義寫明 ID、位置、理由與來源。\n4. 分歧交由維護者裁決後再匯入，完成標記不等於准許訓練。\n\n## 當前狀態\n\n63張已確認（單件23／多件20／非衣物20）；Issue #3的11張已匯入，尚未核准訓練。2張舊盲測疑義獨立處理。舊排除資料不恢復。原始訓練私人照片不公開；本區提供最新公開候選圖片、來源授權與完整研究清單／報告。舊報告的「下一步」是當時狀態，以本清單為準。\n\n## 任務清單\n']
 for i,(priority,title,link,desc) in enumerate(tasks,1):

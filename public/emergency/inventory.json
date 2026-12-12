@@ -21,8 +21,8 @@
   },
   {
     "path": "verification-queue.md",
-    "bytes": 5343,
-    "sha256": "754203085b9b4743ee0a248b5daadafe61faf2ca877c382b1baf9aeb2ad69cad"
+    "bytes": 5215,
+    "sha256": "68f891198ecca6f17a798845521ff5a730e531f9589a515827b8f2effd370b57"
   },
   {
     "path": "device-acceptance/cases.json",

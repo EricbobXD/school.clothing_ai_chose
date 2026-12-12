@@ -4,6 +4,7 @@ test('公開緊急協作區只列七項待辦，T02已撤下並保留單件裁�
  await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);
  await expect(page.locator('article[data-task]')).toHaveCount(7);
  await expect(page.locator('article[data-task="T02"]')).toHaveCount(0);
+ expect(fs.readFileSync('public/emergency/verification-queue.md','utf8')).not.toContain('- [ ] **P1 / T02**');
  await expect(page.locator('article[data-task="T01"]')).toHaveCount(0);
  await expect(page.locator('#completed')).toHaveCount(0);
  await expect(page.locator('article[data-task="T03"]')).toContainText('已知同源不拆');
