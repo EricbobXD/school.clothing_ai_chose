@@ -43,3 +43,32 @@
 @media(max-width:900px) {
  .studio-columns > .daily-layout { border-left:0; border-top:1px solid #e3dace; padding:20px 0 0; }
 }
+
+/* Integrated request panel; scoped so older form rules cannot size its controls. */
+.integrated-studio .panel-heading { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:20px; }
+.integrated-studio .mode-switch { border:0; padding:0; margin:0; width:260px; min-width:0; }
+.integrated-studio .mode-switch legend { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+.integrated-studio .mode-switch-track label { position:relative; display:flex; align-items:center; justify-content:center; min-height:40px; padding:4px 8px; margin:0; font-size:13px; cursor:pointer; }
+.integrated-studio .studio-columns { grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr); gap:24px; }
+.unified-request { display:grid; gap:10px; font-weight:500; }
+.unified-request textarea { width:100%; min-height:104px; resize:vertical; box-sizing:border-box; padding:12px; font:inherit; line-height:1.6; border:1px solid #d9cbb8; border-radius:10px; background:#fffdf9; }
+.integrated-studio .request-note { margin:6px 0 12px; font-size:12px; color:#71624e; line-height:1.6; }
+.integrated-studio .occasion-templates { margin:12px 0; padding:10px 12px; }
+.integrated-studio .brief-preview { padding:12px 0 0; margin:0; }
+.integrated-studio .brief-applied { margin:8px 0; }
+.integrated-studio .brief-corrections { gap:4px 16px; }
+.integrated-studio .brief-corrections button { min-height:32px; margin:0; }
+.brief-adjustments { border-top:1px solid #e3dace; margin-top:8px; padding-top:12px; }
+.brief-adjustments > summary { cursor:pointer; font-size:13px; color:#65543e; }
+.brief-adjustments .custom-brief { margin:12px 0; }
+.brief-adjustments .fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.integrated-studio .daily-layout .weather-location { padding:14px; margin-top:12px; }
+@media(max-width:900px) {
+ .integrated-studio .studio-columns { grid-template-columns:minmax(0,1fr); gap:16px; }
+ .integrated-studio .studio-columns > .daily-layout { padding-top:16px; }
+}
+@media(max-width:480px) {
+ .integrated-studio .panel-heading { align-items:stretch; flex-direction:column; gap:12px; }
+ .integrated-studio .mode-switch { width:100%; }
+ .integrated-studio .panel-heading h3 { margin:0; }
+}

@@ -72,6 +72,9 @@ jobs:
       - name: Verify UI using camera and classifier test doubles only
         if: needs.scope.outputs.no_model == 'true'
         run: npm run test:ui:no-model
+      - name: Verify five integrated studio workflows without model execution
+        if: needs.scope.outputs.no_model == 'true'
+        run: npm run test:five-flows
       - name: Verify production subpath without model execution
         if: needs.scope.outputs.no_model == 'true'
         run: npx playwright test --config playwright.no-model-release.config.js

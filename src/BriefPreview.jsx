@@ -1,6 +1,18 @@
 import React from 'react';
-import {interpretBrief,themes} from './stylingBrief.js';
-export default function BriefPreview({activity,style,occasion,onStyle,mode,onExplore}){
- const brief=interpretBrief({customActivity:activity,customStyle:style,occasion});
- return <section className="brief-preview" aria-label="描述解析與風格範例"><div className="brief-examples" aria-label="填入風格範例">{themes.map(theme=><button type="button" className="quiet" key={theme.name} aria-pressed={style===theme.name} onClick={()=>onStyle(theme.name)}>{theme.name}</button>)}</div><div role="status" aria-live="polite" aria-atomic="true"><strong>生成前確認</strong><p>{brief.summary||'尚未填寫描述，將使用下方的活動與風格選項。'}</p>{brief.alternatives.length>0&&<p>偵測到多種風格：本次採「{brief.theme.name}」，其他方向「{brief.alternatives.join('、')}」不會混合。可點選上方範例改成單一方向。</p>}{(activity||style)&&!brief.theme&&<p>這個主題尚未對應到支援風格；可改選範例，或保留描述自行參考。系統無法保證符合活動規範。</p>}</div>{mode==='wardrobe'&&<button type="button" className="text-button" onClick={onExplore}>衣櫥沒有想要的款式？探索新風格 →</button>}</section>;
+
+import {briefConfirmation} from './briefConfirmation.js';
+export default function BriefPreview({activity,style,occasion,mood,onStyle,mode,onExplore}){
+ const {brief,unsupported,activitySource,styleSource,unrecognizedActivity,unrecognizedStyle}=briefConfirmation({customActivity:activity,customStyle:style,occasion});
+ const edit=name=>{const field=document.querySelector(`#styling-form [name="${name}"]`);const details=field?.closest('details');if(details)details.open=true;field?.focus();};
+ return <section className="brief-preview" aria-label="描述解析與風格範例">
+  <div role="status" aria-live="polite" aria-atomic="true"><strong>本次採用</strong>
+   <dl className="brief-applied"><div><dt>場合 · {activitySource}</dt><dd>{brief.occasion}</dd></div><div><dt>風格 · {styleSource}</dt><dd>{brief.theme?.name||mood||'放鬆自在'}</dd></div></dl>
+   <p>場合用於推薦，風格用於排序；必要限制未必能自動執行。</p>
+   {brief.alternatives.length>0&&<p>待核對：其他方向「{brief.alternatives.join('、')}」未混合。可展開「調整條件」修改風格描述。</p>}
+   {(unrecognizedActivity||unrecognizedStyle)&&<p>未辨識：{[unrecognizedActivity?'活動描述':null,unrecognizedStyle?'風格描述':null].filter(Boolean).join('、')}。目前使用上列備用選項；原文字會保存，特殊主題不保證實現。</p>}
+   {unsupported.length>0&&<p className="brief-unhandled">尚未執行的限制：{unsupported.map(x=>'「'+x+'」').join('、')}。略過否定詞不等於已排除衣物；必要條件請自行核對結果。</p>}
+  </div>
+  <div className="brief-corrections"><button type="button" className="text-button" onClick={()=>edit('customActivity')}>修改活動描述</button><button type="button" className="text-button" onClick={()=>edit('customStyle')}>修改風格描述</button>{unrecognizedActivity&&<button type="button" className="text-button" onClick={()=>edit('occasion')}>修改備用場合</button>}{unrecognizedStyle&&<button type="button" className="text-button" onClick={()=>edit('mood')}>修改備用風格</button>}</div>
+  {mode==='wardrobe'&&<button type="button" className="text-button" onClick={onExplore}>衣櫥沒有想要的款式？探索新風格 →</button>}
+ </section>;
 }
