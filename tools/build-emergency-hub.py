@@ -44,7 +44,7 @@ tasks[5]=('P1','結構規則草案與分析報告待驗收','verification-queue.
 task_states={1:'已完成',2:'待裁決',3:'驗收通過・群組待核清',4:'交件待驗收',5:'待人工覆核',6:'交件待驗收',7:'待實機驗收',8:'持續回歸',9:'待人工評分',10:'受前置條件阻擋'}
 for p in (R/'collaboration/intake-group63-20261211').glob('*'):
  if p.is_file():cp(p,O/'group63'/p.name)
-for dirname,dest in [('issues-7-8-acceptance-20261211','issues78'),('group-batches-63-20261211','group-batches'),('device-acceptance-20261211','device-acceptance'),('issues-9-10-acceptance-20261211','issues910'),('issue11-acceptance-20261211','issue11')]:
+for dirname,dest in [('issues-7-8-acceptance-20261211','issues78'),('group-batches-63-20261211','group-batches'),('device-acceptance-20261211','device-acceptance'),('issues-9-10-acceptance-20261211','issues910'),('issue11-acceptance-20261211','issue11'),('t05-handoff-20261212','T05/handoff')]:
  for p in (R/'collaboration'/dirname).rglob('*'):
   if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc':cp(p,O/dest/p.relative_to(R/'collaboration'/dirname))
 tasks[2]=('P0','63筆群組小批任務 G01–G13','group-batches/index.html','三張依使用者確認維持暫隔離。G01補三張歷史／來源證據；G02–G13各5張，已知同源不拆。領取批號後只改本批，交回完整63筆；其餘資料不變，不切分、不跑模型。')
@@ -63,7 +63,7 @@ tasks[9]=('P2','模型實驗前置條件待裁決','https://github.com/EricbobXD
 
 task_states[5]='10筆已驗收・50筆待簽認'
 task_states[8]='7組差異已裁決'
-tasks[4]=('P0','T05：續簽50筆、原圖與保管查核','issues910/index.html','Issue #9首批10筆回交已通過135項檢查與閱圖副本核對，不重做。其餘50筆待人工簽認；60原圖仍待獨立SHA/pHash與作者同款隔離，30盲測只收保管摘要。舊匯出器單件證據遺漏已修正，原manifest與回交原檔保留。')
+tasks[4]=('P0','T05：續簽50筆、原圖與保管查核','T05/handoff/index.html','交件工具已接妥：10筆已驗收唯讀保留，預設續評50筆，匯出完整60筆JSON。原圖核實與30張盲測保管摘要各有獨立回報入口；可先交部分進度至Issue #9，不自動簽認、切分或訓練。')
 task_states[9]='6組已驗收・新結果待重評'
 tasks[8]=('P2','推薦評分：24組未評、新6組待重評','issue11/review.html','人工重評頁已備妥：先評修正後1、9、12、20、22、28六組，原版24組可切換續評。原54欄與缺件未知狀態保留；兩輪分開暫存、完整JSON匯出交回Issue #11，不自動簽認。分開記錄規則、偏好與衣櫥限制。')
 tasks[0]=('—',*tasks[0][1:])
@@ -171,8 +171,9 @@ queue=queue[:start]+'''## T05：10筆已驗收，剩餘50筆與原圖核實
 
 [Issue #9驗收結果](issues910/index.html)：原回交SHA相符，135項檢查通過，10張閱圖副本核對完成。單件3／多件4／非衣物3，其他50筆仍未簽認；不覆寫正式清單、不放行訓練。舊匯出器清空20筆單件描述，原manifest仍保留，匯出器已修正，不要求重做已確認10筆。
 
-- [ ] **P0 / T05** 隊友續簽其餘50筆；請先保留已驗收10筆成果，不把AI描述當成人工簽認。
-- [ ] **P0 / T05** 60原圖獨立SHA/pHash及作者／同款隔離仍待維護者核實，閱圖副本不能代替原圖。
+- [ ] **P0 / T05** [續評50張](T05/handoff/review.html)：10筆已驗收唯讀保留，預設只看待評；可暫存、續接及匯出完整60筆JSON，附回Issue #9。不把AI描述當成人工簽認。
+- [ ] **P0 / T05** [原圖核實回報](T05/handoff/report.html?kind=original)：回報60原圖實測SHA、pHash與作者／同款查核，未填保持待查，閱圖副本不能代替原圖。
+- [ ] **P0 / T05** [盲測保管摘要](T05/handoff/report.html?kind=blind)：由保管者填受限保存、封存SHA、接觸狀態與隔離摘要。不提交圖片或答案，三份JSON分開交件。
 
 '''+queue[end:]
 queue=queue.replace('- [ ] **P1 / T08** [#10](https://github.com/EricbobXD/school.clothing_ai_chose/issues/10)：保留7組原畫面差異附件與基準，操作補跑通過不等於視覺通過；新布局另做回歸。','[#10七組歷史畫面差異已逐組裁決](issues910/index.html)，已從待辦撤下。原始ZIP、expected／actual／diff與SHA保留；新版操作回歸另行執行，真人與實機仍由T07驗收。')

@@ -1,0 +1,17 @@
+{
+  "task": "T05 handoff UI",
+  "staticBrowserTestsPassed": 11,
+  "newT05FlowTestsPassed": 3,
+  "defaultPendingCount": 50,
+  "lockedAcceptedCount": 10,
+  "exportDecisionCount": 60,
+  "originalAcceptedDecisionsUnchanged": true,
+  "testedWidths": [320, 390, 1280],
+  "reportTypes": ["original-verification", "blind-custody-summary"],
+  "originalFilesIndependentlyVerifiedThisBatch": 0,
+  "newHumanReviewsPerformed": 0,
+  "blindImagesOpened": 0,
+  "modelExecuted": false,
+  "splitWritten": false,
+  "modelRetrained": false
+}

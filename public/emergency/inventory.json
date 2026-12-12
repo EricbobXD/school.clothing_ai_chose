@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 5844,
-    "sha256": "487895dd224ab9fc7ee3ed863d58e7b2eb88f546251632bd50d7ed907ce6c58f"
+    "bytes": 5809,
+    "sha256": "98aa7fed8f7f22ea535c9b5fdba238a07bcaeb046a116f243f44107b6faed706"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 4789,
-    "sha256": "f0d43e2e0b51fadeecceee1578af150bff2e47a552b139bd44de363fbbf1d550"
+    "bytes": 4754,
+    "sha256": "51206d444c20784c4ac486899594519e76ac2b3020d0fe5f2949c4ccb58d1897"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 4824,
-    "sha256": "662d6e603c2a8629725b3df64e6f6a05164ec8323e9b8ee41cfcd696f9955dd8"
+    "bytes": 5190,
+    "sha256": "f007d9880abec56e03f58409c49d9a29580ad84bd8259802346ccf2bf5b85ca5"
   },
   {
     "path": "device-acceptance/cases.json",
@@ -2243,6 +2243,36 @@
     "path": "T05/development-review/source-manifest.json",
     "bytes": 91769,
     "sha256": "30ad2ad2903c3098021ac6ccd742a304b3a02e2d3144bb1262c29dfb7768aff3"
+  },
+  {
+    "path": "T05/handoff/handoff.json",
+    "bytes": 1911,
+    "sha256": "1a4e1b7ade5a6a4e580c1d258f6c8f7c267be499090230211389b4709a52b38c"
+  },
+  {
+    "path": "T05/handoff/index.html",
+    "bytes": 1905,
+    "sha256": "bc14122088a165328d3240694f85577fe91cf4885bff0a41c0dc6efb204a58f4"
+  },
+  {
+    "path": "T05/handoff/README.md",
+    "bytes": 1481,
+    "sha256": "26680357e0a7032d1e52962d03dc99e6f9607983852640396834ac9c037435d7"
+  },
+  {
+    "path": "T05/handoff/report.html",
+    "bytes": 124034,
+    "sha256": "cbca09bdd4b764d8f02647827918cdafd5c69ee6f66dca7e24975e39acf79ebf"
+  },
+  {
+    "path": "T05/handoff/review.html",
+    "bytes": 123757,
+    "sha256": "c9fe3580d3f928ecea786b00b0eae7f30efe438bf40b47e2794fe8bf321a1604"
+  },
+  {
+    "path": "T05/handoff/validation.json",
+    "bytes": 522,
+    "sha256": "ba87ec5c814ef55e06572b70781015dfd66ef8202c2d97cca02e1bbad2214b18"
   },
   {
     "path": "T05/development-review/photos/commons-109495941.jpg",
