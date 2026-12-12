@@ -63,3 +63,15 @@
 - 衣物不足、標籤不足和不支援的硬限制仍須明示，不能以介面精簡代替推薦品質改善。
 - 本批保留garment-v7，不切分、不重訓。
 - 未新增教學、未宣稱真實iOS／Android鍵盤及螢幕閱讀器已通過。
+
+## 正式發布與線上驗收
+
+- 1.9.0功能提交：[d483289](https://github.com/EricbobXD/school.clothing_ai_chose/commit/d483289e5dac0f0408d6ab3eccb1afa7e2ec6149)。
+- [GitHub Actions 49022545721](https://github.com/EricbobXD/school.clothing_ai_chose/actions/runs/49022545721)：build及deploy均成功，未執行模型verify工作。
+- [正式站](https://ericbobxd.github.io/school.clothing_ai_chose/#studio)已核對1.9.0與garment-v7。
+- 正式站最後完整一輪5/5通過，12.6秒；五次均無JavaScript執行錯誤、模型請求0次。
+- 初輪四次在載入前遇ERR_CONNECTION_RESET，部分重跑仍有一次；最後完整一輪無該錯誤。未修改網站邏輯隱藏網路問題，未加入自動重試令測試假通過。無法僅憑此判斷是GitHub、連線路徑或測試環境原因。
+- 正式站1440×900與390×900另拍回到頂部的截圖，確認Header分別在Y=0／10px、手機Bar左右留白、無橫向溢出。
+- 線上量測與本機表格相同：範本套用後桌面564px、手機長內容1557px；仍需後續高度改善。
+
+證據：[五流程JSON](studio-1.9.0-evidence/five-flows-live.json)、[版面JSON](studio-1.9.0-evidence/live-layout.json)、[桌面](studio-1.9.0-evidence/live-layout-1440.png)、[手機](studio-1.9.0-evidence/live-layout-390.png)。這些是自動化模擬，不是真實手機鍵盤或真人辨識驗收。

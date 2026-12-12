@@ -1,0 +1,164 @@
+{
+  "testedCommit": "d483289e5dac0f0408d6ab3eccb1afa7e2ec6149",
+  "actionsRun": "https://github.com/EricbobXD/school.clothing_ai_chose/actions/runs/49022545721",
+  "baseURL": "https://ericbobxd.github.io/school.clothing_ai_chose/",
+  "appVersion": "1.9.0",
+  "syntheticDataOnly": true,
+  "realDeviceAcceptance": false,
+  "previousNavigationFailures": "Initial run: four ERR_CONNECTION_RESET before page loaded; partial retry: one reset; final full run: 5/5 passed. No navigation retry logic added.",
+  "flows": [
+    {
+      "name": "模擬1：桌面需求→天氣→兩套→替換→刷新→回看",
+      "status": "passed",
+      "durationMs": 2998,
+      "attachments": [
+        {
+          "name": "desktop-default",
+          "data": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "panelHeight": 564,
+            "generateY": 676,
+            "documentHeight": 900,
+            "overflow": false
+          }
+        },
+        {
+          "name": "runtime-evidence",
+          "data": {
+            "errors": [],
+            "modelRequests": [],
+            "syntheticDataOnly": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "模擬2：手機未知需求→備用修正→生成→套用且不帶舊天氣",
+      "status": "passed",
+      "durationMs": 3493,
+      "attachments": [
+        {
+          "name": "mobile-repaired",
+          "data": {
+            "viewport": {
+              "width": 390,
+              "height": 900
+            },
+            "panelHeight": 912,
+            "generateY": 1084,
+            "documentHeight": 1485,
+            "overflow": false
+          }
+        },
+        {
+          "name": "runtime-evidence",
+          "data": {
+            "errors": [],
+            "modelRequests": [],
+            "syntheticDataOnly": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "模擬3：桌面套用範本保留天氣，收合後可直接生成",
+      "status": "passed",
+      "durationMs": 2044,
+      "attachments": [
+        {
+          "name": "desktop-template-expanded",
+          "data": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "panelHeight": 961,
+            "generateY": 1073,
+            "documentHeight": 1229,
+            "overflow": false
+          }
+        },
+        {
+          "name": "desktop-template-applied",
+          "data": {
+            "viewport": {
+              "width": 1440,
+              "height": 900
+            },
+            "panelHeight": 564,
+            "generateY": 676,
+            "documentHeight": 900,
+            "overflow": false
+          }
+        },
+        {
+          "name": "runtime-evidence",
+          "data": {
+            "errors": [],
+            "modelRequests": [],
+            "syntheticDataOnly": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "模擬4：手機探索擋住缺比例→合成參考套用→生成並刷新",
+      "status": "passed",
+      "durationMs": 2142,
+      "attachments": [
+        {
+          "name": "mobile-explore",
+          "data": {
+            "viewport": {
+              "width": 390,
+              "height": 900
+            },
+            "panelHeight": 921,
+            "generateY": null,
+            "documentHeight": 1497,
+            "overflow": false
+          }
+        },
+        {
+          "name": "runtime-evidence",
+          "data": {
+            "errors": [],
+            "modelRequests": [],
+            "syntheticDataOnly": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "模擬5：手機長需求、多面板與缺衣物提示",
+      "status": "passed",
+      "durationMs": 1408,
+      "attachments": [
+        {
+          "name": "mobile-expanded-long",
+          "data": {
+            "viewport": {
+              "width": 390,
+              "height": 900
+            },
+            "panelHeight": 1557,
+            "generateY": 1729,
+            "documentHeight": 2130,
+            "overflow": false
+          }
+        },
+        {
+          "name": "runtime-evidence",
+          "data": {
+            "errors": [],
+            "modelRequests": [],
+            "syntheticDataOnly": true
+          }
+        }
+      ]
+    }
+  ]
+}
