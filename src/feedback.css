@@ -8,7 +8,7 @@
 .feedback-steps li span { display:grid; place-items:center; width:26px; height:26px; border-radius:50%; background:#eee6d8; flex-shrink:0; }
 .feedback-steps li[aria-current] { color:#473724; font-weight:600; }
 .feedback-steps li[aria-current] span { background:#796143; color:white; }
-.feedback-layout { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(230px,1fr); gap:28px; align-items:start; }
+.feedback-layout { display:block; }
 .feedback-page .feedback-form { max-width:none; width:100%; padding:28px; margin:0; background:#fff; border:1px solid #e5dccf; border-radius:22px; }
 .feedback-page .feedback-form > label { margin:20px 0 8px; font-size:14px; font-weight:500; }
 .feedback-form > label > span { font-size:11px; color:#695c4c; margin-left:6px; }
@@ -24,14 +24,6 @@
 .feedback-body-meta { display:flex; align-items:start; gap:12px; justify-content:space-between; margin-bottom:18px; }
 .feedback-body-meta span { font-size:11px; color:#695c4c; white-space:nowrap; margin-top:6px; }
 .feedback-privacy { font-size:12px; line-height:1.8; color:#695c4c; padding:12px 14px; border-radius:10px; background:#f7f3ed; margin:18px 0; }
-.feedback-guide { padding:22px 0; color:#695c4c; }
-.feedback-guide h2 { font:600 17px 'Noto Sans TC',sans-serif; letter-spacing:0; color:#473724; }
-.feedback-guide p, .feedback-guide li { font-size:13px; line-height:1.9; }
-.feedback-guide > p { margin:14px 0 6px; }
-.feedback-guide ul { padding-left:20px; margin:0 0 24px; }
-.feedback-guide-note { border-top:1px solid #dcd0bc; padding-top:20px; }
-.feedback-guide-note strong { font-size:14px; }
-.feedback-guide-note p { margin:8px 0; }
 .feedback-preview { margin-top:26px; padding-top:22px; border-top:1px solid #ded4c4; }
 .feedback-preview h2 { font:600 18px 'Noto Sans TC',sans-serif; margin-bottom:16px; letter-spacing:0; }
 .feedback-preview h3 { font-size:15px; overflow-wrap:anywhere; }

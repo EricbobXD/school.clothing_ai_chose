@@ -1,0 +1,74 @@
+{
+  "scope": "deterministic rule behavior, not human usability or model accuracy",
+  "cases": [
+    {
+      "input": {
+        "customActivity": "戶外復古主題聚會",
+        "customStyle": ""
+      },
+      "theme": "戶外休閒",
+      "occasion": "戶外走走",
+      "alternatives": [
+        "復古"
+      ],
+      "summary": "文字規則參考：戶外休閒；場合採「戶外走走」。"
+    },
+    {
+      "input": {
+        "customActivity": "朋友聚會",
+        "customStyle": "不要正式但想復古"
+      },
+      "theme": "復古",
+      "occasion": "朋友聚會",
+      "alternatives": [],
+      "summary": "文字規則參考：復古；場合採「朋友聚會」。"
+    },
+    {
+      "input": {
+        "customActivity": "蒸汽龐克展覽",
+        "customStyle": "賽博龐克"
+      },
+      "theme": null,
+      "occasion": "日常出門",
+      "alternatives": [],
+      "summary": "文字規則參考：未辨識特定風格，沿用預設風格；場合採「日常出門」。"
+    },
+    {
+      "input": {
+        "customActivity": "聚會",
+        "customStyle": "街頭＋復古"
+      },
+      "theme": "街頭",
+      "occasion": "朋友聚會",
+      "alternatives": [
+        "復古"
+      ],
+      "summary": "文字規則參考：街頭；場合採「朋友聚會」。"
+    },
+    {
+      "input": {
+        "customActivity": "復古聚會",
+        "customStyle": "暗黑搭一點街頭"
+      },
+      "theme": "暗黑",
+      "occasion": "朋友聚會",
+      "alternatives": [
+        "街頭",
+        "復古"
+      ],
+      "summary": "文字規則參考：暗黑；場合採「朋友聚會」。"
+    },
+    {
+      "input": {
+        "customActivity": "主題派對，禁止紅色",
+        "customStyle": "暗黑"
+      },
+      "theme": "暗黑",
+      "occasion": "表演派對",
+      "alternatives": [],
+      "summary": "文字規則參考：暗黑；場合採「表演派對」。"
+    }
+  ],
+  "exampleRankingBonus": 4,
+  "modelExecuted": false
+}

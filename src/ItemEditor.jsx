@@ -13,6 +13,7 @@ export default function ItemEditor({item,onUpdate:writeItem,onRemove,onStyle,dis
   const [colorOpen,setColorOpen]=useState(false);
   const [editing,setEditing]=useState(false);
   const editorRef=useRef(null);
+  const outsidePointer=useRef(false),closing=useRef(false);
   const [notes,setNotes]=useState(item.notes || "");
   const [nameDraft,setNameDraft]=useState(item.name);const nameRef=useRef(item.name),lastSavedName=useRef(item.name);
   const completeness=garmentCompleteness(item);
@@ -29,7 +30,9 @@ export default function ItemEditor({item,onUpdate:writeItem,onRemove,onStyle,dis
   async function flushNotes(){clearTimeout(noteTimer.current);if(nameRef.current!==lastSavedName.current){let patch;try{patch=renamePatch(nameRef.current);}catch(error){setSaveState('儲存失敗：'+error.message);return false;}const submitted=nameRef.current;const ok=await onUpdate(item.id,patch);if(!ok)return false;lastSavedName.current=patch.name;if(nameRef.current===submitted){nameRef.current=patch.name;setNameDraft(patch.name);}}if(notesRef.current!==lastSavedNotes.current){const value=notesRef.current;const ok=await onUpdate(item.id,{notes:value});if(!ok)return false;lastSavedNotes.current=value;}await queue.current;return true;}
 
   useEffect(()=>{if(editing)editorRef.current?.showModal();},[editing]);
-  async function closeEditor(){if(!await flushNotes())return;editorRef.current?.close();setEditing(false);onEditEnd();}
+  async function closeEditor(){if(closing.current)return;closing.current=true;try{if(!await flushNotes())return;editorRef.current?.close();}finally{closing.current=false;}}
+  function isOutside(event){if(event.target!==event.currentTarget)return false;const box=event.currentTarget.getBoundingClientRect();return event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom;}
+  function backdropClick(event){const startedOutside=outsidePointer.current;outsidePointer.current=false;if(startedOutside&&!colorOpen&&isOutside(event))closeEditor();}
   const stateLabel=item.reviewed?'已確認':item.processing?.classification==='failed'?'辨識失敗 · 待確認':'待確認';
   return <div className={"item wardrobe-card"+(selected?" is-selected":"")}>
     {selectionMode&&<label className="garment-selection"><input type="checkbox" checked={selected} onChange={onSelect} aria-label={'選取 '+item.name}/><span>選取</span></label>}
@@ -41,7 +44,7 @@ export default function ItemEditor({item,onUpdate:writeItem,onRemove,onStyle,dis
     <p className="garment-completeness" title={completeness.missing.length?'建議補充：'+completeness.missing.join('、'):'建議欄位均已填寫，仍需核對正確性'}>{completeness.missing.length?'建議欄位 '+completeness.filled+'/'+completeness.total+' · 缺'+completeness.missing.slice(0,2).join('、')+(completeness.missing.length>2?'等':''):'建議欄位已填齊'}</p>
     <button type="button" className="style-from-item" disabled={disabled||item.category==='未分類'} title={item.category==='未分類'?'請先確認衣物分類':'固定這件，前往搭配設定'} onClick={()=>onStyle(item)}>以這件搭配</button>
     <button type="button" className="garment-colors" aria-label={'修改主輔色 '+item.name} onClick={()=>{beginEdit();setColorOpen(true);}}><ColorSwatches item={item}/></button>
-    {editing&&<dialog className="garment-detail" ref={editorRef} aria-label={'衣物詳情 '+item.name} onCancel={event=>{event.preventDefault();closeEditor();}} onClose={()=>{setEditing(false);onEditEnd();}}>
+    {editing&&<dialog className="garment-detail" ref={editorRef} aria-label={'衣物詳情 '+item.name} onPointerDown={event=>{outsidePointer.current=event.button===0&&isOutside(event);}} onPointerCancel={()=>{outsidePointer.current=false;}} onClick={backdropClick} onCancel={event=>{event.preventDefault();closeEditor();}} onClose={()=>{setEditing(false);onEditEnd();}}>
       <header className="garment-detail-header"><div><h2>衣物詳情</h2><p>{item.name}</p></div><button type="button" className="quiet" onClick={closeEditor} aria-label="返回衣櫥">← 返回衣櫥</button></header>
       <div className="garment-detail-body">{conflict&&<div className="field-conflict" role="alert"><p>{conflict.message} 本次內容尚未覆寫其他分頁。</p><p className="conflict-draft">本次修改：{Object.entries(conflict.attempted||{}).filter(([key])=>key in conflictLabels).map(([key,value])=>conflictLabels[key]+'：'+(key==='reviewed'?(value?'已確認':'待確認'):String(value??'未設定'))).join('；')}</p><button type="button" className="quiet" onClick={reloadConflict}>載入其他分頁版本（捨棄本次草稿）</button></div>}<div className="garment-detail-overview"><img decoding="async" className="garment-detail-photo" src={item.url} alt={item.name}/><p className="garment-detail-status" role={saveState.includes('失敗')?'alert':'status'}>{stateLabel} · {saveState||'修改會自動儲存'}</p>
       <label className="garment-name-edit">衣物名稱<input aria-label="衣物名稱" maxLength={120} value={nameDraft} onChange={event=>{setNameDraft(event.target.value);nameRef.current=event.target.value;setSaveState('尚未儲存');clearTimeout(noteTimer.current);noteTimer.current=setTimeout(()=>flushNotes(),600);}} onBlur={flushNotes}/></label><button type="button" className="quiet" onClick={()=>{nameRef.current=item.name;lastSavedName.current=item.name;setNameDraft(item.name);setSaveState('');}}>還原名稱輸入</button>

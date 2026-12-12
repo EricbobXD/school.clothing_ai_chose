@@ -472,7 +472,7 @@
   {
     "path": "updates-20261213/issues-snapshot.json",
     "bytes": 53510,
-    "sha256": "68acb4f94bb49c38c27770dae864c7d4f845380f78469d4182deda4f4c2c687f"
+    "sha256": "849a562e6fff9292d3d8b45b93185d9b2349f5fe15fc874630acb217c2e35b83"
   },
   {
     "path": "updates-20261213/README.md",
@@ -482,7 +482,7 @@
   {
     "path": "updates-20261213/receipt.json",
     "bytes": 10015,
-    "sha256": "c7165dd7ccc3b7af557fe67ab0592e28393fe388fc04a38b942be6cf8ba36b31"
+    "sha256": "e4dde5a0b8bc3549aa303c5379c98ece3663f5aa8abe9d42e7a07ff531771781"
   },
   {
     "path": "updates-20261213/T03-G01-G13-verified.zip",
@@ -638,6 +638,16 @@
     "path": "evidence/docs/verification/body-camera-20261209.md",
     "bytes": 1649,
     "sha256": "448d6c5661b9105e60da6564faa84d569f80ce5bb9c06ae8a65285fdecee7770"
+  },
+  {
+    "path": "evidence/docs/verification/brief-usability-20261213.md",
+    "bytes": 3681,
+    "sha256": "f8558962c86178828659d152728677889cd22d2c77ff7b30423cd4d6172acc79"
+  },
+  {
+    "path": "evidence/docs/verification/brief-usability-cases-20261213.json",
+    "bytes": 2026,
+    "sha256": "76962de41b12db509b4ec4041600c15c3c55d1d9ab59c826d02944850d18b30f"
   },
   {
     "path": "evidence/docs/verification/browser-camera-20261209.md",

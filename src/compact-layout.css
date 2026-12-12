@@ -53,7 +53,7 @@
 .minecraft-toast button { color:#fff9e9; }
 @keyframes toast-arrive { from { transform:translateX(16px); opacity:0; } to { transform:translateX(0); opacity:1; } }
 .support-intro { max-width:1120px; margin:0 auto 20px; padding:0 20px; }
-.support-intro h1 { font-size:26px; margin:0 0 12px; }
+.support-intro h2 { font-size:20px; margin:0 0 12px; }
 .feedback-heading .eyebrow,.feedback-heading h1,.feedback-heading > p { display:none; }
 #root > .site-footer { margin-top:32px; padding:24px max(24px,calc((100vw - 1120px)/2)); gap:24px; min-height:0; box-sizing:border-box; }
 .site-footer > div:first-child > p { display:none; }
@@ -107,14 +107,12 @@
 .closet-result-count,.closet-bulk-bar,.organization-notice { grid-column:1/-1; }
 .closet-page .closet-grid { grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:18px; }
 .outfit-history-page { max-width:none; }
-.support-layout { display:grid; grid-template-columns:minmax(240px,.7fr) minmax(0,2fr); gap:32px; align-items:start; }
-.support-layout .support-intro { max-width:none; margin:0; padding:24px 0; }
+.support-layout { display:grid; grid-template-columns:minmax(0,1fr); width:100%; max-width:960px; margin-inline:auto; gap:20px; align-items:start; }
+.support-layout .support-intro { max-width:none; margin:0; padding:20px 0 0; border-top:1px solid #ded4c4; }
 .support-layout .feedback-page { max-width:none; padding:0; }
 .support-layout .feedback-heading { margin:0; }
 .support-layout .feedback-layout { display:block; }
 .support-layout .feedback-steps { padding-bottom:12px; margin-bottom:16px; }
-.feedback-guide { padding:12px 0; }
-.feedback-guide > summary { cursor:pointer; min-height:44px; display:flex; align-items:center; font-weight:600; }
 #root > .site-footer { padding-left:max(32px,calc((100vw - var(--page-width))/2)); padding-right:max(32px,calc((100vw - var(--page-width))/2)); }
 @media(max-width:1100px) {
  .closet-page .closet-organization { grid-template-columns:minmax(0,1fr); }
@@ -125,7 +123,7 @@
 @media(max-width:900px) {
  .studio-columns,.support-layout { grid-template-columns:minmax(0,1fr); }
  .support-layout { gap:16px; }
- .support-layout .support-intro { padding:0; }
+ .support-layout .support-intro { padding-top:20px; }
  .studio-columns .brief-preview { margin-bottom:18px; }
 }
 @media(max-width:767px) {
