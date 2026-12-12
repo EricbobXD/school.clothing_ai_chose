@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "task": "T02",
+  "issue": 4,
+  "status": "resolved",
+  "dateTaipei": "2026-12-12",
+  "adjudicatedBy": "user",
+  "decisions": [
+    {
+      "id": "commons-38289086",
+      "currentLabel": "SingleGarment",
+      "category": "Top",
+      "subtype": "襯衫",
+      "sleeveLength": "長袖",
+      "color": "紫色",
+      "presentation": "平放",
+      "targetCount": 1,
+      "description": "紫色長袖襯衫，平放；僅一件衣物主體。",
+      "decisionSource": "explicit-user-adjudication",
+      "previousFrozenLabel": "MultiGarment"
+    },
+    {
+      "id": "commons-146246564",
+      "currentLabel": "SingleGarment",
+      "category": "Top",
+      "subtype": "襯衫",
+      "sleeveLength": "長袖",
+      "color": "白色",
+      "presentation": "掛起",
+      "targetCount": 1,
+      "description": "白色長袖襯衫，掛起；僅一件衣物主體。",
+      "decisionSource": "explicit-user-adjudication",
+      "previousFrozenLabel": "MultiGarment"
+    }
+  ],
+  "previousUserResponse": "仍有多件主體，另作說明",
+  "protectedFileSha256": {
+    "training/blindset-human-v1-20261207/manifest.json": "185f3748a8ec4a73f047edf146d98a056e0595999b17fd13894802dcca351ea0",
+    "training/blindset-human-v1-20261207/reviewed-manifest.json": "f5edb1dab0cd5dcfc942e570ccd75204cf7dab66ff3dab091db0f715ffa17ab2",
+    "training/blindset-human-v1-20261207/sealed-digest.json": "17052964135a2750aeee574f9e25892748c0826cdfe585ebd6e7da1e6b75b818"
+  },
+  "frozenLabelsOverwritten": false,
+  "scoresRecomputed": false,
+  "splitWritten": false,
+  "modelExecuted": false,
+  "approvedForTraining": false
+}

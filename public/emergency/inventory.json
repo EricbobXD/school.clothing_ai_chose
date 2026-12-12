@@ -1,28 +1,28 @@
 [
   {
     "path": "index.html",
-    "bytes": 5809,
-    "sha256": "98aa7fed8f7f22ea535c9b5fdba238a07bcaeb046a116f243f44107b6faed706"
+    "bytes": 5423,
+    "sha256": "448147730869f1c76ed4ee495e7b66c9bb8c4bf2040a3cece3a0be89aaf58c17"
   },
   {
     "path": "questions.html",
-    "bytes": 2331,
-    "sha256": "71c6b3b9e92588f4b2f8ccf106f0a06546b1c6b6c82cd932eb84597ad8b8b12a"
+    "bytes": 2028,
+    "sha256": "c3f87e2c4148a1374b0dfebc0dafcd38ca6678ba797ca95240b92ec5a6335a89"
   },
   {
     "path": "questions.json",
-    "bytes": 1017,
-    "sha256": "409a229a7b4983c0a6d947a6f935fdc43d3dcfb9be0168721aea18497f9f8d5a"
+    "bytes": 1936,
+    "sha256": "a460d459980a8dc8f1bb917acec181dd39ca9dd3c6734befd5159379523a123b"
   },
   {
     "path": "README.md",
-    "bytes": 4754,
-    "sha256": "51206d444c20784c4ac486899594519e76ac2b3020d0fe5f2949c4ccb58d1897"
+    "bytes": 4502,
+    "sha256": "9f4cfd431c316165d3489bad65d6617a846efcaa1311e9dd5d5d1ca5f2f73096"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 5190,
-    "sha256": "f007d9880abec56e03f58409c49d9a29580ad84bd8259802346ccf2bf5b85ca5"
+    "bytes": 5343,
+    "sha256": "754203085b9b4743ee0a248b5daadafe61faf2ca877c382b1baf9aeb2ad69cad"
   },
   {
     "path": "device-acceptance/cases.json",
@@ -716,8 +716,8 @@
   },
   {
     "path": "evidence/docs/verification/suitability-annotation-questions.json",
-    "bytes": 961,
-    "sha256": "5e4a2234f728684d204167b87e492f8ab10238a82df6c8385343d3391166b646"
+    "bytes": 2103,
+    "sha256": "be78f6e1f9d27214904c2521531e4446e059623e8685db132f24dd0e6f7f8ce7"
   },
   {
     "path": "evidence/docs/verification/suitability-clear11-20261208.md",
@@ -748,6 +748,11 @@
     "path": "evidence/docs/verification/suitability-pilot-20261208.md",
     "bytes": 4439,
     "sha256": "d371bd9c16b6cdbb8305f3f71ac6d983ab334ae68574c53099c303835d46cafa"
+  },
+  {
+    "path": "evidence/docs/verification/T02-resolution-20261212.json",
+    "bytes": 1642,
+    "sha256": "660a1c7cc3a1bfde29aede51953fea9f74449450da82b79b359f819b0b8b3cc0"
   },
   {
     "path": "evidence/docs/verification/top-confusion-audit-20261207.md",

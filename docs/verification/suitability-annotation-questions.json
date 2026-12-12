@@ -1,25 +1,53 @@
 {
   "schemaVersion": 1,
-  "status": "awaiting-second-target-evidence",
+  "status": "resolved-single-garments",
   "preserveFrozenManifestAndScores": true,
-  "userResponse": "仍有多件主體，另作說明",
+  "userResponse": "兩張均為單件衣物；commons-38289086為紫色長袖襯衫[平放]；commons-146246564為白色長袖襯衫[掛起]。",
   "questions": [
     {
       "id": "commons-38289086",
       "frozenLabel": "MultiGarment",
       "assistantProposal": "SingleGarment / Top",
-      "userMaintainsMultiGarment": true,
+      "userMaintainsMultiGarment": false,
       "secondTargetDescription": null,
-      "photo": "training/blindset-human-v1-20261207/photos/commons-38289086.jpg"
+      "photo": "training/blindset-human-v1-20261207/photos/commons-38289086.jpg",
+      "currentDecision": {
+        "id": "commons-38289086",
+        "currentLabel": "SingleGarment",
+        "category": "Top",
+        "subtype": "襯衫",
+        "sleeveLength": "長袖",
+        "color": "紫色",
+        "presentation": "平放",
+        "targetCount": 1,
+        "description": "紫色長袖襯衫，平放；僅一件衣物主體。",
+        "decisionSource": "explicit-user-adjudication",
+        "previousFrozenLabel": "MultiGarment"
+      }
     },
     {
       "id": "commons-146246564",
       "frozenLabel": "MultiGarment",
       "assistantProposal": "SingleGarment / Top",
-      "userMaintainsMultiGarment": true,
+      "userMaintainsMultiGarment": false,
       "secondTargetDescription": null,
-      "photo": "training/blindset-human-v1-20261207/photos/commons-146246564.jpg"
+      "photo": "training/blindset-human-v1-20261207/photos/commons-146246564.jpg",
+      "currentDecision": {
+        "id": "commons-146246564",
+        "currentLabel": "SingleGarment",
+        "category": "Top",
+        "subtype": "襯衫",
+        "sleeveLength": "長袖",
+        "color": "白色",
+        "presentation": "掛起",
+        "targetCount": 1,
+        "description": "白色長袖襯衫，掛起；僅一件衣物主體。",
+        "decisionSource": "explicit-user-adjudication",
+        "previousFrozenLabel": "MultiGarment"
+      }
     }
   ],
-  "note": "No annotation override or score recomputation. Await the user's description of the second independent garment in each photo. Protected photos never enter gate training."
+  "note": "User explicitly resolved both as single shirts on 2026-12-12. Frozen manifests and historical scores are preserved. No split, inference or training.",
+  "previousUserResponse": "仍有多件主體，另作說明",
+  "resolutionFile": "docs/verification/T02-resolution-20261212.json"
 }

@@ -1,15 +1,16 @@
 import {test,expect} from '@playwright/test';
-import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';
-test('公開緊急協作區只列八項待辦並以文字及顏色標註優先級',async({page})=>{
+import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';import crypto from 'node:crypto';
+test('公開緊急協作區只列七項待辦，T02已撤下並保留單件裁決',async({page})=>{
  await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);
- await expect(page.locator('article[data-task]')).toHaveCount(8);
+ await expect(page.locator('article[data-task]')).toHaveCount(7);
+ await expect(page.locator('article[data-task="T02"]')).toHaveCount(0);
  await expect(page.locator('article[data-task="T01"]')).toHaveCount(0);
  await expect(page.locator('#completed')).toHaveCount(0);
  await expect(page.locator('article[data-task="T03"]')).toContainText('已知同源不拆');
  const colors=await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>({p:x.dataset.priority,color:getComputedStyle(x).borderLeftColor,badge:getComputedStyle(x.querySelector('.priority')).backgroundColor})));
  expect(new Set(colors.map(x=>x.color)).size).toBe(3);
  expect(new Set(colors.map(x=>x.badge)).size).toBe(3);
- expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>x.dataset.priority))).toEqual(['P0','P0','P1','P1','P1','P1','P2','P2']);
+ expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>x.dataset.priority))).toEqual(['P0','P0','P1','P1','P1','P2','P2']);
  await expect(page.locator('article[data-task="T04"]')).toContainText('Issue #7');
  await expect(page.locator('article[data-task="T06"]')).toContainText('Issue #8');
  const hrefs=await page.locator('article a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')));
@@ -21,6 +22,10 @@ test('公開緊急協作區只列八項待辦並以文字及顏色標註優先�
  expect(await page.locator('main img').evaluateAll(async xs=>(await Promise.all(xs.map(async x=>{x.loading='eager';try{await x.decode();return false}catch{return true}}))).some(Boolean))).toBe(false);
  await page.goto(pathToFileURL(path.resolve('public/emergency/questions.html')).href);
  await expect(page.locator('article')).toHaveCount(2);
+ await expect(page.getByRole('heading',{name:'T02 已完成裁決',exact:true})).toBeVisible();
+ await expect(page.locator('article').first()).toContainText('紫色長袖襯衫，平放');
+ await expect(page.locator('article').last()).toContainText('白色長袖襯衫，掛起');
+ const resolution=JSON.parse(fs.readFileSync('public/emergency/evidence/docs/verification/T02-resolution-20261212.json','utf8'));expect(resolution.decisions.map(x=>x.currentLabel)).toEqual(['SingleGarment','SingleGarment']);expect(resolution.frozenLabelsOverwritten).toBe(false);expect(resolution.scoresRecomputed).toBe(false);for(const [file,sha]of Object.entries(resolution.protectedFileSha256))expect(crypto.createHash('sha256').update(fs.readFileSync(path.join('public/emergency/evidence',file))).digest('hex')).toBe(sha);
  expect(await page.locator('img').evaluateAll(async xs=>(await Promise.all(xs.map(async x=>{try{await x.decode();return false}catch{return true}}))).some(Boolean))).toBe(false);
 });
 test('11張前景清楚候選可顯示並保留人工確認要求',async({page})=>{
