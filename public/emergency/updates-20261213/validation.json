@@ -1,0 +1,14 @@
+{
+  "staticBrowserTestsPassed": 12,
+  "T05NewReviewsAccepted": 0,
+  "T05Accepted": 10,
+  "T05Pending": 50,
+  "T03BatchesVerified": 13,
+  "T03UniqueEvidenceIds": 63,
+  "T03HumanGroupSignoffs": 0,
+  "canonicalBaseChanged": false,
+  "sourceHoldsChanged": false,
+  "splitWritten": false,
+  "modelExecuted": false,
+  "modelRetrained": false
+}

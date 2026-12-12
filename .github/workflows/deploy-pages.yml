@@ -40,7 +40,7 @@ jobs:
             if [[ "$COMMIT_MESSAGE" == *"[no-model]"* && -z "$model_changes" ]]; then
               no_model=true
             fi
-            if [[ -s changed-paths.txt ]] && ! grep -Ev '^(public/emergency/|collaboration/t05-handoff-20261212/|collaboration/device-acceptance-20261211/|docs/verification/(live-camera-device-acceptance\.md|live-camera-report-template\.(md|json)|device-acceptance\.md|suitability-annotation-questions\.json|T02-resolution-20261212\.json)$|collaboration/intake-group63-20261211/|collaboration/issues-7-8-acceptance-20261211/|collaboration/group-batches-63-20261211/|collaboration/group-audit-63-20261209-01311a8dfdd4/|tools/(resolve-t02\.mjs|build-t05-handoff\.mjs|t05-(review|reports)\.template\.html|t05-handoff\.spec\.js|build-device-acceptance\.py|accept-group63-return\.py|build-emergency-hub\.py|suitability-review\.spec\.js|prepare-issues78-batches\.py|group-batch-review\.spec\.js|test_group_batch_return\.py|blind-review-check\.config\.js)$|\.github/workflows/deploy-pages\.yml$|\.gitattributes$)' changed-paths.txt; then
+            if [[ -s changed-paths.txt ]] && ! grep -Ev '^(public/emergency/|collaboration/issues-intake-20261213/|collaboration/t05-handoff-20261212/|collaboration/device-acceptance-20261211/|docs/verification/(live-camera-device-acceptance\.md|live-camera-report-template\.(md|json)|device-acceptance\.md|suitability-annotation-questions\.json|T02-resolution-20261212\.json)$|collaboration/intake-group63-20261211/|collaboration/issues-7-8-acceptance-20261211/|collaboration/group-batches-63-20261211/|collaboration/group-audit-63-20261209-01311a8dfdd4/|tools/(accept-issue-progress\.py|resolve-t02\.mjs|build-t05-handoff\.mjs|t05-(review|reports)\.template\.html|t05-handoff\.spec\.js|build-device-acceptance\.py|accept-group63-return\.py|build-emergency-hub\.py|suitability-review\.spec\.js|prepare-issues78-batches\.py|group-batch-review\.spec\.js|test_group_batch_return\.py|blind-review-check\.config\.js)$|\.github/workflows/deploy-pages\.yml$|\.gitattributes$)' changed-paths.txt; then
               emergency_only=true
             fi
           fi
@@ -68,7 +68,7 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Verify static emergency without model execution
         if: needs.scope.outputs.emergency_only == 'true' || needs.scope.outputs.no_model == 'true'
-        run: npx playwright test --config tools/blind-review-check.config.js tools/suitability-review.spec.js tools/group-batch-review.spec.js tools/issue11-review.spec.js tools/t05-handoff.spec.js -g '公開緊急協作區|群組小批|實機驗收包|Issues9/10驗收|Issue11驗收|Issue11重評|T05交件工具'
+        run: npx playwright test --config tools/blind-review-check.config.js tools/suitability-review.spec.js tools/group-batch-review.spec.js tools/issue11-review.spec.js tools/t05-handoff.spec.js -g '公開緊急協作區|群組小批|實機驗收包|Issues9/10驗收|Issue11驗收|Issue11重評|T05交件工具|最新回交驗收'
       - name: Verify UI using camera and classifier test doubles only
         if: needs.scope.outputs.no_model == 'true'
         run: npm run test:ui:no-model

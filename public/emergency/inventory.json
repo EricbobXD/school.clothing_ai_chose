@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 5423,
-    "sha256": "448147730869f1c76ed4ee495e7b66c9bb8c4bf2040a3cece3a0be89aaf58c17"
+    "bytes": 5481,
+    "sha256": "273256da6627088c5ce04c748b5fd96e981b90afe8b12c37c9c066ead923de6e"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 4502,
-    "sha256": "9f4cfd431c316165d3489bad65d6617a846efcaa1311e9dd5d5d1ca5f2f73096"
+    "bytes": 4600,
+    "sha256": "a21ffc1e641194eba0e6146b66a80bdcf1b954e14f893f7e6f51591303c44b33"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 5215,
-    "sha256": "68f891198ecca6f17a798845521ff5a730e531f9589a515827b8f2effd370b57"
+    "bytes": 5598,
+    "sha256": "b649f91697df5d0fd6761bd5c262769077eb7b73664e72ecf68f61cc27f274a8"
   },
   {
     "path": "device-acceptance/cases.json",
@@ -458,6 +458,41 @@
     "path": "T05/README.md",
     "bytes": 2399,
     "sha256": "91aa178f4125effc993d9ad8a18e4406caf1adcf6168218ad43eef47f94ab36d"
+  },
+  {
+    "path": "updates-20261213/candidate-evidence-63.json",
+    "bytes": 179962,
+    "sha256": "4d979afa93df75dd61683c492e16a743359968e0f128c5eec69d2d8f18fb1c98"
+  },
+  {
+    "path": "updates-20261213/index.html",
+    "bytes": 3080,
+    "sha256": "0c5a381a159e3d481a3ff8f0f078429841abca9f053fa3d95c31adf084a2c857"
+  },
+  {
+    "path": "updates-20261213/issues-snapshot.json",
+    "bytes": 53510,
+    "sha256": "68acb4f94bb49c38c27770dae864c7d4f845380f78469d4182deda4f4c2c687f"
+  },
+  {
+    "path": "updates-20261213/README.md",
+    "bytes": 1288,
+    "sha256": "11c1b75bd25bda24466db3a646016e93d554705336cbebfe9e077530060bf90c"
+  },
+  {
+    "path": "updates-20261213/receipt.json",
+    "bytes": 10015,
+    "sha256": "c7165dd7ccc3b7af557fe67ab0592e28393fe388fc04a38b942be6cf8ba36b31"
+  },
+  {
+    "path": "updates-20261213/T03-G01-G13-verified.zip",
+    "bytes": 260803,
+    "sha256": "032d9b89a016ac7136dde5c2ca3ded465e58b722f1ec4b5bd67291f9e66276f0"
+  },
+  {
+    "path": "updates-20261213/validation.json",
+    "bytes": 338,
+    "sha256": "b7d07d15bddf7f7c7b3a4e093662faf218394bcdfd2522e90dc739ab2a5d1c25"
   },
   {
     "path": "evidence/docs/2026-10-31-ui-audit.md",
@@ -2256,8 +2291,8 @@
   },
   {
     "path": "T05/handoff/index.html",
-    "bytes": 1905,
-    "sha256": "bc14122088a165328d3240694f85577fe91cf4885bff0a41c0dc6efb204a58f4"
+    "bytes": 2077,
+    "sha256": "50f40d2c5d06248ac3dee856a29cab1075235af5d5db90b5b3c533bea2254a9b"
   },
   {
     "path": "T05/handoff/README.md",

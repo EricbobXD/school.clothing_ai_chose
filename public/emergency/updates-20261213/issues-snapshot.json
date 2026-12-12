@@ -1,0 +1,252 @@
+{
+  "checkedAt": "2026-12-12T18:32:40.809Z",
+  "issues": [
+    {
+      "number": 4,
+      "title": "[協作 T02] 兩張封存照片標註疑義覆核",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/4",
+      "updated": "2026-12-12T18:31:32Z",
+      "body": "任務 ID：T02\n負責人：@peterlee96928\n狀態：覆核完成，待裁決\n\n## 結果\n\n- **`commons-38289086`：建議判為單件。** 畫面中只看得到同一件襯衫的兩個袖子，衣身和袖子的色調一致。領口內沒有看到另一件衣物的布料或輪廓，只有襯衫本身的標籤，因此未辨識到第二件獨立衣物。\n- **`commons-146246564`：建議判為單件。** 畫面中只看得到一件襯衫的輪廓。領口內可見的是衣架，未看到另一件衣物的領口、布料邊緣或其他內搭痕跡。",
+      "comments": [
+        {
+          "id": 7650237918,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/4#issuecomment-7650237918",
+          "created": "2026-12-12T10:50:37Z",
+          "updated": "2026-12-12T10:50:37Z",
+          "body": "<!-- T02-user-adjudication-20261212 -->\n任務 ID：T02\n負責人：使用者裁決，Codex 記錄及提交\n狀態：完成\n\n## 結果\n\n依使用者 2026-12-12 明確裁決，兩張均為 **SingleGarment / Top（單件上衣）**：\n\n| 照片 ID | 單件衣物描述 | 拍攝方式 | 第二件獨立衣物 |\n| --- | --- | --- | --- |\n| commons-38289086 | 紫色長袖襯衫 | 平放 | 無 |\n| commons-146246564 | 白色長袖襯衫 | 掛起 | 無 |\n\n這是使用者的標註裁決，非模型推論。先前「仍有多件主體」的意見保留作歷史，由本次明確裁決取代。T02 從 emergency 待辦撤下，無須再補第二主體證據。\n\n## 附件與驗證\n\n- [裁決 JSON](https://github.com/EricbobXD/school.clothing_ai_chose/blob/main/docs/verification/T02-resolution-20261212.json)：含標註、裁決來源與封存檔 SHA-256。\n- [目前問題狀態](https://github.com/EricbobXD/school.clothing_ai_chose/blob/main/docs/verification/suitability-annotation-questions.json)：已標為 resolved-single-garments。\n- [裁決展示頁](https://ericbobxd.github.io/school.clothing_ai_chose/emergency/questions.html)保留證據；正式待辦不再列 T02。\n\n原封存 manifest、reviewed-manifest、sealed-digest 的 SHA 保持不變，**不覆寫封存標註、不重算歷史分數、不回流訓練**。未切分、未執行模型、未重訓；網站維持 v7。其餘群組及來源任務不由本次裁決放行。\n"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "[協作 T01] 11 張前景多件照覆核完成",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3",
+      "updated": "2026-12-12T07:53:54Z",
+      "body": "任務 ID：T01\n負責人：@peterlee96928\n狀態：完成\n\n## 結果\n已完成 11 張照片的人工覆核，逐張判定與衣物主體描述見附件。\n\n## 附件\n\n[input-suitability-clear11-human-review.json](https://github.com/user-attachments/files/36052106/input-suitability-clear11-human-review.json)",
+      "comments": [
+        {
+          "id": 7527748575,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7527748575",
+          "created": "2026-12-08T18:58:50Z",
+          "updated": "2026-12-08T18:58:50Z",
+          "body": "## T04 交接：匯入這批 T01 覆核\n\n已比對現有清單：單件 23、多件 9、非衣物 20，共 52 張，全部尚未切分。這則 Issue 附件的 11 個照片 ID 尚未出現在公開清單。用專案的匯入程式實跑後，T01 清單與照片已通過前段驗證，但程式在讀取舊清單的第一張原圖 `commons-118281867.jpg` 時回報 `ENOENT`。公開 GitHub 和協作頁有舊 `catalogue.json`，缺少用來驗證雜湊的舊照片資料夾。\n\n請在保有原始資料的專案 checkout 接續：\n\n1. 下載本 Issue 的 `input-suitability-clear11-human-review.json` 附件。確認專案根目錄下有 `training/input-suitability-clear11-v1/` 的 manifest 與照片、`training/input-suitability-labelled-5f5d01808ac2/` 的 `catalogue.json` 與原始 `photos/`，以及 `docs/verification/blind-reserve-registry.json`。\n2. 從專案根目錄執行 `node tools/import-suitability-review.mjs /path/to/input-suitability-clear11-human-review.json`。若仍缺舊圖，請從保有原始資料的 checkout 或備份補回相符檔案。保留 SHA-256 檢查。\n3. 檢查輸出的 `summary.json`、`pending-evidence.json`、`excluded.json` 和新版 `catalogue.json`。用輸出結算實際保留、排除及待裁決的張數。\n4. 以新版清單重查來源與商品群組、804 筆封存來源及各類配額。舊清單已有 2 個跨多張的來源群組 `author-5d63400f1c3dac4b` 和 `author-9fb1e4081c35a218`，切分時各群組放在同一組。舊清單對封存登錄表的 ID、作者名稱、網址及雜湊未發現完全相符，作者別名和近似影像仍需確認。保留 `approvedForTraining: false`，待分組與配額確認後回報新版清單連結。"
+        },
+        {
+          "id": 7528075951,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7528075951",
+          "created": "2026-12-08T19:10:12Z",
+          "updated": "2026-12-08T19:10:12Z",
+          "body": "<!-- yixu-group-review-63-package-20261209 -->\n## T03／T04：63張群組覆核包\n\n@peterlee96928 已在保有原圖的checkout完成T01匯入，現在是單件23、多件20、非衣物20，共63張。**不用重做T01匯入，也不用安裝環境或跑模型。**\n\n- [下載完整覆核包（約4 MB）](https://raw.githubusercontent.com/EricbobXD/school.clothing_ai_chose/af369f8b46f236065f3770ffe93dba49a188b7da/collaboration/group-audit-63-20261209/review-package-63.zip)\n- [目前驗證與切分可行性報告](https://github.com/EricbobXD/school.clothing_ai_chose/blob/af369f8b46f236065f3770ffe93dba49a188b7da/collaboration/group-audit-63-20261209/README.md)\n\n請解壓後開啟 index.html，查看63張及兩張獨立的待裁決照片，依待查清單補填 requested-review-63.json：\n\n1. 逐筆補覆核者 reviewedBy、時間 reviewedAt、核對來源／關係與局限 groupEvidence、同款群 confirmedSameProductGroup。\n2. 未確認的作者別名、跨帳號轉載、同款角度與連拍，保留在 pendingChecks；未完成就保持 groupReviewComplete: false，不要只改旗標。\n3. Hornet Driver的2張、TheUglySweaterShop的3張，各自保留同區約束。不要更動原ID、SHA、分類及既有來源證據，也不要填訓練切分。\n4. 完成或有部分進展後，把修改後JSON附回本Issue；待查原因請一併保留。\n\n**包內只有覆核縮圖，不能代替SHA對應的訓練原圖。** 兩張封存襯衫另列待裁決，不在63張內；不覆寫封存答案。此包位於專用協作分支，沒有合併main或開PR，也沒有觸發模型／發布流程。\n\nZIP SHA-256：4858a8c03f1b85f7a63b72554ed8cfc3652fdfdd269f993ba2c4edf9f5195598\n"
+        },
+        {
+          "id": 7528505304,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7528505304",
+          "created": "2026-12-08T19:24:45Z",
+          "updated": "2026-12-08T19:24:45Z",
+          "body": "<!-- yixu-group5-source-progress-20261209 -->\n## 首批5筆來源與關聯證據（完整63筆JSON）\n\n@peterlee96928 已依小批進度方式交回。這是Codex助理核對原始來源與圖片後補寫的證據，不冒充隊友獨立覆核。\n\n[下載修改後完整63筆JSON](https://raw.githubusercontent.com/EricbobXD/school.clothing_ai_chose/5727784cfbbff55ebc4fb2b7dfb852403d5458e9/collaboration/submissions/codex-source-review/group5-20261209/requested-review-63-partial-5.json)\n[五筆來源證據與說明](https://github.com/EricbobXD/school.clothing_ai_chose/tree/5727784cfbbff55ebc4fb2b7dfb852403d5458e9/collaboration/submissions/codex-source-review/group5-20261209)\n\n本次更新ID：\n- commons-24979262\n- commons-24979268\n- ov-1652ca5d-b29e-4414-bd55-039fd4f97950\n- ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7\n- ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5\n\n核對結果：Commons兩張Artist及Uploader均為Hornet Driver；拍攝時間欄位同日相差2分48秒、上傳相差5秒，保守保留同作者與可能拍攝批次約束。Flickr三張確認同帳號54115831@N07、不同照片ID，原頁可讀且含宣告授權網址；五張設計差異已記錄。\n\n**其餘58筆逐項比對未變；原ID、SHA、分類與來源約束均保留。** 完整JSON格式驗證0衝突，78份受保護檔案雜湊一致。\n\n這次完成的是5筆來源證據補寫，尚未排除跨來源別名、轉載及其他同款／連拍。因此pendingChecks保留，confirmedSameProductGroup仍為null，groupReviewComplete仍為false；沒有切分或放行訓練。\n\n請先檢查這5筆的證據與填寫方式，再繼續其他58筆。不用重做T01匯入，不修改封存標註，也不跑模型。\nJSON SHA-256：23cd03718528b53775126d810c105733f123521370c22c70fedd298e26eb4286"
+        },
+        {
+          "id": 7528760013,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7528760013",
+          "created": "2026-12-08T19:33:22Z",
+          "updated": "2026-12-08T19:33:22Z",
+          "body": "<!-- yixu-nongarment5-source-progress-20261209 -->\n## 第二批5張非衣物：完整63筆JSON，累計10筆來源進度\n\n@peterlee96928 已以首批完整63筆JSON為底，只更新本批5張非衣物。這是Codex助理依原來源與圖片補寫的證據，不冒充隊友獨立簽認。\n\n[下載完整63筆JSON（累計10筆來源證據）](https://raw.githubusercontent.com/EricbobXD/school.clothing_ai_chose/43c4b2fc006db51d405aa60b55ddb4d6ff4e4b06/collaboration/submissions/codex-source-review/nongarment5-20261209/requested-review-63-partial-10.json)\n[本批來源鏈、差異檢查及驗證報告](https://github.com/EricbobXD/school.clothing_ai_chose/tree/43c4b2fc006db51d405aa60b55ddb4d6ff4e4b06/collaboration/submissions/codex-source-review/nongarment5-20261209)\n\n本次更新ID：\n- commons-74232130\n- commons-8293761\n- commons-16572977\n- commons-41765969\n- commons-111602651\n\n來源查核：五筆Commons的作者與授權均核對；其中機場桌與室內展示圖有Flickr來源，兩個原頁再次讀取成功。安全燈的Credit標示由英文維基轉入；Hannes Grobe對應Commons帳號Hgrobe。攝影者與搬運上傳者已分開記錄，沒有把Bot或搬運者當成作者。\n\n**首批5筆及其他53筆逐項不變；本次相對上一版只有5筆更新。** ID、SHA、分類與已知來源約束均保留。完整JSON結構驗證0衝突，78份受保護檔案雜湊一致。前批證據檔也一併保留，10筆JSON的相對檔名引用均可查到對應來源紀錄。\n\n累計10筆是來源補證進度，不是10筆群組已核清。本批未確認同物件／同場景關係；別名、其他轉載與其他角度／連拍仍待查，pendingChecks不刪除、groupReviewComplete仍為false、confirmedSameProductGroup仍為null。\n\n不重做T01匯入、不改封存答案、不填切分、不跑模型。此提交僅在協作分支，未合併main或開PR。\nJSON SHA-256：3590bb746d5359577592912e8bee769a2b2b800f7cd140d1abc4b43e80c9326d"
+        },
+        {
+          "id": 7529072136,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7529072136",
+          "created": "2026-12-08T19:45:17Z",
+          "updated": "2026-12-08T19:45:17Z",
+          "body": "<!-- yixu-crosscheck10-reserved-account-20261209 -->\n## 10筆 × 63筆／804筆來源交叉檢查：發現3張同保留來源帳號\n\n@peterlee96928 已完成身分對照、關聯證據及具體待查清單。這是助理來源查核，未替維護者簽認。\n\n[交叉檢查報告](https://github.com/EricbobXD/school.clothing_ai_chose/blob/73d35d08083d4de0139d5cfec61fca5a8b69128d/collaboration/submissions/codex-source-review/crosscheck10-20261209/README.md)\n[原樣保留的完整63筆JSON](https://raw.githubusercontent.com/EricbobXD/school.clothing_ai_chose/73d35d08083d4de0139d5cfec61fca5a8b69128d/collaboration/submissions/codex-source-review/crosscheck10-20261209/requested-review-63-partial-10.json)\n[身分對照、命中證據與待查清單](https://github.com/EricbobXD/school.clothing_ai_chose/tree/73d35d08083d4de0139d5cfec61fca5a8b69128d/collaboration/submissions/codex-source-review/crosscheck10-20261209)\n\n**重要命中：** 候選TheUglySweaterShop與保留照片commons-148680043的作者TheUglySweaterShop.com from Fort Worth, TX, USA，原Commons API均連到同一Flickr帳號54115831@N07。顯示名稱差異使先前純文字比對漏掉此關聯。\n\n涉及3張：\n- ov-1652ca5d-b29e-4414-bd55-039fd4f97950\n- ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7\n- ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5\n\n依已定整個來源隔離規則，建議先提出隔離這3張的修訂案，再另補獨立來源；不能只因衣物款式不同就忽略同帳號。若隔離獲批准，候選上限為60張（三類各20），仍不等於可訓練。**本次沒有刪除、改標或自動批准隔離。**\n\n3張也存在先前admitted-70補圖，需另查歷史來源暴露。這次識別的保留照片本身不在封存191張內，不能只憑此命中宣稱舊評測分數已受污染；本次未改報告或重算分數。\n\n其他結果：63筆內確認既有2個同源群（4組照片配對）；對804筆沒有相同圖片SHA、相同照片參照或既有pHash距離≤12的命中。這些負結果不會抵銷同帳號衝突。804筆尚有670筆在現有欄位中缺帳號／作者頁鍵，查無命中不能宣稱完全獨立。\n\n具體待查另列：Douglas Whitaker原英文維基特定檔案紀錄、mchangsp與95941063@N00的明確別名對應、來源欄位涵蓋範圍及維護者覆核。Douglas Peacock與Douglas Whitaker只共用名字，沒有誤併身分。\n\n**完整63筆JSON逐位元不變，82份受保護輸入雜湊一致。** 不自動簽認、不寫切分、不跑模型；只推協作分支，未合併main或開PR。\n完整JSON SHA-256：3590bb746d5359577592912e8bee769a2b2b800f7cd140d1abc4b43e80c9326d"
+        },
+        {
+          "id": 7529162309,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7529162309",
+          "created": "2026-12-08T19:48:27Z",
+          "updated": "2026-12-08T19:48:27Z",
+          "body": "## T04｜回交 63 筆群組覆核\n\n已逐張比對覆核圖並檢查 63 個來源頁，完整 JSON 已補入 `groupEvidence`、覆核者與時間，保留先前 10 筆補證及各筆待查欄位。依交接包的基準資料跑專案驗證邏輯，63 筆結構衝突為 0。\n\n- 保留原本兩組同源約束。TheUglySweaterShop 的三款圖案可區分，但三張與保留照片 `commons-148680043` 共用 Flickr 帳號 `54115831@N07`。整組隔離仍待維護者裁決。\n- 公開包內是覆核圖，63 張檔案與登錄原檔 SHA-256 均不同。請以保有原圖的專案 checkout 做正式驗收。\n- 此份為 Codex 補證回交，未登記人工簽認。未確定的別名、轉載、同款及連拍維持待查。保留兩張封存疑義、原有標註及空白切分。\n\n附件 SHA-256：`01311a8dfdd49fc71898b3c00c214e138298bd58064a61ea8341ecfd5c609a1a`\n\n[requested-review-63.json](https://github.com/user-attachments/files/36060674/requested-review-63.json)"
+        },
+        {
+          "id": 7529352023,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7529352023",
+          "created": "2026-12-08T19:55:38Z",
+          "updated": "2026-12-08T19:55:38Z",
+          "body": "## T04｜同來源三張暫隔離修訂案（請核准）\n\n沿用上一則的 63 筆覆核附件。本案建議把以下 3 張暫時排除於可切分候選之外，並保留原始紀錄與 SHA-256：\n\n- `ov-1652ca5d-b29e-4414-bd55-039fd4f97950`\n- `ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7`\n- `ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5`\n\n依交叉檢查，三張與封存來源 `commons-148680043` 共用 Flickr 帳號 `54115831@N07`。三件商品款式不同，來源隔離仍按整個帳號處理。若核准，現批候選由 63 張降到 60 張（單件、多件、非衣物各 20 張），之後再從獨立來源補單件候選。\n\n請維護者核准這三張的暫隔離，並將 `admitted-70` 中同三張列入歷史來源追查。其餘作者別名、轉載及連拍疑點保留待查，核准前先保留現有清單和標註。"
+        },
+        {
+          "id": 7612181212,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7612181212",
+          "created": "2026-12-11T06:29:07Z",
+          "updated": "2026-12-11T06:29:07Z",
+          "body": "## T03｜G01 歷史來源補證回交 · 2026-12-11 · peterlee96928\n附件為完整 63 筆，僅補 G01 三筆。Codex 協助查核，未人工簽認。\n\n[admitted-70 歷史清單](https://github.com/EricbobXD/school.clothing_ai_chose/blob/19b8e0343338c9fe92aca75b00a466e0bf5e9063/public/emergency/evidence/training/single-product-supplement-20261207/admitted-70-manifest.json#L287-L409) 第 9–11 筆依序為\n- ov-1652ca5d-b29e-4414-bd55-039fd4f97950\n- ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7\n- ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5\n\n三筆 ID、原圖 SHA-256 與前次附件相符，同屬 Flickr 54115831@N07。舊清單 partition=train 可確認曾列入訓練清單，實際讀取仍需訓練紀錄佐證，不能據此推論封存 191 張評分受影響。維持暫隔離，保留待查及 groupReviewComplete=false。請維護者僅合併本批證據。\n\n接續領取 T03 G02（peterlee96928，2026-12-11）。\n\n[group-review-G01-full63.json](https://github.com/user-attachments/files/36199861/group-review-G01-full63.json)"
+        },
+        {
+          "id": 7612245102,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7612245102",
+          "created": "2026-12-11T06:32:25Z",
+          "updated": "2026-12-11T06:32:25Z",
+          "body": "T03 領取登記｜2026-12-11 · peterlee96928\n\n延續已領取的 G02，接續領取 G03、G04、G05、G06、G07、G08、G09、G10、G11、G12、G13。由 Codex 協助逐批補證，分段回報。每批各交完整 63 筆，只改該批 5 筆。保留疑義與 G01 暫隔離，不代人工簽認。"
+        },
+        {
+          "id": 7612366926,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7612366926",
+          "created": "2026-12-11T06:38:36Z",
+          "updated": "2026-12-11T06:38:36Z",
+          "body": "## T03｜G02-G05 補證 1/3 · peterlee96928 · 2026-12-11\n\n- G02：Hornet Driver 的 commons-24979262 和 commons-24979268 同木地板，日期欄相差 168 秒。保留同來源約束，胸前細節尚不足以判定同一實物。\n- G03：晾衣照及 CC 上衣追到 Flickr 原照片，區分原署名與搬運帳號。\n- G04：比對球衣背號、背心圖案、展場及水壺外觀，未新增同物件合併。\n- G05：DPLA 典藏的製造者欄無法確認攝影者，保留待查。\n\n**交件及合併**：ZIP 內 4 份獨立完整 JSON，各 63 筆，逐檔驗證僅指定 5 筆改動、其餘 58 筆一致。批號與全部修改 ID 見 index.json 的 batchId、updatedIds。請先驗 baseSha256 與檔案 sha256，再依 ID 合併新增證據，不可用整檔覆寫其他批次。\n\nCodex 代查，非人工簽認。804 保留表比對限原圖 SHA 與完整來源網址，不能排除別名、改圖轉載及連拍。保留 pendingChecks、groupReviewComplete=false 及既有約束。\n\n[T03-G02-G05.zip](https://github.com/user-attachments/files/36200157/T03-G02-G05.zip)\n\n"
+        },
+        {
+          "id": 7612376301,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7612376301",
+          "created": "2026-12-11T06:39:06Z",
+          "updated": "2026-12-11T06:39:06Z",
+          "body": "## T03｜G06-G09 補證 2/3 · peterlee96928 · 2026-12-11\n\n- G06：比對花苞、桌燈、短袖及展櫃外套的場景與細節。\n- G07：commons-268478 只有壺內構件，與 G03 commons-114062975 無法憑外觀排除不同角度。請查型號或拍攝序列，未合併。\n- G08：[英文維基日誌](https://en.wikipedia.org/wiki/Special:Log?logid=3634678) 證實 Douglas Whitaker 上傳同名安全燈檔，另見移除日誌 67924300。勿與 Douglas Peacock 合併。Panoramio 相片 46441172 對應帳號 5345300。\n- G09：追到三張 Flickr 來源，另比對玻璃壺與斑葉植株，仍需原相簿或物件識別資訊。\n\n**交件及合併**：ZIP 內 4 份獨立完整 JSON，各 63 筆，逐檔驗證僅指定 5 筆改動、其餘 58 筆一致。批號與全部修改 ID 見 index.json 的 batchId、updatedIds。請先驗 baseSha256 與檔案 sha256，再依 ID 合併新增證據，不可用整檔覆寫其他批次。\n\nCodex 代查，非人工簽認。804 保留表比對限原圖 SHA 與完整來源網址，不能排除別名、改圖轉載及連拍。保留 pendingChecks、groupReviewComplete=false 及既有約束。\n\n[T03-G06-G09.zip](https://github.com/user-attachments/files/36200180/T03-G06-G09.zip)"
+        },
+        {
+          "id": 7612386668,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7612386668",
+          "created": "2026-12-11T06:39:40Z",
+          "updated": "2026-12-11T06:39:40Z",
+          "body": "## T03｜G10-G13 補證 3/3 · peterlee96928 · 2026-12-11\n\n- G10：commons-8293761 的 [Flickr 數字帳號頁](https://www.flickr.com/photos/95941063@N00/3664579555/) 指向 [mchangsp 同照片](https://www.flickr.com/photos/mchangsp/3664579555)。建議以帳號 95941063@N00 補查保留來源，勿只比顯示名。\n- G11：固定版本 images.csv 第 1305、1113 行分別核到投稿者 148、88。投稿編號無法證明攝影者獨立。\n- G12、G13：補 Flickr 數字帳號、canonical 網址及日期欄。Junior Prom 更正先前婚禮推測。Prom 1983 的標題年份與頁面日期不同，不以日期判定原始拍攝批次。\n\n**總交接**：連同先前 G01，13 批共 63 筆皆已交補證。請維護者核對各批差異，保留 G01 暫隔離，優先覆核上述帳號及跨批關聯，再安排具名人工覆核。未切分或跑模型。\n\n**交件及合併**：ZIP 內 4 份獨立完整 JSON，各 63 筆，逐檔驗證僅指定 5 筆改動、其餘 58 筆一致。批號與全部修改 ID 見 index.json 的 batchId、updatedIds。請先驗 baseSha256 與檔案 sha256，再依 ID 合併新增證據，不可用整檔覆寫其他批次。\n\nCodex 代查，非人工簽認。804 保留表比對限原圖 SHA 與完整來源網址，不能排除別名、改圖轉載及連拍。保留 pendingChecks、groupReviewComplete=false 及既有約束。\n\n[T03-G10-G13.zip](https://github.com/user-attachments/files/36200206/T03-G10-G13.zip)"
+        },
+        {
+          "id": 7647670022,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7647670022",
+          "created": "2026-12-12T07:53:54Z",
+          "updated": "2026-12-12T07:53:54Z",
+          "body": "## P0 T03｜G01–G13 補證整包與差異核對\n\n已驗證 13 批共 63 個目標 ID，每筆僅列入一批。ZIP 收錄先前已交的 13 份完整 JSON 和本次新增的 index.json。每份 JSON 都和同一基準比對，批外資料、原圖 SHA、分類、來源約束及原有待查均核對保留。\n\n- G01 三張維持暫隔離。歷史清單三筆均為 train，實際讀取仍待訓練紀錄佐證。與 commons-148680043 同 Flickr 帳號的既有關聯已列在索引。\n- 將 63 筆來源網址正規化，再以 Flickr 照片 ID 等鍵與 804 筆保留登錄比對，未新增相同照片網址命中。別名、跨帳號重刊及不同角度仍需來源證據。G02 同木地板兩張保留同來源約束，G07 水壺內膽的跨批關係仍待核對。\n- 請解壓後先讀 index.json，按 baseSha256、檔案 sha256 和 updatedIds 逐批取用補證，避免整檔覆蓋。63 筆均屬 Codex 補證。具名人工簽認為 0 筆，群組核清待維護者裁決。\n\n[T03-G01-G13-verified.zip](https://github.com/user-attachments/files/36255296/T03-G01-G13-verified.zip)"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "[協作 T10] v7 檔案核對、歷史指標與新實驗待審草案",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/12",
+      "updated": "2026-12-11T10:17:04Z",
+      "body": "T10 · peterlee96928 · 2026-12-11 · **受前置條件阻擋，維持 v7**\n\nPages 的 garment-v7 三個檔案（model.json、metadata.json、weights.bin）SHA-256 均與 19b8e03 相符。未開新盲測包、未寫正式切分、未執行推論、訓練或部署。\n\n## 歷史報告核對\n依 docs/verification/blind-evaluation-v7-v9-20261207.md 的 110 張舊保留區彙總重算，僅供回歸。下列為舊模擬政策，網站未套用。\n\n|版本|接受後精確率|正確接受／85 單品|拒判率|覆蓋率|非衣物、多件錯收|\n|---|---|---|---|---|---|\n|v7|8/12（66.7%）|9.4%|89.1%|10.9%|0/12、3/13|\n|v9|22/31（71.0%）|25.9%|71.8%|28.2%|1/12、4/13|\n\n## 接手順序\n1. 核清 T03 群組和歷史曝光，維持三張暫隔離。確認 #7 授權修訂、#9 開發原圖驗證和獨立保管摘要。請勿在此貼盲測圖或答案。\n2. 接續 #8 查同權重差三張的原因，裁決規則、實驗對照、checkpoint 和配對統計。附件 proposal 是待審建議，limits 的 null 表示未定，不能放行。\n3. 核准後才固定群組切分，校準後鎖定權重、程式與政策雜湊，再由保管端進行一次新盲測。請維護者先確認發布門檻與最小獨立群數。\n\n附件 history 含舊報告逐類原始精確率／召回率。newEvaluation 為空，未產生新成績。\n\n[T10-preflight.json](https://github.com/user-attachments/files/36210192/T10-preflight.json)",
+      "comments": []
+    },
+    {
+      "number": 11,
+      "title": "[協作 T09] 30 組推薦結構檢查與人工評分準備",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/11",
+      "updated": "2026-12-11T10:12:45Z",
+      "body": "T09 · peterlee96928 · 自動檢查完成，人工評分待補\n\n使用 19b8e03 的 buildRecommendation，建立 11 件模擬衣櫥，固定深灰長褲。6 種天氣／環境 × 5 個場合 × A、B 兩案，共 60 套。未使用私人衣櫥或盲測資料，衣物辨識未測。\n\n- pinnedOutfit、recommendationConsistency 共 16 項通過。60 套均保留固定件、拒絕替換固定件、無重複 ID，且通過 canCombine。\n- 30 組都有單品不同，其中 #12、#16–20、#26–30 共 11 組只換鞋。請優先確認視覺差異是否足夠。此結果只適用本次模擬衣櫥。\n- 解壓後開 review.html，先看 6 組代表案例，可展開全部。示意圖只代表品類和主色。場合、配色、厚薄、輪廓及兩套差異皆待人工評分。搭配問題與缺件分欄，無法判斷可保留。後續評分附回本 Issue。\n- results.json 保留輸入、輸出及警告，humanRatings 為 null。重現時將專案放 T08/app、腳本放同層的 T09/run.mjs，從兩者的共同上層執行 node T09/run.mjs。未修改規則或正式站。\n\n[T09-review.zip](https://github.com/user-attachments/files/36206358/T09-review.zip)",
+      "comments": [
+        {
+          "id": 7617066739,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/11#issuecomment-7617066739",
+          "created": "2026-12-11T10:12:45Z",
+          "updated": "2026-12-11T10:12:45Z",
+          "body": "## T09｜首批 6 組人工評分已完成\n\npeterlee96928 已評情境 1、9、12、20、22、28，共 12 套。附件 humanRatings 的 54 個必填欄位完整，除評分外與原 results.json 一致。其餘 24 組未評。本批使用模擬衣櫥示意圖，衣物辨識未測，缺件欄未填。\n\n- 兩套差異有 3 組明顯（1、9、22），另 3 組幾乎相同（12、20、28），後三組都只換鞋。\n- 48 個單套評項中，41 項合適、3 項不合適、4 項無法判斷。不合適的是情境 1B 的場合及 20 兩套的配色。1B、9B 的厚薄和輪廓無法判斷。\n- 請優先檢查日常、約會、雨天及朋友聚會的黑皮鞋推薦，以及僅換鞋時的差異提示。情境 9B、20B 的場合勾選合適，文字另有皮鞋疑慮，兩者均照原樣保留。正式通勤的酒紅針織衫也請依職場正式程度再評估。\n\n接手請以 humanRatings 的鍵對應 rows[].id，0 代表 A、1 代表 B。請勿將未評情境或無法判斷計為通過。\n\n[T09-peter-6.json](https://github.com/user-attachments/files/36209932/T09-peter-6.json)"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "[協作 T08] 網站操作回歸與 7 組畫面差異待複核",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/10",
+      "updated": "2026-12-11T08:57:53Z",
+      "body": "T08 · peterlee96928 · 自動回歸已交，7 組畫面差異待維護者複核\n\n2026-12-11 在 Windows 以 Playwright 1.65.2 Chromium 執行 19b8e03 的本機測試。主 JS、CSS 的 SHA-256 均與 Pages 相符。只用測試資料，未做手機實機簽認。\n\n## 結果\n- 單元 204/204 通過。Pages 子路徑模型、備份與版本案例通過。首輪依逐項輸出統計，程序收尾未確認。\n- 瀏覽器 39 項中 31 通過、7 截圖不符、1 選配姿態案例跳過。加入→改色仍待確認→確認→手動天氣→生成→替換→刷新→紀錄→套用，以及儲存失敗重試、跨分頁都通過。\n- 7 項另以 --ignore-snapshots 補跑，操作斷言 7/7 通過，含長文字和縮小可視區。原畫面差異保留，未更新基準。\n\n## 重現與接手\n1. 在上述版本執行 npm ci、npx playwright install chromium、npx playwright test --update-snapshots=none。\n2. 查看 e2e/workflows.spec.js 第 80、116、130、167 行。加入 top.png 後比對衣物卡（寬 390、657、844），另查手機情境範本、回饋頁（390、1280）和桌面兩套穿搭。\n3. 附件含 JSON 和 7 組 expected、actual、diff。390 衣物卡差異集中在檔名，請在基準環境核對字型與排版，再判定是否需修正。請保留原基準直到裁決。\n\n[T08-regression.zip](https://github.com/user-attachments/files/36206027/T08-regression.zip)",
+      "comments": []
+    },
+    {
+      "number": 9,
+      "title": "[協作 T05] 首批10張覆核與盲測保管確認",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/9",
+      "updated": "2026-12-11T08:00:05Z",
+      "body": "任務 ID：T05 · P0（新 60 張開發候選：先交 10 張進度）\n負責人：王奐詠\n狀態：處理中\n\n## 結果\n\n**本次簽認 10 筆（覆核者：王奐詠）**\n- SingleGarment 3：commons-99442553（鞋）、commons-2080263（上衣）、commons-72528019（外套）\n- MultiGarment 4：\n  - commons-30465107：酒紅色白色心形上衣／紅色裙子（修正 AI 預填的「白點」）\n  - commons-51158255：紅色帽子／深色淺卡其色圖案外套（修正 AI 預填的「白點連帽外套」）\n  - commons-109495941：淺綠色棒球帽／淺卡其色印字 T 恤（修正 AI 預填的顏色）\n  - commons-61803092：左上方黑白細條紋上衣／中央一雙黑白拼色球鞋\n- NonGarment 3：commons-127203566、commons-173475463、commons-110882541\n- 其餘 50 筆保持 humanReviewed=false。覆核者已逐張看過全部 60 張，但依任務只簽認這 10 筆；另有 60 筆全勾的版本，維護者需要時再提供。\n\n**多件判定原則**：每張都指出兩件獨立衣物的位置和外觀；吊牌、衣架、袖子不另算一件，同一雙鞋算一件。\n\n**格式驗證（已通過）**\n- purpose：human-input-suitability-review；source：manifest.json\n- sourceManifestSha256：cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011，與網站上 manifest.json 實際計算的 SHA 一致\n- 60 筆 ID 不重複；ID 順序、閱圖副本 SHA、分類都和 manifest 一致\n- 簽認配額：單件 3／多件 4／非衣物 3\n- 60 筆的分類都沒有改動，只修正 3 張多件照的主體描述\n- 匯出檔 SHA256：7f566ebf7ae800810abed79f1fcc7f244c06a95fa38823de81c60650ca10e1d6\n- 未自動匯入，也未核准訓練\n\n**未執行（不屬於本次範圍）**\n- 60 張原圖的受控取得、originalSha256 核對、pHash 重算，以及作者／同款隔離：需由維護者處理。目前原圖獨立驗證仍是 0 張。\n- 30 張新盲測的保管摘要（保管者、存放位置、封存 SHA a4979723…、隔離摘要）：需由保管者提供。本次沒有接收或開啟盲測包。\n\n## 附件\n\n[T05-development-human-review.json.zip](https://github.com/user-attachments/files/36203264/T05-development-human-review.json.zip)\n\nT05-development-human-review.json（完整 60 筆，其中 10 筆簽認）\n未覆寫封存標註，未附私人照片或衣櫥備份。",
+      "comments": []
+    },
+    {
+      "number": 8,
+      "title": "[協作 T06] 上衣／配件／外套錯誤與結構標註",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/8",
+      "updated": "2026-12-11T07:22:53Z",
+      "body": "任務 ID：T06 · P1（上衣／配件／外套錯誤與結構標註）\n負責人：@audreyhywang\n狀態：待裁決\n\n## 結果\n\n**核對範圍**：structure-labels-v3-20261207（1,702 筆＋70 張補圖＝1,772 筆）、decisions.json（29 筆）、101 張回歸、v9 training-report.json。未改標、未訓練，也沒有用 101 張回歸選任何參數。\n\n**標註核對：與決議一致**\n- 29 筆決議：17 筆 Top→Outer（train 8、validation 7、calibration 2）、1 筆亨利領保留 Top、2 筆場景隔離、9 筆待確認主體。資料清單和決議一致。\n- 資料夾和標籤不一致的只有「上衣→Outer」17 筆，就是這次的修正。\n- 同一群組沒有分到不同分區；訓練與驗證／校準之間、訓練與 101 張回歸之間，都沒有相同或近似的照片。\n\n**來源分布**\n- 舊資料 1,702 張全是 LINE_ALBUM，原始來源與作者都無法核驗。\n- validation／calibration 100% 是 LINE_ALBUM；70 張補圖全部只在 train。\n- 101 張回歸：上衣 22 張全是無人商品照，外套 14 張全部不是 LINE_ALBUM，配件 6 張全是帽子。\n- 上衣拍攝方式：train 穿著照 123／商品照 37＋補圖 50；validation 穿著照 25／商品照 4；calibration 穿著照 23／商品照 7。\n\n**主要發現**\n1. **驗證集沒有測到回歸那種照片**：回歸上衣全是商品照，驗證上衣卻只有 4 張商品照。用驗證分數挑模型，等於挑最會認 LINE_ALBUM 穿著照的模型。這和「驗證進步、回歸退步」的現象一致，但還不能證明是原因。\n2. **v9 的驗證進步有一部分來自改標**：7 張改成 Outer 的驗證照片，v7 判對 0 張、v9 判對 2 張（都是商品照）；5 張穿著的開襟針織，兩個模型都判成 Top。上衣＋外套合計只從 57 張進步到 58 張。補的 10 張開襟針織全是無人商品照，沒有穿著照。\n3. **補圖含已知盲測作者**：v9 訓練用的 3 張 Openverse 上衣（ov-1652ca5d、ov-6405362e、ov-ad3d567e），和保留盲測 commons-148680043 來自同一個 Flickr 帳號 54115831@N07（T04 已回報）。\n4. **上衣被判成配件的錯誤，和配件資料不對稱有關**：回歸上衣被判成配件，v7 有 7 張、v9 有 6 張。訓練配件多是首飾、腰飾這類照片，回歸配件卻全是帽子；現行規則也沒禁止「小件、平拍的衣物判成配件」。\n5. **必填欄位沒填**：rules-v2 規定的 captureMode、background 等欄位，舊資料全部沒有。外套和配件的驗證／校準集都沒有拍攝方式紀錄，所以沒辦法分層報告。\n6. **v9 不是乾淨的「修標＋補圖」對照**：缺少「僅修標」這一組，而且只用一個隨機種子。同一個 v7 模型重跑兩次就差了 3 張，所以 1～2 張的差距可能只是雜訊。\n\n**標註規則草案 rules-v3（待裁決）**\n- 用 frontOpening（前襟開口：沒有／只開到胸口／全開／看不到）判定 Top 或 Outer，只有全開才算 Outer。\n- 襯衫不論怎麼穿都歸 Top；看不到完整前身、或像外套的厚襯衫（shacket），送待審。\n- Accessory 只限列舉的品項（帽、包、腰帶、圍巾、眼鏡、首飾、頭飾、頸飾）；衣物不能因為小件、平拍或只拍局部就歸配件。\n- 穿著照要記錄指定的是哪一層衣物，以及有沒有多層。\n- 實驗前要先補齊驗證／校準集的拍攝方式與前襟開口紀錄。\n- 比對作者時也要比對平台帳號 ID，不只比名字。\n- 101 張回歸只在全部訓練完成後各跑一次，結果只用來報告。\n\n**預先登記的對照實驗（尚未執行）**\n- 順序：先裁決 rules-v3 → 依新規則覆核，產生 structure-v4 → 封存計畫和資料 SHA → 才開始訓練。\n- 四組：\n  - A：凍結的 v7，不重訓，用新答案重新評分\n  - O：舊標註重訓，當作「沒修標」的參考\n  - B：僅修標\n  - C：修標＋補圖（67 張，先扣掉第 3 點那 3 張）\n- 訓練設定和 v9 相同，每組都用相同的 5 個隨機種子。只用 validation 分數挑 checkpoint，用 calibration 校準。\n- 計算方式：修標的效果看 B 減 O，補圖的效果看 C 減 B。5 個種子都同方向、而且差距大過種子之間的波動，才算真的有效果。\n- 101 張回歸等全部訓練完才各跑一次，不能根據結果重跑或改設定。v9 只當歷史參考。\n\n## 附件\n\n[T06-王奐詠-20261210.json.zip](https://github.com/user-attachments/files/36149657/T06-.-20261210.json.zip)\n\n[annotation-rules-v3-draft.json.zip](https://github.com/user-attachments/files/36149665/annotation-rules-v3-draft.json.zip)\n\n- T06-王奐詠-20261210.json（核對數據、發現與實驗計畫）\n- annotation-rules-v3-draft.json（規則草案，裁決前不取代 rules-v2）\n- 這次沒有重新標註，所以沒有覆核頁匯出的 JSON；沒有覆寫封存標註，也沒有附私人照片。",
+      "comments": [
+        {
+          "id": 7613230414,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/8#issuecomment-7613230414",
+          "created": "2026-12-11T07:22:53Z",
+          "updated": "2026-12-11T07:22:53Z",
+          "body": "## T06｜246 筆逐圖待查清單與規則修訂建議 · peterlee96928 · 2026-12-11\n\n接續 #8，Codex 依公開證據整理，未代人工簽認。附件只供審閱，請勿直接匯入標籤。\n\n**請維護者先處理兩件事**\n1. 裁決 priorityProposal。建議先指定衣物層次，再判配件與一般襯衫例外。一般襯衫即使全開也歸 Top。厚襯衫或前襟遮擋者送審，保留候選款式。配件用 notApplicable，與看不清的 unknown 分開。\n2. 請在持有原圖的環境按 rows[].sha256 與 split 核對，提供受控閱圖頁或由持圖者逐筆補 needs。不要公開私人原圖。共 validation 125、calibration 121。既有 AI 構圖可對應 68 筆（穿著 54、商品 14，商品不能直接推成平拍），178 筆缺構圖。前襟 9 筆有歷史全開決議、127 筆待看圖、110 筆配件建議不適用。各欄有重疊。\n\n**歷史差異**：v7 成品權重解碼後的 SHA 與 v8、v9 的 baseHash 相同。v7 與 v8 baseline 的 257 張及答案一致，240→237 的三筆分別從 Bottom、Outer、Accessory 改判 Top。詳見 comparison.drift。兩入口均指定 tm-center-crop，但缺 v7 當時後端、像素與特徵證據，不歸因種子。\n\n**選模與評估**：[固定版本共用程式](https://github.com/EricbobXD/school.clothing_ai_chose/blob/19b8e0343338c9fe92aca75b00a466e0bf5e9063/tools/training-runtime.js#L35-L51) 優先比較 macro F1，近乎平手才比 loss。v9 第 2 輪兩者皆最佳，不能由 bestLoss 單獨反推所有歷史流程。experimentProposal 列出配對 B−O、C−B、五種子及分組不確定性方案，等維護者裁決。舊驗證與回歸資料不作新盲測。\n\n現行維持 v2，未建立 v4、未變更分區、未推論或訓練。\n\n[T06-issue8-evidence.json](https://github.com/user-attachments/files/36201824/T06-issue8-evidence.json)"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "[協作 T04] 52 張確認資料與切分準備",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/7",
+      "updated": "2026-12-11T07:14:37Z",
+      "body": "任務 ID：T04 · P1（52 張確認資料與切分準備）\n負責人：@audreyhywang\n狀態：待裁決\n\n## 結果\n\n**來源版本**：training/input-suitability-labelled-5f5d01808ac2/catalogue.json\n（sourceReviewSha256 5f5d01808ac2…，上一版 catalogue SHA 已核對）\n\n**合併檢查：通過**\n- 共 52 張：SingleGarment 23／MultiGarment 9／NonGarment 20，和 summary.json 一致。\n- 本輪新增 3 張多件照：commons-118281867、commons-29879327、commons-96179437。和上一版 49 張相比，沒有刪除，也沒有改標籤。\n- SHA256 沒有重複，52 張之間也沒有近似重複的 pHash。\n- 52 張都已人工覆核，split 全部是 null。未重標、未切分、未訓練。\n\n**同款／同作者關聯**\n- commons-24979262 和 commons-24979268：同一位作者（author-5d63400f1c3dac4b），切分時必須放在同一分區。\n- 用 Commons 作者欄位和 Flickr 帳號 ID 交叉比對後，沒有發現兩個不同 sourceGroup 其實是同一位作者。\n- 沒有共用 productGroups 的照片。\n\n**排除建議（需維護者裁決）**\n- ov-1652ca5d-b29e-4414-bd55-039fd4f97950\n- ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7\n- ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5\n- 原因：這 3 張的作者是 Flickr 帳號 54115831@N07（TheUglySweaterShop），和保留盲測 commons-148680043 是同一個帳號。兩邊作者名稱寫法不同，所以現有比對沒有擋下來。依 sourcePolicy，已知盲測作者的照片不能用於開發。若排除，SingleGarment 會剩 20 張／19 組。\n- 另外建議把這個 Flickr 帳號加入已知作者別名，並讓切分工具也比對來源帳號 ID。\n\n**配額：目前無法切分**\n- MultiGarment 只有 9 張（9 組）。校準需要每類至少 10 張，就算 9 張全放校準也不夠。距離 20 張試做目標還缺 11 張。\n\n**偏差風險**\n- 已用於舊版五大類訓練的 14 張全部是單件照；多件和非衣物則全部來自 Commons 新收集的照片。\n- 多件照全部是複雜背景，單件照有 20 張是平拍。模型可能會靠背景來判斷類別。\n- 已用於舊版五大類訓練的 14 張，下游模型已經看過；之後切分時建議放在 train。\n\n**欄位不一致（不影響標籤）**\n- 3 張 ov：licenseEvidence 寫「待審」，但 licenseReview 標示已驗證。\n- 2 張 community：授權查核方法寫成 Commons metadata，和實際來源不符。\n- 14 張 existing：同時有 product-… 和 object-… 兩種群組代號，切分前要統一。\n\n## 附件\n\n[T04-王奐詠-20261210.json.zip](https://github.com/user-attachments/files/36148830/T04-.-20261210.json.zip)\n\nT04-王奐詠-20261210.json（T04 檢查報告，含逐張清單和下一步建議）\n- 這次只做檢查、沒有重新標註，所以沒有覆核頁匯出的 JSON。\n- 沒有覆寫封存標註，也沒有附私人照片或衣櫥備份。",
+      "comments": [
+        {
+          "id": 7613068770,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/7#issuecomment-7613068770",
+          "created": "2026-12-11T07:14:37Z",
+          "updated": "2026-12-11T07:14:37Z",
+          "body": "## T04｜授權欄位與群組代號補證 · peterlee96928 · 2026-12-11\n\n接續原稽核，Codex 協助整理修訂證據，未改動封存資料。\n\n- **3 張 Openverse**：重新讀取 Flickr 照片 15485353557、8119823941、8119823603，canonical 均符合，頁面宣告 CC BY 2.0。歷史 source-license-review.json 的頁面指紋與 catalogue 記錄一致。建議將待審文字改寫為「索引發現，已核對原頁授權聲明」。保留 G01 同帳號暫隔離。\n- **2 張 community**：固定版本 7ed86a9 的 LICENSE、README、images.csv 第 1305／1113 行及實際圖片 SHA 已核對，投稿者為 148／88。請把 Commons 查核方法改為資料集版本查核，權利聲明範圍限資料集層級。\n- **14 組代號**：逐筆比對 admitted-70、pilot、舊 52 筆及 63 筆覆核基準。ID 與圖檔 SHA 一致，product- 和 object- 可作同檔代號對照。不可據此解除同源限制或推定商品獨立。\n- **背景偏差**：14 筆皆登錄為單件且含 flat，兩張 community 縮圖有吊掛線索，請核對 flat 定義。另請保留 [T05 同作者提醒](https://github.com/EricbobXD/school.clothing_ai_chose/issues/6#issuecomment-7612594905)。\n\n**維護者接手**：讀取附件 sources 核對來源版本，依 mappings 的 ID、SHA 與 proposals 的 before 核對現值，再裁決是否於新版本採用 suggested。未改標、未填 split、未訓練。舊版缺額不再派工。\n\n[T04-evidence-issue7.json](https://github.com/user-attachments/files/36201519/T04-evidence-issue7.json)"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "[協作 T05] 60 張開發照片與 30 張新盲測候選",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6",
+      "updated": "2026-12-11T07:04:25Z",
+      "body": "任務 ID：T05\n負責人：@peterlee96928\n狀態：收圖、原檔驗證與 AI 覆查完成，待人工覆核與盲測保管確認\n\n## 交件內容\n\n- **開發 60 張**：單件、多件、非衣物各 20 張。單件的鞋、上衣、下身、外套、配件各 4 張，多件均附兩個衣物的位置和外觀。\n- **新盲測候選 30 張**：三類各 10 張，單件五類各 2 張。原圖與標註另行封存。封存 ZIP 的 SHA-256 為 `a4979723d37cc52e3fa07359bc7d5ae62b43b8e1de6242562c258d7c1e52cb22`。\n- **90 張原圖全部取得**。已重算 SHA-256 和 pHash，並核對作者、授權、來源及跨包重複。比對 804 筆封存登錄、1,819 筆已曝光雜湊及 867 筆既有影像指紋，未發現已知重複與門檻內的近似影像。作者別名及不明同款仍可保留待查。\n\n## 附件怎麼用\n\n1. 解壓縮後開啟 `review.html`，可逐張核對並匯出覆核 JSON。\n2. `source-manifest.json` 有 60 張的來源、授權與原圖 SHA-256。在解壓縮目錄執行 `node restore-originals.mjs` 可下載並驗證開發原圖。\n3. 獨立人工覆核尚未登記，清單保留 `approvedForTraining: false`。\n\n## 開發覆核包\n\n[T05-development-review-60.zip](https://github.com/user-attachments/files/36060164/T05-development-review-60.zip)",
+      "comments": [
+        {
+          "id": 7612594905,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6#issuecomment-7612594905",
+          "created": "2026-12-11T06:50:05Z",
+          "updated": "2026-12-11T06:50:05Z",
+          "body": "## T05｜開發 60 張技術查核與跨批同作者提醒（2026-12-11）\n\n**請維護者優先核對同作者**。開發第 34 張 [commons-36869733](https://commons.wikimedia.org/?curid=36869733) 與 T03 G10 [commons-81691638](https://commons.wikimedia.org/?curid=81691638) 的 Artist 均連至 User:Jmabel。前者另有 Flickr 7943225@N02。建議保留同來源約束、避免跨區，請裁決後再使用。未改分類或拆分。另一對 commons-30137107 與 commons-27326495 僅共用搬運者 Clusternote，原 Flickr 帳號不同。\n\n- 送件端核對官方 payload、manifest SHA、60 個唯一 ID、線上 60 份副本及本機 60 張原圖，均吻合。原圖合計 155,505,487 bytes。非維護端獨立驗收。\n- 重算 60 張原圖 pHash 全數吻合。批內最小距離 16，對舊 63＋804 最小距離 14。對既有 1,819 個 SHA 無相同值。這些數字不能排除同作者或改拍。\n- 附件 T05-dev-check.json 為技術報告，含逐筆雜湊、最近距離與上述兩對來源欄。請先核對 sourceManifestSha256，勿當人工決策匯入。Commons 署名與來源欄可讀數依序為開發 58、舊批 47、保留 522。其他來源與別名仍需覆核。\n- 首批 3／4／3 人工結果待補，暫未用第 34 張。盲測僅回算封存 ZIP 雜湊，與已公布值相符。未開圖或答案，保管人、存取權、獨立驗證與隔離摘要待補。未放行訓練。\n\n[T05-dev-check.json](https://github.com/user-attachments/files/36200553/T05-dev-check.json)"
+        },
+        {
+          "id": 7612867584,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6#issuecomment-7612867584",
+          "created": "2026-12-11T07:04:25Z",
+          "updated": "2026-12-11T07:04:25Z",
+          "body": "## T05｜首批 10 張人工覆核回交（完整 60 筆）\n覆核者 peterlee96928。使用官方閱圖副本及本機輔助頁逐張人工確認，Codex 協助檢查與匯出。\n\n- 單件 3 張：commons-99442553、commons-2080263、commons-72528019\n- 多件 4 張：commons-61803092、commons-165857640、commons-76058116、commons-165470238\n- 非衣物 3 張：commons-127203566、commons-173475463、commons-110882541\n\n已核對 purpose、sourceManifestSha256、60 個唯一 ID 與副本 SHA。四張多件各有兩項描述。其餘 50 筆 humanReviewed=false，整批 independentHumanReviewComplete=false。\n\n請維護者先驗證附件並僅接收以上 10 筆進度。commons-61803092 保留人工備註「右方有一件衣物但是不清楚」。Codex 補充觀察：左上黑白條紋上衣與中央一雙黑白球鞋可分辨，無需假定右側是裙子。前則同作者關聯及盲測保管仍待處理，未放行訓練。\n\n附件 SHA-256 `afcaa95984f63c5711b306c9612de496590fcfac9586dabed1cce1c6aa0ccb70`\n\n[T05-development-human-review.json](https://github.com/user-attachments/files/36201140/T05-development-human-review.json)"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "[協作 T03] 11 張候選照片的同款與來源核對",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/5",
+      "updated": "2026-12-08T18:33:33Z",
+      "body": "任務 ID：T03\n負責人：@peterlee96928\n狀態：初步核對完成，來源關聯待確認\n\n## 結果\n\n- 同款：已檢視 T01 的 11 張候選照片。雖然多張照片都有西裝，但款式可辨，外觀未發現明顯同款。\n- 來源：11 筆 Flickr 連結的帳號 ID 與照片 ID 均不同。10 個來源頁成功開啟，`ov-7677ab07-e5d5-492c-b9ae-125700d7e87e` 的來源頁載入逾時。\n- 待確認：作者別名、跨帳號轉載及同系列連拍。\n\n[11 張照片及其來源連結](https://ericbobxd.github.io/school.clothing_ai_chose/emergency/review-11/review-11.html)",
+      "comments": []
+    },
+    {
+      "number": 2,
+      "title": "服裝搭配多層面建議",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/2",
+      "updated": "2026-12-05T16:15:25Z",
+      "body": "網頁的舒適度極佳，使用起來相對簡潔，上船裡像狀態穿搭很有層次感，也有符合心目中的感覺，但有時候會過於死板，場合選擇較少，對於每個人想追求的穿搭沒辦法做到完全符合，這點可以由使用者去做輸入，其他我覺得版面舒服，建議有到，並且操作易上手，也可以再加上大部分人出門的類型去分類有範本去教我們怎麼穿搭，這也有可能可以減少負擔，也可能相對之下會有起作用",
+      "comments": []
+    },
+    {
+      "number": 1,
+      "title": "服裝搭配多元性建議",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/1",
+      "updated": "2026-12-05T15:28:26Z",
+      "body": "有時候參加主題性活動時想使用貴網頁的穿著建議，不過目前好像只能選擇特定的活動選項，對於提供的建議有所侷限，希望可以讓我能直接輸入我的活動內容與風格，讓我能得到最適合我的建議。\n另外由於目前正想轉換風格，但家裡的衣櫥沒有相關的衣服，所以沒辦法獲得更多元的穿搭建議，想請貴網頁是否能新增穿搭建議的途徑，讓我能更輕鬆的找到相關的服飾？\n很喜歡網頁的排版，畫面舒適整潔，操作也不會繁雜，期待後續的更新！",
+      "comments": []
+    }
+  ]
+}

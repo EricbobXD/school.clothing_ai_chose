@@ -1,0 +1,274 @@
+{
+  "checkedAt": "2026-12-12T18:32:40.809Z",
+  "latestIssue": 12,
+  "newIssueNumbers": [],
+  "T05": {
+    "issue": 9,
+    "status": "no-new-continuation-return",
+    "acceptedReviewed": 10,
+    "pendingHumanReviews": 50,
+    "newReviewsAccepted": 0,
+    "currentAttachment": "https://github.com/user-attachments/files/36203264/T05-development-human-review.json.zip",
+    "currentReturnSha256": "7f566ebf7ae800810abed79f1fcc7f244c06a95fa38823de81c60650ca10e1d6",
+    "comments": 0,
+    "originalsIndependentlyVerified": 0,
+    "blindCustodySummaryReceived": false,
+    "note": "Issue #9 mentions an all-checked version but does not attach it; do not count it as received."
+  },
+  "T03": {
+    "issue": 3,
+    "status": "13-batch-evidence-structurally-accepted",
+    "sourceComment": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/3#issuecomment-7647670022",
+    "sourceArchiveUrl": "https://github.com/user-attachments/files/36255296/T03-G01-G13-verified.zip",
+    "archiveSha256": "032d9b89a016ac7136dde5c2ca3ded465e58b722f1ec4b5bd67291f9e66276f0",
+    "indexSha256": "01e74e4f87daabbe78a937376851e35a074cee086f0c0fdad8fac467a412ce16",
+    "baseSha256": "01311a8dfdd49fc71898b3c00c214e138298bd58064a61ea8341ecfd5c609a1a",
+    "batchesVerified": 13,
+    "uniqueUpdatedIds": 63,
+    "records": [
+      {
+        "batchId": "G01",
+        "file": "group-review-G01-full63.json",
+        "sha256": "b3f12f236309aa88e2a81b67eb4b2bcfd3880dce10fd9376af3ae578b4045e06",
+        "updatedIds": [
+          "ov-1652ca5d-b29e-4414-bd55-039fd4f97950",
+          "ov-6405362e-6289-43f1-b6d1-ea6d88e6e0c7",
+          "ov-ad3d567e-aec0-4373-903e-6dbaa12bb2c5"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G02",
+        "file": "group-review-G02-full63.json",
+        "sha256": "88893e60de185668aefa47028bb07a19b08ac013a05b5dd34155e25a7797af7c",
+        "updatedIds": [
+          "commons-24979262",
+          "commons-24979268",
+          "commons-10261493",
+          "commons-10701367",
+          "commons-111602651"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G03",
+        "file": "group-review-G03-full63.json",
+        "sha256": "ac6a824d26fb04e0bad5f5807b878b7a30c3d1f33acef0af7d8381ff73b1cfc2",
+        "updatedIds": [
+          "commons-114062975",
+          "commons-115130406",
+          "commons-118281867",
+          "commons-11943401",
+          "commons-12215988"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G04",
+        "file": "group-review-G04-full63.json",
+        "sha256": "b61983aa95021ac627b25575b80291e32aefcf158d971762983badc914db6671",
+        "updatedIds": [
+          "commons-123185329",
+          "commons-12605017",
+          "commons-126307732",
+          "commons-133735278",
+          "commons-137580162"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G05",
+        "file": "group-review-G05-full63.json",
+        "sha256": "56a2917ba5556afd3de41916f0cfa88a71c446d72f09e11f86c3e8af43b96d9b",
+        "updatedIds": [
+          "commons-142120234",
+          "commons-143642683",
+          "commons-158137607",
+          "commons-15882317",
+          "commons-158858832"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G06",
+        "file": "group-review-G06-full63.json",
+        "sha256": "9d8b2603e52e306469c43688069af80b2b3260b532e852d6b5b477c569e3bbf3",
+        "updatedIds": [
+          "commons-160536971",
+          "commons-16572977",
+          "commons-186166041",
+          "commons-190813222",
+          "commons-22412779"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G07",
+        "file": "group-review-G07-full63.json",
+        "sha256": "4432b54bda5b042dd45d6ca90604c88daac370246212abb7ace85184b196d7bf",
+        "updatedIds": [
+          "commons-268478",
+          "commons-29332775",
+          "commons-29879327",
+          "commons-34163363",
+          "commons-35193947"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G08",
+        "file": "group-review-G08-full63.json",
+        "sha256": "ca8705c9d2118a5fd176b254fb5e5c10bd0390c3dd4d3eb4743c7f655a5c65e5",
+        "updatedIds": [
+          "commons-41747029",
+          "commons-41765969",
+          "commons-41906483",
+          "commons-4986767",
+          "commons-53578481"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G09",
+        "file": "group-review-G09-full63.json",
+        "sha256": "ffe455e33ced2fe0dc0f9fd33e7c56f701d6167aa1aa58291010bcac00d67b56",
+        "updatedIds": [
+          "commons-57752833",
+          "commons-60732162",
+          "commons-74232130",
+          "commons-74576930",
+          "commons-79087369"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G10",
+        "file": "group-review-G10-full63.json",
+        "sha256": "1c3500a2e470a2716cebcaecb8f6a08e1e3514a97335ec5e5703363f28113751",
+        "updatedIds": [
+          "commons-81691638",
+          "commons-8293761",
+          "commons-83604066",
+          "commons-93642798",
+          "commons-96179437"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G11",
+        "file": "group-review-G11-full63.json",
+        "sha256": "a6fb4d9f21c8d1cc2122ca5b68e1be1cb29d4c7e53d9bb08cf24a1e11454feff",
+        "updatedIds": [
+          "commons-97692673",
+          "commons-97855635",
+          "community-73724d60-78b2-4bdd-84b0-a25d8c772beb",
+          "community-b3fb1dd4-6bfa-4688-ab2d-2f41ffb3d276",
+          "ov-0e86bae5-13df-4c3a-83f5-7f4f40d3de4b"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G12",
+        "file": "group-review-G12-full63.json",
+        "sha256": "1eb34746737cc4a35e3936b63d39cf42d2f641126c72865aab4b706f0f06e79f",
+        "updatedIds": [
+          "ov-195869b3-7025-4342-8a86-13727c4b80de",
+          "ov-22acf373-ae21-4c46-bef9-f073040b6795",
+          "ov-7677ab07-e5d5-492c-b9ae-125700d7e87e",
+          "ov-7bb9851c-8fcc-4b0f-b702-03e7298f78f4",
+          "ov-81ad2c7a-9ac5-4abf-8dd4-9921a0c3fd91"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      },
+      {
+        "batchId": "G13",
+        "file": "group-review-G13-full63.json",
+        "sha256": "50717316c17a4c2f66cc31e78ba44b8b8d237271ea57b4d926636a1bde789804",
+        "updatedIds": [
+          "ov-b97eb5af-3f16-469e-80f1-928300bb30f5",
+          "ov-bd060309-d7b8-4d20-a2f4-854d20f6a9a2",
+          "ov-d6f52e5b-5250-4a90-85f1-909457ce171d",
+          "ov-ee103b34-b00f-416e-ad00-0d03465675cb",
+          "ov-fc7a5a2b-f095-4c11-8930-c8eedfdb21c8"
+        ],
+        "records": 63,
+        "outsideBatchUnchanged": true,
+        "protectedFieldsUnchanged": true,
+        "unresolvedChecksRetained": true,
+        "humanSignoff": false
+      }
+    ],
+    "humanSignoffCount": 0,
+    "sourceHoldsCount": 3,
+    "sourceHoldsSha256": "6c68f8d5a1b2717523996ea59aac898558d89ec6ec9a7f58fbc1787e568530e0",
+    "canonicalBaseReplaced": false,
+    "scope": "Hashes, batch scope, protected fields and pending checks only. Original web pages and source independence not re-audited."
+  },
+  "T02": {
+    "issue": 4,
+    "currentIssueState": "open",
+    "userAdjudicationUnchanged": true,
+    "restoredToEmergency": false,
+    "note": "Issue reopened by repository owner after completion; no new ruling or attachment. Do not close it again automatically."
+  },
+  "remaining": [
+    "T05: receive actual fifty-review continuation JSON, original verification and custody report",
+    "T03: human group review and source decisions; AI evidence is not a signature",
+    "T04/T06: remaining license mapping and rule decisions",
+    "T07: real device/camera acceptance",
+    "T09: revised six and original 24 human ratings",
+    "T10: experiment prerequisites only"
+  ],
+  "splitWritten": false,
+  "modelExecuted": false,
+  "modelRetrained": false,
+  "approvedForTraining": false
+}

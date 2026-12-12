@@ -46,7 +46,7 @@ tasks[5]=('P1','結構規則草案與分析報告待驗收','verification-queue.
 task_states={1:'已完成',2:'待裁決',3:'驗收通過・群組待核清',4:'交件待驗收',5:'待人工覆核',6:'交件待驗收',7:'待實機驗收',8:'持續回歸',9:'待人工評分',10:'受前置條件阻擋'}
 for p in (R/'collaboration/intake-group63-20261211').glob('*'):
  if p.is_file():cp(p,O/'group63'/p.name)
-for dirname,dest in [('issues-7-8-acceptance-20261211','issues78'),('group-batches-63-20261211','group-batches'),('device-acceptance-20261211','device-acceptance'),('issues-9-10-acceptance-20261211','issues910'),('issue11-acceptance-20261211','issue11'),('t05-handoff-20261212','T05/handoff')]:
+for dirname,dest in [('issues-7-8-acceptance-20261211','issues78'),('group-batches-63-20261211','group-batches'),('device-acceptance-20261211','device-acceptance'),('issues-9-10-acceptance-20261211','issues910'),('issue11-acceptance-20261211','issue11'),('t05-handoff-20261212','T05/handoff'),('issues-intake-20261213','updates-20261213')]:
  for p in (R/'collaboration'/dirname).rglob('*'):
   if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc':cp(p,O/dest/p.relative_to(R/'collaboration'/dirname))
 tasks[2]=('P0','63筆群組小批任務 G01–G13','group-batches/index.html','三張依使用者確認維持暫隔離。G01補三張歷史／來源證據；G02–G13各5張，已知同源不拆。領取批號後只改本批，交回完整63筆；其餘資料不變，不切分、不跑模型。')
@@ -69,6 +69,15 @@ tasks[4]=('P0','T05：續簽50筆、原圖與保管查核','T05/handoff/index.ht
 task_states[9]='6組已驗收・新結果待重評'
 tasks[8]=('P2','推薦評分：24組未評、新6組待重評','issue11/review.html','人工重評頁已備妥：先評修正後1、9、12、20、22、28六組，原版24組可切換續評。原54欄與缺件未知狀態保留；兩輪分開暫存、完整JSON匯出交回Issue #11，不自動簽認。分開記錄規則、偏好與衣櫥限制。')
 tasks[0]=('—',*tasks[0][1:])
+latest_intake=R/'collaboration/issues-intake-20261213/receipt.json'
+if latest_intake.exists():
+ latest=json.loads(latest_intake.read_text('utf-8'))
+ if latest.get('T03',{}).get('batchesVerified')==13:
+  task_states[3]='13批補證已驗收・0/63人工核清'
+  tasks[2]=('P0','63筆補證已交齊：待人工群組核清','updates-20261213/index.html','G01–G13補證檔案驗收完成，不需重做13批交件。完整63筆候選補證已整理；人工簽認仍0/63，三張維持暫隔離，已知同源不拆。剩作者別名、轉載、同款及跨批關係待核清，不切分、不跑模型。')
+ if latest.get('T05',{}).get('status')=='no-new-continuation-return':
+  task_states[5]='10筆已驗收・50筆尚未回交'
+  tasks[4]=('P0','T05：待交50筆續評、原圖與保管摘要','T05/handoff/index.html','2026-12-13檢查Issue #9：目前只有原10筆簽認附件，沒有新50筆回交；提及全60筆版本不算已交件。10筆唯讀保留，預設續評50筆，完整60筆匯出；原圖核實及盲測保管摘要分開交件。')
 queue='''# 核實任務欄（2026-12-09）
 
 ## T05：先交10張進度
@@ -184,6 +193,10 @@ queue=queue[:start]+'''## T05：10筆已驗收，剩餘50筆與原圖核實
 '''+queue[end:]
 queue=queue.replace('- [ ] **P1 / T08** [#10](https://github.com/EricbobXD/school.clothing_ai_chose/issues/10)：保留7組原畫面差異附件與基準，操作補跑通過不等於視覺通過；新布局另做回歸。','[#10七組歷史畫面差異已逐組裁決](issues910/index.html)，已從待辦撤下。原始ZIP、expected／actual／diff與SHA保留；新版操作回歸另行執行，真人與實機仍由T07驗收。')
 if 2 in removed_tasks:queue='\n'.join(line for line in queue.splitlines() if not line.startswith('- [ ] **P1 / T02**'))+'\n'
+if latest_intake.exists():
+ queue=queue.replace('# 核實任務欄（2026-12-11）','# 核實任務欄（2026-12-13）')
+ queue=queue.replace('- [ ] **P0 / T03** 領取[小批覆核任務G01–G13](group-batches/index.html)，G01為暫隔離3張，其餘每批5張。核清群組並補人工簽認；缺別名、轉載、連拍或同物件證據繼續待查。只改本批，交回完整63筆。','- [ ] **P0 / T03** 依[已整合63筆補證](updates-20261213/candidate-evidence-63.json)核對來源與群組，按ID回報剩餘疑義與人工裁決；不再重做G01–G13補證交件。三張維持暫隔離；別名、轉載、連拍及同物件未確認者保留待查。')
+ queue+='\n## 2026-12-13 新回交驗收\n\n[本批結果](updates-20261213/index.html)：T05沒有新的50筆回交，維持10已驗收／50待交。T03的13批補證檔案驗收完成，不再要求重做交件；人工群組核清仍0/63，三張暫隔離與來源待查保留。Issue #4由擁有者重開，沒有新裁決；不自動關閉或恢復T02待辦。\n'
 (O/'verification-queue.md').write_text(queue,'utf-8')
 out=['# 緊急協作專區\n\n更新：2026-12-09。網站仍為 v7；本區是協作資料，不會自動回傳或訓練。\n\n## 接手方法\n\n1. 在 GitHub Issue 留言領取任務 ID，註明負責人，避免重複。\n2. T01已由Issue #3完成；接著核對群組與原圖，不寫正式切分。隊友各自匯出，不直接改已封存資料。\n3. 將結果 JSON 透過 PR 放到 `collaboration/submissions/<姓名>/`，或附在協作 Issue；疑義寫明 ID、位置、理由與來源。\n4. 分歧交由維護者裁決後再匯入，完成標記不等於准許訓練。\n\n## 當前狀態\n\n63張已確認（單件23／多件20／非衣物20）；Issue #3的11張已匯入，尚未核准訓練。2張舊盲測疑義獨立處理。舊排除資料不恢復。原始訓練私人照片不公開；本區提供最新公開候選圖片、來源授權與完整研究清單／報告。舊報告的「下一步」是當時狀態，以本清單為準。\n\n## 任務清單\n']
 for i,(priority,title,link,desc) in enumerate(tasks,1):
@@ -191,13 +204,14 @@ for i,(priority,title,link,desc) in enumerate(tasks,1):
  out.append(f'\n- [ ] **T{i:02} {priority} · {task_states[i]} · {title}** — [{title}]({link})。{desc}\n')
 out.append('\nP0：來源與保管阻塞優先。P1：接著驗收或並行測試。P2：品質改善與後續研究。已完成或已被取代的任務直接撤下；證據保留於原路徑。\n\n[逐項核實清單](verification-queue.md) · [Issues #9／#10 驗收證據](issues910/index.html)\n')
 out.append('\n## 提交格式\n\n任務ID／負責人／資料ID／建議分類／第一主體／第二主體／同款群組／排除原因／來源授權／裝置或重現步驟。每人使用獨立檔名；不要加入私人衣櫥備份或個資。\n\n## 封存規則\n\n已觀察盲測不得回流訓練；舊版候選與已排除資料僅作追溯。所有資料清單與報告在 evidence/，不是可直接拿來訓練的核准集。\n')
-(O/'README.md').write_text(''.join(out).replace('更新：2026-12-09','更新：2026-12-12').replace('2張舊盲測疑義獨立處理。','兩張舊盲測疑義已依使用者裁決為單件襯衫，T02撤下，歷史紀錄保留。' if 2 in removed_tasks else '2張舊盲測疑義獨立處理。'),'utf-8')
+(O/'README.md').write_text(''.join(out).replace('更新：2026-12-09','更新：2026-12-13' if latest_intake.exists() else '更新：2026-12-12').replace('2張舊盲測疑義獨立處理。','兩張舊盲測疑義已依使用者裁決為單件襯衫，T02撤下，歷史紀錄保留。' if 2 in removed_tasks else '2張舊盲測疑義獨立處理。'),'utf-8')
 style='body{font:16px system-ui;max-width:1050px;margin:auto;padding:28px;background:#f5f2ec;color:#302a23}a{color:#72502d}article{padding:20px;margin:14px 0;background:white;border:1px solid #ddd5c8;border-radius:14px}p{line-height:1.7}img{max-width:100%;max-height:500px}small{display:block}h1{font-size:28px}'
 style+='article[data-priority="P0"]{border-left:6px solid #a12632}article[data-priority="P1"]{border-left:6px solid #9a5b00}article[data-priority="P2"]{border-left:6px solid #245b9e}.priority{display:inline-block;padding:3px 9px;border-radius:6px;font-weight:700;margin:0 6px}[data-priority="P0"] .priority{background:#fbe7e9;color:#851b28}[data-priority="P1"] .priority{background:#fff0d5;color:#774400}[data-priority="P2"] .priority{background:#e6effc;color:#174779}.legend{display:flex;gap:12px;flex-wrap:wrap}.legend span{padding:5px 9px;border-radius:6px}.legend .p0{background:#fbe7e9;color:#851b28}.legend .p1{background:#fff0d5;color:#774400}.legend .p2{background:#e6effc;color:#174779}'
 cards=f'<p>更新：2026-12-12 · {len(tasks)-len(removed_tasks)}項待辦。已完成項目直接撤下。</p><div class="legend" aria-label="優先級說明"><span class="p0">P0 紅色・先解除阻塞</span><span class="p1">P1 琥珀色・接著驗收</span><span class="p2">P2 藍色・後續改善</span></div>'
+if latest_intake.exists():cards=cards.replace('更新：2026-12-12','更新：2026-12-13')
 cards+=''.join(f'<article data-task="T{i:02}" data-priority="{p}"><small>T{i:02} · <strong>{p}</strong> · {task_states[i]}</small><h2><a href="{l}">{t}</a></h2><p>{d}</p></article>' for i,(p,t,l,d) in sorted(enumerate(tasks,1),key=lambda x:(x[1][0],x[0])) if i not in removed_tasks)
 cards=cards.replace('<strong>P0</strong>','<strong class="priority">P0</strong>').replace('<strong>P1</strong>','<strong class="priority">P1</strong>').replace('<strong>P2</strong>','<strong class="priority">P2</strong>')
-cards='<aside><h2><a href="issues910/index.html">Issues #9／#10 驗收證據</a> · <a href="verification-queue.md">本批核實清單與交件規則</a></h2><p>先領取群組小批任務；數據驗收、人工簽認與規則裁決分開處理。T05開發覆核及盲測保管維持獨立。</p></aside>'+cards
+cards='<aside><h2><a href="updates-20261213/index.html">最新回交驗收</a> · <a href="verification-queue.md">剩餘待辦與交件規則</a></h2><p>已驗收的13批補證不用重做；T05仍待50筆續評回交。補證、人工核清及原圖查核分開處理。</p></aside>'+cards
 (O/'index.html').write_text(f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>緊急協作專區｜衣序</title><style>{style}</style><h1>緊急協作專區</h1><p>63筆回交格式與原圖核對通過；三張來源暫隔離，群組仍待核清。網站維持 v7。</p><p><a href="README.md">交接規則</a> · <a href="https://github.com/EricbobXD/school.clothing_ai_chose/issues">GitHub 領取／回報</a> · <a href="../">返回衣序</a></p><p>本批先完成來源衝突處置與群組核清，不切分、不跑模型。覆核結果匯出後請透過 PR 或 Issue 交回。</p>{cards}</html>','utf-8')
 qc=''.join(f'<article><h2>{x["id"]}</h2><img src="{x["photo"]}" alt="待釐清衣物照片"><p>封存：MultiGarment；請描述第二件獨立衣物的位置與外觀，或提出不同意見及理由。禁止直接改封存標註。</p><p>作者：{html.escape(str(x["artist"]))} · <a href="{html.escape(str(x["source"]),quote=True)}">原來源</a> · <a href="{html.escape(str(x["licenseUrl"]),quote=True)}">{html.escape(str(x["license"]))}</a></p></article>' for x in questions)
 (O/'questions.html').write_text(f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>封存標註疑義</title><style>{style}</style><a href="index.html">返回協作區</a><h1>2 張標註疑義</h1><p>這是已觀察的盲測，僅補充證據，不回流訓練。請依 ID 在 GitHub 回報第二主體描述。</p>{qc}</html>','utf-8')
