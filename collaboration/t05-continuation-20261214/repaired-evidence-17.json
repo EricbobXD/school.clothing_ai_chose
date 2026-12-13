@@ -1,0 +1,257 @@
+[
+  {
+    "id": "commons-149213495",
+    "manifestIndex": 1,
+    "sourcePointer": "/items/1/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "0c0d09ca389176e92f29d25719d22a57dc2e86e735f1ce4a31245629d1f415b2",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "鞋盒上紅棕、灰棕色拼接的 New Balance 球鞋"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-114525695",
+    "manifestIndex": 2,
+    "sourcePointer": "/items/2/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "5b843c111d572c44a560580d5208f073916eed51dd41b214a56904d0b777d7f4",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "磚地上一雙米色橘底球鞋"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-131493704",
+    "manifestIndex": 3,
+    "sourcePointer": "/items/3/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "b4880dd578942f4128ec3f3859b0f8f55c5efe29a2f2642bcacf7410d4de9240",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "木地板上深藍白鞋帶球鞋"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-140673215",
+    "manifestIndex": 5,
+    "sourcePointer": "/items/5/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "9e16355e27e708fc1d70393d1afaff5cecac7b11f390390a451e8b19e37c42ac",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "灰色背景中央平放的黑色印花連帽上衣"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-30137107",
+    "manifestIndex": 6,
+    "sourcePointer": "/items/6/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "38a7c3cc916e5d355fb324b535a2c409753a38bdc43338d7d1fabbbba8a276c5",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "白底中央紫灰漸層的圓領長袖上衣"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-121787402",
+    "manifestIndex": 7,
+    "sourcePointer": "/items/7/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "be5669a4ffbd38cbdb4ec69d02c93ed8a6209c4affd50e6ca5e93ce1ff921666",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "衣架上黑袖白衣身、胸前有大圖案的棒球上衣"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-25549560",
+    "manifestIndex": 8,
+    "sourcePointer": "/items/8/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "51e6ac005b39e25784528b0c98d5d616fb70a7b7e261c5828653c174ab05705b",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "門上掛著的軍綠色多口袋工裝長褲"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-92609887",
+    "manifestIndex": 9,
+    "sourcePointer": "/items/9/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "d718cf4c345d9bd2035eaeff0e580f145de7b5d33c0a34f799297306394a902b",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "白底上單獨平放的深色弧形褲管牛仔褲"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-32324172",
+    "manifestIndex": 10,
+    "sourcePointer": "/items/10/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "fe8391bbe77f73882f9a48497b2b14b7a29e1564e860e02961fee29ba9363c61",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "草地上平放、藍色腰頭的鮮黃色短褲"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-9001121",
+    "manifestIndex": 11,
+    "sourcePointer": "/items/11/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "d9f87b82267270216392e18dbc73436c5d8b15d25400b0378426e577f18dbda1",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "白底中央平放的深灰色運動短褲"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-142946428",
+    "manifestIndex": 13,
+    "sourcePointer": "/items/13/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "9b7970cc6e3a6716c0f5c49a92919586210084449a61ee0c61901cfbe835b0ec",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "人台上的淺藍色刺繡丹寧外套"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-135573729",
+    "manifestIndex": 14,
+    "sourcePointer": "/items/14/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "f53a4fbd942162a4ae7ee1d7701cfd6eee9d1925e9a168c9884d18c64dc4bb82",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "人台上的棕色飛行外套，領口與下襬是黃色"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-36621655",
+    "manifestIndex": 15,
+    "sourcePointer": "/items/15/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "8e5d15349b1e51bdc9fca252eb093756e4e5451e53f5db2774a2fbc9a6c7d899",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "淺色背景上深灰綠色拉鍊飛行外套"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-18356209",
+    "manifestIndex": 16,
+    "sourcePointer": "/items/16/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "9cba0ed8641231f01ee43b5b458fb2e934bf0b930123946f23219288dde97e62",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "展櫃裡深褐色、圓形布章的棒球帽"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-69243035",
+    "manifestIndex": 17,
+    "sourcePointer": "/items/17/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "916ca93a8e957ef0b6465f272a4fed11915c3c1e5fda15088d77aee0cc9006da",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "展示盒裡的黑綠色刺繡棒球帽"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-49018054",
+    "manifestIndex": 18,
+    "sourcePointer": "/items/18/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "652c21089484293adf0f8c3fe7ac6040f1034d84f2fa39ff799837b18a3efe53",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "藍天前拋起的一頂棒球帽"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  },
+  {
+    "id": "commons-120122119",
+    "manifestIndex": 19,
+    "sourcePointer": "/items/19/targetEvidence",
+    "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "reviewCopySha256": "8e92ed0d5c891e671fca3f3f10d6e40adef4201e408366adaf6bad9cb4f7f5d8",
+    "evidence": [
+      {
+        "kind": "garment",
+        "description": "綠葉中間深藍色燈芯絨棒球帽"
+      }
+    ],
+    "origin": "trusted manifest prefill; not independent human confirmation",
+    "humanConfirmed": false
+  }
+]

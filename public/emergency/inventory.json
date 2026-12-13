@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 5481,
-    "sha256": "273256da6627088c5ce04c748b5fd96e981b90afe8b12c37c9c066ead923de6e"
+    "bytes": 5563,
+    "sha256": "6da2c83c914920466a78e6404ea25bd593637d7fd41f0b4a3ad4f81f8f3cb465"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 4600,
-    "sha256": "a21ffc1e641194eba0e6146b66a80bdcf1b954e14f893f7e6f51591303c44b33"
+    "bytes": 4620,
+    "sha256": "564328ff68fbb5f96cb4eccec0743a6a07ae3468675afeb2b34dd6d828bfd152"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 5598,
-    "sha256": "b649f91697df5d0fd6761bd5c262769077eb7b73664e72ecf68f61cc27f274a8"
+    "bytes": 5776,
+    "sha256": "c5f8c806bee7973ba5a5338305c9c845af9279afb6541cb8f628973ad7299c2b"
   },
   {
     "path": "device-acceptance/cases.json",
@@ -495,6 +495,46 @@
     "sha256": "b7d07d15bddf7f7c7b3a4e093662faf218394bcdfd2522e90dc739ab2a5d1c25"
   },
   {
+    "path": "updates-20261214/candidate-review-60.json",
+    "bytes": 27769,
+    "sha256": "d48448eb17d8e253b704658ebffccac434d72edd2a2ab758a1fd82425fb6f02a"
+  },
+  {
+    "path": "updates-20261214/index.html",
+    "bytes": 5305,
+    "sha256": "9de0403302a8e3ee000d49ae5e0e68c8d338aa44b33f33cf13652f8746361522"
+  },
+  {
+    "path": "updates-20261214/issue-9-description.md",
+    "bytes": 2386,
+    "sha256": "1e4c5d7a9965fe2bd410ae52ad407179f31084136f0f86f409eb85668c925e50"
+  },
+  {
+    "path": "updates-20261214/issue-9-snapshot.json",
+    "bytes": 2754,
+    "sha256": "82662e14f5f2e36aac1c961f57a4ca68b5bb1d4c5fd8ef793914b1ca66f23d9c"
+  },
+  {
+    "path": "updates-20261214/receipt.json",
+    "bytes": 3778,
+    "sha256": "974c81cb9cfe1f34a6edf3ad77de0ef168e16254be904c0be9e742242dfa07f1"
+  },
+  {
+    "path": "updates-20261214/received-review.json",
+    "bytes": 20467,
+    "sha256": "8e3bc8e81b56faa0b8937461bf21074cea717f451575252147ad9851cdae4474"
+  },
+  {
+    "path": "updates-20261214/received-review.zip",
+    "bytes": 5038,
+    "sha256": "6611c39a27fbdef805d8de92f048c64e47d9c4e9859cc52c69d4b257e6376ae0"
+  },
+  {
+    "path": "updates-20261214/repaired-evidence-17.json",
+    "bytes": 9528,
+    "sha256": "3ba284d66d1c5b30c2054e3165057f51886639fa3fb6906b41ae64055b4f4bb6"
+  },
+  {
     "path": "evidence/docs/2026-10-31-ui-audit.md",
     "bytes": 7371,
     "sha256": "f24cf2b6dfb2cdb7c815aa54a48b2aa50328f02f8c4730d71995b9b4914bc25e"
@@ -640,6 +680,11 @@
     "sha256": "448d6c5661b9105e60da6564faa84d569f80ce5bb9c06ae8a65285fdecee7770"
   },
   {
+    "path": "evidence/docs/verification/brief-confirmation-20261213.md",
+    "bytes": 1560,
+    "sha256": "6a022e5fb555ffa645fb279750c8b7261472483b8ca5701f88e9d798d0e7ff2d"
+  },
+  {
     "path": "evidence/docs/verification/brief-usability-20261213.md",
     "bytes": 3681,
     "sha256": "f8558962c86178828659d152728677889cd22d2c77ff7b30423cd4d6172acc79"
@@ -725,6 +770,16 @@
     "sha256": "e8c57f85d5be19b26de76ad87efb7848ae6be3d7e82b0098a683710d8c342476"
   },
   {
+    "path": "evidence/docs/verification/mobile-studio-20261214.md",
+    "bytes": 3796,
+    "sha256": "462b906591ff9384fcf63ca8ac1818c4035ee8163d2f26ee302ddae5420dfcb0"
+  },
+  {
+    "path": "evidence/docs/verification/panel-and-execution-report-20261213.md",
+    "bytes": 6439,
+    "sha256": "8c1e64fc17584c054b05ebb889a826d35df58c3518113a87fd591fc6e9e7d980"
+  },
+  {
     "path": "evidence/docs/verification/pinned-outfits.md",
     "bytes": 2251,
     "sha256": "863f4c9c5d2ffe8a5a77d95ad3f8d49a228e1a551b713e00f2bbe21911c38f81"
@@ -755,9 +810,19 @@
     "sha256": "dcbf57d22b5691fcd7e89a7d42b9127a522948114c722740e792c8cbc14b208d"
   },
   {
+    "path": "evidence/docs/verification/skills-feasibility-20261213.md",
+    "bytes": 5033,
+    "sha256": "1ce7117d93e7525cf0e09c9156c0b5dd83ed20c5821d7eb7ad0d0e430c4b3f4b"
+  },
+  {
     "path": "evidence/docs/verification/structure-labels-and-supplement-20261207.md",
     "bytes": 5672,
     "sha256": "f3fe5590277b0c30c328f9a6b2008c27ed8d711d407adbeacbb7f6d3b4cec16c"
+  },
+  {
+    "path": "evidence/docs/verification/studio-five-flows-and-height-20261213.md",
+    "bytes": 5989,
+    "sha256": "0be2f1e93fcaa6dacbf63dcf79d1e3fdecc630cf9833c41f4480309025e05d19"
   },
   {
     "path": "evidence/docs/verification/suitability-annotation-questions.json",
@@ -808,6 +873,61 @@
     "path": "evidence/docs/verification/ui-reference-photo-exposure-20261211.json",
     "bytes": 4836,
     "sha256": "205a107ce1e513b23d25390354aab51efd4b617788ce005038a57628f2a036ff"
+  },
+  {
+    "path": "evidence/docs/verification/mobile-studio-1.9.1/floating.png",
+    "bytes": 113741,
+    "sha256": "b968b67cc810bd3f746daf8a79ea591cb42a7eacebdc223de55969dd39e27502"
+  },
+  {
+    "path": "evidence/docs/verification/mobile-studio-1.9.1/sheet-landscape.png",
+    "bytes": 41482,
+    "sha256": "8a7e9db5dc58513ccb8e7fb43ec57cdd56c37c5284f2bf1fd9c6cfc43391f460"
+  },
+  {
+    "path": "evidence/docs/verification/mobile-studio-1.9.1/sheet-portrait.png",
+    "bytes": 81716,
+    "sha256": "7cdd64328c1f6ca71c7d00d6dff7dadadeeeacc4c1c9c3f7beebece77bd1b880"
+  },
+  {
+    "path": "evidence/docs/verification/studio-1.9.0-evidence/desktop-default.png",
+    "bytes": 260037,
+    "sha256": "5ea85e1fa6684c22a9b6beb7f2aad23b4b9be2cebbb933cf9f48d1da3e3fb835"
+  },
+  {
+    "path": "evidence/docs/verification/studio-1.9.0-evidence/desktop-template-applied.png",
+    "bytes": 260405,
+    "sha256": "cc658037ecdc5831ad633c48934d133c343121caf1623ed5a531fbe13b05b5ca"
+  },
+  {
+    "path": "evidence/docs/verification/studio-1.9.0-evidence/five-flows-live.json",
+    "bytes": 4286,
+    "sha256": "fe8a240e1fa788a61799091f924f240bae81fee1ad35e88a6182648aa3ca6ce4"
+  },
+  {
+    "path": "evidence/docs/verification/studio-1.9.0-evidence/live-layout-1440.png",
+    "bytes": 260113,
+    "sha256": "f82347106204ae740d4c4eda99b2e35868e53723467995cd52e3a170e4ccb37e"
+  },
+  {
+    "path": "evidence/docs/verification/studio-1.9.0-evidence/live-layout-390.png",
+    "bytes": 149997,
+    "sha256": "c45ed1318d2c7d6d2c4f027e6d0c6ad71b0387570d764e018b48aea5989ecd1b"
+  },
+  {
+    "path": "evidence/docs/verification/studio-1.9.0-evidence/live-layout.json",
+    "bytes": 195,
+    "sha256": "92cbc81b7aa2691a1e73c790bc1e10c389957128e8b6198727ce1a42467771a1"
+  },
+  {
+    "path": "evidence/docs/verification/studio-1.9.0-evidence/mobile-expanded-long.png",
+    "bytes": 259761,
+    "sha256": "c145b8bb525a12cc3702490bd0fe5792a9760a0f7ba19eb44920a8532b12d304"
+  },
+  {
+    "path": "evidence/docs/verification/studio-1.9.0-evidence/mobile-repaired.png",
+    "bytes": 195881,
+    "sha256": "d70131272bd21aeba724695b76c5164ad36934660f99f013b3dfe99e4dee9764"
   },
   {
     "path": "evidence/training/blind-author-candidates-20261207/candidates.json",
@@ -2301,8 +2421,8 @@
   },
   {
     "path": "T05/handoff/index.html",
-    "bytes": 2077,
-    "sha256": "50f40d2c5d06248ac3dee856a29cab1075235af5d5db90b5b3c533bea2254a9b"
+    "bytes": 2334,
+    "sha256": "f706be7b368209c288e36b6931fbe5be4ed12a58995d9378fefd5b28d7f8f8a2"
   },
   {
     "path": "T05/handoff/README.md",

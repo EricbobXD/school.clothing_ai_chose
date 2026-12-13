@@ -1,0 +1,82 @@
+{
+  "task": "T05",
+  "status": "received-pending-confirmation",
+  "issue": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/9",
+  "issueUpdatedAt": "2026-12-13T16:52:59Z",
+  "checkedAt": "2026-12-13T18:06:05.399Z",
+  "attachmentUrl": "https://github.com/user-attachments/files/36289619/T05-development-human-review.json.zip",
+  "receivedReturnSha256": "8e3bc8e81b56faa0b8937461bf21074cea717f451575252147ad9851cdae4474",
+  "receivedArchiveSha256": "6611c39a27fbdef805d8de92f048c64e47d9c4e9859cc52c69d4b257e6376ae0",
+  "baselineReturnSha256": "7f566ebf7ae800810abed79f1fcc7f244c06a95fa38823de81c60650ca10e1d6",
+  "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+  "candidateSha256": "d48448eb17d8e253b704658ebffccac434d72edd2a2ab758a1fd82425fb6f02a",
+  "receivedCheckedCount": 60,
+  "submittedNewCheckedCount": 50,
+  "acceptedReviewedCount": 10,
+  "newReviewsAccepted": 0,
+  "pendingConfirmationCount": 50,
+  "restoredEvidenceCount": 17,
+  "acceptedIds": [
+    "commons-99442553",
+    "commons-2080263",
+    "commons-72528019",
+    "commons-61803092",
+    "commons-30465107",
+    "commons-51158255",
+    "commons-109495941",
+    "commons-127203566",
+    "commons-173475463",
+    "commons-110882541"
+  ],
+  "restoredEvidenceIds": [
+    "commons-149213495",
+    "commons-114525695",
+    "commons-131493704",
+    "commons-140673215",
+    "commons-30137107",
+    "commons-121787402",
+    "commons-25549560",
+    "commons-92609887",
+    "commons-32324172",
+    "commons-9001121",
+    "commons-142946428",
+    "commons-135573729",
+    "commons-36621655",
+    "commons-18356209",
+    "commons-69243035",
+    "commons-49018054",
+    "commons-120122119"
+  ],
+  "bodyAttachmentDifferences": {
+    "bodyReviewedCount": 10,
+    "attachmentReviewedCount": 60,
+    "bodyReturnSha256": "7f566ebf7ae800810abed79f1fcc7f244c06a95fa38823de81c60650ca10e1d6",
+    "attachmentReturnSha256": "8e3bc8e81b56faa0b8937461bf21074cea717f451575252147ad9851cdae4474",
+    "new50ChangedFields": [
+      "humanReviewed"
+    ],
+    "attachmentReviewerMissing": true,
+    "attachmentContinuationMissing": true
+  },
+  "remaining": [
+    "Confirm the author intended to sign all 60 and update the issue description/hash.",
+    "Human-check the 17 recovered manifest descriptions; do not treat prefills as human evidence.",
+    "Supply reviewer and continuation metadata using the current tool; do not redo the accepted ten.",
+    "Independently verify 60 original files, hashes, pHash and author/product isolation.",
+    "Custodian supplies the 30-blind-set custody/isolation summary without images or answers."
+  ],
+  "originalsIndependentlyVerified": 0,
+  "blindCustodySummaryReceived": false,
+  "protectedFileSha256": {
+    "collaboration/issues-9-10-acceptance-20261211/issue9-human-return.json": "7f566ebf7ae800810abed79f1fcc7f244c06a95fa38823de81c60650ca10e1d6",
+    "collaboration/issues-9-10-acceptance-20261211/issue9-receipt.json": "135dd27199468a50395a1f199c174c29eb3e9d1a6997d4e46f05a22de4756fcf",
+    "collaboration/intake-T05-20261209/development-review/manifest.json": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+    "collaboration/intake-T05-20261209/development-review/source-manifest.json": "30ad2ad2903c3098021ac6ccd742a304b3a02e2d3144bb1262c29dfb7768aff3",
+    "collaboration/group-batches-63-20261211/base-63.json": "01311a8dfdd49fc71898b3c00c214e138298bd58064a61ea8341ecfd5c609a1a",
+    "collaboration/intake-group63-20261211/source-holds.json": "6c68f8d5a1b2717523996ea59aac898558d89ec6ec9a7f58fbc1787e568530e0"
+  },
+  "approvedForTraining": false,
+  "formalDataModified": false,
+  "splitWritten": false,
+  "modelExecuted": false
+}
