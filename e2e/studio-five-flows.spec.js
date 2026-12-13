@@ -7,7 +7,7 @@ const image=fs.readFileSync('e2e/fixtures/top.png').toString('base64');
 async function open(page,width=1440){
  await page.setViewportSize({width,height:900});
  await page.route(/weights\.bin|\.task(?:\?|$)|\.wasm(?:\?|$)/,route=>route.abort());
- await page.goto('./#studio');await expect(page.locator('#brief-request')).toBeVisible();await expect(page.locator('.site-footer')).toContainText('1.9.0');
+ await page.goto('./#studio');await expect(page.locator('#brief-request')).toBeVisible();await expect(page.locator('.site-footer')).toContainText('1.9.1');
 }
 async function seed(page){
  await page.evaluate(async image=>{
@@ -40,5 +40,5 @@ test('模擬4：手機探索擋住缺比例→合成參考套用→生成並刷�
  await page.evaluate(()=>{localStorage.setItem('yixu-body-style-reference-v1',JSON.stringify({version:1,source:'browser-pose-outline',confirmed:true,clothingSelfConfirmed:true,createdAt:new Date().toISOString(),outline:'balanced',axis:'neutral',colorFamily:'earth'}));window.dispatchEvent(new Event('storage'));});await measure(page,info,'mobile-explore');await page.getByRole('button',{name:'產生風格靈感',exact:true}).click();await expect(page).toHaveURL(/#outfits$/);await page.reload();await expect(page.locator('.outfit')).toHaveCount(2);await expect(page.locator('.body-outfit-colors').first()).toBeVisible();
 });
 test('模擬5：手機長需求、多面板與缺衣物提示',async({page},info)=>{
- await open(page,390);await page.locator('#brief-request').fill(('戶外朋友聚會不要紅色，但想復古；').repeat(11).slice(0,200));await page.getByRole('button',{name:'修改風格描述',exact:true}).click();await page.locator('.occasion-templates > summary').click();await page.getByRole('button',{name:'演唱會',exact:true}).click();await expect(page.locator('.brief-adjustments')).not.toHaveAttribute('open','');await weather(page);await measure(page,info,'mobile-expanded-long');await page.getByRole('button',{name:'生成穿搭',exact:true}).click();await expect(page.locator('.generation-message')).toContainText('缺少');await expect(page.locator('.generation-message a[href="#closet"]')).toBeVisible();
+ await open(page,390);await page.locator('#brief-request').fill(('戶外朋友聚會不要紅色，但想復古；').repeat(11).slice(0,200));await page.getByRole('button',{name:'修改風格描述',exact:true}).click();await page.locator('.occasion-templates > summary').click();await page.getByRole('button',{name:'演唱會',exact:true}).click();await expect(page.locator('.brief-adjustments')).not.toHaveAttribute('open','');await page.getByRole('button',{name:'關閉範本',exact:true}).click();await weather(page);await measure(page,info,'mobile-expanded-long');await page.getByRole('button',{name:'生成穿搭',exact:true}).click();await expect(page.locator('.generation-message')).toContainText('缺少');await expect(page.locator('.generation-message a[href="#closet"]')).toBeVisible();
 });

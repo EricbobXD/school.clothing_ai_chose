@@ -1,0 +1,22 @@
+/* Mobile studio overlays are scoped; desktop controls remain in normal flow. */
+.mobile-generate-button { display:none; }
+.occasion-template-sheet[open] { position:fixed; inset:auto 0 0; margin:0; width:100%; max-width:none; height:min(680px,calc(var(--sheet-height,100dvh) - 12px)); max-height:calc(100dvh - 12px); box-sizing:border-box; display:grid; grid-template-rows:auto minmax(0,1fr) auto; padding:0; border-radius:24px 24px 0 0; border:1px solid #d7c8b4; background:#fffdf8; color:#493b2d; overflow:hidden; }
+.occasion-template-sheet > header { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 20px; border-bottom:1px solid #e3dace; }
+.occasion-template-sheet h2 { margin:0; font-size:18px; }
+.occasion-template-sheet > header button { min-width:44px; min-height:44px; font-size:22px; }
+.template-sheet-content { overflow-y:auto; overscroll-behavior:contain; min-height:0; padding:16px 20px; }
+.occasion-template-sheet .occasion-template-grid { margin:0 0 14px; }
+.occasion-template-sheet .occasion-template-preview { padding:0; border:0; margin:0; }
+.occasion-template-sheet .occasion-template-preview h4 { margin:12px 0; }
+.occasion-template-sheet .occasion-template-preview p,.occasion-template-sheet li { font-size:14px; line-height:1.7; }
+.occasion-template-sheet > footer { padding:12px 20px max(12px,env(safe-area-inset-bottom)); border-top:1px solid #e3dace; background:#fffdf8; }
+.occasion-template-sheet > footer button { width:100%; min-height:48px; }
+html.studio-template-open { overflow:hidden; }
+@media(max-width:767px) {
+ .mobile-generate-button:not([hidden]) { display:block; position:fixed; z-index:49; left:50%; transform:translateX(-50%); width:min(360px,calc(100% - 32px)); min-height:48px; margin:0; padding:12px 20px; border-radius:16px; box-shadow:0 6px 24px #49392333; }
+ html.studio-input-active .mobile-tab-bar,html.studio-template-open .mobile-tab-bar { visibility:hidden; pointer-events:none; }
+ html.studio-input-active #brief-request,html.studio-input-active .weather-location input { scroll-margin-bottom:24px; }
+ html:has(.mobile-generate-button:not([hidden])) { scroll-padding-bottom:180px; }
+}
+.occasion-template-sheet > header { margin:0; width:100%; max-width:none; }
+.occasion-template-sheet .occasion-template-grid button[aria-pressed=true] { background:#e9dcc4; border-color:#ab8c61; color:#463723; }
