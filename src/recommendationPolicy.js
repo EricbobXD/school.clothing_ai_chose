@@ -36,12 +36,23 @@ export function accessoryRelevant(item,data){
 const rgb=color=>/^#[0-9a-f]{6}$/i.test(color||'')?[1,3,5].map(i=>parseInt(color.slice(i,i+2),16)):[180,170,150];
 const distance=(a,b)=>Math.hypot(...rgb(a).map((v,i)=>v-rgb(b)[i]));
 function dressy(data){return ['正式會議','婚禮宴會'].includes(data.occasion)||data.mood==='俐落自信'||['復古','暗黑','俐落正式'].includes(interpretBrief(data).theme?.name);}
-function occasionMismatch(item,data){return (occasionsOf(item).length&&!matchesOccasion(occasionsOf(item),data.occasion)?1:0)+(item.category==='鞋子'&&item.subtype==='皮鞋'&&!dressy(data)?1:0);}
+export function occasionSuitabilityWarning(item,data){
+ if(matchesOccasion(occasionsOf(item),data.occasion))return '';
+ const strict=['正式會議','婚禮宴會'].includes(data.occasion);
+ const casual=strict&&(['T恤','背心','帽T','大學T'].includes(item.subtype)&&item.category==='上衣'||item.category==='下身'&&item.subtype==='短褲'||item.category==='鞋子'&&item.subtype==='涼鞋');
+ const active=isActiveOccasion(data.occasion)&&item.category==='鞋子'&&item.subtype==='皮鞋';
+ return casual?`「${item.name}」未標記適合正式場合，請核對服裝規範；有合適替代時優先選用。`:active?`「${item.name}」為皮鞋，請核對活動與步行需求。`:'';
+}
+function occasionMismatch(item,data){return (occasionsOf(item).length&&!matchesOccasion(occasionsOf(item),data.occasion)?1:0)+(occasionSuitabilityWarning(item,data)?1:0)+(item.category==='鞋子'&&item.subtype==='皮鞋'&&!dressy(data)?1:0);}
 function hue(color){const [r,g,b]=rgb(color).map(x=>x/255),max=Math.max(r,g,b),min=Math.min(r,g,b),delta=max-min;return {saturation:delta,h:delta===0?0:((max===r?(g-b)/delta:max===g?(b-r)/delta+2:(r-g)/delta+4)*60+360)%360};}
 export function colorContrast(items,data){
  if(data.mood!=='放鬆自在'||data.colorFamily||interpretBrief(data).theme)return 0;
- const top=items.find(x=>x.category==='上衣'),outer=items.find(x=>x.category==='外套');if(!top||!outer||![top,outer].every(x=>/^#[0-9a-f]{6}$/i.test(x.color||'')))return 0;
- const a=hue(top.color),b=hue(outer.color),delta=Math.min(Math.abs(a.h-b.h),360-Math.abs(a.h-b.h));return a.saturation>.1&&b.saturation>.1&&delta>70&&delta<160?6:0;
+ const core=items.filter(x=>['上衣','下身','外套'].includes(x.category)&&/^#[0-9a-f]{6}$/i.test(x.color||''));let penalty=0;
+ for(let i=0;i<core.length;i++)for(let j=i+1;j<core.length;j++){
+  const a=hue(core[i].color),b=hue(core[j].color),delta=Math.min(Math.abs(a.h-b.h),360-Math.abs(a.h-b.h));
+  if(a.saturation>.1&&b.saturation>.1&&delta>70&&delta<160)penalty+=6;
+ }
+ return penalty;
 }
 function itemScore(item,data,palette){
  const comfort=comfortPlan(data);let score=briefScore(item,data)-Math.min(...palette.map(color=>distance(item.color,color)))/100+bodyColorScore(item,data,palette);
@@ -106,6 +117,6 @@ export function selectConsistentItems(wardrobe,fixed,variant,data,palette){
  const unique=[...new Map(beam.map(x=>[x.key,x])).values()].sort(rank),best=unique[0]||measure(pinned,data,palette);
  if(!variant)return order(best.items);
  const alternatives=unique.filter(x=>x.key!==best.key&&x.risk===best.risk&&x.occasionMismatch<=best.occasionMismatch&&x.pending<=best.pending&&x.score>=best.score-8);
- alternatives.sort((a,b)=>{const core=x=>outfitDifference(best.items,x.items,pinned.map(y=>y.id)).coreChanged>0?1:0;const benefit=x=>x.score+outfitDifference(best.items,x.items,pinned.map(y=>y.id)).score;return core(b)-core(a)||benefit(b)-benefit(a)||rank(a,b);});
+ alternatives.sort((a,b)=>{const core=x=>Math.min(2,outfitDifference(best.items,x.items,pinned.map(y=>y.id)).coreChanged);const benefit=x=>x.score+outfitDifference(best.items,x.items,pinned.map(y=>y.id)).score;return core(b)-core(a)||benefit(b)-benefit(a)||rank(a,b);});
  return order((alternatives[0]||best).items);
 }

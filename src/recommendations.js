@@ -2,7 +2,7 @@ import {occasionNotes,isFormalOccasion} from './occasionTaxonomy.js';
 import {bodyPalette,bodyStyleNote} from './bodyStyle.js';
 import {templateGuidance} from './occasionTemplates.js';
 import {interpretBrief,resolveStyleColorData} from './stylingBrief.js';
-import {selectConsistentItems,outerwearPlan,accessoryRelevant,outfitDifference,differenceMessage,colorContrast} from './recommendationPolicy.js';
+import {selectConsistentItems,outerwearPlan,accessoryRelevant,outfitDifference,differenceMessage,colorContrast,occasionSuitabilityWarning} from './recommendationPolicy.js';
 import {comfortPlan,matchesWear,comfortExplanation} from './comfortPreferences.js';
 import {matchesPreference,heightGuidance} from './profilePreferences.js';
 import {occasionsOf,canCombine,normalizeGarment} from './garmentSchema.js';
@@ -54,7 +54,8 @@ export function buildRecommendation(data, fixed, variant, wardrobe = [],options=
     if(!cold&&Number(data.temperature)>=28&&item.thickness==='保暖'&&['上衣','外套'].includes(item.category))warnings.push(`「${item.name}」標示保暖，高溫時請確認是否過熱。`);
     if(item.category==='配件'&&!accessoryRelevant(item,data))warnings.push(`「${item.name}」為你指定或替換的配件，請自行確認是否適合本次情境。`);
   }
-  if(colorContrast(items,data))warnings.push('配色偏好提醒：上衣與外層色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。');
+  for(const item of items){const note=occasionSuitabilityWarning(item,data);if(note){const alternative=wardrobe.some(x=>x.category===item.category&&x.id!==item.id&&canCombine(items.map(y=>y.id===item.id?x:y))&&!occasionSuitabilityWarning(x,data)&&(!occasionsOf(x).length||occasionsOf(x).includes(data.occasion)));warnings.push(note+(alternative?' 衣櫥另有候選；本套綜合天氣與指定條件，請比較後調整。':' 衣櫥缺少已知合適的同分類替代，請補充衣物或核對場合標籤。'));}}
+  if(colorContrast(items,data))warnings.push('配色偏好提醒：主要衣物色相對比明顯；想低調時可將其中一件換為中性色，並非宣稱這組配色錯誤。');
   if(items.some(x=>x.category==='鞋子'&&x.subtype==='皮鞋')&&data.weather==='下雨')warnings.push('鞋款資料不足：皮鞋分類不代表防水或止滑，雨天請核對材質與鞋底；休閒鞋也不能據分類保證防水。');
   if(data.weather==='下雨'&&items.some(x=>x.category==='外套'))warnings.push('外套分類不代表防水，請依商品資訊確認防潑水能力。');
   if(variant&&!options.exactItems){
@@ -68,7 +69,7 @@ export function buildRecommendation(data, fixed, variant, wardrobe = [],options=
   const fitEvidence=data.shape && data.shape!=='自然' ? fitMatches.length
     ? `本套已選用符合「${data.shape}」的衣物：${fitMatches.map(item=>item.name).join('、')}。`
     : fixedBottom ? `本套保留你指定的「${fixedBottom.name}」，其版型未符合「${data.shape}」標籤。` : wardrobeMatches.length ? `衣櫥有符合「${data.shape}」的版型；本套綜合天氣、場合與提案變化，選用了其他單品。` : `衣櫥目前沒有符合「${data.shape}」的已標記版型；本套先依天氣與場合挑選，以上版型方向供試穿參考。` : '';
-  return {rulesVersion:'rules-v4',items,pieces,palette,warnings,limitations:recommendationLimitations(items,wardrobe,data),title:variant ? '提案 02 / 換個角度的日常' : '提案 01 / 剛剛好的你',description:pieces.map(piece => piece.item?piece.label:'建議補充：'+piece.label).join(' ＋ '),fit:fit+' '+bodyStyleNote(data)+' '+heightNote+' '+fitEvidence+(data.shape==='拉長比例'?' 衣長依已填標籤排序；未填部分與色彩延續仍為穿法建議。':''),weather:weatherNote+rainNote+" "+comfortExplanation(data,items,wardrobe),context:occasionNote+moodNote+templateGuidance(data)+(brief.summary?" "+brief.summary+" "+brief.notice:""),missing,searches};
+  return {rulesVersion:'rules-v5',items,pieces,palette,warnings,limitations:recommendationLimitations(items,wardrobe,data),title:variant ? '提案 02 / 換個角度的日常' : '提案 01 / 剛剛好的你',description:pieces.map(piece => piece.item?piece.label:'建議補充：'+piece.label).join(' ＋ '),fit:fit+' '+bodyStyleNote(data)+' '+heightNote+' '+fitEvidence+(data.shape==='拉長比例'?' 衣長依已填標籤排序；未填部分與色彩延續仍為穿法建議。':''),weather:weatherNote+rainNote+" "+comfortExplanation(data,items,wardrobe),context:occasionNote+moodNote+templateGuidance(data)+(brief.summary?" "+brief.summary+" "+brief.notice:""),missing,searches};
 }
 export function replaceRecommendationItem(data,current,targetId,replacementId,wardrobe,fixedIds=[]){
  if(fixedIds.includes(targetId))throw new Error('這件是指定單品，請先解除指定再更換。');

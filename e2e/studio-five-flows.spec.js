@@ -66,3 +66,14 @@ test('修復3：保存失敗明確標示草稿且可重試',async({page})=>{
  await generate(page);await expect(page.locator('.history-error')).toContainText('未儲存草稿');await expect(page.locator('.outfits-page-heading')).toContainText('尚未儲存');
  await page.evaluate(()=>{Storage.prototype.setItem=window.originalSet;});await page.getByRole('button',{name:'重試儲存目前紀錄'}).click();await expect(page.locator('.history-error')).toHaveCount(0);await page.reload();await expect(page.locator('.outfit')).toHaveCount(2);
 });
+
+test('品質：正式場合不以T恤短褲硬湊第二套，缺件時顯示原因',async({page})=>{
+ await open(page,390);await seed(page);
+ await page.evaluate(()=>new Promise(resolve=>{const r=indexedDB.open('yixu-wardrobe');r.onsuccess=()=>{const db=r.result,tx=db.transaction('items','readwrite'),store=tx.objectStore('items');for(const [id,patch] of [['b2',{subtype:'短褲'}],['s1',{color:'#555555'}]]){const q=store.get(id);q.onsuccess=()=>store.put({...q.result,...patch});}tx.oncomplete=()=>{db.close();resolve();};};}));
+ await page.reload();await page.locator('#brief-request').fill('正式會議');await weather(page);await generate(page);
+ const first=await page.evaluate(()=>JSON.parse(localStorage.getItem('yixu-outfit-history-v1'))[0]);for(const p of first.result.proposals){expect(p.items.some(x=>x.subtype==='T恤'||x.subtype==='短褲')).toBe(false);expect(p.rulesVersion).toBe('rules-v5');}
+ await expect(page.locator('.diversity-note')).toContainText('相同衣物');
+ await page.evaluate(()=>new Promise(resolve=>{const r=indexedDB.open('yixu-wardrobe');r.onsuccess=()=>{const db=r.result,tx=db.transaction('items','readwrite'),store=tx.objectStore('items');store.delete('s1');store.delete('b1');tx.oncomplete=()=>{db.close();resolve();};};}));
+ await page.reload();await review(page);await page.getByRole('button',{name:'套用這次設定',exact:true}).click();await weather(page);await generate(page);await page.locator('.outfit').first().locator('.outfit-information > summary').click();
+ await expect(page.locator('.outfit').first().locator('.outfit-warning').filter({hasText:'衣櫥缺少已知合適'}).first()).toBeVisible();
+});
