@@ -42,3 +42,27 @@ test('模擬4：手機探索擋住缺比例→合成參考套用→生成並刷�
 test('模擬5：手機長需求、多面板與缺衣物提示',async({page},info)=>{
  await open(page,390);await page.locator('#brief-request').fill(('戶外朋友聚會不要紅色，但想復古；').repeat(11).slice(0,200));await page.getByRole('button',{name:'修改風格描述',exact:true}).click();await page.locator('.occasion-templates > summary').click();await page.getByRole('button',{name:'演唱會',exact:true}).click();await expect(page.locator('.brief-adjustments')).not.toHaveAttribute('open','');await page.getByRole('button',{name:'關閉範本',exact:true}).click();await weather(page);await measure(page,info,'mobile-expanded-long');await page.getByRole('button',{name:'生成穿搭',exact:true}).click();await expect(page.locator('.generation-message')).toContainText('缺少');await expect(page.locator('.generation-message a[href="#closet"]')).toBeVisible();
 });
+
+test('修復1：歷史衣物已移除仍可替換該位置',async({page})=>{
+ await open(page);await seed(page);await weather(page);await generate(page);
+ const id=await page.evaluate(()=>JSON.parse(localStorage.getItem('yixu-outfit-history-v1'))[0].result.proposals[0].items.find(x=>x.category==='上衣').id);
+ await page.evaluate(id=>new Promise(resolve=>{const r=indexedDB.open('yixu-wardrobe');r.onsuccess=()=>{const db=r.result,tx=db.transaction('items','readwrite');tx.objectStore('items').delete(id);tx.oncomplete=()=>{db.close();resolve();};};}),id);
+ await page.reload();const figure=page.locator('.outfit').first().locator('figure').filter({has:page.locator('.missing-outfit-photo')});
+ await expect(figure.getByRole('button')).toBeEnabled();await figure.getByRole('button').click();await page.getByRole('button',{name:/^換成 /}).first().click();
+ await expect(page.locator('.replacement-dialog')).toHaveCount(0);await page.reload();await expect(page.locator('.outfit').first().locator('.missing-outfit-photo')).toHaveCount(0);
+});
+
+test('修復2：換一件不覆寫其他衣物當時標籤',async({page})=>{
+ await open(page);await seed(page);await weather(page);await generate(page);
+ const before=await page.evaluate(()=>JSON.parse(localStorage.getItem('yixu-outfit-history-v1'))[0]);const bottom=before.result.proposals[0].items.find(x=>x.category==='下身');
+ await page.evaluate(id=>new Promise(resolve=>{const r=indexedDB.open('yixu-wardrobe');r.onsuccess=()=>{const db=r.result,tx=db.transaction('items','readwrite'),store=tx.objectStore('items'),get=store.get(id);get.onsuccess=()=>store.put({...get.result,name:'事後改名',color:'#ff0000'});tx.oncomplete=()=>{db.close();resolve();};};}),bottom.id);
+ await page.reload();await page.locator('.outfit').first().getByRole('button',{name:/^更換 測試/}).first().click();await page.getByRole('button',{name:/^換成 /}).first().click();await expect(page.locator('.replacement-dialog')).toHaveCount(0);
+ const after=await page.evaluate(()=>JSON.parse(localStorage.getItem('yixu-outfit-history-v1'))[0]);expect(after.result.proposals[0].items.find(x=>x.id===bottom.id)).toEqual(bottom);
+});
+
+test('修復3：保存失敗明確標示草稿且可重試',async({page})=>{
+ await open(page,390);await seed(page);await weather(page);
+ await page.evaluate(()=>{window.originalSet=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(k==='yixu-outfit-history-v1')throw new DOMException('test','QuotaExceededError');return window.originalSet.call(this,k,v);};});
+ await generate(page);await expect(page.locator('.history-error')).toContainText('未儲存草稿');await expect(page.locator('.outfits-page-heading')).toContainText('尚未儲存');
+ await page.evaluate(()=>{Storage.prototype.setItem=window.originalSet;});await page.getByRole('button',{name:'重試儲存目前紀錄'}).click();await expect(page.locator('.history-error')).toHaveCount(0);await page.reload();await expect(page.locator('.outfit')).toHaveCount(2);
+});
