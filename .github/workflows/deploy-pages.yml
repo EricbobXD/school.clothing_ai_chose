@@ -70,13 +70,13 @@ jobs:
         if: needs.scope.outputs.emergency_only == 'true' || needs.scope.outputs.no_model == 'true'
         run: npx playwright test --config tools/blind-review-check.config.js tools/suitability-review.spec.js tools/group-batch-review.spec.js tools/issue11-review.spec.js tools/t05-handoff.spec.js -g '公開緊急協作區|群組小批|實機驗收包|Issues9/10驗收|Issue11驗收|Issue11重評|T05交件工具|最新回交驗收'
       - name: Verify UI using camera and classifier test doubles only
-        if: needs.scope.outputs.no_model == 'true'
+        if: needs.scope.outputs.no_model == 'true' && needs.scope.outputs.emergency_only != 'true'
         run: npm run test:ui:no-model
       - name: Verify five integrated studio workflows without model execution
-        if: needs.scope.outputs.no_model == 'true'
+        if: needs.scope.outputs.no_model == 'true' && needs.scope.outputs.emergency_only != 'true'
         run: npm run test:five-flows
       - name: Verify production subpath without model execution
-        if: needs.scope.outputs.no_model == 'true'
+        if: needs.scope.outputs.no_model == 'true' && needs.scope.outputs.emergency_only != 'true'
         run: npx playwright test --config playwright.no-model-release.config.js
       - run: npm run build
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6

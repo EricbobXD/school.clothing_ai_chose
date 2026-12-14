@@ -516,8 +516,8 @@
   },
   {
     "path": "updates-20261214/receipt.json",
-    "bytes": 3778,
-    "sha256": "974c81cb9cfe1f34a6edf3ad77de0ef168e16254be904c0be9e742242dfa07f1"
+    "bytes": 4566,
+    "sha256": "94a88f20ad11f67379e3e3c711c384588b36d0df67e8c07dc8181a6ead8de707"
   },
   {
     "path": "updates-20261214/received-review.json",
