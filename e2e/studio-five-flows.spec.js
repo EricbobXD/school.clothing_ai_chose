@@ -69,6 +69,7 @@ test('修復3：保存失敗明確標示草稿且可重試',async({page})=>{
 
 test('品質：正式場合不以T恤短褲硬湊第二套，缺件時顯示原因',async({page})=>{
  await open(page,390);await seed(page);
+ await expect(page.locator('#studio-generate')).toBeEnabled();
  await page.evaluate(()=>new Promise(resolve=>{const r=indexedDB.open('yixu-wardrobe');r.onsuccess=()=>{const db=r.result,tx=db.transaction('items','readwrite'),store=tx.objectStore('items');for(const [id,patch] of [['b2',{subtype:'短褲'}],['s1',{color:'#555555'}]]){const q=store.get(id);q.onsuccess=()=>store.put({...q.result,...patch});}tx.oncomplete=()=>{db.close();resolve();};};}));
  await page.reload();await page.locator('#brief-request').fill('正式會議');await weather(page);await generate(page);
  const first=await page.evaluate(()=>JSON.parse(localStorage.getItem('yixu-outfit-history-v1'))[0]);for(const p of first.result.proposals){expect(p.items.some(x=>x.subtype==='T恤'||x.subtype==='短褲')).toBe(false);expect(p.rulesVersion).toBe('rules-v5');}
