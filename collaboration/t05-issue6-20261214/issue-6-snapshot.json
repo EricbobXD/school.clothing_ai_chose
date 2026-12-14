@@ -1,0 +1,32 @@
+{
+  "issues": [
+    {
+      "number": 6,
+      "title": "[協作 T05] 60 張開發照片與 30 張新盲測候選",
+      "state": "open",
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6",
+      "updated": "2026-12-11T07:04:25Z",
+      "body": "任務 ID：T05\n負責人：@peterlee96928\n狀態：收圖、原檔驗證與 AI 覆查完成，待人工覆核與盲測保管確認\n\n## 交件內容\n\n- **開發 60 張**：單件、多件、非衣物各 20 張。單件的鞋、上衣、下身、外套、配件各 4 張，多件均附兩個衣物的位置和外觀。\n- **新盲測候選 30 張**：三類各 10 張，單件五類各 2 張。原圖與標註另行封存。封存 ZIP 的 SHA-256 為 `a4979723d37cc52e3fa07359bc7d5ae62b43b8e1de6242562c258d7c1e52cb22`。\n- **90 張原圖全部取得**。已重算 SHA-256 和 pHash，並核對作者、授權、來源及跨包重複。比對 804 筆封存登錄、1,819 筆已曝光雜湊及 867 筆既有影像指紋，未發現已知重複與門檻內的近似影像。作者別名及不明同款仍可保留待查。\n\n## 附件怎麼用\n\n1. 解壓縮後開啟 `review.html`，可逐張核對並匯出覆核 JSON。\n2. `source-manifest.json` 有 60 張的來源、授權與原圖 SHA-256。在解壓縮目錄執行 `node restore-originals.mjs` 可下載並驗證開發原圖。\n3. 獨立人工覆核尚未登記，清單保留 `approvedForTraining: false`。\n\n## 開發覆核包\n\n[T05-development-review-60.zip](https://github.com/user-attachments/files/36060164/T05-development-review-60.zip)",
+      "labels": [],
+      "comments": [
+        {
+          "id": 7612594905,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6#issuecomment-7612594905",
+          "author": "peterlee96928",
+          "created": "2026-12-11T06:50:05Z",
+          "updated": "2026-12-11T06:50:05Z",
+          "body": "## T05｜開發 60 張技術查核與跨批同作者提醒（2026-12-11）\n\n**請維護者優先核對同作者**。開發第 34 張 [commons-36869733](https://commons.wikimedia.org/?curid=36869733) 與 T03 G10 [commons-81691638](https://commons.wikimedia.org/?curid=81691638) 的 Artist 均連至 User:Jmabel。前者另有 Flickr 7943225@N02。建議保留同來源約束、避免跨區，請裁決後再使用。未改分類或拆分。另一對 commons-30137107 與 commons-27326495 僅共用搬運者 Clusternote，原 Flickr 帳號不同。\n\n- 送件端核對官方 payload、manifest SHA、60 個唯一 ID、線上 60 份副本及本機 60 張原圖，均吻合。原圖合計 155,505,487 bytes。非維護端獨立驗收。\n- 重算 60 張原圖 pHash 全數吻合。批內最小距離 16，對舊 63＋804 最小距離 14。對既有 1,819 個 SHA 無相同值。這些數字不能排除同作者或改拍。\n- 附件 T05-dev-check.json 為技術報告，含逐筆雜湊、最近距離與上述兩對來源欄。請先核對 sourceManifestSha256，勿當人工決策匯入。Commons 署名與來源欄可讀數依序為開發 58、舊批 47、保留 522。其他來源與別名仍需覆核。\n- 首批 3／4／3 人工結果待補，暫未用第 34 張。盲測僅回算封存 ZIP 雜湊，與已公布值相符。未開圖或答案，保管人、存取權、獨立驗證與隔離摘要待補。未放行訓練。\n\n[T05-dev-check.json](https://github.com/user-attachments/files/36200553/T05-dev-check.json)"
+        },
+        {
+          "id": 7612867584,
+          "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6#issuecomment-7612867584",
+          "author": "peterlee96928",
+          "created": "2026-12-11T07:04:25Z",
+          "updated": "2026-12-11T07:04:25Z",
+          "body": "## T05｜首批 10 張人工覆核回交（完整 60 筆）\n覆核者 peterlee96928。使用官方閱圖副本及本機輔助頁逐張人工確認，Codex 協助檢查與匯出。\n\n- 單件 3 張：commons-99442553、commons-2080263、commons-72528019\n- 多件 4 張：commons-61803092、commons-165857640、commons-76058116、commons-165470238\n- 非衣物 3 張：commons-127203566、commons-173475463、commons-110882541\n\n已核對 purpose、sourceManifestSha256、60 個唯一 ID 與副本 SHA。四張多件各有兩項描述。其餘 50 筆 humanReviewed=false，整批 independentHumanReviewComplete=false。\n\n請維護者先驗證附件並僅接收以上 10 筆進度。commons-61803092 保留人工備註「右方有一件衣物但是不清楚」。Codex 補充觀察：左上黑白條紋上衣與中央一雙黑白球鞋可分辨，無需假定右側是裙子。前則同作者關聯及盲測保管仍待處理，未放行訓練。\n\n附件 SHA-256 `afcaa95984f63c5711b306c9612de496590fcfac9586dabed1cce1c6aa0ccb70`\n\n[T05-development-human-review.json](https://github.com/user-attachments/files/36201140/T05-development-human-review.json)"
+        }
+      ]
+    }
+  ],
+  "checkedAt": "2026-12-14T10:11:49.694Z"
+}

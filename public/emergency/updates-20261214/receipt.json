@@ -86,5 +86,16 @@
   "approvedForTraining": false,
   "formalDataModified": false,
   "splitWritten": false,
-  "modelExecuted": false
+  "modelExecuted": false,
+  "issue6Supplement": {
+    "receipt": "../T05-issue6/receipt.json",
+    "newPendingClaimIds": [
+      "commons-165470238",
+      "commons-165857640",
+      "commons-76058116"
+    ],
+    "uniqueDeclaredIdsAcrossTwoReturns": 13,
+    "acceptedReviewedCount": 10,
+    "newReviewsAccepted": 0
+  }
 }

@@ -1,0 +1,562 @@
+{
+  "sourceManifestSha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011",
+  "originalBytes": 155505487,
+  "known": 867,
+  "phashDifferences": [],
+  "links": [],
+  "priorShaHits": 0,
+  "priorHashes": 1819,
+  "entries": [
+    {
+      "id": "commons-99442553",
+      "sha256": "a042bb40ee8f6ea1d6821a998e4d321f85586064938b245a3797d7d5106da6fb",
+      "originalSha256": "f0b2d93f42e70e3fb1702dcfd1b969a77fbddd471981e5769d97739604c2feee",
+      "phash": "18351255626200953404",
+      "nearestKnown": 16,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-149213495",
+      "sha256": "0c0d09ca389176e92f29d25719d22a57dc2e86e735f1ce4a31245629d1f415b2",
+      "originalSha256": "72518ed223623ee2017ae9bad4e390b0b149d30c84530d98937822346c6b787d",
+      "phash": "16050215271734853521",
+      "nearestKnown": 16,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-114525695",
+      "sha256": "5b843c111d572c44a560580d5208f073916eed51dd41b214a56904d0b777d7f4",
+      "originalSha256": "0952cdb68b48f9c8e1a33a1a88ca8952db59e828488b1024d16d3608f708f990",
+      "phash": "15326376037821110725",
+      "nearestKnown": 18,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-131493704",
+      "sha256": "b4880dd578942f4128ec3f3859b0f8f55c5efe29a2f2642bcacf7410d4de9240",
+      "originalSha256": "f5d7d9bb6bd72d8eac6794ecfa27d8a89b98e883e7b52872e276c93776e065b4",
+      "phash": "12732962350898105964",
+      "nearestKnown": 18,
+      "nearestDev": 16
+    },
+    {
+      "id": "commons-2080263",
+      "sha256": "79e090594a01a8f69f9c787290f074c719225e4168e4197b6645c6516da6effa",
+      "originalSha256": "68875ec3f91af09b6ab3e1dfb8e1a8c6349841783f3a883f02bb5e188409f5da",
+      "phash": "14138261135303261142",
+      "nearestKnown": 20,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-140673215",
+      "sha256": "9e16355e27e708fc1d70393d1afaff5cecac7b11f390390a451e8b19e37c42ac",
+      "originalSha256": "9caf8b20c8a567c2ee3e7b56b1556942eed6eefa993f65b4d07d2f87bcafd2ad",
+      "phash": "13452974787398569268",
+      "nearestKnown": 16,
+      "nearestDev": 18
+    },
+    {
+      "id": "commons-30137107",
+      "sha256": "38a7c3cc916e5d355fb324b535a2c409753a38bdc43338d7d1fabbbba8a276c5",
+      "originalSha256": "84cc8db3016502c68b940a99424866fee34f48f3d8508d193cbe3818823193b9",
+      "phash": "12609376458168260235",
+      "nearestKnown": 16,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-121787402",
+      "sha256": "be5669a4ffbd38cbdb4ec69d02c93ed8a6209c4affd50e6ca5e93ce1ff921666",
+      "originalSha256": "8d965917c7c9968f7d9ceb683e02a166cc8d1e4bcbaf21928025e144569eae9b",
+      "phash": "9775834391771513495",
+      "nearestKnown": 20,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-25549560",
+      "sha256": "51e6ac005b39e25784528b0c98d5d616fb70a7b7e261c5828653c174ab05705b",
+      "originalSha256": "5dbe681247ee4316cae32ca461d3a8d5194fa04a6f3f4691ffa3e91d295a0d70",
+      "phash": "16759446259044632474",
+      "nearestKnown": 18,
+      "nearestDev": 16
+    },
+    {
+      "id": "commons-92609887",
+      "sha256": "d718cf4c345d9bd2035eaeff0e580f145de7b5d33c0a34f799297306394a902b",
+      "originalSha256": "cf82b1146b8f24fc871df114e8c10d1fbeadba33ea4170de685544a54cf09101",
+      "phash": "12421405572824091442",
+      "nearestKnown": 16,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-32324172",
+      "sha256": "fe8391bbe77f73882f9a48497b2b14b7a29e1564e860e02961fee29ba9363c61",
+      "originalSha256": "cdacd47a85c728544b2fcc7e43cfef30abebbeab32641b18cfe721d0470947e5",
+      "phash": "10902766807422773082",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-9001121",
+      "sha256": "d9f87b82267270216392e18dbc73436c5d8b15d25400b0378426e577f18dbda1",
+      "originalSha256": "2f7b97f59c825669275a924df85a24f15608ac8a61d11c3d7338698a56de0cfe",
+      "phash": "13683290591674583860",
+      "nearestKnown": 18,
+      "nearestDev": 16
+    },
+    {
+      "id": "commons-72528019",
+      "sha256": "0e2d8c57e823f4d98d252cc18fe07df759a8fce7667513bbef52d746033b6d7f",
+      "originalSha256": "c8f8d0f361dfe062818ef401db5cd0fbe586bd61d8c62c97c460b26c016e2f36",
+      "phash": "18276664823878618920",
+      "nearestKnown": 16,
+      "nearestDev": 18
+    },
+    {
+      "id": "commons-142946428",
+      "sha256": "9b7970cc6e3a6716c0f5c49a92919586210084449a61ee0c61901cfbe835b0ec",
+      "originalSha256": "a7279590cd37a069a910e76f6e01d39f1f847b7243e0f6a0bf5513344c84ba2c",
+      "phash": "17331878563244707780",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-135573729",
+      "sha256": "f53a4fbd942162a4ae7ee1d7701cfd6eee9d1925e9a168c9884d18c64dc4bb82",
+      "originalSha256": "4e526802d2f7d22fd267c0f450937843e04b8860e1cbeb91ffa9ab11f3d903ed",
+      "phash": "18078723495274482055",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-36621655",
+      "sha256": "8e5d15349b1e51bdc9fca252eb093756e4e5451e53f5db2774a2fbc9a6c7d899",
+      "originalSha256": "275dfbc6ee155e5ba758cc0f776890af98517ff6cff6eb8c0f498465787c2152",
+      "phash": "12251342533977427096",
+      "nearestKnown": 18,
+      "nearestDev": 16
+    },
+    {
+      "id": "commons-18356209",
+      "sha256": "9cba0ed8641231f01ee43b5b458fb2e934bf0b930123946f23219288dde97e62",
+      "originalSha256": "945895abcc2af1babd99b1eccefb6353115f1f60bbd26587a880e2bf0df671ac",
+      "phash": "17932421953076225565",
+      "nearestKnown": 16,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-69243035",
+      "sha256": "916ca93a8e957ef0b6465f272a4fed11915c3c1e5fda15088d77aee0cc9006da",
+      "originalSha256": "10e97490347f99728430304aed0619be6167c8e227ebb5f30110f1b4d4761810",
+      "phash": "13082634401322747490",
+      "nearestKnown": 18,
+      "nearestDev": 24
+    },
+    {
+      "id": "commons-49018054",
+      "sha256": "652c21089484293adf0f8c3fe7ac6040f1034d84f2fa39ff799837b18a3efe53",
+      "originalSha256": "86960b26f91b0de8f23c90ee0577ab23b4f4b2fcc065880b4bf368f223481315",
+      "phash": "14567335168893021587",
+      "nearestKnown": 20,
+      "nearestDev": 24
+    },
+    {
+      "id": "commons-120122119",
+      "sha256": "8e92ed0d5c891e671fca3f3f10d6e40adef4201e408366adaf6bad9cb4f7f5d8",
+      "originalSha256": "50a7bfaaf936f707a163a6b48a1689cb6e89c38a1563e6f3d126bc7cc71207de",
+      "phash": "12421369479035902741",
+      "nearestKnown": 18,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-61803092",
+      "sha256": "6a63d25ea8b9cf8b93eaedace25bd6fef3d9f5162306c325a844775a6c015015",
+      "originalSha256": "31a7ca2138f559420f30d5cff164aee4eca38dc71fea99841544f3e586c67854",
+      "phash": "15176451407585999148",
+      "nearestKnown": 18,
+      "nearestDev": 24
+    },
+    {
+      "id": "commons-165857640",
+      "sha256": "65424c143dbfae0901fa9e18477925d3b9fcb427f34429643feea468111b33b9",
+      "originalSha256": "a3f0c82f7cd6fc83dff0a1a2c6b6a978c4a19132c735d227728734ee34adbb53",
+      "phash": "15314324773775263788",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-76058116",
+      "sha256": "d8721075b9dc2a1b4f26873bc520ecf23d442114737b256f8ce3a4343800e0c0",
+      "originalSha256": "887ef81872ae54641facbf9e5075fe45632fb0b41748efd5b8a332a64678b7b9",
+      "phash": "12955910165035240729",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-165470238",
+      "sha256": "354565e5407c926a5205236d02263113560e8ecfc6a0403f96b2c0cf66bbadfc",
+      "originalSha256": "df0ff0f269202a15e47bca173d75c62ac634319b225cabde5f6e7a23c203df38",
+      "phash": "10946678819375838660",
+      "nearestKnown": 20,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-30465107",
+      "sha256": "fd5eef51c726d78e6e92e3ecd782c9890f3ea6701e7fa81c05d4034ad4b85c74",
+      "originalSha256": "a816dc83f6faf06e0badfb04a923027f9b81a6bca704476b35ab501f9ac5d22b",
+      "phash": "17590329329441620421",
+      "nearestKnown": 14,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-51158255",
+      "sha256": "fbab24989a4e3132b2e5fe9a7d631e83cba467175b22d8cabc8bec3dc9b7b9f6",
+      "originalSha256": "988135d2799903266b3a9a317e532e4928e85c94d2bde41a2f650c247aa1d9a7",
+      "phash": "15231146641117815369",
+      "nearestKnown": 16,
+      "nearestDev": 26
+    },
+    {
+      "id": "commons-15271485",
+      "sha256": "0340437e085be107402047762f893b2eb81d14ee93fba58d7fb2ad636b7da24b",
+      "originalSha256": "3ad6299804ce914bfd24b1beb1acdd0375a0650dd5ded9a003da7bac0f344ff9",
+      "phash": "11511447186300727382",
+      "nearestKnown": 18,
+      "nearestDev": 18
+    },
+    {
+      "id": "commons-23344817",
+      "sha256": "b83fbe2e01d8669db2be4d619f5c63847b133dc919dbe8bebcdb764db8a7324d",
+      "originalSha256": "514868fe1439fa6c3fbf82156edab4c7d3e73438918e8358e4d3f534b0047492",
+      "phash": "16760366366878832583",
+      "nearestKnown": 20,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-54881876",
+      "sha256": "1a7bd95f8b9b6774ebb36068e8a7114f368e197553e361c4aa021df6b193d8df",
+      "originalSha256": "b22685e4030c28b7c874e6a89ba8a45995dd1ca454f25ca7ffdae0d6056a27c4",
+      "phash": "10578832142870109441",
+      "nearestKnown": 20,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-83775285",
+      "sha256": "2303aaa76e4e5e27901f9ca5ebcf4660ec6511387e069ac8266bc28aefd0f7d6",
+      "originalSha256": "6bd46375941b49b5d9b868edb4a1246983b71e6e92503cc132296f81b81255e6",
+      "phash": "17217281848348150969",
+      "nearestKnown": 20,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-47900149",
+      "sha256": "cbab2ede60f7aa1c70f265875bba14c0e7aeba29034ae38fa77ae2dec29b9d05",
+      "originalSha256": "0953202de516a73d38fe2b670cdb9441bd5889409f3bd839987f0d6cafce604b",
+      "phash": "11137966373045649278",
+      "nearestKnown": 16,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-61831981",
+      "sha256": "e36965464703754780f9fba4cc97df15a210a0828e83539182f7582e6cdede63",
+      "originalSha256": "3d5ad763b4f3d33348a0b601d7aa68ccc6fd9484dbd9f8d66fa0592a94ae7432",
+      "phash": "14768174868396100812",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-93008927",
+      "sha256": "cd6ef68fbb1548be410946f3a5ae4b5d119835098a4a92462581fa3846f3baab",
+      "originalSha256": "1f2064ae7f540b6fb208e0cdbf8c6fd1dabbc199bc3ac15b8248a98dd7a6c87d",
+      "phash": "12906270111843202928",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-36869733",
+      "sha256": "b767145b9918728495314cb93c8ab8d600161fa4e6b196e97a4a567fd937c735",
+      "originalSha256": "c7009ca6dddd4caa88e891387224bf70e3f0860b6899f5929f36f6378bf054dc",
+      "phash": "16395325759356831762",
+      "nearestKnown": 20,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-109495941",
+      "sha256": "deeb8b459c96e3adad0bf26efe8ada7bc0da5290ce18c20e0b0d7c7eba0793b2",
+      "originalSha256": "e256923c4cbc648014e8204db22a2aae7d71f6da604a1287326948009039ae1a",
+      "phash": "13596891722902134856",
+      "nearestKnown": 18,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-79372081",
+      "sha256": "d2352600aa30077585832038c8eaf67068cc636d4b638659ae4b699fb9be7a02",
+      "originalSha256": "2946216213a7f68168ffddc48259a397fb56fdb02054f08b0a49ab2223971d19",
+      "phash": "13557953675725401453",
+      "nearestKnown": 20,
+      "nearestDev": 24
+    },
+    {
+      "id": "commons-24986138",
+      "sha256": "55fce715ed5b4f09cf892d9519467170a3d670b076a4c09027151785bb630e48",
+      "originalSha256": "b7d63258aac18f6706901666f325aac89c91cf3f9a293938c9189078ad8a5d63",
+      "phash": "9672680025475748447",
+      "nearestKnown": 20,
+      "nearestDev": 24
+    },
+    {
+      "id": "commons-31872039",
+      "sha256": "aa339858bcc4b6a98de373590e4c4a4b02cd85b32768119f24345c999e6a0b72",
+      "originalSha256": "0849cb3def14a80c059999af835252844937be9096fb1b4dc269b0d1a338f6da",
+      "phash": "13727224539016835181",
+      "nearestKnown": 18,
+      "nearestDev": 18
+    },
+    {
+      "id": "commons-118825080",
+      "sha256": "15b8ee79e059a3b4e082a7f397ae0766f2869fad96e1981ed459f6e9aecd5bcb",
+      "originalSha256": "989a874705174b27ab6a920416763f6af92cdb4a2cc52e0a5247b856242caca4",
+      "phash": "12507822810052516393",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-111476285",
+      "sha256": "3c401320d39facf0442f708a10223f638d946977c39333bd2a757b84bf9e0b06",
+      "originalSha256": "919bc4e64b6a65fc3fe117f579dff7258f0255f247bd16db4126826e937d4042",
+      "phash": "13679229470875599903",
+      "nearestKnown": 20,
+      "nearestDev": 24
+    },
+    {
+      "id": "commons-127203566",
+      "sha256": "0141f0d84d74c8cae14b24c65dea4df738fab81887b1e89efac563c7c0c098fe",
+      "originalSha256": "c8fbf3528e98048bfdeff324124e253c40264d40e02198fcb415bf1aeef73aa5",
+      "phash": "13035400692547897487",
+      "nearestKnown": 18,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-173475463",
+      "sha256": "06883b196952e38c78c6ada9cff5374296aab8aaed7dfb7f50bcaa63d32cea63",
+      "originalSha256": "6276e7e338fb2ee8d216910da91da9c409a863b64ff41cf28ee3efbd21ef67c4",
+      "phash": "9265169257940840680",
+      "nearestKnown": 20,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-110882541",
+      "sha256": "a400a8d6381bcc846f386f51236454f74545963104bb1daf54eb99b8f7a2336a",
+      "originalSha256": "29d2ddac84cf52853e49d39efc8902704b73ecfbbc8bf1c387d98388ef790729",
+      "phash": "12387402020286814813",
+      "nearestKnown": 16,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-160838653",
+      "sha256": "cc1b9eb946e110e89b5171eb2127df0fc7454ec0a9bf31450ca22c6b55cd593d",
+      "originalSha256": "9502415bcffbd97fc9e9f8e43c01e2f3f21c745d5aaf8446f4725143b1d15bfb",
+      "phash": "13757083830194374672",
+      "nearestKnown": 22,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-136539733",
+      "sha256": "13c24ab8319c897367f7851082afd8a96ea0996e5c13c8cee9e157ac83493bc2",
+      "originalSha256": "beaef4e576472e786921b6f4a840bd06fe06282313116e9ec1148d7a80489e76",
+      "phash": "13230077441594572981",
+      "nearestKnown": 20,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-134956937",
+      "sha256": "19d6c8a3dc94209daeb28d2fd670c4d8ea04654d1b9c3d47145fc9442e400e4f",
+      "originalSha256": "afca1726bc7fd92e3a87667d6320f521b70754887d75661790875c534c836e33",
+      "phash": "17164838183990073931",
+      "nearestKnown": 18,
+      "nearestDev": 16
+    },
+    {
+      "id": "commons-127842492",
+      "sha256": "cc16fce82fc09a0b057b5a1bd995cea28413c33c6af3a7cf174cc5a7c38fba70",
+      "originalSha256": "e84a08ed3df480664726d9de542c7ac9c20059157ab3fb326f0f8a117937b742",
+      "phash": "10052303126068113889",
+      "nearestKnown": 18,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-127856654",
+      "sha256": "11308ff4a1cc86a6f6110d5487957dbc133aef7ad216381e6f0338ee839b2bf8",
+      "originalSha256": "24a10391423027f9b6ae7293719161244bc9641e129ec702a5afb6fae6d34629",
+      "phash": "16975685932878082078",
+      "nearestKnown": 18,
+      "nearestDev": 16
+    },
+    {
+      "id": "commons-130396393",
+      "sha256": "311cc571d564eaa0ac57a22980f6ed5716803795be22e4bd6dd47408f8df6d7f",
+      "originalSha256": "1382ec181385d9db0871ada58cc5dbfb60e54f8e59390852a915eb811722e51b",
+      "phash": "13804905895928005564",
+      "nearestKnown": 18,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-137916125",
+      "sha256": "0ee97a2edfaa475d3dc938ab37da94dbadbbd8cfcf7cbc60085e243e2ad23e6a",
+      "originalSha256": "f60a68682d7915572ecfb768067cd634afbc868e39c254fb1e499bb04a28ed04",
+      "phash": "9300354872478678676",
+      "nearestKnown": 20,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-79352595",
+      "sha256": "8d4f7f0c72d0a3b31940f1ddf6134c6b93ded622b2c4821ca02b30bda67591ea",
+      "originalSha256": "8c9a0e2db041ecb2eafe0c38b3ebbdace914fa97275f6c6248387a4e7532eef4",
+      "phash": "17064506745840377190",
+      "nearestKnown": 20,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-147096828",
+      "sha256": "3d24070d774dedcc8da4235dcd62987ef572514ca1945cf9ab482528e5cccfee",
+      "originalSha256": "410170b4d21414466d6c4c9df8288f4b1c9d868979d8efdd062995c838355a29",
+      "phash": "16472451313283215699",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-93422668",
+      "sha256": "f3b708bb08f9a6f72ee4cf7df9345be34df549cd2fe52129d6a3303141a013ef",
+      "originalSha256": "9a8b1cedd522a22df3acbf5734cb7add80a303f00d9b4308e9416cf143a6ca61",
+      "phash": "17443881076085334766",
+      "nearestKnown": 18,
+      "nearestDev": 24
+    },
+    {
+      "id": "commons-56380235",
+      "sha256": "89d56adde27d7faa50363c9c561dcfef5b1830973ef0dd0d1217c228587ef180",
+      "originalSha256": "6275b36ae4774ba3649c5fd0ac152ddf327d84e450ae6642564d1610518da74f",
+      "phash": "15464992953167524452",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "commons-32440759",
+      "sha256": "3788188ecf6d9eaa9d04ffe6b9779c05815509e9fca127ed4e06bf3ff4a5f7f1",
+      "originalSha256": "7c53afa6752c422ea456eca4aae152e6f58a5b2381d43c73cf11b89dcb44781a",
+      "phash": "14189906792240208926",
+      "nearestKnown": 20,
+      "nearestDev": 24
+    },
+    {
+      "id": "commons-60534973",
+      "sha256": "053229aa006bf3fd855ad467851e8c5db1c96f8630258449b4b523ba6774746a",
+      "originalSha256": "7fac46610d6289bdf6953801a6c67307c49b4e163b9958aa6e16430aecd039f8",
+      "phash": "12297783937434625486",
+      "nearestKnown": 18,
+      "nearestDev": 22
+    },
+    {
+      "id": "ov-63881e66-f52e-4595-9140-da0c8aedc20f",
+      "sha256": "a2c510a0176e6e2b20d9dfa57dfe4fc8caf56ab7831d48ee9a280bad624efabf",
+      "originalSha256": "8bb81ed65dea60966cd275597d75b8a3b7d48da51a50575f228c3f1c5181a59d",
+      "phash": "11154651664229491048",
+      "nearestKnown": 20,
+      "nearestDev": 22
+    },
+    {
+      "id": "ov-c7296abd-2392-4c06-ad11-1627d1d0d449",
+      "sha256": "a9fa9424718bcf6762154912efb38240f0e1d4b35a7b6ad17ca1eb05970f0269",
+      "originalSha256": "a4baae185547178ec0264ca6a2eb617aab68d20e56895528faef3ca4d33cf548",
+      "phash": "9780444158094881715",
+      "nearestKnown": 18,
+      "nearestDev": 24
+    },
+    {
+      "id": "commons-45837578",
+      "sha256": "af1cb623059b54cd28fc782e113f1e5361c52f8579fd9c4fc02a09d8827bc5f5",
+      "originalSha256": "b56cd4b0399ac5970ccc00ff77cda2f40d5fb8835908976c972f96718b45a610",
+      "phash": "13494421030578653105",
+      "nearestKnown": 18,
+      "nearestDev": 20
+    },
+    {
+      "id": "commons-23031288",
+      "sha256": "e7bd4344ff4ff63b6626d9f9c3e9e9c7db59242a782912802fbd6575306debca",
+      "originalSha256": "3852017e048978807997a36e0a8a4a8325b27ab028a8686716ae1565ee73fc02",
+      "phash": "18055640648924414521",
+      "nearestKnown": 16,
+      "nearestDev": 20
+    }
+  ],
+  "metadata": {
+    "coverage": [
+      [
+        60,
+        58
+      ],
+      [
+        63,
+        47
+      ],
+      [
+        804,
+        522
+      ]
+    ],
+    "pairs": [
+      [
+        "commons-30137107",
+        "commons-27326495",
+        [
+          "clusternote"
+        ]
+      ],
+      [
+        "commons-36869733",
+        "commons-81691638",
+        [
+          "jmabel"
+        ]
+      ]
+    ],
+    "scope": "Public Commons Artist/Credit, supplied creator names, recorded Flickr account IDs and URL aliases only. A name overlap is a review lead, not an identity finding.",
+    "assessments": [
+      "Clusternote = common uploader only. Original Flickr users 58972197@N00 and 13227526@N00 differ.",
+      "User:Jmabel appears in both Artist fields. Keep commons-36869733 linked to commons-81691638 pending maintainer decision."
+    ],
+    "evidence": {
+      "commons-30137107": [
+        "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/58972197@N00\">j bizzie</a> from MINNEAPOLIS, USA",
+        "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/k9d/10558610275/\">who wants a starpause sweatshirt #ootd</a>\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:Clusternote\" title=\"User:Clusternote\">clusternote</a></li></ul>"
+      ],
+      "commons-27326495": [
+        "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/13227526@N00\">John W. Schulze</a> from Tejas",
+        "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/gruenemann/2918504205/\">Buddy's cardigan</a>\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:Clusternote\" title=\"User:Clusternote\">clusternote</a></li></ul>"
+      ],
+      "commons-36869733": [
+        "<a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a> on Flickr as <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/7943225@N02\">Joe Mabel</a> from Seattle, US",
+        "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/jmabel/15554753977/\">Harajuku - Takeshita Street 08</a>"
+      ],
+      "commons-81691638": [
+        "<a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>",
+        "Photograph by <a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>"
+      ]
+    }
+  },
+  "purpose": "T05-development-local-technical-check",
+  "humanReviewedCount": 0,
+  "independentCustodyVerified": false,
+  "method": "Verified 60 deployed copies against embedded official payload, matched source-manifest and local originals, recalculated 32x32 DCT pHash (8x8, median without DC). Known fingerprints: 804 reserved + 63 prior. Metadata coverage order: development, prior 63, reserved 804. Original files checked locally by submitter, not independently by maintainer.",
+  "proposedReviewIndices": [
+    22,
+    41,
+    5,
+    23,
+    1,
+    43,
+    21,
+    13,
+    42,
+    24
+  ]
+}

@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 5563,
-    "sha256": "6da2c83c914920466a78e6404ea25bd593637d7fd41f0b4a3ad4f81f8f3cb465"
+    "bytes": 5997,
+    "sha256": "776de33ccac65572ddf78a8334a10956e2fa41a44ef8121ee41a6563e9624289"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 4620,
-    "sha256": "564328ff68fbb5f96cb4eccec0743a6a07ae3468675afeb2b34dd6d828bfd152"
+    "bytes": 4840,
+    "sha256": "ec2e10cb17fedbe597ca23ca220d255e996add36afe061bb94fef4d57530737d"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 5776,
-    "sha256": "c5f8c806bee7973ba5a5338305c9c845af9279afb6541cb8f628973ad7299c2b"
+    "bytes": 6550,
+    "sha256": "e1d75453862df20afbfc1fbcb121ec1fef54a228981407105ced1b0f35c06c60"
   },
   {
     "path": "device-acceptance/cases.json",
@@ -460,6 +460,46 @@
     "sha256": "91aa178f4125effc993d9ad8a18e4406caf1adcf6168218ad43eef47f94ab36d"
   },
   {
+    "path": "T05-issue6/index.html",
+    "bytes": 4120,
+    "sha256": "6528c44a47d3f49573ef01dfbad4ef4c9959eb1f9fca3d97aa75fb1b4f48f51e"
+  },
+  {
+    "path": "T05-issue6/issue-6-snapshot.json",
+    "bytes": 5013,
+    "sha256": "fa6f5a91d866d11f13f55d255b1a5d07f55c25f730c2c18e7d30ef760f6f80c3"
+  },
+  {
+    "path": "T05-issue6/pending-3.json",
+    "bytes": 3431,
+    "sha256": "5727d2e810ae704063f4e4f298fc795a8b8b9d9377bfaf0eb9f2c2ecfc0e657b"
+  },
+  {
+    "path": "T05-issue6/receipt.json",
+    "bytes": 1537,
+    "sha256": "ad5b4989662942b5f8abe0d4fb90560b77777a4123c9430dad0f47d68c1facfe"
+  },
+  {
+    "path": "T05-issue6/received-review.json",
+    "bytes": 15883,
+    "sha256": "afcaa95984f63c5711b306c9612de496590fcfac9586dabed1cce1c6aa0ccb70"
+  },
+  {
+    "path": "T05-issue6/shared-observation.json",
+    "bytes": 1445,
+    "sha256": "a798e4fedaf201f571c3f4719ccc57a7081239ad71ca41135d9af361394061a4"
+  },
+  {
+    "path": "T05-issue6/source-links.json",
+    "bytes": 2742,
+    "sha256": "618b5d9ebeb3defec76ccf4de9d8b370967da194aee080c52b9201f9b12a2dca"
+  },
+  {
+    "path": "T05-issue6/technical-report.json",
+    "bytes": 21923,
+    "sha256": "dd28885adc259185c79803119208ded071c63d543f5a0cfc7171be411fbc1b9f"
+  },
+  {
     "path": "updates-20261213/candidate-evidence-63.json",
     "bytes": 179962,
     "sha256": "4d979afa93df75dd61683c492e16a743359968e0f128c5eec69d2d8f18fb1c98"
@@ -501,8 +541,8 @@
   },
   {
     "path": "updates-20261214/index.html",
-    "bytes": 5305,
-    "sha256": "9de0403302a8e3ee000d49ae5e0e68c8d338aa44b33f33cf13652f8746361522"
+    "bytes": 5449,
+    "sha256": "f21611adbf92fe15d3881334f603ed6fd53689ab1d8a5c88b3493782898c8b3b"
   },
   {
     "path": "updates-20261214/issue-9-description.md",
@@ -516,8 +556,8 @@
   },
   {
     "path": "updates-20261214/receipt.json",
-    "bytes": 4566,
-    "sha256": "94a88f20ad11f67379e3e3c711c384588b36d0df67e8c07dc8181a6ead8de707"
+    "bytes": 4871,
+    "sha256": "ea66960eabe3dd26a53e2b02f1550b195975adddab1fef2d6130f3732ddefc94"
   },
   {
     "path": "updates-20261214/received-review.json",
@@ -2421,8 +2461,8 @@
   },
   {
     "path": "T05/handoff/index.html",
-    "bytes": 2334,
-    "sha256": "f706be7b368209c288e36b6931fbe5be4ed12a58995d9378fefd5b28d7f8f8a2"
+    "bytes": 2482,
+    "sha256": "1934ed9afc66fc416677526a23d755878fc33a316ba60ecf4e670be178dbc242"
   },
   {
     "path": "T05/handoff/README.md",

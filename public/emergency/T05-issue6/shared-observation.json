@@ -1,0 +1,48 @@
+{
+  "id": "commons-61803092",
+  "status": "preserve-both-observations",
+  "classificationAgrees": true,
+  "issue6": {
+    "sourceComment": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6#issuecomment-7612867584",
+    "decision": {
+      "id": "commons-61803092",
+      "sha256": "6a63d25ea8b9cf8b93eaedace25bd6fef3d9f5162306c325a844775a6c015015",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "中間一雙鞋子"
+        },
+        {
+          "kind": "garment",
+          "description": "右方疑似一件裙子"
+        }
+      ],
+      "notes": "右方有一件衣物但是不清楚 ",
+      "targetCount": 2
+    }
+  },
+  "acceptedIssue9": {
+    "returnSha256": "7f566ebf7ae800810abed79f1fcc7f244c06a95fa38823de81c60650ca10e1d6",
+    "decision": {
+      "id": "commons-61803092",
+      "sha256": "6a63d25ea8b9cf8b93eaedace25bd6fef3d9f5162306c325a844775a6c015015",
+      "expected": "MultiGarment",
+      "humanReviewed": true,
+      "notes": "",
+      "targetCount": 2,
+      "targetEvidence": [
+        {
+          "kind": "garment",
+          "description": "左上方黑白細條紋上衣"
+        },
+        {
+          "kind": "garment",
+          "description": "中央一雙黑白拼色球鞋"
+        }
+      ]
+    }
+  },
+  "overwriteAcceptedDecision": false
+}

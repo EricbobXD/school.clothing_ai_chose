@@ -71,6 +71,7 @@ tasks[8]=('P2','推薦評分：24組未評、新6組待重評','issue11/review.h
 tasks[0]=('—',*tasks[0][1:])
 latest_intake=R/'collaboration/issues-intake-20261213/receipt.json'
 continuation_intake=R/'collaboration/t05-continuation-20261214/receipt.json'
+issue6_intake=R/'collaboration/t05-issue6-20261214/receipt.json'
 if latest_intake.exists():
  latest=json.loads(latest_intake.read_text('utf-8'))
  if latest.get('T03',{}).get('batchesVerified')==13:
@@ -86,6 +87,12 @@ if continuation_intake.exists():
   if p.is_file():cp(p,O/'updates-20261214'/p.name)
  task_states[5]='10筆已驗收・50筆新回交待確認'
  tasks[4]=('P0','T05：50筆已回交，17筆補證待確認','T05/handoff/index.html','Issue #9新附件60筆全勾選；新增50筆已回交但尚未驗收。17筆單件證據已從可信manifest補回候選，待人工確認；原10筆唯讀保留。主文、SHA及簽認範圍待對齊；另有60原圖與30盲測保管摘要待核實。')
+if issue6_intake.exists():
+ issue6=json.loads(issue6_intake.read_text('utf-8'));assert issue6['newReviewsAccepted']==0 and issue6['acceptedReviewedCount']==10
+ for p in issue6_intake.parent.iterdir():
+  if p.is_file():cp(p,O/'T05-issue6'/p.name)
+ tasks[4]=(*tasks[4][:3],tasks[4][3]+' 另Issue #6有3筆不同ID待驗收，與原10筆合計13個聲明ID；不要求重做整批。')
+ tasks[2]=(*tasks[2][:3],tasks[2][3]+' 另補T05 commons-36869733與G10 commons-81691638的Artist同指User:Jmabel來源關聯待查；不直接裁定同商品。')
 queue='''# 核實任務欄（2026-12-09）
 
 ## T05：先交10張進度
@@ -209,6 +216,8 @@ if continuation_intake.exists():
  queue=queue.replace('# 核實任務欄（2026-12-13）','# 核實任務欄（2026-12-14）').replace('## T05：10筆已驗收，剩餘50筆與原圖核實','## T05：50筆新回交待確認，17筆證據已補候選')
  queue='\n'.join('- [ ] **P0 / T05** 核對[新回交差異與候選60筆](updates-20261214/index.html)：新增50筆已回交；先確認主文與附件簽認範圍、新SHA、覆核者及17筆補回的manifest證據，不要求重做原10筆或整批50張。補回內容不是人工簽認。' if line.startswith('- [ ] **P0 / T05** [續評50張]') else line for line in queue.splitlines())+'\n'
  queue=queue.replace('## 2026-12-13 新回交驗收','## 2026-12-14 最新回交處理').replace('[本批結果](updates-20261213/index.html)：T05沒有新的50筆回交，維持10已驗收／50待交。','[T05本批結果](updates-20261214/index.html)：收到全60筆勾選版本，新增50筆待確認；17筆單件證據已從可信manifest補回待確認候選。原10筆維持已驗收，新增驗收0筆。')
+if issue6_intake.exists():
+ queue+='\n## T05：Issue #6補登，避免重做整批\n\n- [ ] **P0 / T05** [驗收3筆新增回交](T05-issue6/index.html)：commons-165857640、commons-76058116、commons-165470238。與#9原10筆重疊7筆，合計13個聲明ID；正式仍10筆，3筆為既有待確認50筆的子集，不另增加待辦數。\n- [ ] **P0 / T05** commons-61803092保留兩份原觀察與「右方衣物不清楚」備註；不互相覆寫。提交端60筆技術報告已登錄，不要求重交同一份；維護端原圖核實另計。\n- [ ] **P0 / T03** T05 commons-36869733與G10 commons-81691638的Artist同指User:Jmabel，列跨批來源待查；不改群組或永久排除。commons-30137107／commons-27326495僅搬運者Clusternote相同，原Flickr帳號不同，不據此合併。\n'
 (O/'verification-queue.md').write_text(queue,'utf-8')
 out=['# 緊急協作專區\n\n更新：2026-12-09。網站仍為 v7；本區是協作資料，不會自動回傳或訓練。\n\n## 接手方法\n\n1. 在 GitHub Issue 留言領取任務 ID，註明負責人，避免重複。\n2. T01已由Issue #3完成；接著核對群組與原圖，不寫正式切分。隊友各自匯出，不直接改已封存資料。\n3. 將結果 JSON 透過 PR 放到 `collaboration/submissions/<姓名>/`，或附在協作 Issue；疑義寫明 ID、位置、理由與來源。\n4. 分歧交由維護者裁決後再匯入，完成標記不等於准許訓練。\n\n## 當前狀態\n\n63張已確認（單件23／多件20／非衣物20）；Issue #3的11張已匯入，尚未核准訓練。2張舊盲測疑義獨立處理。舊排除資料不恢復。原始訓練私人照片不公開；本區提供最新公開候選圖片、來源授權與完整研究清單／報告。舊報告的「下一步」是當時狀態，以本清單為準。\n\n## 任務清單\n']
 for i,(priority,title,link,desc) in enumerate(tasks,1):
@@ -227,6 +236,7 @@ cards=cards.replace('<strong>P0</strong>','<strong class="priority">P0</strong>'
 cards='<aside><h2><a href="updates-20261213/index.html">最新回交驗收</a> · <a href="verification-queue.md">剩餘待辦與交件規則</a></h2><p>已驗收的13批補證不用重做；T05仍待50筆續評回交。補證、人工核清及原圖查核分開處理。</p></aside>'+cards
 if continuation_intake.exists():
  cards=cards.replace('href="updates-20261213/index.html">最新回交驗收','href="updates-20261214/index.html">最新T05回交處理').replace('已驗收的13批補證不用重做；T05仍待50筆續評回交。補證、人工核清及原圖查核分開處理。','T05已收到新增50筆勾選；17筆證據補回待確認候選，尚未新增驗收。13批補證不重做，63筆人工群組核清、原圖與盲測保管仍待確認。')
+if issue6_intake.exists():cards='<aside><h2><a href="T05-issue6/index.html">Issue #6補登：3筆與來源關聯</a></h2><p>保留原10筆，另3筆待驗收；原始備註及技術證據已登錄，不重做整批、不自動簽認。</p></aside>'+cards
 (O/'index.html').write_text(f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>緊急協作專區｜衣序</title><style>{style}</style><h1>緊急協作專區</h1><p>63筆回交格式與原圖核對通過；三張來源暫隔離，群組仍待核清。網站維持 v7。</p><p><a href="README.md">交接規則</a> · <a href="https://github.com/EricbobXD/school.clothing_ai_chose/issues">GitHub 領取／回報</a> · <a href="../">返回衣序</a></p><p>本批先完成來源衝突處置與群組核清，不切分、不跑模型。覆核結果匯出後請透過 PR 或 Issue 交回。</p>{cards}</html>','utf-8')
 qc=''.join(f'<article><h2>{x["id"]}</h2><img src="{x["photo"]}" alt="待釐清衣物照片"><p>封存：MultiGarment；請描述第二件獨立衣物的位置與外觀，或提出不同意見及理由。禁止直接改封存標註。</p><p>作者：{html.escape(str(x["artist"]))} · <a href="{html.escape(str(x["source"]),quote=True)}">原來源</a> · <a href="{html.escape(str(x["licenseUrl"]),quote=True)}">{html.escape(str(x["license"]))}</a></p></article>' for x in questions)
 (O/'questions.html').write_text(f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>封存標註疑義</title><style>{style}</style><a href="index.html">返回協作區</a><h1>2 張標註疑義</h1><p>這是已觀察的盲測，僅補充證據，不回流訓練。請依 ID 在 GitHub 回報第二主體描述。</p>{qc}</html>','utf-8')

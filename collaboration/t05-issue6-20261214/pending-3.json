@@ -1,0 +1,93 @@
+{
+  "purpose": "T05-issue6-supplemental-claims",
+  "items": [
+    {
+      "id": "commons-165470238",
+      "status": "pending-acceptance",
+      "declaredReviewer": "peterlee96928",
+      "sourceComment": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6#issuecomment-7612867584",
+      "sourceReturnSha256": "afcaa95984f63c5711b306c9612de496590fcfac9586dabed1cce1c6aa0ccb70",
+      "receivedDecision": {
+        "id": "commons-165470238",
+        "sha256": "354565e5407c926a5205236d02263113560e8ecfc6a0403f96b2c0cf66bbadfc",
+        "expected": "MultiGarment",
+        "humanReviewed": true,
+        "targetEvidence": [
+          {
+            "kind": "garment",
+            "description": "最右邊的人物 內搭是一件連身裙 外搭短版長袖毛衣外套"
+          },
+          {
+            "kind": "garment",
+            "description": "左方那位女生也是內搭連身裙 外搭皮外套"
+          }
+        ],
+        "notes": "後方人物不明顯不算 左方的女生手上還有一個包包",
+        "targetCount": 2
+      },
+      "humanReviewed": false,
+      "accepted": false,
+      "note": "Original received claim retained; registration is not acceptance."
+    },
+    {
+      "id": "commons-165857640",
+      "status": "pending-acceptance",
+      "declaredReviewer": "peterlee96928",
+      "sourceComment": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6#issuecomment-7612867584",
+      "sourceReturnSha256": "afcaa95984f63c5711b306c9612de496590fcfac9586dabed1cce1c6aa0ccb70",
+      "receivedDecision": {
+        "id": "commons-165857640",
+        "sha256": "65424c143dbfae0901fa9e18477925d3b9fcb427f34429643feea468111b33b9",
+        "expected": "MultiGarment",
+        "humanReviewed": true,
+        "targetEvidence": [
+          {
+            "kind": "garment",
+            "description": "上衣 帽T 上半身"
+          },
+          {
+            "kind": "garment",
+            "description": "運動休閒長褲 下半身"
+          }
+        ],
+        "notes": "還有白色板鞋",
+        "targetCount": 2
+      },
+      "humanReviewed": false,
+      "accepted": false,
+      "note": "Original received claim retained; registration is not acceptance."
+    },
+    {
+      "id": "commons-76058116",
+      "status": "pending-acceptance",
+      "declaredReviewer": "peterlee96928",
+      "sourceComment": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6#issuecomment-7612867584",
+      "sourceReturnSha256": "afcaa95984f63c5711b306c9612de496590fcfac9586dabed1cce1c6aa0ccb70",
+      "receivedDecision": {
+        "id": "commons-76058116",
+        "sha256": "d8721075b9dc2a1b4f26873bc520ecf23d442114737b256f8ce3a4343800e0c0",
+        "expected": "MultiGarment",
+        "humanReviewed": true,
+        "targetEvidence": [
+          {
+            "kind": "garment",
+            "description": "上衣 白色短袖素T"
+          },
+          {
+            "kind": "garment",
+            "description": "下半身 裙子"
+          }
+        ],
+        "notes": "",
+        "targetCount": 2
+      },
+      "humanReviewed": false,
+      "accepted": false,
+      "note": "Original received claim retained; registration is not acceptance."
+    }
+  ],
+  "acceptedReviewedCount": 10,
+  "newReviewsAccepted": 0,
+  "modelExecuted": false,
+  "splitWritten": false
+}

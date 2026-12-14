@@ -1,0 +1,52 @@
+{
+  "purpose": "T05-cross-batch-source-review",
+  "sourceComment": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/6#issuecomment-7612594905",
+  "items": [
+    {
+      "ids": [
+        "commons-36869733",
+        "commons-81691638"
+      ],
+      "status": "cross-batch-source-link-pending",
+      "evidence": {
+        "commons-36869733": [
+          "<a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a> on Flickr as <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/7943225@N02\">Joe Mabel</a> from Seattle, US",
+          "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/jmabel/15554753977/\">Harajuku - Takeshita Street 08</a>"
+        ],
+        "commons-81691638": [
+          "<a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>",
+          "Photograph by <a href=\"//commons.wikimedia.org/wiki/User:Jmabel\" title=\"User:Jmabel\">Joe Mabel</a>"
+        ]
+      },
+      "reason": "Artist fields point to User:Jmabel; source association only, not a same-product or identity adjudication.",
+      "sameProductConfirmed": false,
+      "groupAssignmentWritten": false
+    },
+    {
+      "ids": [
+        "commons-30137107",
+        "commons-27326495"
+      ],
+      "status": "uploader-only-not-author-merge",
+      "evidence": {
+        "commons-30137107": [
+          "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/58972197@N00\">j bizzie</a> from MINNEAPOLIS, USA",
+          "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/k9d/10558610275/\">who wants a starpause sweatshirt #ootd</a>\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:Clusternote\" title=\"User:Clusternote\">clusternote</a></li></ul>"
+        ],
+        "commons-27326495": [
+          "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/13227526@N00\">John W. Schulze</a> from Tejas",
+          "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/gruenemann/2918504205/\">Buddy's cardigan</a>\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:Clusternote\" title=\"User:Clusternote\">clusternote</a></li></ul>"
+        ]
+      },
+      "originalFlickrAccounts": [
+        "58972197@N00",
+        "13227526@N00"
+      ],
+      "reason": "Shared uploader Clusternote with different original Flickr accounts; do not merge by uploader alone.",
+      "sameProductConfirmed": false,
+      "groupAssignmentWritten": false
+    }
+  ],
+  "sourceHoldsUnchanged": true,
+  "splitWritten": false
+}
