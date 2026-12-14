@@ -1,0 +1,20 @@
+import {test,expect} from '@playwright/test';
+import fs from 'node:fs';
+const photo=fs.readFileSync('e2e/fixtures/top.png').toString('base64');
+test('美感對照：固定六組、五項評分、完整包與部分評分往返，手機可操作',async({page})=>{
+ const models=[],posts=[],errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/weights\.bin|\.task(?:\?|$)|\.wasm/.test(r.url()))models.push(r.url());if(r.method()==='POST')posts.push(r.url());});
+ await page.goto('/aesthetic-review.html');await expect(page.getByRole('button',{name:'用本機衣櫥建立六組對照'})).toBeEnabled();
+ await page.evaluate(async photo=>{const blob=new Blob([Uint8Array.from(atob(photo),c=>c.charCodeAt(0))],{type:'image/png'});const store=await import('/src/wardrobeStore.js');await store.saveItems([['t1','上衣','T恤'],['t2','上衣','襯衫'],['b1','下身','長褲'],['b2','下身','裙子']].map(([id,category,subtype])=>({id,name:id,category,subtype,blob,color:'#dddddd',fit:'自然',thickness:'輕薄',reviewed:true})));},photo);
+ await page.reload();await expect(page.locator('select').first().locator('option')).toHaveCount(5);await page.getByRole('button',{name:'用本機衣櫥建立六組對照'}).click();await expect(page.locator('.comparison article')).toHaveCount(4);
+ expect(await page.locator('.comparison img').evaluateAll(xs=>xs.every(x=>x.src.startsWith('data:image/')))).toBe(true);
+ await page.getByLabel('評分者代號').fill('隊友A');for(const select of await page.locator('.comparison select').all())await select.selectOption('unknown');
+ await page.getByLabel('整組較喜歡').selectOption('tie');await page.getByLabel('衣物資料不足',{exact:true}).check();await expect(page.locator('.review-tools')).toContainText('1 / 6');
+ await page.getByRole('button',{name:'朋友聚會',exact:true}).click();await page.getByRole('combobox',{name:'修改後 穿搭1 配色',exact:true}).selectOption('4');
+ const saved=page.waitForEvent('download');await page.getByRole('button',{name:'匯出評分 JSON',exact:true}).click();const ratings=JSON.parse(fs.readFileSync(await (await saved).path(),'utf8'));expect(ratings.completed).toEqual(['1']);expect(Object.keys(ratings.ratings)).toHaveLength(2);
+ const packageDownload=page.waitForEvent('download');await page.getByRole('button',{name:'下載對照包（含照片）'}).click();const bundle=JSON.parse(fs.readFileSync(await (await packageDownload).path(),'utf8'));expect(bundle.cases).toHaveLength(6);expect(bundle.wardrobe).toHaveLength(4);
+ await page.evaluate(async()=>{/* imported package must not depend on live DB */ await new Promise(resolve=>{const r=indexedDB.open('yixu-wardrobe');r.onsuccess=()=>{const db=r.result,tx=db.transaction('items','readwrite');tx.objectStore('items').clear();tx.oncomplete=()=>{db.close();resolve();};};});});
+ await page.reload();await page.locator('input[type=file]').setInputFiles({name:'package.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(bundle))});await expect(page.locator('.comparison article')).toHaveCount(4);await expect(page.getByLabel('評分者代號')).toHaveValue('隊友A');await expect(page.locator('.review-tools')).toContainText('1 / 6');
+ await page.locator('input[type=file]').setInputFiles({name:'wrong.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({...ratings,packageId:'wrong'}))});await expect(page.getByRole('status')).toContainText('匯入失敗');
+ await page.setViewportSize({width:390,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);expect(await page.locator('.comparison').evaluate(x=>getComputedStyle(x).gridTemplateColumns.split(' ').length)).toBe(1);
+ expect(models).toEqual([]);expect(posts).toEqual([]);expect(errors).toEqual([]);
+});
