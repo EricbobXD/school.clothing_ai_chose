@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 5997,
-    "sha256": "776de33ccac65572ddf78a8334a10956e2fa41a44ef8121ee41a6563e9624289"
+    "bytes": 5112,
+    "sha256": "16a54b4a79be076e7fb29e2ac252e365a343387f6736286bbae176714d94e554"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 4840,
-    "sha256": "ec2e10cb17fedbe597ca23ca220d255e996add36afe061bb94fef4d57530737d"
+    "bytes": 4024,
+    "sha256": "6403c128aad4ad01af61d6dbd2458e85e879f0dd34246f74e6165921d9c64631"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 6550,
-    "sha256": "e1d75453862df20afbfc1fbcb121ec1fef54a228981407105ced1b0f35c06c60"
+    "bytes": 4824,
+    "sha256": "aa479166fb7d1d1824394fcaafffd74b11959ef5fd024643ea798c54dd7a5680"
   },
   {
     "path": "device-acceptance/cases.json",
@@ -665,6 +665,11 @@
     "sha256": "eae6191c2dde5792581590cf414e0a48e101e9bbf0911b9f98ff546358a3fa87"
   },
   {
+    "path": "evidence/docs/verification/aesthetic-review-guide.md",
+    "bytes": 2041,
+    "sha256": "e3acf0bec10927254f90cff4c9a363b656a3696df112f9e468ed0fca9bde392e"
+  },
+  {
     "path": "evidence/docs/verification/blind-evaluation-v7-v9-20261207.md",
     "bytes": 5851,
     "sha256": "f92b6dc529cefc8e9f46abb1a63ddeeeef6f2f0b504a91830966dfd6533c99db"
@@ -815,6 +820,11 @@
     "sha256": "462b906591ff9384fcf63ca8ac1818c4035ee8163d2f26ee302ddae5420dfcb0"
   },
   {
+    "path": "evidence/docs/verification/outfit-flow-20261215.md",
+    "bytes": 1976,
+    "sha256": "38487e17e474917dfee28677a4f136bac4671e1d137ccb72358e3cbf2ed67cd7"
+  },
+  {
     "path": "evidence/docs/verification/panel-and-execution-report-20261213.md",
     "bytes": 6439,
     "sha256": "8c1e64fc17584c054b05ebb889a826d35df58c3518113a87fd591fc6e9e7d980"
@@ -838,6 +848,11 @@
     "path": "evidence/docs/verification/README.md",
     "bytes": 4257,
     "sha256": "9a9103771fa491fe0b24e8b42412f1ef1d5f5046ded2bcab599693385c772005"
+  },
+  {
+    "path": "evidence/docs/verification/recommendation-quality-20261215.md",
+    "bytes": 2899,
+    "sha256": "3ffa85bd1c21af2ed25038290a7afe6e38a87ee70fbf2c737777067d18ec9334"
   },
   {
     "path": "evidence/docs/verification/release-1.6.0-no-model.md",
@@ -2440,14 +2455,34 @@
     "sha256": "586764788a6aeef3761f84c6fe08716772434d77f528afda573b08d8ea50030a"
   },
   {
+    "path": "T05/completion/applied-development-60.json",
+    "bytes": 33301,
+    "sha256": "31dd588c6560ca968e3a6960ac050317c18a524e89ca1103e15d3c1ac3962d55"
+  },
+  {
+    "path": "T05/completion/index.html",
+    "bytes": 961,
+    "sha256": "baeb74994651ad3662d9a254cad449f80a9a5d04d5074fbe99ffc42adf6ff3c7"
+  },
+  {
+    "path": "T05/completion/prior-accepted-13.json",
+    "bytes": 28278,
+    "sha256": "c15d026bb332ed4a432f96d41e0170ff823510e52caa4f4e38c98070bbc1c52c"
+  },
+  {
+    "path": "T05/completion/resolution.json",
+    "bytes": 885,
+    "sha256": "24c80eab495ab63b300a177f397d294804b0b51923a59c69fc6988a9678af196"
+  },
+  {
     "path": "T05/development-review/manifest.json",
     "bytes": 98654,
     "sha256": "cb057db2e4c822ee66b8ce273571a97221b9573910831dc10309e52f3f25d011"
   },
   {
     "path": "T05/development-review/review.html",
-    "bytes": 86624,
-    "sha256": "3a31e97199671f9e73b1013a425b7af0b3afc4b3e9127aedab65e2f8f33af595"
+    "bytes": 1003,
+    "sha256": "6007b5b5fa29f8f802ed3ee9c33ee675edd2eea0f0dafc17778b7eaff0f1d8b1"
   },
   {
     "path": "T05/development-review/source-manifest.json",
@@ -2456,13 +2491,13 @@
   },
   {
     "path": "T05/handoff/handoff.json",
-    "bytes": 1911,
-    "sha256": "1a4e1b7ade5a6a4e580c1d258f6c8f7c267be499090230211389b4709a52b38c"
+    "bytes": 983,
+    "sha256": "2fcc52e3cffa3d2e92955068336c2df7cb3b442980db9c8f07dda7dff2d78bbc"
   },
   {
     "path": "T05/handoff/index.html",
-    "bytes": 2482,
-    "sha256": "1934ed9afc66fc416677526a23d755878fc33a316ba60ecf4e670be178dbc242"
+    "bytes": 1003,
+    "sha256": "6007b5b5fa29f8f802ed3ee9c33ee675edd2eea0f0dafc17778b7eaff0f1d8b1"
   },
   {
     "path": "T05/handoff/README.md",
@@ -2471,13 +2506,13 @@
   },
   {
     "path": "T05/handoff/report.html",
-    "bytes": 124034,
-    "sha256": "cbca09bdd4b764d8f02647827918cdafd5c69ee6f66dca7e24975e39acf79ebf"
+    "bytes": 1003,
+    "sha256": "6007b5b5fa29f8f802ed3ee9c33ee675edd2eea0f0dafc17778b7eaff0f1d8b1"
   },
   {
     "path": "T05/handoff/review.html",
-    "bytes": 123757,
-    "sha256": "c9fe3580d3f928ecea786b00b0eae7f30efe438bf40b47e2794fe8bf321a1604"
+    "bytes": 1003,
+    "sha256": "6007b5b5fa29f8f802ed3ee9c33ee675edd2eea0f0dafc17778b7eaff0f1d8b1"
   },
   {
     "path": "T05/handoff/validation.json",

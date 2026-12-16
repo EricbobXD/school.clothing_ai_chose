@@ -1,0 +1,23 @@
+{
+  "task": "T05",
+  "date": "2026-12-17",
+  "status": "completed-by-owner-decision",
+  "instruction": "T05 直接把那 60 件視為完成，直接應用及關閉",
+  "acceptedDevelopmentCount": 60,
+  "pendingDevelopmentCount": 0,
+  "preservedHumanReviewedCount": 13,
+  "additionalHumanSignaturesCreated": 0,
+  "sourceCandidateSha256": "d48448eb17d8e253b704658ebffccac434d72edd2a2ab758a1fd82425fb6f02a",
+  "priorAccepted13Sha256": "c15d026bb332ed4a432f96d41e0170ff823510e52caa4f4e38c98070bbc1c52c",
+  "developmentUseApproved": true,
+  "approvedForTraining": false,
+  "blind30Released": false,
+  "sourceGroupConstraintsUnchanged": true,
+  "issuesToClose": [
+    6,
+    9
+  ],
+  "remainingBlindCustody": "30張盲測保管仍未驗收，從T05開發60件完成決議中分開保留；不開圖、不解封。",
+  "modelExecuted": false,
+  "splitWritten": false
+}

@@ -1,8 +1,8 @@
 import {test,expect} from '@playwright/test';
 import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';import crypto from 'node:crypto';
-test('公開緊急協作區只列七項待辦，T02已撤下並保留單件裁決',async({page})=>{
+test('公開緊急協作區只列六項待辦，T02已撤下並保留單件裁決',async({page})=>{
  await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);
- await expect(page.locator('article[data-task]')).toHaveCount(7);
+ await expect(page.locator('article[data-task]')).toHaveCount(6);
  await expect(page.locator('article[data-task="T02"]')).toHaveCount(0);
  expect(fs.readFileSync('public/emergency/verification-queue.md','utf8')).not.toContain('- [ ] **P1 / T02**');
  await expect(page.locator('article[data-task="T01"]')).toHaveCount(0);
@@ -11,12 +11,12 @@ test('公開緊急協作區只列七項待辦，T02已撤下並保留單件裁�
  const colors=await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>({p:x.dataset.priority,color:getComputedStyle(x).borderLeftColor,badge:getComputedStyle(x.querySelector('.priority')).backgroundColor})));
  expect(new Set(colors.map(x=>x.color)).size).toBe(3);
  expect(new Set(colors.map(x=>x.badge)).size).toBe(3);
- expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>x.dataset.priority))).toEqual(['P0','P0','P1','P1','P1','P2','P2']);
+ expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>x.dataset.priority))).toEqual(['P0','P1','P1','P1','P2','P2']);
  await expect(page.locator('article[data-task="T04"]')).toContainText('Issue #7');
  await expect(page.locator('article[data-task="T06"]')).toContainText('Issue #8');
  const hrefs=await page.locator('article a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')));
  for(const href of hrefs){if(href.startsWith('https:'))expect(href).toMatch(/^https:\/\/github\.com\/EricbobXD\/school\.clothing_ai_chose\/issues\/\d+$/);else expect(fs.existsSync(path.resolve('public/emergency',href))).toBe(true);}
- await expect(page.locator('article[data-task="T05"]')).toContainText('Issue #9');
+ await expect(page.locator('article[data-task="T05"]')).toHaveCount(0);
  await expect(page.locator('article[data-task="T09"]')).toContainText('24組未評');
  await page.goto(pathToFileURL(path.resolve('public/emergency/review-11/review-11.html')).href);
  await expect(page.locator('main article')).toHaveCount(11);
@@ -143,5 +143,5 @@ test('最新回交驗收：保留12/13歷史證據，T03人工仍0且T05顯示�
  expect(receipt.T05.acceptedReviewed).toBe(10);expect(receipt.T05.pendingHumanReviews).toBe(50);expect(receipt.T05.newReviewsAccepted).toBe(0);expect(receipt.T03.batchesVerified).toBe(13);expect(receipt.T03.uniqueUpdatedIds).toBe(63);expect(receipt.T03.humanSignoffCount).toBe(0);expect(receipt.T03.sourceHoldsCount).toBe(3);expect(receipt.splitWritten).toBe(false);expect(receipt.modelExecuted).toBe(false);
  expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'T03-G01-G13-verified.zip'))).digest('hex')).toBe(receipt.T03.archiveSha256);expect(candidate.items).toHaveLength(63);expect(candidate.items.every(x=>x.groupReviewComplete===false)).toBe(true);const allowed=new Set(['groupEvidence','confirmedSameProductGroup','pendingChecks','groupReviewComplete','reviewedBy','reviewedAt']);for(let i=0;i<63;i++){const filtered=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!allowed.has(k)));expect(filtered(candidate.items[i])).toEqual(filtered(base.items[i]));for(const check of base.items[i].pendingChecks)expect(candidate.items[i].pendingChecks).toContain(check);}
  await page.goto(pathToFileURL(path.join(root,'index.html')).href);await expect(page.locator('tbody tr')).toHaveCount(13);await expect(page.getByRole('heading',{name:'T05：目前仍待交50筆',exact:true})).toBeVisible();await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);await expect(page.locator('[data-task=T03]')).toContainText('不需重做13批交件');await expect(page.locator('[data-task=T05]')).toContainText('新增50筆已回交');await expect(page.locator('[data-task=T02]')).toHaveCount(0);
+ await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);await expect(page.locator('[data-task=T03]')).toContainText('不需重做13批交件');await expect(page.locator('[data-task=T05]')).toHaveCount(0);await expect(page.locator('[data-task=T02]')).toHaveCount(0);
 });

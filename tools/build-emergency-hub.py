@@ -246,3 +246,7 @@ if 2 in removed_tasks:
 inventory=[{'path':str(p.relative_to(O)).replace('\\','/'),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in O.rglob('*') if p.is_file() and p.name!='inventory.json']
 (O/'inventory.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2),'utf-8')
 print(json.dumps({'files':len(inventory),'bytes':sum(x['bytes'] for x in inventory),'tasks':len(tasks)}))
+
+# Owner completion is the final authority over historical generated task counts.
+if (R/'collaboration/t05-completion-20261217/resolution.json').exists():
+ exec(compile((R/'tools/complete-t05.py').read_text('utf-8'),str(R/'tools/complete-t05.py'),'exec'),{'__file__':str(R/'tools/complete-t05.py')})
