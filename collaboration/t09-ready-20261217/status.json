@@ -1,0 +1,71 @@
+{
+  "task": "T09",
+  "priority": "P1",
+  "preparedDate": "2026-12-17",
+  "status": "package-ready-awaiting-human-ratings",
+  "packageId": "T09-7f0647c895b23c7f7ca031a7",
+  "packagePrepared": true,
+  "wardrobeCount": 101,
+  "sourceBackupDate": "2026-12-05",
+  "caseCount": 6,
+  "proposalCount": 24,
+  "fixedItems": 0,
+  "cases": [
+    {
+      "id": "1",
+      "title": "日常輕鬆",
+      "sameSelections": true
+    },
+    {
+      "id": "2",
+      "title": "朋友聚會",
+      "sameSelections": true
+    },
+    {
+      "id": "3",
+      "title": "正式會議",
+      "sameSelections": false
+    },
+    {
+      "id": "4",
+      "title": "戶外活動",
+      "sameSelections": true
+    },
+    {
+      "id": "5",
+      "title": "寒冷通勤",
+      "sameSelections": true
+    },
+    {
+      "id": "6",
+      "title": "亮眼派對",
+      "sameSelections": true
+    }
+  ],
+  "versions": {
+    "before": "rules-v4",
+    "after": "rules-v5"
+  },
+  "distribution": {
+    "privateOnly": true,
+    "publicPackageAvailable": false,
+    "requestFrom": "專案負責人",
+    "instructions": "私下取得照片包，勿將照片包附到公開Issue。"
+  },
+  "returnFormat": "T09-ratings-代號-包ID.json",
+  "returnTo": "交回專案負責人，可分批；不要回傳照片包到公開Issue。",
+  "humanScoresPrefilled": false,
+  "humanAcceptanceComplete": false,
+  "validation": {
+    "automatedOnly": true,
+    "offlineChecked": true,
+    "photoPresentationCount": 80,
+    "partialExportResumes": true,
+    "unratedCasesStayPending": true,
+    "mobileOverflow": false
+  },
+  "recommendationRulesModified": false,
+  "modelExecuted": false,
+  "splitWritten": false,
+  "trainingStarted": false
+}

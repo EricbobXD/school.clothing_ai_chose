@@ -4,7 +4,7 @@ test('公開緊急協作區只列兩項P1，已完成撤下、P2資料工作暫�
  await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);
  await expect(page.locator('article[data-task]')).toHaveCount(2);
  expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>[x.dataset.task,x.dataset.priority]))).toEqual([['T07','P1'],['T09','P1']]);
- await expect(page.locator('article[data-task=T09] a')).toHaveAttribute('href','../aesthetic-review.html');
+ await expect(page.locator('article[data-task=T09] a')).toHaveAttribute('href','T09/index.html');
  await expect(page.locator('body')).not.toContainText('T05');
  const q=JSON.parse(fs.readFileSync('public/emergency/audit-20261217/queue.json','utf8'));expect(q.activeCount).toBe(2);expect(q.deferred.map(x=>x.id)).toEqual(['T03','T04','T06','T10']);expect(q.deferred.every(x=>x.priority==='P2')).toBe(true);expect(q.removed.map(x=>x.id)).toContain('T05');expect(q.modelExecuted).toBe(false);expect(q.splitWritten).toBe(false);
  expect(crypto.createHash('sha256').update(fs.readFileSync('public/emergency/audit-20261217/issues-snapshot.json')).digest('hex')).toBe(q.issuesSnapshotSha256);
