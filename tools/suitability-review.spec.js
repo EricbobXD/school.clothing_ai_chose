@@ -123,11 +123,10 @@ test('Issues9/10驗收保留原始證據、10筆簽認與7組差異',async({page
  await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);await expect(page.locator('[data-task="T08"]')).toHaveCount(0);
 });
 
-test('Issues9/10驗收修正單件主體證據匯出，不自動簽認其他照片',async({page})=>{
- const base=path.resolve('public/emergency/T05/development-review'),manifest=JSON.parse(fs.readFileSync(path.join(base,'manifest.json'),'utf8'));
- await page.goto(pathToFileURL(path.join(base,'review.html')).href);const card=page.locator('main article').first();await card.locator('input[type=checkbox]').check();
- const next=page.waitForEvent('download');await page.locator('#export').click();const data=JSON.parse(fs.readFileSync(await(await next).path(),'utf8'));
- expect(data.decisions[0].targetEvidence).toEqual(manifest.items[0].targetEvidence);expect(data.decisions.filter(x=>x.humanReviewed)).toHaveLength(1);expect(data.decisions).toHaveLength(60);
+test('Issues9/10驗收：原60張副本與manifest保留，交件頁已退役',async({page})=>{
+ const root=path.resolve('public/emergency/T05/development-review');const manifest=JSON.parse(fs.readFileSync(path.join(root,'manifest.json'),'utf8'));expect(manifest.items).toHaveLength(60);
+ for(const item of manifest.items){expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,item.relativePath))).digest('hex')).toBe(item.sha256);}
+ await page.goto(pathToFileURL(path.join(root,'review.html')).href);await expect(page.locator('h1')).toContainText('60件已完成');await expect(page.locator('input,select,textarea,button')).toHaveCount(0);await expect(page.getByRole('link',{name:'完整60件套用版 JSON'})).toHaveAttribute('href','../completion/applied-development-60.json');
 });
 
 test('Issue11驗收保留6組原始評分、24組未評，新結果不冒用舊評分',async({page})=>{
