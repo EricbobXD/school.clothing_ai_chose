@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      news_refresh:
+        description: Deploy a validated news-only commit without model execution
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -29,20 +34,27 @@ jobs:
         env:
           BEFORE: ${{ github.event.before }}
           EVENT_NAME: ${{ github.event_name }}
+          NEWS_REFRESH: ${{ inputs.news_refresh }}
           COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         shell: bash
         run: |
           emergency_only=false
           no_model=false
           if [[ "$EVENT_NAME" == push && "$BEFORE" =~ ^[0-9a-f]{40}$ && ! "$BEFORE" =~ ^0+$ ]]; then
-            git diff --name-only "$BEFORE" HEAD > changed-paths.txt
+            git -c core.quotepath=false diff --name-only "$BEFORE" HEAD > changed-paths.txt
             model_changes=$(git diff --name-only "$BEFORE" HEAD -- public/models/ public/body-camera/models/ public/body-camera/vendor/)
             if [[ "$COMMIT_MESSAGE" == *"[no-model]"* && -z "$model_changes" ]]; then
               no_model=true
             fi
-            if [[ -s changed-paths.txt ]] && ! grep -Ev '^(public/emergency/|collaboration/t09-ready-20261217/|collaboration/emergency-cleanup-20261217/|collaboration/t05-completion-20261217/|collaboration/issues-intake-20261213/|collaboration/t05-continuation-20261214/|collaboration/t05-issue6-20261214/|collaboration/t05-handoff-20261212/|collaboration/device-acceptance-20261211/|docs/verification/(live-camera-device-acceptance\.md|live-camera-report-template\.(md|json)|device-acceptance\.md|suitability-annotation-questions\.json|T02-resolution-20261212\.json)$|collaboration/intake-group63-20261211/|collaboration/issues-7-8-acceptance-20261211/|collaboration/group-batches-63-20261211/|collaboration/group-audit-63-20261209-01311a8dfdd4/|tools/(issue11-review\.spec\.js|curate-emergency\.py|complete-t05\.py|prepare-t05-review-candidate\.py|prepare-t05-issue6\.py|accept-issue-progress\.py|resolve-t02\.mjs|build-t05-handoff\.mjs|t05-(review|reports)\.template\.html|t05-handoff\.spec\.js|build-device-acceptance\.py|accept-group63-return\.py|build-emergency-hub\.py|suitability-review\.spec\.js|prepare-issues78-batches\.py|group-batch-review\.spec\.js|test_group_batch_return\.py|blind-review-check\.config\.js)$|\.github/workflows/deploy-pages\.yml$|\.gitattributes$)' changed-paths.txt; then
+            if [[ -s changed-paths.txt ]] && ! grep -Ev '^(public/news/data\.json$|public/emergency/|collaboration/t09-ready-20261217/|collaboration/emergency-cleanup-20261217/|collaboration/t05-completion-20261217/|collaboration/issues-intake-20261213/|collaboration/t05-continuation-20261214/|collaboration/t05-issue6-20261214/|collaboration/t05-handoff-20261212/|collaboration/device-acceptance-20261211/|docs/verification/(live-camera-device-acceptance\.md|live-camera-report-template\.(md|json)|device-acceptance\.md|suitability-annotation-questions\.json|T02-resolution-20261212\.json)$|collaboration/intake-group63-20261211/|collaboration/issues-7-8-acceptance-20261211/|collaboration/group-batches-63-20261211/|collaboration/group-audit-63-20261209-01311a8dfdd4/|tools/(issue11-review\.spec\.js|curate-emergency\.py|complete-t05\.py|prepare-t05-review-candidate\.py|prepare-t05-issue6\.py|accept-issue-progress\.py|resolve-t02\.mjs|build-t05-handoff\.mjs|t05-(review|reports)\.template\.html|t05-handoff\.spec\.js|build-device-acceptance\.py|accept-group63-return\.py|build-emergency-hub\.py|suitability-review\.spec\.js|prepare-issues78-batches\.py|group-batch-review\.spec\.js|test_group_batch_return\.py|blind-review-check\.config\.js)$|\.github/workflows/deploy-pages\.yml$|\.gitattributes$)' changed-paths.txt; then
               emergency_only=true
             fi
+          fi
+          if [[ "$EVENT_NAME" == workflow_dispatch && "$NEWS_REFRESH" == true ]]; then
+            test "$(git -c core.quotepath=false diff --name-only HEAD^ HEAD)" = 'public/news/data.json'
+            test "$(git log -1 --format=%s)" = 'Refresh news headlines [no-model]'
+            emergency_only=true
+            no_model=true
           fi
           echo "emergency_only=$emergency_only" >> "$GITHUB_OUTPUT"
           echo "no_model=$no_model" >> "$GITHUB_OUTPUT"
@@ -78,6 +90,10 @@ jobs:
       - name: Verify production subpath without model execution
         if: needs.scope.outputs.no_model == 'true' && needs.scope.outputs.emergency_only != 'true'
         run: npx playwright test --config playwright.no-model-release.config.js
+      - name: Validate public news snapshot without fetching
+        run: |
+          python3 -m unittest discover -s tools -p test_news_feed.py
+          python3 tools/refresh-news.py --validate
       - run: npm run build
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5

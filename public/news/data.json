@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16T18:32:20.776020Z",
+  "schedule": {
+    "timezone": "Asia/Taipei",
+    "description": "每週一09:00；平台排程可能延遲"
+  },
+  "sources": [
+    {
+      "id": "fashionbeans",
+      "name": "FashionBeans",
+      "category": "穿搭",
+      "home": "https://www.fashionbeans.com/",
+      "feed": "https://www.fashionbeans.com/feed/",
+      "lastAttemptAt": "2026-12-16T18:32:20.776020Z",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-16T18:32:20.776020Z",
+      "error": null
+    },
+    {
+      "id": "vogue",
+      "name": "Vogue",
+      "category": "時尚",
+      "home": "https://www.vogue.com/fashion",
+      "feed": "https://www.vogue.com/feed/rss",
+      "lastAttemptAt": "2026-12-16T18:32:20.776020Z",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-16T18:32:20.776020Z",
+      "error": null
+    },
+    {
+      "id": "cwa",
+      "name": "中央氣象署",
+      "category": "天氣",
+      "home": "https://www.cwa.gov.tw/V8/C/",
+      "feed": "https://www.cwa.gov.tw/rss/Data/cwa_warning.xml",
+      "lastAttemptAt": "2026-12-16T18:32:20.776020Z",
+      "status": "ok",
+      "lastSuccessAt": "2026-12-16T18:32:20.776020Z",
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "0953a21305f4c20f",
+      "title": "Ganni Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ganni",
+      "sourceId": "vogue",
+      "source": "Vogue",
+      "category": "時尚",
+      "publishedAt": "2026-12-16T18:28:07Z"
+    },
+    {
+      "id": "4b5960e9779725ab",
+      "title": "Reem Acra Pre-Fall 2027",
+      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/reem-acra",
+      "sourceId": "vogue",
+      "source": "Vogue",
+      "category": "時尚",
+      "publishedAt": "2026-12-16T18:28:07Z"
+    },
+    {
+      "id": "d4c4a379bdc02941",
+      "title": "The London Fashion Week Fall/Winter 2027 Schedule Is Here",
+      "url": "https://www.vogue.com/article/the-london-fashion-week-fall-winter-2027-schedule-is-here",
+      "sourceId": "vogue",
+      "source": "Vogue",
+      "category": "時尚",
+      "publishedAt": "2026-12-16T18:09:09Z"
+    },
+    {
+      "id": "8688e41b257e97d3",
+      "title": "3 Ways to Style Coach’s Chelsea Shoulder Bag",
+      "url": "https://www.vogue.com/article/3-ways-to-style-coach-chelsea-handbag",
+      "sourceId": "vogue",
+      "source": "Vogue",
+      "category": "時尚",
+      "publishedAt": "2026-12-16T16:55:59Z"
+    },
+    {
+      "id": "a6b8baa720225275",
+      "title": "12/16 22:41 發布陸上強風特報",
+      "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612162241",
+      "sourceId": "cwa",
+      "source": "中央氣象署",
+      "category": "天氣",
+      "publishedAt": "2026-12-16T14:41:00Z"
+    },
+    {
+      "id": "0c45a1dec357ba2f",
+      "title": "8 Best Quarter-Zip Pullovers For Men in 2026",
+      "url": "https://www.fashionbeans.com/article/best-quarter-zip-pullovers/",
+      "sourceId": "fashionbeans",
+      "source": "FashionBeans",
+      "category": "穿搭",
+      "publishedAt": "2026-12-15T13:06:35Z"
+    },
+    {
+      "id": "192f8f7a07d7729c",
+      "title": "Parlez’s Winter Streetwear Essentials: 7 Pieces Worth Knowing",
+      "url": "https://www.fashionbeans.com/article/parlez-winter-streetwear-essentials/",
+      "sourceId": "fashionbeans",
+      "source": "FashionBeans",
+      "category": "穿搭",
+      "publishedAt": "2026-12-15T13:05:39Z"
+    },
+    {
+      "id": "3fd0cfba687528c0",
+      "title": "25 Best Sweaters For Men To Sport Year-Round 2026",
+      "url": "https://www.fashionbeans.com/article/best-sweaters-for-men/",
+      "sourceId": "fashionbeans",
+      "source": "FashionBeans",
+      "category": "穿搭",
+      "publishedAt": "2026-12-15T10:00:23Z"
+    }
+  ]
+}

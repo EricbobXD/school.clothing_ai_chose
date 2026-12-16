@@ -1,6 +1,10 @@
 import {openBriefAdjustments} from './brief-helpers.js';
 import {test,expect} from '@playwright/test';
 import fs from 'node:fs';
+test('正式子路徑：新聞頁與快照載入正常，保留來源與更新狀態',async({page,baseURL})=>{
+ const models=[];page.on('request',r=>{if(/weights\.bin|\.task(?:\?|$)|\.wasm/.test(r.url()))models.push(r.url());});
+ await page.goto('./#news');await expect(page.getByRole('heading',{name:'穿搭與生活消息',exact:true})).toBeVisible();await expect(page.locator('.news-updated')).toBeVisible();await expect(page.locator('.news-page [role=alert]')).toHaveCount(0);const response=await page.request.get(new URL('news/data.json',baseURL).href);expect(response.status()).toBe(200);const data=await response.json();expect(data.sources).toHaveLength(3);await page.locator('.news-sources > summary').click();await expect(page.locator('.news-sources li')).toHaveCount(3);expect(models).toEqual([]);
+});
 test('正式子路徑：比例參考與授權照片可用，沒有模型請求或推論',async({page})=>{
  const models=[];page.on('request',r=>{if(/\.task(?:\?|$)|\.wasm(?:\?|$)|weights\.bin|\/models\/.*model\.json/.test(r.url()))models.push(r.url());});await page.route(/\.task(?:\?|$)|\.wasm(?:\?|$)|weights\.bin/,r=>r.abort());
  await page.addInitScript(()=>localStorage.setItem('yixu-body-style-reference-v1',JSON.stringify({version:1,source:'browser-pose-outline',confirmed:true,clothingSelfConfirmed:true,createdAt:'2026-12-11T00:00:00Z',outline:'lower',axis:'neutral',colorFamily:'earth'})));

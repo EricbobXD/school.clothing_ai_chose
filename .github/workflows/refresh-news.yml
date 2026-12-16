@@ -1,0 +1,35 @@
+name: Refresh news digest
+on:
+  schedule:
+    - cron: '0 1 * * 1' # Monday 09:00 Asia/Taipei
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: news-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - name: Refresh RSS headlines
+        run: python3 tools/refresh-news.py
+      - name: Validate snapshot
+        run: |
+          python3 -m unittest discover -s tools -p test_news_feed.py
+          python3 tools/refresh-news.py --validate
+      - name: Commit and dispatch Pages deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- public/news/data.json; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/news/data.json
+          git commit -m 'Refresh news headlines [no-model]'
+          git push origin HEAD:main
+          gh workflow run deploy-pages.yml --ref main -f news_refresh=true
