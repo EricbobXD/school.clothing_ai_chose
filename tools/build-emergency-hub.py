@@ -250,3 +250,7 @@ print(json.dumps({'files':len(inventory),'bytes':sum(x['bytes'] for x in invento
 # Owner completion is the final authority over historical generated task counts.
 if (R/'collaboration/t05-completion-20261217/resolution.json').exists():
  exec(compile((R/'tools/complete-t05.py').read_text('utf-8'),str(R/'tools/complete-t05.py'),'exec'),{'__file__':str(R/'tools/complete-t05.py')})
+
+# Current work curation supersedes historical task cards, without deleting evidence.
+if (R/'collaboration/emergency-cleanup-20261217/queue.json').exists():
+ exec(compile((R/'tools/curate-emergency.py').read_text('utf-8'),str(R/'tools/curate-emergency.py'),'exec'),{'__file__':str(R/'tools/curate-emergency.py')})

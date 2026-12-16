@@ -1,23 +1,18 @@
 import {test,expect} from '@playwright/test';
 import fs from 'node:fs';import path from 'node:path';import {pathToFileURL} from 'node:url';import crypto from 'node:crypto';
-test('公開緊急協作區只列六項待辦，T02已撤下並保留單件裁決',async({page})=>{
+test('公開緊急協作區只列兩項P1，已完成撤下、P2資料工作暫緩',async({page})=>{
  await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);
- await expect(page.locator('article[data-task]')).toHaveCount(6);
- await expect(page.locator('article[data-task="T02"]')).toHaveCount(0);
- expect(fs.readFileSync('public/emergency/verification-queue.md','utf8')).not.toContain('- [ ] **P1 / T02**');
- await expect(page.locator('article[data-task="T01"]')).toHaveCount(0);
- await expect(page.locator('#completed')).toHaveCount(0);
- await expect(page.locator('article[data-task="T03"]')).toContainText('已知同源不拆');
- const colors=await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>({p:x.dataset.priority,color:getComputedStyle(x).borderLeftColor,badge:getComputedStyle(x.querySelector('.priority')).backgroundColor})));
- expect(new Set(colors.map(x=>x.color)).size).toBe(3);
- expect(new Set(colors.map(x=>x.badge)).size).toBe(3);
- expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>x.dataset.priority))).toEqual(['P0','P1','P1','P1','P2','P2']);
- await expect(page.locator('article[data-task="T04"]')).toContainText('Issue #7');
- await expect(page.locator('article[data-task="T06"]')).toContainText('Issue #8');
+ await expect(page.locator('article[data-task]')).toHaveCount(2);
+ expect(await page.locator('article[data-task]').evaluateAll(xs=>xs.map(x=>[x.dataset.task,x.dataset.priority]))).toEqual([['T07','P1'],['T09','P1']]);
+ await expect(page.locator('article[data-task=T09] a')).toHaveAttribute('href','../aesthetic-review.html');
+ await expect(page.locator('body')).not.toContainText('T05');
+ const q=JSON.parse(fs.readFileSync('public/emergency/audit-20261217/queue.json','utf8'));expect(q.activeCount).toBe(2);expect(q.deferred.map(x=>x.id)).toEqual(['T03','T04','T06','T10']);expect(q.deferred.every(x=>x.priority==='P2')).toBe(true);expect(q.removed.map(x=>x.id)).toContain('T05');expect(q.modelExecuted).toBe(false);expect(q.splitWritten).toBe(false);
+ expect(crypto.createHash('sha256').update(fs.readFileSync('public/emergency/audit-20261217/issues-snapshot.json')).digest('hex')).toBe(q.issuesSnapshotSha256);
+ for(const width of [320,390,1280]){await page.setViewportSize({width,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)).toBe(false);}
  const hrefs=await page.locator('article a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')));
- for(const href of hrefs){if(href.startsWith('https:'))expect(href).toMatch(/^https:\/\/github\.com\/EricbobXD\/school\.clothing_ai_chose\/issues\/\d+$/);else expect(fs.existsSync(path.resolve('public/emergency',href))).toBe(true);}
+ for(const href of hrefs){if(href.startsWith('https:'))expect(href).toMatch(/^https:\/\/github\.com\/EricbobXD\/school\.clothing_ai_chose\/issues\/\d+$/);else expect(fs.existsSync(href==='../aesthetic-review.html'?path.resolve('aesthetic-review.html'):path.resolve('public/emergency',href))).toBe(true);}
  await expect(page.locator('article[data-task="T05"]')).toHaveCount(0);
- await expect(page.locator('article[data-task="T09"]')).toContainText('24組未評');
+ await expect(page.locator('article[data-task="T09"]')).toContainText('真實衣櫥');
  await page.goto(pathToFileURL(path.resolve('public/emergency/review-11/review-11.html')).href);
  await expect(page.locator('main article')).toHaveCount(11);
  expect(await page.locator('main img').evaluateAll(async xs=>(await Promise.all(xs.map(async x=>{x.loading='eager';try{await x.decode();return false}catch{return true}}))).some(Boolean))).toBe(false);
@@ -142,5 +137,5 @@ test('最新回交驗收：保留12/13歷史證據，T03人工仍0且T05顯示�
  expect(receipt.T05.acceptedReviewed).toBe(10);expect(receipt.T05.pendingHumanReviews).toBe(50);expect(receipt.T05.newReviewsAccepted).toBe(0);expect(receipt.T03.batchesVerified).toBe(13);expect(receipt.T03.uniqueUpdatedIds).toBe(63);expect(receipt.T03.humanSignoffCount).toBe(0);expect(receipt.T03.sourceHoldsCount).toBe(3);expect(receipt.splitWritten).toBe(false);expect(receipt.modelExecuted).toBe(false);
  expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'T03-G01-G13-verified.zip'))).digest('hex')).toBe(receipt.T03.archiveSha256);expect(candidate.items).toHaveLength(63);expect(candidate.items.every(x=>x.groupReviewComplete===false)).toBe(true);const allowed=new Set(['groupEvidence','confirmedSameProductGroup','pendingChecks','groupReviewComplete','reviewedBy','reviewedAt']);for(let i=0;i<63;i++){const filtered=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!allowed.has(k)));expect(filtered(candidate.items[i])).toEqual(filtered(base.items[i]));for(const check of base.items[i].pendingChecks)expect(candidate.items[i].pendingChecks).toContain(check);}
  await page.goto(pathToFileURL(path.join(root,'index.html')).href);await expect(page.locator('tbody tr')).toHaveCount(13);await expect(page.getByRole('heading',{name:'T05：目前仍待交50筆',exact:true})).toBeVisible();await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);await expect(page.locator('[data-task=T03]')).toContainText('不需重做13批交件');await expect(page.locator('[data-task=T05]')).toHaveCount(0);await expect(page.locator('[data-task=T02]')).toHaveCount(0);
+ await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);await expect(page.locator('[data-task=T03]')).toHaveCount(0);await expect(page.locator('[data-task=T05]')).toHaveCount(0);await expect(page.locator('[data-task=T02]')).toHaveCount(0);
 });

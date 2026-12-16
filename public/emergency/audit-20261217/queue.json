@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-17",
+  "status": "current-web-work-first",
+  "issuesSnapshotSha256": "def441811abb2a6ee69eb043a5bf108916696b5b46d7862e28202ec4d00d61fc",
+  "issuesCheckedAt": "2026-12-16T17:01:30.346Z",
+  "issueCount": 12,
+  "newIssues": [],
+  "newHumanReturns": false,
+  "active": [
+    {
+      "id": "T07",
+      "priority": "P1",
+      "title": "真人鏡頭與 iOS／Android 實機驗收",
+      "link": "device-acceptance/index.html",
+      "status": "兩平台仍未驗收",
+      "action": "領取 iOS 或 Android，依20項清單走真人鏡頭→明確套用→配色與參考照片→保存回看；測鍵盤、直橫向及 VoiceOver／TalkBack。回報實際部署版本、裝置及失敗步驟。",
+      "doneWhen": "每平台交回實際觀察與結果，維護者核對；模擬測試不代替真人與實機。"
+    },
+    {
+      "id": "T09",
+      "priority": "P1",
+      "title": "真實衣櫥的穿搭美感評分",
+      "link": "../aesthetic-review.html",
+      "status": "工具已完成，真人評分待回交",
+      "action": "用同一衣櫥建立六組固定對照，交給隊友各自評整體好看、比例、配色、風格符合與願不願意穿；標記規則、資料不足、缺件或個人偏好。",
+      "doneWhen": "交回同一對照包ID的評分JSON；未填維持待評，無法判斷可明選，不沿用舊版合成評分。"
+    }
+  ],
+  "deferred": [
+    {
+      "id": "T03",
+      "priority": "P2",
+      "status": "暫緩，未宣稱完成",
+      "title": "來源與同款群組的未決關聯",
+      "link": "updates-20261213/index.html",
+      "remaining": "63筆人工群組核清仍未完成，三張維持暫隔離；Jmabel共同署名僅是來源關聯，搬運者相同不等於同款。13批補證與原圖格式核對已完成，不重做。",
+      "resumeWhen": "重新啟動資料使用或模型評測前。"
+    },
+    {
+      "id": "T04",
+      "priority": "P2",
+      "status": "暫緩，未宣稱完成",
+      "title": "授權欄位、群組代號與盲測保管",
+      "link": "issues78/README.md",
+      "remaining": "歷史數據稽核已完成；三張授權文字、兩張community來源方法、14張群代號對應與30張盲測保管仍未驗收。",
+      "resumeWhen": "需要使用相關資料或獨立盲測前。"
+    },
+    {
+      "id": "T06",
+      "priority": "P2",
+      "status": "草案暫緩",
+      "title": "結構標註及實驗規則草案",
+      "link": "issues78/README.md",
+      "remaining": "歷史分析已驗收；前襟開口／襯衫例外、配件欄位與拍攝證據、實驗方法仍未裁決。",
+      "resumeWhen": "明確決定更新標註規則或規劃新實驗時。"
+    },
+    {
+      "id": "T10",
+      "priority": "P2",
+      "status": "實驗暫緩",
+      "title": "模型實驗前置條件",
+      "link": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/12",
+      "remaining": "v7檔案與歷史指標核對已完成；新實驗與門檻沒有放行，不把受阻研究列成當前網站任務。",
+      "resumeWhen": "另行授權模型迭代並滿足資料前置條件時。"
+    }
+  ],
+  "removed": [
+    {
+      "id": "T01",
+      "reason": "11張回交已匯入，不重複派工。"
+    },
+    {
+      "id": "T02",
+      "reason": "兩張已依擁有者裁決為單件襯衫，不重開照片覆核；Issue #4仍開啟不代表新工作已授權。"
+    },
+    {
+      "id": "T05",
+      "reason": "60件已依擁有者裁決完成並套用，Issues #6／#9已關閉。"
+    },
+    {
+      "id": "T08",
+      "reason": "七組歷史畫面差異已逐組裁決；文件與回歸準備工作不再列待辦。"
+    },
+    {
+      "id": "T09-old",
+      "reason": "舊無實照30組與新版6組重評要求已被真實衣櫥對照取代；原評分保留，不要求補做舊24組。"
+    }
+  ],
+  "activeCount": 2,
+  "p0ActiveCount": 0,
+  "modelVersion": "garment-v7",
+  "modelExecuted": false,
+  "splitWritten": false,
+  "trainingStarted": false,
+  "notes": [
+    "暫緩不等於驗收通過。",
+    "不自動關閉其他仍開啟的Issues。",
+    "來源、授權及盲測限制保留，不因撤下急件而解除。"
+  ]
+}

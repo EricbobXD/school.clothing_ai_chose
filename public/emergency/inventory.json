@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 5112,
-    "sha256": "16a54b4a79be076e7fb29e2ac252e365a343387f6736286bbae176714d94e554"
+    "bytes": 3070,
+    "sha256": "6905516e546fc6eec0810e1a98425b1ca3ce0882fa1651d6ce0ae0518335b10b"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,28 @@
   },
   {
     "path": "README.md",
-    "bytes": 4024,
-    "sha256": "6403c128aad4ad01af61d6dbd2458e85e879f0dd34246f74e6165921d9c64631"
+    "bytes": 1040,
+    "sha256": "c7ebd876186f505065d9346b222dafdb2b7b6bf21b46cdedcd201c57e3ef49d8"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 4824,
-    "sha256": "aa479166fb7d1d1824394fcaafffd74b11959ef5fd024643ea798c54dd7a5680"
+    "bytes": 1302,
+    "sha256": "4040fcf089dec164914a784a15173089154b03092392f656cebb8e5b05dc1781"
+  },
+  {
+    "path": "audit-20261217/index.html",
+    "bytes": 3629,
+    "sha256": "e9d2bbc7977a0b6fb864f71450328acd606fa04b4b7658d8976952f4d7ca24b1"
+  },
+  {
+    "path": "audit-20261217/issues-snapshot.json",
+    "bytes": 56346,
+    "sha256": "def441811abb2a6ee69eb043a5bf108916696b5b46d7862e28202ec4d00d61fc"
+  },
+  {
+    "path": "audit-20261217/queue.json",
+    "bytes": 4283,
+    "sha256": "60e165de1c615210e8947760da05d4fae7381a6a78d3772ef09519e8736642f5"
   },
   {
     "path": "device-acceptance/cases.json",
@@ -206,8 +221,8 @@
   },
   {
     "path": "issue11/review.html",
-    "bytes": 143672,
-    "sha256": "54a18903d3a4a8f7489d43a296b685d95a68e1245f10d36e61754c255b77913a"
+    "bytes": 1645,
+    "sha256": "420ec47a19702e85b57dc064f833e060eb05fe49b738e509f0e534a3710eab8f"
   },
   {
     "path": "issues78/acceptance.json",
