@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T18:32:20.776020Z",
+  "updatedAt": "2026-12-16T18:42:32.667441Z",
   "schedule": {
     "timezone": "Asia/Taipei",
     "description": "每週一09:00；平台排程可能延遲"
@@ -12,9 +12,9 @@
       "category": "穿搭",
       "home": "https://www.fashionbeans.com/",
       "feed": "https://www.fashionbeans.com/feed/",
-      "lastAttemptAt": "2026-12-16T18:32:20.776020Z",
+      "lastAttemptAt": "2026-12-16T18:42:32.667441Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T18:32:20.776020Z",
+      "lastSuccessAt": "2026-12-16T18:42:32.667441Z",
       "error": null
     },
     {
@@ -23,9 +23,9 @@
       "category": "時尚",
       "home": "https://www.vogue.com/fashion",
       "feed": "https://www.vogue.com/feed/rss",
-      "lastAttemptAt": "2026-12-16T18:32:20.776020Z",
+      "lastAttemptAt": "2026-12-16T18:42:32.667441Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T18:32:20.776020Z",
+      "lastSuccessAt": "2026-12-16T18:42:32.667441Z",
       "error": null
     },
     {
@@ -34,30 +34,21 @@
       "category": "天氣",
       "home": "https://www.cwa.gov.tw/V8/C/",
       "feed": "https://www.cwa.gov.tw/rss/Data/cwa_warning.xml",
-      "lastAttemptAt": "2026-12-16T18:32:20.776020Z",
+      "lastAttemptAt": "2026-12-16T18:42:32.667441Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-16T18:32:20.776020Z",
+      "lastSuccessAt": "2026-12-16T18:42:32.667441Z",
       "error": null
     }
   ],
   "items": [
     {
-      "id": "0953a21305f4c20f",
-      "title": "Ganni Pre-Fall 2027",
-      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ganni",
+      "id": "9dd9eb3ee0f19332",
+      "title": "Well Read, Well Dressed: Toasting to One Year of the Vogue Book Club at Saint-Denis",
+      "url": "https://www.vogue.com/slideshow/vogue-book-club-saint-denis-holiday-party",
       "sourceId": "vogue",
       "source": "Vogue",
       "category": "時尚",
-      "publishedAt": "2026-12-16T18:28:07Z"
-    },
-    {
-      "id": "4b5960e9779725ab",
-      "title": "Reem Acra Pre-Fall 2027",
-      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/reem-acra",
-      "sourceId": "vogue",
-      "source": "Vogue",
-      "category": "時尚",
-      "publishedAt": "2026-12-16T18:28:07Z"
+      "publishedAt": "2026-12-16T18:35:00Z"
     },
     {
       "id": "d4c4a379bdc02941",
@@ -67,15 +58,6 @@
       "source": "Vogue",
       "category": "時尚",
       "publishedAt": "2026-12-16T18:09:09Z"
-    },
-    {
-      "id": "8688e41b257e97d3",
-      "title": "3 Ways to Style Coach’s Chelsea Shoulder Bag",
-      "url": "https://www.vogue.com/article/3-ways-to-style-coach-chelsea-handbag",
-      "sourceId": "vogue",
-      "source": "Vogue",
-      "category": "時尚",
-      "publishedAt": "2026-12-16T16:55:59Z"
     },
     {
       "id": "a6b8baa720225275",
