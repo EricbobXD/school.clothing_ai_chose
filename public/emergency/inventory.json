@@ -2465,6 +2465,11 @@
     "sha256": "baeb74994651ad3662d9a254cad449f80a9a5d04d5074fbe99ffc42adf6ff3c7"
   },
   {
+    "path": "T05/completion/issue-close-results.json",
+    "bytes": 252,
+    "sha256": "14784fc40b62bf10582b8c15813ce8ce906b91acaa78a2c4ce13050c6952cdd8"
+  },
+  {
     "path": "T05/completion/prior-accepted-13.json",
     "bytes": 28278,
     "sha256": "c15d026bb332ed4a432f96d41e0170ff823510e52caa4f4e38c98070bbc1c52c"

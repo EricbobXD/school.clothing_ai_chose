@@ -43,5 +43,5 @@ test('最新回交驗收：Issue6補登3筆與來源關聯，原10筆及候選�
  expect(shared.issue6.decision.notes).toContain('不清楚');expect(shared.acceptedIssue9.decision).toEqual(original.decisions.find(x=>x.id===shared.id));expect(shared.overwriteAcceptedDecision).toBe(false);expect(links.items).toHaveLength(2);expect(links.items[0].ids).toEqual(['commons-36869733','commons-81691638']);expect(links.items[1].status).toBe('uploader-only-not-author-merge');expect(links.items.every(x=>x.groupAssignmentWritten===false&&x.sameProductConfirmed===false)).toBe(true);
  const candidate=JSON.parse(fs.readFileSync('public/emergency/updates-20261214/candidate-review-60.json','utf8'));expect(candidate.decisions.filter(x=>x.humanReviewed)).toHaveLength(10);for(const id of r.newClaimedIds)expect(candidate.decisions.find(x=>x.id===id).humanReviewed).toBe(false);
  await page.goto(pathToFileURL(path.join(root,'index.html')).href);await expect(page.locator('article[data-id]')).toHaveCount(3);expect(await page.locator('article img').evaluateAll(async imgs=>(await Promise.all(imgs.map(async image=>{await image.decode();return true;}))).every(Boolean))).toBe(true);await expect(page.locator('body')).toContainText('不要求隊友重做整批');await mobile(page);
- 
+
 });
