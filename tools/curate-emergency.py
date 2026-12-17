@@ -22,6 +22,13 @@ if t09_ready:
  active[1].update(link='T09/index.html',status='六組對照包已備妥，等待隊友評分回交',action='向負責人私下索取已備妥的101件衣櫥對照包；解壓後開「先讀我.html」→「開始評分」，不要各自重新建立。依五項評分與問題原因填寫，可分批回交。',doneWhen='交回 T09-ratings-代號-包ID.json；包ID需為 '+t09_ready['packageId']+'。包已準備不等於真人評分通過，照片包勿公開。')
 if t09_ready and t09_ready.get('latestIssueReviewCheck',{}).get('status')=='no-current-rating-return':
  active[1]['status']='六組對照包已備妥，Issue #11尚無新版評分回交'
+retest_path=D/'issue13-retest-check.json'
+retest=json.loads(retest_path.read_text('utf-8')) if retest_path.exists() else None
+if retest:
+ checked=datetime.datetime.fromisoformat(retest['checkedAt'].replace('Z','+00:00')).astimezone(datetime.timezone(datetime.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M')
+ active[0]['status']='Issue #13：尚無修正後實機複測回交'
+ active[0]['action']=f'最近查核（台灣時間）：{checked}。Issue #13仍只有原始受阻回報，沒有新留言或複測附件；手動新增、60秒逾時提示與重新檢查三項均待實機確認。請於修正後網站重測並記錄裝置、時間、提示原文與結果；原始失敗紀錄不當作複測。'
+ active[0]['latestRetestCheck']=retest
 data={'date':'2026-12-17','status':'current-web-work-first','issuesSnapshotSha256':hashlib.sha256(saved.read_bytes()).hexdigest(),'issuesCheckedAt':issues['checkedAt'],'issueCount':len(issues['issues']),'newIssues':[13],'newHumanReturns':True,'active':active,'deferred':deferred,'removed':removed,'activeCount':2,'p0ActiveCount':0,'modelVersion':'garment-v7','modelExecuted':False,'splitWritten':False,'trainingStarted':False,'notes':['暫緩不等於驗收通過。','不自動關閉其他仍開啟的Issues。','來源、授權及盲測限制保留，不因撤下急件而解除。']}
 (D/'queue.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n','utf-8')
 dest=P/'audit-20261217';dest.mkdir(exist_ok=True)

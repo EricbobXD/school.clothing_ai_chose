@@ -14,9 +14,39 @@
       "priority": "P1",
       "title": "真人鏡頭與 iOS／Android 實機驗收",
       "link": "device-acceptance/index.html",
-      "status": "Issue #13：iPhone回報已核對，修正待實機複測",
-      "action": "先複測Issue #13：手動新增可跳過模型；鏡頭60秒未完成顯示最近原因並停止，可重新檢查。自動測試不代表iPhone已通過。領取 iOS 或 Android，依20項清單走真人鏡頭→明確套用→配色與參考照片→保存回看；測鍵盤、直橫向及 VoiceOver／TalkBack。回報實際部署版本、裝置及失敗步驟。",
-      "doneWhen": "每平台交回實際觀察與結果，維護者核對；模擬測試不代替真人與實機。"
+      "status": "Issue #13：尚無修正後實機複測回交",
+      "action": "最近查核（台灣時間）：2026-12-18 00:03。Issue #13仍只有原始受阻回報，沒有新留言或複測附件；手動新增、60秒逾時提示與重新檢查三項均待實機確認。請於修正後網站重測並記錄裝置、時間、提示原文與結果；原始失敗紀錄不當作複測。",
+      "doneWhen": "每平台交回實際觀察與結果，維護者核對；模擬測試不代替真人與實機。",
+      "latestRetestCheck": {
+        "task": "T07-IOS",
+        "issue": 13,
+        "issueUrl": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/13",
+        "checkedAt": "2026-12-17T16:03:30.441Z",
+        "issueUpdatedAt": "2026-12-17T12:43:56Z",
+        "commentCount": 0,
+        "status": "awaiting-device-retest",
+        "newRetestAttachments": 0,
+        "originalReportOnly": true,
+        "fixCommit": "5fa9f8e172c5267158183d6127307dbacb81f3e2",
+        "checks": {
+          "manualEntry": {
+            "status": "awaiting-retest",
+            "passed": null
+          },
+          "cameraTimeout": {
+            "status": "awaiting-retest",
+            "passed": null
+          },
+          "cameraRetry": {
+            "status": "awaiting-retest",
+            "passed": null
+          }
+        },
+        "humanAcceptanceComplete": false,
+        "reason": "只有1.9.1原始受阻回報；尚無修正後實機觀察。自動測試不能代替實機複測。",
+        "trainingStarted": false,
+        "modelExecuted": false
+      }
     },
     {
       "id": "T09",

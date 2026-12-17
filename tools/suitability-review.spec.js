@@ -139,3 +139,9 @@ test('最新回交驗收：保留12/13歷史證據，T03人工仍0且T05顯示�
  await page.goto(pathToFileURL(path.join(root,'index.html')).href);await expect(page.locator('tbody tr')).toHaveCount(13);await expect(page.getByRole('heading',{name:'T05：目前仍待交50筆',exact:true})).toBeVisible();await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);await expect(page.locator('[data-task=T03]')).toHaveCount(0);await expect(page.locator('[data-task=T05]')).toHaveCount(0);await expect(page.locator('[data-task=T02]')).toHaveCount(0);
 });
+
+test('最新回交驗收：Issue13未回交不得將自動測試當實機通過',async({page})=>{
+ const r=JSON.parse(fs.readFileSync('public/emergency/audit-20261217/issue13-retest-check.json','utf8'));
+ expect(r.commentCount).toBe(0);expect(r.newRetestAttachments).toBe(0);expect(r.humanAcceptanceComplete).toBe(false);expect(Object.keys(r.checks)).toEqual(['manualEntry','cameraTimeout','cameraRetry']);for(const x of Object.values(r.checks)){expect(x.status).toBe('awaiting-retest');expect(x.passed).toBe(null);}
+ await page.goto(pathToFileURL(path.resolve('public/emergency/index.html')).href);await expect(page.locator('[data-task=T07]')).toContainText('尚無修正後實機複測回交');await expect(page.locator('[data-task=T07]')).toContainText('台灣時間');
+});

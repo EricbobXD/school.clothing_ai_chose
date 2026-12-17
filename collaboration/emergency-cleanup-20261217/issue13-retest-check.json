@@ -1,0 +1,30 @@
+{
+  "task": "T07-IOS",
+  "issue": 13,
+  "issueUrl": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/13",
+  "checkedAt": "2026-12-17T16:03:30.441Z",
+  "issueUpdatedAt": "2026-12-17T12:43:56Z",
+  "commentCount": 0,
+  "status": "awaiting-device-retest",
+  "newRetestAttachments": 0,
+  "originalReportOnly": true,
+  "fixCommit": "5fa9f8e172c5267158183d6127307dbacb81f3e2",
+  "checks": {
+    "manualEntry": {
+      "status": "awaiting-retest",
+      "passed": null
+    },
+    "cameraTimeout": {
+      "status": "awaiting-retest",
+      "passed": null
+    },
+    "cameraRetry": {
+      "status": "awaiting-retest",
+      "passed": null
+    }
+  },
+  "humanAcceptanceComplete": false,
+  "reason": "只有1.9.1原始受阻回報；尚無修正後實機觀察。自動測試不能代替實機複測。",
+  "trainingStarted": false,
+  "modelExecuted": false
+}
