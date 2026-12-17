@@ -1,0 +1,7 @@
+import {createPortal} from 'react-dom';
+const labels={weather:'設定天氣',profile:'前往個人設定',closet:'補充或標記衣物',selection:'檢查指定單品',undo:'復原剛才衣物'};
+export default function MinecraftToast({message,onClose,onAction,onPause,onResume}){
+ if(!message)return null;
+ const target=message.kind==='error'?[...document.querySelectorAll('dialog[open]')].at(-1):null;
+ return createPortal(<aside className={'error-notice minecraft-toast task-toast '+(message.className||'')} aria-label="操作提示" data-task={message.task} data-error-managed="true" onMouseEnter={onPause} onMouseLeave={e=>{if(!e.currentTarget.contains(document.activeElement))onResume();}} onFocusCapture={onPause} onBlurCapture={e=>{if(!e.currentTarget.contains(e.relatedTarget))onResume();}}><div data-error-managed="true" role={message.kind==='error'?'alert':'status'} aria-live={message.kind==='error'?'assertive':'polite'}><strong className="toast-kind">{message.kind==='error'?'需要處理':'提示'}</strong><p>{message.text}</p></div>{message.actions?.length>0&&<nav aria-label="提示操作">{message.actions.map(action=>['profile','closet'].includes(action)?<a key={action} href={'#'+action} onClick={onClose}>{labels[action]}</a>:<button type="button" key={action} onClick={()=>{onAction?.(action);onClose();}}>{labels[action]}</button>)}</nav>}<button className="toast-close" type="button" aria-label="關閉提示" onClick={onClose}>×</button></aside>,target||document.body);
+}

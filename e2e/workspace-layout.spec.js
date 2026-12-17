@@ -16,8 +16,8 @@ test('主要頁面：固定桌面導覽、並排分組與手機操作',async({pa
    if([390,1669].includes(width))await page.screenshot({path:'.tmp/workspace-'+route+'-'+width+'.png',fullPage:true});
    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
    if(route==='support'){
-    const main=await page.locator('main').boundingBox(),form=await page.locator('.feedback-page').boundingBox(),about=await page.locator('.support-intro').boundingBox();
-    expect(Math.abs(form.x+form.width/2-(main.x+main.width/2))).toBeLessThan(2);expect(about.y).toBeGreaterThanOrEqual(form.y+form.height);expect(form.width).toBeLessThanOrEqual(960);
+    const main=await page.locator('main').boundingBox(),form=await page.locator('.feedback-page').boundingBox();
+    expect(Math.abs(form.x+form.width/2-(main.x+main.width/2))).toBeLessThan(2);await expect(page.locator('.about-toast')).toBeVisible();await expect(page.locator('.support-intro')).toHaveCount(0);expect(form.width).toBeLessThanOrEqual(960);
    }
    const rail=page.getByRole('navigation',{name:'工作區導覽',exact:true});
    if(width>=1200){
@@ -49,6 +49,6 @@ test('主要頁面：固定桌面導覽、並排分組與手機操作',async({pa
 
 test('回饋提示只作placeholder；來源切換可用鍵盤且保留輸入與天氣',async({page})=>{
  await page.goto('/e2e/harness.html#support');const body=page.locator('#feedback-body');await expect(body).toHaveValue('');await expect(body).toHaveAttribute('placeholder',/原本預期與實際看到的結果/);await expect(page.locator('.feedback-guide')).toHaveCount(0);await body.fill('我自己的回饋');await page.getByRole('radio',{name:'功能建議',exact:true}).check();await expect(body).toHaveValue('我自己的回饋');await expect(body).toHaveAttribute('placeholder',/想使用的情境/);
- await page.goto('/e2e/harness.html#studio');const wardrobe=page.getByRole('radio',{name:'我的衣櫥 · 實物搭配',exact:true}),explore=page.getByRole('radio',{name:'探索新風格 · 款式靈感',exact:true});await expect(wardrobe).toBeChecked();await openBriefAdjustments(page);await page.locator('[name=customActivity]').fill('聚會');await openBriefAdjustments(page);await page.locator('[name=customStyle]').fill('復古');await page.getByRole('button',{name:'改用手動設定',exact:true}).click();await page.getByRole('spinbutton',{name:'氣溫 °C',exact:true}).fill('25');await page.getByRole('button',{name:'套用天氣',exact:true}).click();
+ await page.goto('/e2e/harness.html#studio');await page.evaluate(()=>{localStorage.setItem('yixu-body-style-reference-v1',JSON.stringify({version:1,source:'browser-pose-outline',confirmed:true,clothingSelfConfirmed:true,createdAt:new Date().toISOString(),outline:'balanced',axis:'neutral',colorFamily:'earth'}));window.dispatchEvent(new Event('storage'));});const wardrobe=page.getByRole('radio',{name:'我的衣櫥 · 實物搭配',exact:true}),explore=page.getByRole('radio',{name:'探索新風格 · 款式靈感',exact:true});await expect(wardrobe).toBeChecked();await openBriefAdjustments(page);await page.locator('[name=customActivity]').fill('聚會');await openBriefAdjustments(page);await page.locator('[name=customStyle]').fill('復古');await page.getByRole('button',{name:'改用手動設定',exact:true}).click();await page.getByRole('spinbutton',{name:'氣溫 °C',exact:true}).fill('25');await page.getByRole('button',{name:'套用天氣',exact:true}).click();
  await wardrobe.focus();await page.keyboard.press('ArrowRight');await expect(explore).toBeChecked();await expect(page.locator('[name=customActivity]')).toHaveValue('聚會');await expect(page.locator('[name=customStyle]')).toHaveValue('復古');await expect(page.locator('[name=temperature]')).toHaveValue('25');await wardrobe.check();await expect(wardrobe).toBeChecked();expect(await page.locator('#styling-form').evaluate(form=>new FormData(form).get('mode'))).toBe('wardrobe');
 });
