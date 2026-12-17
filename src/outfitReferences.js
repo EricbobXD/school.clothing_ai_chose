@@ -7,7 +7,7 @@ function colorName(hex){
  return colors.reduce((best,current)=>Math.hypot(r-current[1][0],g-current[1][1],b-current[1][2])<Math.hypot(r-best[1][0],g-best[1][1],b-best[1][2])?current:best)[0];
 }
 export function outfitReferenceSearches(data,fixed=[]){
- const brief=interpretBrief(data),style=brief.theme?.name||data.customStyle||data.mood||'',context=[brief.occasion,data.customActivity?.trim().slice(0,120),style].filter(Boolean).join(' ');
+ const brief=interpretBrief(data),style=brief.theme?.name||data.mood||'',context=[brief.occasion,style].filter(Boolean).join(' ');
  const descriptions=fixed.slice(0,3).map(item=>[colorName(item.color),item.fit,item.subtype&&item.subtype!=='未設定'?item.subtype:item.category].filter(x=>x&&x!=='未設定').join(' '));
  const queries=[['整套穿搭參考',context+' 穿搭 靈感'],[descriptions.length?'固定單品搭配參考':'更多風格搭配',context+' '+descriptions.join(' ')+' 搭配 穿搭']];
  return queries.map(([label,query])=>({label,url:'https://www.google.com/search?tbm=isch&q='+encodeURIComponent(query.trim().slice(0,500))}));

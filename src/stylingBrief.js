@@ -20,7 +20,8 @@ export function interpretBrief(data){
  const theme=data.briefTheme==='default'?undefined:themes.find(t=>t.name===data.briefTheme)||matches[0]?.theme;
  const alternatives=matches.filter(x=>x.theme!==theme).map(x=>x.theme.name);
  const occasion=occasions.includes(data.briefOccasion)?data.briefOccasion:occasionFromText(positiveBriefText(data.customActivity),data.occasion);
- return {theme,occasion,alternatives,summary:source?`文字規則參考：${theme?.name||'未辨識特定風格，沿用預設風格'}；場合採「${occasion}」。`:'',notice:source?'目前依有限關鍵字整理方向；否定句、特殊 dress code 與未辨識需求請自行核對。':''};
+ const manual=Boolean(occasions.includes(data.briefOccasion)||data.briefTheme==='default'||themes.some(t=>t.name===data.briefTheme));
+ return {theme,occasion,alternatives,summary:source||manual?`${manual?'採用條件（含手動修正）':'文字規則參考'}：${theme?.name||'未辨識特定風格，沿用預設風格'}；場合採「${occasion}」。`:'',notice:source?'目前依有限關鍵字整理方向；否定句、特殊 dress code 與未辨識需求請自行核對。':''};
 }
 export function briefScore(item,data){return interpretBrief(data).theme?.types.includes(item.subtype)?4:0;}
 export function resolveStyleColorData(data){return hasBodyReference(data)&&interpretBrief(data).theme?.name==='暗黑'?{...data,colorFamily:'mono',colorConstraint:'dark'}:data;}

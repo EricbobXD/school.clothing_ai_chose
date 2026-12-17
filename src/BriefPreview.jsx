@@ -1,3 +1,4 @@
+import BriefUnhandled from './BriefUnhandled.jsx';
 import React from 'react';
 import {briefConfirmation} from './briefConfirmation.js';
 import {themes} from './stylingBrief.js';
@@ -14,6 +15,6 @@ export default function BriefPreview({activity,style,occasion,mood,briefOccasion
    <div><dt><label htmlFor="applied-theme">風格</label><small>{source(manualTheme,evidence.style)}</small></dt><dd><select id="applied-theme" aria-label="採用風格" value={briefTheme} onChange={e=>onChoice({briefTheme:e.target.value})}><option value="">自動 · {automatic.brief.theme?.name||mood}</option>{themes.map(t=><option key={t.name}>{t.name}</option>)}<option value="default">依備用風格 · {mood}</option></select></dd></div>
   </dl>
   <span className="visually-hidden" role="status" aria-live="polite">採用場合：{brief.occasion}；風格：{brief.theme?.name||mood}；未處理 {unhandled.length} 項。</span>
-  {unhandled.length>0&&<details className="brief-unhandled"><summary>未處理 {unhandled.length} 項<span>查看內容</span></summary><ul>{unhandled.map((item,i)=><li key={i}><span>{item.text}</span><small>{item.reason}</small></li>)}</ul><p>不會自動執行這些需求，請修改上列條件或核對結果。</p></details>}
+  <BriefUnhandled items={unhandled}/>
  </section>;
 }

@@ -7,7 +7,7 @@ const image=fs.readFileSync('e2e/fixtures/top.png').toString('base64');
 async function open(page,width=1440){
  await page.setViewportSize({width,height:900});
  await page.route(/weights\.bin|\.task(?:\?|$)|\.wasm(?:\?|$)/,route=>route.abort());
- await page.goto('./#studio');await expect(page.locator('#brief-request')).toBeVisible();await expect(page.locator('.site-footer')).toContainText('1.11.0');
+ await page.goto('./#studio');await expect(page.locator('#brief-request')).toBeVisible();await expect(page.locator('.site-footer')).toContainText('1.11.1');
 }
 async function seed(page){
  await page.evaluate(async image=>{

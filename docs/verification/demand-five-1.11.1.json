@@ -1,0 +1,218 @@
+{
+  "version": "1.11.1",
+  "source": {
+    "type": "private-historical-wardrobe-snapshot",
+    "exportedAt": "2026-12-05T05:21:53.080Z",
+    "wardrobeCount": 101,
+    "photosPublished": false,
+    "liveWardrobeClaim": false
+  },
+  "cases": [
+    {
+      "id": "D1",
+      "title": "聚餐改正式會議",
+      "text": "週末朋友聚餐，想穿復古一點",
+      "automatic": {
+        "occasion": "朋友聚會",
+        "theme": "復古"
+      },
+      "manual": {
+        "occasion": "正式會議",
+        "theme": "俐落正式"
+      },
+      "changedItems": [
+        1,
+        2
+      ],
+      "occasionOnlyChangedItems": [
+        0,
+        2
+      ],
+      "styleOnlyChangedItems": [
+        2,
+        3
+      ],
+      "unhandled": [
+        {
+          "text": "週末朋友聚餐",
+          "reason": "部分未辨識"
+        },
+        {
+          "text": "朋友聚會",
+          "reason": "未採用場合"
+        },
+        {
+          "text": "復古",
+          "reason": "未採用風格"
+        }
+      ],
+      "rankingSelectionsUnchangedByPresentationFix": true
+    },
+    {
+      "id": "D2",
+      "title": "通勤改戶外",
+      "text": "明天上班通勤，想穿正式",
+      "automatic": {
+        "occasion": "上班通勤",
+        "theme": "俐落正式"
+      },
+      "manual": {
+        "occasion": "戶外走走",
+        "theme": "戶外休閒"
+      },
+      "changedItems": [
+        3,
+        3
+      ],
+      "occasionOnlyChangedItems": [
+        3,
+        3
+      ],
+      "styleOnlyChangedItems": [
+        2,
+        2
+      ],
+      "unhandled": [
+        {
+          "text": "上班通勤",
+          "reason": "未採用場合"
+        },
+        {
+          "text": "俐落正式",
+          "reason": "未採用風格"
+        }
+      ],
+      "rankingSelectionsUnchangedByPresentationFix": true
+    },
+    {
+      "id": "D3",
+      "title": "約會改街頭",
+      "text": "咖啡約會，想穿柔和簡約",
+      "automatic": {
+        "occasion": "約會時光",
+        "theme": "柔和簡約"
+      },
+      "manual": {
+        "occasion": "約會時光",
+        "theme": "街頭"
+      },
+      "changedItems": [
+        2,
+        3
+      ],
+      "occasionOnlyChangedItems": [
+        0,
+        0
+      ],
+      "styleOnlyChangedItems": [
+        2,
+        3
+      ],
+      "unhandled": [
+        {
+          "text": "咖啡約會",
+          "reason": "部分未辨識"
+        },
+        {
+          "text": "柔和簡約",
+          "reason": "未採用風格"
+        }
+      ],
+      "rankingSelectionsUnchangedByPresentationFix": true
+    },
+    {
+      "id": "D4",
+      "title": "派對限制",
+      "text": "音樂派對，想暗黑，不要紅色，必須防水",
+      "automatic": {
+        "occasion": "表演派對",
+        "theme": "暗黑"
+      },
+      "manual": {
+        "occasion": "朋友聚會",
+        "theme": "復古"
+      },
+      "changedItems": [
+        2,
+        2
+      ],
+      "occasionOnlyChangedItems": [
+        0,
+        0
+      ],
+      "styleOnlyChangedItems": [
+        2,
+        3
+      ],
+      "unhandled": [
+        {
+          "text": "音樂派對",
+          "reason": "部分未辨識"
+        },
+        {
+          "text": "不要紅色",
+          "reason": "限制未執行"
+        },
+        {
+          "text": "必須防水",
+          "reason": "限制未執行"
+        },
+        {
+          "text": "表演派對",
+          "reason": "未採用場合"
+        },
+        {
+          "text": "暗黑",
+          "reason": "未採用風格"
+        }
+      ],
+      "rankingSelectionsUnchangedByPresentationFix": true
+    },
+    {
+      "id": "D5",
+      "title": "未知主題改婚宴",
+      "text": "蒸汽龐克展覽，銀河舞會，必須全新訂製",
+      "automatic": {
+        "occasion": "日常出門"
+      },
+      "manual": {
+        "occasion": "婚禮宴會",
+        "theme": "俐落正式"
+      },
+      "changedItems": [
+        2,
+        2
+      ],
+      "occasionOnlyChangedItems": [
+        2,
+        2
+      ],
+      "styleOnlyChangedItems": [
+        1,
+        3
+      ],
+      "unhandled": [
+        {
+          "text": "蒸汽龐克展覽",
+          "reason": "未辨識"
+        },
+        {
+          "text": "銀河舞會",
+          "reason": "未辨識"
+        },
+        {
+          "text": "必須全新訂製",
+          "reason": "限制未執行"
+        }
+      ],
+      "rankingSelectionsUnchangedByPresentationFix": true
+    }
+  ],
+  "limits": [
+    "不是真人美感評分",
+    "同一件衣物可能適合不同場合，手動修正不保證每套都換衣",
+    "未處理限制沒有變成商品屬性驗證或強制篩選"
+  ],
+  "modelsExecuted": false,
+  "training": false
+}

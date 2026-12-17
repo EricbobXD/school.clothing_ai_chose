@@ -36,7 +36,7 @@ export function buildRecommendation(data, fixed, variant, wardrobe = [],options=
   const weatherNote = cold ? '以可增減的保暖層次為主，注意頸部與腳部保暖。' : warm ? '優先選擇輕薄透氣的布料，外出留意防曬。' : '使用輕量層次，方便因應室內外溫差。';
   const rainNote = data.weather === '下雨' ? '雨天搭配防滑鞋底與方便收納的雨具，避免拖地褲長。' : data.weather === '晴朗' ? '戶外可加帽子或其他防曬配件。' : '';
   const occasionNote = occasionNotes[data.occasion];
-  const moodNote = {'放鬆自在':'以低彩度自然色和柔軟材質營造自在感。','俐落自信':'以深淺對比與簡潔線條增加俐落感。','溫柔沉靜':'以柔和色階和細緻層次呈現沉靜氣氛。','活力亮眼':'選一個亮色作重點，其餘單品保持簡潔。'}[data.mood];
+  const moodNote = brief.theme?'':{'放鬆自在':'以低彩度自然色和柔軟材質營造自在感。','俐落自信':'以深淺對比與簡潔線條增加俐落感。','溫柔沉靜':'以柔和色階和細緻層次呈現沉靜氣氛。','活力亮眼':'選一個亮色作重點，其餘單品保持簡潔。'}[data.mood];
   const categories = ['上衣','下身','外套','鞋子','配件'].filter(category=>['上衣','下身'].includes(category)||items.some(item=>item.category===category)||(category==='外套'&&outerwearPlan(data).critical));
   const defaults = {上衣:top,下身:bottom,外套:outer};
   const pieces = categories.flatMap(category => {const matches=items.filter(item=>item.category===category);return matches.length?matches.map(item=>({category,item,label:item.name})): [{category,item:null,label:defaults[category]}];});

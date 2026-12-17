@@ -1,0 +1,19 @@
+import {test,expect} from '@playwright/test';import fs from 'node:fs';
+const cases=JSON.parse(fs.readFileSync('tools/fixtures/demand-five.json'));
+const snapshot=process.env.DEMAND_SNAPSHOT?JSON.parse(fs.readFileSync(process.env.DEMAND_SNAPSHOT)):null;
+const closet=(snapshot?.wardrobe||JSON.parse(fs.readFileSync('tools/fixtures/issue11-synthetic.json')).closet).map(({photo,image,blob,...item})=>item);
+for(const [index,c]of cases.entries())test(c.id+' 推薦實測：'+c.title,async({page},info)=>{
+ const errors=[],models=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/weights\.bin|\.task(?:\?|$)|\.wasm(?:\?|$)/.test(r.url()))models.push(r.url());});await page.emulateMedia({reducedMotion:'reduce'});await page.setViewportSize({width:index%2?390:1734,height:900});await page.goto('/e2e/harness.html#studio');
+ await page.evaluate(async closet=>{const {saveItems}=await import('/src/wardrobeStore.js');const blob=await fetch('/e2e/fixtures/top.png').then(r=>r.blob());await saveItems(closet.map(x=>({...x,blob})));},closet);await page.reload();
+ const weather=async()=>{await page.getByRole('button',{name:'改用手動設定',exact:true}).click();await page.getByRole('spinbutton',{name:'氣溫 °C',exact:true}).fill('25');await page.getByRole('button',{name:'套用天氣',exact:true}).click();};
+ const generate=async()=>{await page.getByRole('button',{name:'生成穿搭',exact:true}).click();await expect(page).toHaveURL(/#outfits$/);await expect(page.locator('.outfit')).toHaveCount(2);return page.evaluate(()=>JSON.parse(localStorage.getItem('yixu-outfit-history-v1'))[0]);};
+ await page.locator('#brief-request').fill(c.text);await weather();const before=await generate();
+ await page.getByRole('button',{name:'調整這次條件',exact:true}).click();await expect(page.locator('[name=temperature]')).toHaveValue('');await page.getByLabel('採用場合',{exact:true}).selectOption(c.occasion);await page.getByLabel('採用風格',{exact:true}).selectOption(c.theme);await weather();const after=await generate();
+ expect(after.result.data).toMatchObject({customActivity:c.text,briefOccasion:c.occasion,briefTheme:c.theme});await expect(page.locator('.results-heading')).toContainText(c.occasion);await expect(page.locator('.results-heading')).toContainText(c.theme);
+ const changed=after.result.proposals.map((p,i)=>p.items.filter(x=>!before.result.proposals[i].items.some(y=>y.id===x.id)).length);if(snapshot)expect(changed.some(n=>n>0)).toBe(true);
+ for(const link of await page.locator('.outfit-references a[href*="google"]').evaluateAll(es=>es.map(x=>x.href))){const q=new URL(link).searchParams.get('q');expect(q).toContain(c.occasion);expect(q).toContain(c.theme);expect(q).not.toContain(c.text);}
+ await page.reload();await expect(page.locator('.results-heading')).toContainText(c.theme);
+ const pending=page.locator('.result-brief-report>.brief-unhandled');if(c.id==='D4'||c.id==='D5'){await expect(pending).toBeVisible();await expect(pending).not.toHaveAttribute('open','');await pending.locator('summary').click();await expect(pending).toContainText('限制未執行');await expect(pending).toContainText(c.id==='D4'?'必須防水':'蒸汽龐克展覽');await pending.locator('summary').click();}
+ await page.locator('.outfit-information').first().locator('summary').click();await expect(page.locator('.outfit-information').first()).toContainText('含手動修正');await page.screenshot({path:info.outputPath(c.id+'.png'),fullPage:true});
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);expect(errors).toEqual([]);expect(models).toEqual([]);await info.attach('recommendation-evidence',{body:JSON.stringify({case:c.id,source:snapshot?'private-101-backup':'synthetic-regression',wardrobeCount:closet.length,manual:{occasion:c.occasion,theme:c.theme},changed,modelRequests:models.length}),contentType:'application/json'});
+});
