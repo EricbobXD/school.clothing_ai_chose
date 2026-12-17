@@ -1,9 +1,9 @@
 export const occasions=['日常出門','上班通勤','朋友聚會','約會時光','戶外走走','上學','正式會議','婚禮宴會','運動健身','旅行','居家休息','表演派對'];
 const aliases={'日常上課':'上學','上課':'上學','會議／正式活動':'正式會議','會議':'正式會議','咖啡約會':'約會時光','戶外散步':'戶外走走','演唱會':'表演派對'};
 export function canonicalOccasion(value){return occasions.includes(value)?value:(Object.hasOwn(aliases,value)?aliases[value]:undefined);}
+export const occasionRules=[[/婚禮|宴會/,'婚禮宴會'],[/上課|上學|教室/,'上學'],[/會議|商務/,'正式會議'],[/上班|通勤/,'上班通勤'],[/運動|健身/,'運動健身'],[/旅行|旅遊/,'旅行'],[/居家|在家/,'居家休息'],[/露營|健行|戶外/,'戶外走走'],[/演唱會|派對|表演/,'表演派對'],[/聚會|聚餐/,'朋友聚會'],[/約會/,'約會時光']];
 export function occasionFromText(positive,fallback){
- const rules=[[/婚禮|宴會/,'婚禮宴會'],[/上課|上學|教室/,'上學'],[/會議|商務/,'正式會議'],[/上班|通勤/,'上班通勤'],[/運動|健身/,'運動健身'],[/旅行|旅遊/,'旅行'],[/居家|在家/,'居家休息'],[/露營|健行|戶外/,'戶外走走'],[/演唱會|派對|表演/,'表演派對'],[/聚會|聚餐/,'朋友聚會'],[/約會/,'約會時光']];
- return rules.find(([pattern])=>pattern.test(positive))?.[1]||canonicalOccasion(fallback)||'日常出門';
+ return occasionRules.find(([pattern])=>pattern.test(positive))?.[1]||canonicalOccasion(fallback)||'日常出門';
 }
 export const isFormalOccasion=value=>['上班通勤','正式會議','婚禮宴會'].includes(canonicalOccasion(value));
 export const isActiveOccasion=value=>['戶外走走','運動健身','旅行'].includes(canonicalOccasion(value));

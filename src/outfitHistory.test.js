@@ -26,3 +26,12 @@ test('替換更新原紀錄識別碼與參數，不新增一筆；套用時天�
  const e=entry(),updated=packOutfit(result(),e.context,e);assert.equal(updated.id,e.id);assert.equal(updated.createdAt,e.createdAt);assert.deepEqual(updated.result.data,e.result.data);
  const applied=historyApplication(updated);assert.equal(applied.context.temperature,'');assert.equal(applied.profile.thermal,'怕冷');applied.profile.thermal='一般';assert.equal(updated.result.data.thermal,'怕冷');
 });
+
+test('手動採用條件連同原文保存，回看套用保留選擇並拒絕非法值',()=>{
+ const d={...data,customActivity:'聚餐，暗黑',customStyle:'',briefOccasion:'上學',briefTheme:'復古'};
+ const e=packOutfit({data:d,fixed:[],proposals:[0,1].map(v=>buildRecommendation(d,[],v,wardrobe))},{weather:d.weather,temperature:d.temperature});
+ const next=historyApplication(e);assert.equal(next.briefOccasion,'上學');assert.equal(next.briefTheme,'復古');assert.equal(next.customActivity,d.customActivity);
+ assert.match(e.result.proposals[0].context,/復古/);assert.equal(validHistoryEntry(e),true);
+ for(const key of ['briefOccasion','briefTheme']){const bad=structuredClone(e);bad.result.data[key]='不存在';assert.equal(validHistoryEntry(bad),false);}
+ const old=entry();assert.equal(historyApplication(old).briefTheme,'');
+});

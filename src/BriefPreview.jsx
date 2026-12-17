@@ -1,18 +1,19 @@
 import React from 'react';
-
 import {briefConfirmation} from './briefConfirmation.js';
-export default function BriefPreview({activity,style,occasion,mood,onStyle,mode,onExplore}){
- const {brief,unsupported,activitySource,styleSource,unrecognizedActivity,unrecognizedStyle}=briefConfirmation({customActivity:activity,customStyle:style,occasion});
- const edit=name=>{const field=document.querySelector(`#styling-form [name="${name}"]`);const details=field?.closest('details');if(details)details.open=true;field?.focus();};
- return <section className="brief-preview" aria-label="描述解析與風格範例">
-  <div role="status" aria-live="polite" aria-atomic="true"><strong>本次採用</strong>
-   <dl className="brief-applied"><div><dt>場合 · {activitySource}</dt><dd>{brief.occasion}</dd></div><div><dt>風格 · {styleSource}</dt><dd>{brief.theme?.name||mood||'放鬆自在'}</dd></div></dl>
-   <p>場合用於推薦，風格用於排序；必要限制未必能自動執行。</p>
-   {brief.alternatives.length>0&&<p>待核對：其他方向「{brief.alternatives.join('、')}」未混合。可展開「調整條件」修改風格描述。</p>}
-   {(unrecognizedActivity||unrecognizedStyle)&&<p>未辨識：{[unrecognizedActivity?'活動描述':null,unrecognizedStyle?'風格描述':null].filter(Boolean).join('、')}。目前使用上列備用選項；原文字會保存，特殊主題不保證實現。</p>}
-   {unsupported.length>0&&<p className="brief-unhandled">尚未執行的限制：{unsupported.map(x=>'「'+x+'」').join('、')}。略過否定詞不等於已排除衣物；必要條件請自行核對結果。</p>}
-  </div>
-  <div className="brief-corrections"><button type="button" className="text-button" onClick={()=>edit('customActivity')}>修改活動描述</button><button type="button" className="text-button" onClick={()=>edit('customStyle')}>修改風格描述</button>{unrecognizedActivity&&<button type="button" className="text-button" onClick={()=>edit('occasion')}>修改備用場合</button>}{unrecognizedStyle&&<button type="button" className="text-button" onClick={()=>edit('mood')}>修改備用風格</button>}</div>
-  {mode==='wardrobe'&&<button type="button" className="text-button" onClick={onExplore}>衣櫥沒有想要的款式？探索新風格 →</button>}
+import {themes} from './stylingBrief.js';
+import {occasions} from './occasionTaxonomy.js';
+export default function BriefPreview({activity,style,occasion,mood,briefOccasion='',briefTheme='',onChoice}){
+ const report=briefConfirmation({customActivity:activity,customStyle:style,occasion,briefOccasion,briefTheme});
+ const {brief,unhandled,evidence,manualOccasion,manualTheme}=report;
+ const automatic=briefConfirmation({customActivity:activity,customStyle:style,occasion});
+ const source=(manual,words)=>manual?'手動指定':words.length?'辨識到「'+words.join('、')+'」':activity||style?'未辨識，使用備用':'使用備用';
+ return <section className="brief-preview brief-confirmation" aria-label="需求整理">
+  <div className="brief-confirmation-heading"><strong>本次採用</strong><span>可直接修改</span>{(manualOccasion||manualTheme)&&<button type="button" className="text-button" onClick={()=>onChoice({briefOccasion:'',briefTheme:''})}>回到自動</button>}</div>
+  <dl className="brief-applied">
+   <div><dt><label htmlFor="applied-occasion">場合</label><small>{source(manualOccasion,evidence.occasion)}</small></dt><dd><select id="applied-occasion" aria-label="採用場合" value={briefOccasion} onChange={e=>onChoice({briefOccasion:e.target.value})}><option value="">自動 · {automatic.brief.occasion}</option>{occasions.map(value=><option key={value}>{value}</option>)}</select></dd></div>
+   <div><dt><label htmlFor="applied-theme">風格</label><small>{source(manualTheme,evidence.style)}</small></dt><dd><select id="applied-theme" aria-label="採用風格" value={briefTheme} onChange={e=>onChoice({briefTheme:e.target.value})}><option value="">自動 · {automatic.brief.theme?.name||mood}</option>{themes.map(t=><option key={t.name}>{t.name}</option>)}<option value="default">依備用風格 · {mood}</option></select></dd></div>
+  </dl>
+  <span className="visually-hidden" role="status" aria-live="polite">採用場合：{brief.occasion}；風格：{brief.theme?.name||mood}；未處理 {unhandled.length} 項。</span>
+  {unhandled.length>0&&<details className="brief-unhandled"><summary>未處理 {unhandled.length} 項<span>查看內容</span></summary><ul>{unhandled.map((item,i)=><li key={i}><span>{item.text}</span><small>{item.reason}</small></li>)}</ul><p>不會自動執行這些需求，請修改上列條件或核對結果。</p></details>}
  </section>;
 }

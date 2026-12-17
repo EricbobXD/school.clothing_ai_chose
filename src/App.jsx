@@ -95,6 +95,7 @@ export default function App({ classifier } = {}) {
   const [historyPending,setHistoryPending]=useState(null);
   const [replacementTarget,setReplacementTarget]=useState(null);
   const [occasion,setOccasion]=useState('日常出門'),[mood,setMood]=useState('放鬆自在');
+  const [briefChoice,setBriefChoice]=useState({briefOccasion:'',briefTheme:''});
   const [mode,setMode]=useState('wardrobe'),[customActivity,setCustomActivity]=useState(''),[customStyle,setCustomStyle]=useState('');
   useEffect(()=>{if(bodyReference)clearTask('generation');},[bodyReference]);
   useEffect(()=>{if(mode==='explore'&&!bodyReference){setMode('wardrobe');invalidate();publish('比例參考已失效，目前改回我的衣櫥模式。',{task:page==='profile'?'profile':'generation',kind:'info',actions:['profile']});}},[mode,bodyReference]);
@@ -212,7 +213,7 @@ export default function App({ classifier } = {}) {
   }
   function applyHistory(entry){
     const next=historyApplication(entry);setTemporaryProfile(true);
-    setMood(next.mood);setOccasion(next.occasion);setMode(next.mode);setCustomActivity(next.customActivity);setCustomStyle(next.customStyle);setContext(next.context);setWeatherReset(v=>v+1);
+    setBriefChoice({briefOccasion:next.briefOccasion,briefTheme:next.briefTheme});setMood(next.mood);setOccasion(next.occasion);setMode(next.mode);setCustomActivity(next.customActivity);setCustomStyle(next.customStyle);setContext(next.context);setWeatherReset(v=>v+1);
     setThermal(next.profile.thermal);setWear(next.profile.wear);setShape(next.profile.shape);setStyleRange(next.profile.styleRange);setHeight(next.profile.height);setEnvironment(next.environment);
     setAnchor(next.anchor.filter(id=>wardrobe.some(x=>x.id===id)));
     for(const name of ['occasion','mood'])formRef.current.elements.namedItem(name).value=next[name];
@@ -252,7 +253,7 @@ export default function App({ classifier } = {}) {
     clearTask('generation');
     const raw=Object.fromEntries(new FormData(formRef.current));
     const data=Object.fromEntries(['occasion','mood','weather','temperature','environment','height','thermal','wear','shape','styleRange','mode','customActivity','customStyle'].map(k=>[k,String(raw[k]??'')]));
-    Object.assign(data,bodyReferenceData(bodyReference));
+    Object.assign(data,briefChoice,bodyReferenceData(bodyReference));
     Object.assign(data,resolveStyleColorData(data));
     const fixed = mode==='explore'?[]:anchor.map(id=>wardrobe.find(item=>item.id===id)).filter(Boolean);
     if(context.location){data.location=context.location;data.weatherTime=context.time;}
@@ -274,7 +275,7 @@ export default function App({ classifier } = {}) {
       catch(error) {publish(error.code==='TRASH_FULL'?error.message:'清空失敗，衣櫥仍保留，請重試。',{task:'reset',kind:'error'});}finally{setSaving(false);}
       return;
     }
-    setMood('放鬆自在');setOccasion('日常出門');setMode('wardrobe');setCustomActivity('');setCustomStyle('');setAnchor([]);setResult(null);setContext({weather:'晴朗',temperature:''});setEnvironment('一般情境');setWeatherReset(value=>value+1);for(const name of ['occasion','mood']){const field=formRef.current.elements.namedItem(name);field.selectedIndex=0;}
+    setBriefChoice({briefOccasion:'',briefTheme:''});setMood('放鬆自在');setOccasion('日常出門');setMode('wardrobe');setCustomActivity('');setCustomStyle('');setAnchor([]);setResult(null);setContext({weather:'晴朗',temperature:''});setEnvironment('一般情境');setWeatherReset(value=>value+1);for(const name of ['occasion','mood']){const field=formRef.current.elements.namedItem(name);field.selectedIndex=0;}
     clearTask('generation');setGenerationStatus('已重置今天的設定，衣櫥已保留。',{kind:'info'});dialogRef.current.close();
   }
 
@@ -298,7 +299,7 @@ return (<>
 <div hidden={page!=="studio"&&page!=="profile"}>
 
 <div className={"workspace dashboard"+(page==='profile'?' profile-route':'')} id="studio"><form id="styling-form" noValidate ref={formRef} onSubmit={event=>{if(page==='profile')event.preventDefault();else generate(event);}} onChange={changeForm}>
-<StudioFields conditions={{occasion,mood,environment,customActivity,customStyle,mode}} context={context} weatherReset={weatherReset} onTemplate={id=>{const next=templateConditions(id);setOccasion(next.occasion);setMood(next.mood);setEnvironment(next.environment);setCustomActivity(next.customActivity);setCustomStyle(next.customStyle);invalidate();}} onMode={value=>{if(value==='explore'&&!bodyReference){setMode('wardrobe');setGenerationStatus('尚未切換至探索新風格：請先到個人設定完成比例參考，目前維持我的衣櫥。',{actions:['profile']});return;}setMode(value);invalidate();}} onActivity={setCustomActivity} onStyle={value=>{setCustomStyle(value);invalidate();}} onWeather={data=>{setContext(data);invalidate();}}>{mode==='wardrobe'&&<PinnedItems disabled={busy} ids={anchor} wardrobe={wardrobe} onRemove={id=>{setAnchor(current=>current.filter(x=>x!==id));invalidate();}} onEdit={()=>setPicking(true)}/>}
+<StudioFields conditions={{occasion,mood,environment,customActivity,customStyle,mode,...briefChoice}} onChoice={patch=>{setBriefChoice(current=>({...current,...patch}));invalidate();}} context={context} weatherReset={weatherReset} onTemplate={id=>{setBriefChoice({briefOccasion:'',briefTheme:''});const next=templateConditions(id);setOccasion(next.occasion);setMood(next.mood);setEnvironment(next.environment);setCustomActivity(next.customActivity);setCustomStyle(next.customStyle);invalidate();}} onMode={value=>{if(value==='explore'&&!bodyReference){setMode('wardrobe');setGenerationStatus('尚未切換至探索新風格：請先到個人設定完成比例參考，目前維持我的衣櫥。',{actions:['profile']});return;}setMode(value);invalidate();}} onActivity={value=>{setBriefChoice({briefOccasion:'',briefTheme:''});setCustomActivity(value);invalidate();}} onStyle={value=>{setBriefChoice({briefOccasion:'',briefTheme:''});setCustomStyle(value);invalidate();}} onWeather={data=>{setContext(data);invalidate();}}>{mode==='wardrobe'&&<PinnedItems disabled={busy} ids={anchor} wardrobe={wardrobe} onRemove={id=>{setAnchor(current=>current.filter(x=>x!==id));invalidate();}} onEdit={()=>setPicking(true)}/>}
 <section className="generation-actions" aria-label="生成穿搭"><a className="quiet" href="#profile">調整個人偏好</a>{mode!=='explore'&&<><button type="button" className="quiet" disabled={busy} onClick={()=>setPicking(true)}>指定單品{anchor.length?` · ${anchor.length} 件`:''}</button>{anchor.length>0&&<button type="button" className="quiet" onClick={()=>{setAnchor([]);invalidate();}}>取消指定</button>}</>}<button id="studio-generate" type="submit" className="primary" disabled={busy}>{saving?'儲存中…':mode==='explore'?'產生風格靈感':'生成穿搭'}</button></section></StudioFields><ProfileSettings visible={page==='profile'} values={personal} temporaryProfile={temporaryProfile} onSaveTemporary={()=>setTemporaryProfile(false)} onReturn={returnToPersonal} wardrobe={wardrobe} loading={loading} mode={mode} onShape={value=>{setShape(value);invalidate();}} impact={impact} heightValid={heightValid} profileStored={profileStored} profileJustSaved={profileJustSaved} profileIsDefault={profileIsDefault} onReset={restoreProfile} bodyReference={bodyReference} onBodyReference={value=>{setBodyReference(value);invalidate();}}/>
 </form>{page==='studio'&&<MobileGenerate disabled={busy} label={saving?'儲存中…':mode==='explore'?'產生風格靈感':'生成穿搭'}/>}
 </div>

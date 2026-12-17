@@ -7,7 +7,7 @@ const image=fs.readFileSync('e2e/fixtures/top.png').toString('base64');
 async function open(page,width=1440){
  await page.setViewportSize({width,height:900});
  await page.route(/weights\.bin|\.task(?:\?|$)|\.wasm(?:\?|$)/,route=>route.abort());
- await page.goto('./#studio');await expect(page.locator('#brief-request')).toBeVisible();await expect(page.locator('.site-footer')).toContainText('1.10.0');
+ await page.goto('./#studio');await expect(page.locator('#brief-request')).toBeVisible();await expect(page.locator('.site-footer')).toContainText('1.11.0');
 }
 async function seed(page){
  await page.evaluate(async image=>{
@@ -30,7 +30,7 @@ test('模擬1：桌面需求→天氣→兩套→替換→刷新→回看',async
  const data=await page.evaluate(()=>JSON.parse(localStorage.getItem('yixu-outfit-history-v1'))[0]);expect(data.revision).toBeGreaterThan(1);
 });
 test('模擬2：手機未知需求→備用修正→生成→套用且不帶舊天氣',async({page},info)=>{
- await open(page,390);await seed(page);await page.locator('#brief-request').fill('蒸汽龐克展覽');await expect(page.locator('.brief-preview')).toContainText('未辨識');await page.getByRole('button',{name:'修改備用場合',exact:true}).click();await page.locator('[name=occasion]').selectOption('上學');await page.locator('.brief-adjustments > summary').click();await weather(page);await measure(page,info,'mobile-repaired');await generate(page);await review(page);await page.getByRole('button',{name:'套用這次設定',exact:true}).click();await expect(page.locator('#brief-request')).toHaveValue('蒸汽龐克展覽');await expect(page.locator('[name=temperature]')).toHaveValue('');await expect(page.locator('[name=occasion]')).toHaveValue('上學');
+ await open(page,390);await seed(page);await page.locator('#brief-request').fill('蒸汽龐克展覽');await expect(page.locator('.brief-preview')).toContainText('未辨識');await page.getByLabel('採用場合',{exact:true}).selectOption('上學');await weather(page);await measure(page,info,'mobile-repaired');await generate(page);await review(page);await page.getByRole('button',{name:'套用這次設定',exact:true}).click();await expect(page.locator('#brief-request')).toHaveValue('蒸汽龐克展覽');await expect(page.locator('[name=temperature]')).toHaveValue('');await expect(page.getByLabel('採用場合',{exact:true})).toHaveValue('上學');
 });
 test('模擬3：桌面套用範本保留天氣，收合後可直接生成',async({page},info)=>{
  await open(page);await seed(page);await weather(page);await page.locator('.occasion-templates > summary').click();await page.getByRole('button',{name:'朋友聚會',exact:true}).click();await measure(page,info,'desktop-template-expanded');await page.getByRole('button',{name:'套用這個範本',exact:true}).click();await expect(page.locator('.occasion-templates')).not.toHaveAttribute('open','');await expect(page.locator('[name=temperature]')).toHaveValue('25');await expect(page.locator('#brief-request')).toHaveValue(/朋友聚會.*復古/);await measure(page,info,'desktop-template-applied');await generate(page);
@@ -40,7 +40,7 @@ test('模擬4：手機探索擋住缺比例→合成參考套用→生成並刷�
  await page.evaluate(()=>{localStorage.setItem('yixu-body-style-reference-v1',JSON.stringify({version:1,source:'browser-pose-outline',confirmed:true,clothingSelfConfirmed:true,createdAt:new Date().toISOString(),outline:'balanced',axis:'neutral',colorFamily:'earth'}));window.dispatchEvent(new Event('storage'));});await page.getByRole('radio',{name:'探索新風格 · 款式靈感',exact:true}).check();await measure(page,info,'mobile-explore');await page.getByRole('button',{name:'產生風格靈感',exact:true}).click();await expect(page).toHaveURL(/#outfits$/);await page.reload();await expect(page.locator('.outfit')).toHaveCount(2);await expect(page.locator('.body-outfit-colors').first()).toBeVisible();
 });
 test('模擬5：手機長需求、多面板與缺衣物提示',async({page},info)=>{
- await open(page,390);await page.locator('#brief-request').fill(('戶外朋友聚會不要紅色，但想復古；').repeat(11).slice(0,200));await page.getByRole('button',{name:'修改風格描述',exact:true}).click();await page.locator('.occasion-templates > summary').click();await page.getByRole('button',{name:'演唱會',exact:true}).click();await expect(page.locator('.brief-adjustments')).not.toHaveAttribute('open','');await page.getByRole('button',{name:'關閉範本',exact:true}).click();await weather(page);await measure(page,info,'mobile-expanded-long');await page.getByRole('button',{name:'生成穿搭',exact:true}).click();await expect(page.locator('.task-toast[data-task="generation"]')).toContainText('缺少');await expect(page.locator('.task-toast[data-task="generation"] a[href="#closet"]')).toBeVisible();
+ await open(page,390);await page.locator('#brief-request').fill(('戶外朋友聚會不要紅色，但想復古；').repeat(11).slice(0,200));await page.locator('.brief-adjustments>summary').click();await page.locator('.occasion-templates > summary').click();await page.getByRole('button',{name:'演唱會',exact:true}).click();await expect(page.locator('.brief-adjustments')).not.toHaveAttribute('open','');await page.getByRole('button',{name:'關閉範本',exact:true}).click();await weather(page);await measure(page,info,'mobile-expanded-long');await page.getByRole('button',{name:'生成穿搭',exact:true}).click();await expect(page.locator('.task-toast[data-task="generation"]')).toContainText('缺少');await expect(page.locator('.task-toast[data-task="generation"] a[href="#closet"]')).toBeVisible();
 });
 
 test('修復1：歷史衣物已移除仍可替換該位置',async({page})=>{
