@@ -148,12 +148,12 @@ export default function App({ classifier } = {}) {
     const thumbnailUrl=prior?.thumbnailUrl||(item.thumbnail instanceof Blob?URL.createObjectURL(item.thumbnail):undefined);if(thumbnailUrl)urlsRef.current.add(thumbnailUrl);
     return {...item,url,thumbnailUrl};
   }
-  async function processPhotoEntries(entries){
+  async function processPhotoEntries(entries,manual=false){
     if(uploadController.current)return;
     const controller=new AbortController(),epoch=epochRef.current;uploadController.current=controller;
     setUploading(true);setUploadStopping(false);setUploadReport(null);setUploadProgress({total:entries.length,completed:0,saved:0,failed:0});
     try{
-      const report=await runPhotoBatch({entries,prepare:(file,options)=>prepareGarment(file,classifier,options),persist:item=>saveItems([item]),signal:controller.signal,
+      const report=await runPhotoBatch({entries,prepare:(file,options)=>prepareGarment(file,manual?null:classifier,options),persist:item=>saveItems([item]),signal:controller.signal,
         onProgress:progress=>{if(epoch===epochRef.current)setUploadProgress(progress);},
         onSaved:item=>{if(epoch!==epochRef.current)return;const record=attachItemUrls(item);setWardrobe(current=>[...current,record]);wardrobeChannel.current?.postMessage('updated');}
       });
@@ -164,7 +164,7 @@ export default function App({ classifier } = {}) {
     }catch{if(epoch===epochRef.current)setStatus('照片批次處理中斷；已儲存衣物會保留，請重新整理後核對。');}
     finally{if(epoch===epochRef.current){setUploading(false);setUploadStopping(false);}uploadController.current=null;}
   }
-  function addFiles(event){const files=[...event.target.files];event.target.value='';if(files.length)processPhotoEntries(files);}
+  function addFiles(event,manual=false){const files=[...event.target.files];event.target.value='';if(files.length)processPhotoEntries(files,manual);}
   async function removeItem(id) {
     setSaving(true);
     try {await moveToTrash([id]);setLastRemoved(id);const item=wardrobe.find(item=>item.id===id);if(item){release(item.url);if(item.thumbnailUrl)release(item.thumbnailUrl);}setWardrobe(current=>current.filter(item=>item.id!==id));wardrobeChannel.current?.postMessage('updated');setAnchor(current=>current.filter(value=>value!==id));invalidate();}

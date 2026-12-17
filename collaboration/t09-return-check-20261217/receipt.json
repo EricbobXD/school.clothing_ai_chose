@@ -1,0 +1,35 @@
+{
+  "task": "T09",
+  "status": "no-current-rating-return",
+  "scope": "Issue #11 public body and all comments, including attachments",
+  "checkedAt": "2026-12-16T18:47:53.674Z",
+  "issueUrl": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/11",
+  "issueUpdatedAt": "2026-12-16T18:28:26Z",
+  "expectedPackageId": "T09-7f0647c895b23c7f7ca031a7",
+  "commentCount": 2,
+  "messages": [
+    {
+      "id": 7617066739,
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/11#issuecomment-7617066739",
+      "kind": "historical-synthetic-rating"
+    },
+    {
+      "id": 7781378338,
+      "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/11#issuecomment-7781378338",
+      "kind": "maintainer-current-package-notice"
+    }
+  ],
+  "newRatingAttachments": 0,
+  "currentPackageReturns": 0,
+  "acceptedNewRatings": 0,
+  "ratingCompleteness": null,
+  "problemAttribution": null,
+  "reason": "只有舊模擬評分與維護者交件通知，尚無新版JSON可核對包ID、完整度與歸因；不以缺少回交計算平均分數。",
+  "doNotCountNoticeAsRating": true,
+  "doNotReuseHistoricalScores": true,
+  "photosPublished": false,
+  "recommendationRulesModified": false,
+  "modelExecuted": false,
+  "splitWritten": false,
+  "trainingStarted": false
+}

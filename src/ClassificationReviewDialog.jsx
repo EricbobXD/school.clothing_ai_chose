@@ -13,7 +13,7 @@ export default function ClassificationReviewDialog({items,onConfirm,onClose}){
   finally{setSaving(false);}
  }
  return <dialog ref={dialog} className="classification-review-dialog" aria-labelledby="classification-review-title" onCancel={event=>{event.preventDefault();if(!saving)onClose();}}>
-  <header><div><p className="small">最後一步 · 確認衣物資料</p><h2 id="classification-review-title">已自動分類，請檢查每件衣物</h2><p>共 {items.length} 件。大分類與顏色已自動處理；細項請確認填寫，不確定可保留未設定。衣物款式請依商品資訊或自己的定位填寫，不以模特兒性別判斷。</p></div><button type="button" className="quiet" disabled={saving} onClick={onClose}>稍後確認</button></header>
+  <header><div><p className="small">最後一步 · 確認衣物資料</p><h2 id="classification-review-title">請檢查與填寫衣物分類</h2><p>共 {items.length} 件。照片已保存；辨識失敗或跳過辨識時，請直接手動選擇分類。顏色可於衣物詳情調整；細項請確認填寫，不確定可保留未設定。衣物款式請依商品資訊或自己的定位填寫，不以模特兒性別判斷。</p></div><button type="button" className="quiet" disabled={saving} onClick={onClose}>稍後確認</button></header>
   <div className="classification-review-grid">{items.map(item=>{const draft=drafts[item.id],category=draft.category;return <article key={item.id}>
    <img loading="lazy" decoding="async" src={item.thumbnailUrl||item.url} alt={item.name}/><h3>{item.name}</h3>
    <p className="small">{item.modelAssessment?'自動分類：'+item.modelAssessment.suggestedCategory:'未能自動分類，請手動選擇'}</p>

@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 3120,
-    "sha256": "fe4c5334d02c0b1f07c6101dcbfd1a32c7b5113e74e7f2cc9956c57614b131fc"
+    "bytes": 3403,
+    "sha256": "7c697ad74da55a76429a0f13ec6bd0b23d2fb101c0bdb4f9e048edd12bc7594e"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 1059,
-    "sha256": "ae348dffebbfb356d766cec98bbfd8f9bf2498bfe324ea2ae31fa848d332fecc"
+    "bytes": 1262,
+    "sha256": "94dff4495f46f866e185371c6826d0e60a9ff94d34611a81825cd09e42eb7398"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 1350,
-    "sha256": "9c62df72677c71253906b7adea2e7417e7af9cecfefc4b6d344ee3b1ec75dafd"
+    "bytes": 1508,
+    "sha256": "b1cc713c5d88ac4961aad8caf5a150e109b814551f7ed01945fff7eb83cc79b7"
   },
   {
     "path": "audit-20261217/index.html",
@@ -36,8 +36,8 @@
   },
   {
     "path": "audit-20261217/queue.json",
-    "bytes": 4333,
-    "sha256": "5eb1dc82bfae58555a710bf0ccb86d6f6069b6ddfd0e34e29c686b7fcb69d75a"
+    "bytes": 4547,
+    "sha256": "e9674ec12c75fc58394f7957731b0dcbf6ee9a0c7fe46b6c1129d8caf3ad5fb0"
   },
   {
     "path": "device-acceptance/cases.json",
@@ -516,18 +516,18 @@
   },
   {
     "path": "T09/index.html",
-    "bytes": 3281,
-    "sha256": "896f3ce22391566b9322a7a972345bae81141ea5866c0b0e8bb5e7f94cd0db27"
+    "bytes": 3545,
+    "sha256": "93a5aeb902d1b6e0a8dbb5f802fecfc72ac779e64ad23ee22c44be244afc9e10"
   },
   {
     "path": "T09/status.json",
-    "bytes": 1953,
-    "sha256": "7998b760d17d2d556377fd5e31f4fb1c0373483509a1a7dedf3ae47a7a5b0d1f"
+    "bytes": 3350,
+    "sha256": "f9bc7ee141bb48e1f7bc820c0d8fe606c1b149d5f8b01276faed3db94970e3b1"
   },
   {
     "path": "T09/評分與回交說明.md",
-    "bytes": 1598,
-    "sha256": "4f8c3c7e62b305f413895cf3f09390149c8760be40b9007eeed0fe795af9a74a"
+    "bytes": 1820,
+    "sha256": "5ca2dc7970f2d972314a89999f694aa2ee54a8fe6cfd12e0ffed49935372acf0"
   },
   {
     "path": "updates-20261213/candidate-evidence-63.json",

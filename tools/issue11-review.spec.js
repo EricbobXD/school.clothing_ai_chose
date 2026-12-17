@@ -1,5 +1,9 @@
 import {test,expect} from '@playwright/test';
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {pathToFileURL} from 'node:url';
+test('最新回交驗收：T09新版通知不當評分，舊模擬分數不沿用，查核結果可見',async({page})=>{
+ const status=JSON.parse(fs.readFileSync('public/emergency/T09/status.json','utf8')),r=status.latestIssueReviewCheck;expect(r.expectedPackageId).toBe(status.packageId);expect(r.status).toBe('no-current-rating-return');expect(r.commentCount).toBe(2);expect(r.messages.map(x=>x.kind)).toEqual(['historical-synthetic-rating','maintainer-current-package-notice']);expect(r.newRatingAttachments).toBe(0);expect(r.currentPackageReturns).toBe(0);expect(r.acceptedNewRatings).toBe(0);expect(r.ratingCompleteness).toBeNull();expect(r.problemAttribution).toBeNull();expect(r.doNotCountNoticeAsRating).toBe(true);expect(r.doNotReuseHistoricalScores).toBe(true);expect(status.humanAcceptanceComplete).toBe(false);
+ await page.goto(pathToFileURL(path.resolve('public/emergency/T09/index.html')).href);await expect(page.locator('.t09-latest-check')).toContainText('尚無新版評分回交');await expect(page.locator('.t09-latest-check')).toContainText('完整度與問題歸因');await expect(page.locator('.t09-latest-check')).toContainText('台灣時間');
+});
 test('最新回交驗收：T09包已備妥但未完成人工評分，公開僅狀態與回交說明',async({page})=>{
  const dir=path.resolve('public/emergency/T09'),status=JSON.parse(fs.readFileSync(path.join(dir,'status.json'),'utf8'));
  expect(status.packageId).toBe('T09-7f0647c895b23c7f7ca031a7');expect(status.status).toBe('package-ready-awaiting-human-ratings');expect(status.wardrobeCount).toBe(101);expect(status.caseCount).toBe(6);expect(status.proposalCount).toBe(24);expect(status.distribution.privateOnly).toBe(true);expect(status.distribution.publicPackageAvailable).toBe(false);expect(status.humanScoresPrefilled).toBe(false);expect(status.humanAcceptanceComplete).toBe(false);expect(status.recommendationRulesModified).toBe(false);expect(status.trainingStarted).toBe(false);

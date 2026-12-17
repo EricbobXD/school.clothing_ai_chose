@@ -1,5 +1,5 @@
 """Render the current work queue separately from completed and paused evidence."""
-import hashlib,html,json,shutil
+import datetime,hashlib,html,json,shutil
 from pathlib import Path
 R=Path(__file__).resolve().parents[1];P=R/'public/emergency';D=R/'collaboration/emergency-cleanup-20261217';D.mkdir(exist_ok=True)
 snapshot=R/'collaboration/issues-check-20261214-followup/issues-snapshot.json'
@@ -7,7 +7,7 @@ saved=D/'issues-snapshot.json'
 if snapshot.exists() and not saved.exists():shutil.copy2(snapshot,saved)
 issues=json.loads(saved.read_text('utf-8'))
 active=[
- {'id':'T07','priority':'P1','title':'真人鏡頭與 iOS／Android 實機驗收','link':'device-acceptance/index.html','status':'兩平台仍未驗收','action':'領取 iOS 或 Android，依20項清單走真人鏡頭→明確套用→配色與參考照片→保存回看；測鍵盤、直橫向及 VoiceOver／TalkBack。回報實際部署版本、裝置及失敗步驟。','doneWhen':'每平台交回實際觀察與結果，維護者核對；模擬測試不代替真人與實機。'},
+ {'id':'T07','priority':'P1','title':'真人鏡頭與 iOS／Android 實機驗收','link':'device-acceptance/index.html','status':'Issue #13：iPhone回報已核對，修正待實機複測','action':'先複測Issue #13：手動新增可跳過模型；鏡頭60秒未完成顯示最近原因並停止，可重新檢查。自動測試不代表iPhone已通過。領取 iOS 或 Android，依20項清單走真人鏡頭→明確套用→配色與參考照片→保存回看；測鍵盤、直橫向及 VoiceOver／TalkBack。回報實際部署版本、裝置及失敗步驟。','doneWhen':'每平台交回實際觀察與結果，維護者核對；模擬測試不代替真人與實機。'},
  {'id':'T09','priority':'P1','title':'真實衣櫥的穿搭美感評分','link':'../aesthetic-review.html','status':'工具已完成，真人評分待回交','action':'用同一衣櫥建立六組固定對照，交給隊友各自評整體好看、比例、配色、風格符合與願不願意穿；標記規則、資料不足、缺件或個人偏好。','doneWhen':'交回同一對照包ID的評分JSON；未填維持待評，無法判斷可明選，不沿用舊版合成評分。'}]
 deferred=[
  {'id':'T03','priority':'P2','status':'暫緩，未宣稱完成','title':'來源與同款群組的未決關聯','link':'updates-20261213/index.html','remaining':'63筆人工群組核清仍未完成，三張維持暫隔離；Jmabel共同署名僅是來源關聯，搬運者相同不等於同款。13批補證與原圖格式核對已完成，不重做。','resumeWhen':'重新啟動資料使用或模型評測前。'},
@@ -20,7 +20,9 @@ t09_ready=json.loads(ready_path.read_text('utf-8')) if ready_path.exists() else 
 if t09_ready:
  assert t09_ready['packagePrepared'] and t09_ready['distribution']['privateOnly'] and not t09_ready['distribution']['publicPackageAvailable']
  active[1].update(link='T09/index.html',status='六組對照包已備妥，等待隊友評分回交',action='向負責人私下索取已備妥的101件衣櫥對照包；解壓後開「先讀我.html」→「開始評分」，不要各自重新建立。依五項評分與問題原因填寫，可分批回交。',doneWhen='交回 T09-ratings-代號-包ID.json；包ID需為 '+t09_ready['packageId']+'。包已準備不等於真人評分通過，照片包勿公開。')
-data={'date':'2026-12-17','status':'current-web-work-first','issuesSnapshotSha256':hashlib.sha256(saved.read_bytes()).hexdigest(),'issuesCheckedAt':issues['checkedAt'],'issueCount':len(issues['issues']),'newIssues':[],'newHumanReturns':False,'active':active,'deferred':deferred,'removed':removed,'activeCount':2,'p0ActiveCount':0,'modelVersion':'garment-v7','modelExecuted':False,'splitWritten':False,'trainingStarted':False,'notes':['暫緩不等於驗收通過。','不自動關閉其他仍開啟的Issues。','來源、授權及盲測限制保留，不因撤下急件而解除。']}
+if t09_ready and t09_ready.get('latestIssueReviewCheck',{}).get('status')=='no-current-rating-return':
+ active[1]['status']='六組對照包已備妥，Issue #11尚無新版評分回交'
+data={'date':'2026-12-17','status':'current-web-work-first','issuesSnapshotSha256':hashlib.sha256(saved.read_bytes()).hexdigest(),'issuesCheckedAt':issues['checkedAt'],'issueCount':len(issues['issues']),'newIssues':[13],'newHumanReturns':True,'active':active,'deferred':deferred,'removed':removed,'activeCount':2,'p0ActiveCount':0,'modelVersion':'garment-v7','modelExecuted':False,'splitWritten':False,'trainingStarted':False,'notes':['暫緩不等於驗收通過。','不自動關閉其他仍開啟的Issues。','來源、授權及盲測限制保留，不因撤下急件而解除。']}
 (D/'queue.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n','utf-8')
 dest=P/'audit-20261217';dest.mkdir(exist_ok=True)
 for f in D.iterdir():
@@ -30,6 +32,12 @@ if t09_ready:
  t09_out=P/'T09';t09_out.mkdir(exist_ok=True)
  shutil.copy2(ready_path,t09_out/'status.json')
  pid=html.escape(t09_ready['packageId'])
+ latest=t09_ready.get('latestIssueReviewCheck')
+ latest_html='';latest_text=''
+ if latest:
+  checked=datetime.datetime.fromisoformat(latest['checkedAt'].replace('Z','+00:00')).astimezone(datetime.timezone(datetime.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M')
+  latest_text=f'最近查核（台灣時間）：{checked}。Issue #11尚無新版評分回交；目前只有舊模擬評分與維護者交件通知。沒有新版JSON可核對完整度與問題歸因，不計算缺失分數。'
+  latest_html='<p class="t09-latest-check" role="status">'+html.escape(latest_text)+'</p>'
  guide=f'''# T09 六組美感評分：包已備妥，等待回交
 
 本批使用12月5日備份的同一批101件衣物，六組共24套展示；不固定單品。包ID：{t09_ready['packageId']}。
@@ -45,10 +53,10 @@ if t09_ready:
 
 只回交評分JSON；不要把照片包放到公開Issue或GitHub。包已準備不等於真人評分已完成。沒有調整推薦規則、不切分、不重訓。
 '''
- (t09_out/'評分與回交說明.md').write_text(guide,'utf-8')
- (t09_out/'index.html').write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>T09 對照包已備妥</title><style>{style}</style><a href="../index.html">← 當前待辦</a><h1>T09：對照包已備妥</h1><p><strong class="priority">P1</strong> 等待隊友評分回交，尚未完成人工美感驗收。</p><p>12月5日備份 · 同一批101件衣物 · 六組情境 · 修改前後共24套展示 · 不固定單品。</p><p>包ID：<code>{pid}</code></p><section><h2>取得與評分</h2><ol><li>私下向專案負責人索取既有對照包。解壓後開「先讀我.html」→「開始評分」，可離線使用，不要各自重建。</li><li>填自己的代號，評六組：日常輕鬆、朋友聚會、正式會議、戶外活動、寒冷通勤、亮眼派對。</li><li>每套評五項：整體好看、比例、配色、風格符合、願不願意穿。1很不符合／3普通／5很符合；看不出來選無法判斷。</li><li>選較喜歡的版本，標記規則選錯、資料不足、缺件、個人偏好或無法判斷，說明哪件想怎麼改。</li></ol><p>只有正式會議的前後選用衣物不同，其餘五組相同，可選差不多，不要因標成修改後就提高分數。照片拼排不是試穿。</p></section><section id="return"><h2>回交方式</h2><p>按「匯出評分JSON」，將 <code>T09-ratings-代號-包ID.json</code> 交回專案負責人。每人各交一份，可先交部分，未填維持待評；載入同包與自己的JSON可續填。</p><p><strong>照片包不公開。</strong>此頁不提供照片包下載，勿將照片包附到公開Issue或GitHub；只需回交評分JSON。</p></section><nav><a href="評分與回交說明.md" download>下載簡短評分說明</a><a href="../../aesthetic-review.html">開啟線上評分工具</a><a href="https://github.com/EricbobXD/school.clothing_ai_chose/issues/11">新版Issue #11交件指示</a><a href="status.json">不含照片的準備狀態</a></nav><p>離線展示、匯出續填與手機尺寸格式檢查已完成；尚無本批人工評分驗收。推薦規則未調整，模型維持v7，不切分、不重訓。</p></html>''','utf-8')
+ (t09_out/'評分與回交說明.md').write_text(guide+'\n'+latest_text+'\n','utf-8')
+ (t09_out/'index.html').write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>T09 對照包已備妥</title><style>{style}</style><a href="../index.html">← 當前待辦</a><h1>T09：對照包已備妥</h1>{latest_html}<p><strong class="priority">P1</strong> 等待隊友評分回交，尚未完成人工美感驗收。</p><p>12月5日備份 · 同一批101件衣物 · 六組情境 · 修改前後共24套展示 · 不固定單品。</p><p>包ID：<code>{pid}</code></p><section><h2>取得與評分</h2><ol><li>私下向專案負責人索取既有對照包。解壓後開「先讀我.html」→「開始評分」，可離線使用，不要各自重建。</li><li>填自己的代號，評六組：日常輕鬆、朋友聚會、正式會議、戶外活動、寒冷通勤、亮眼派對。</li><li>每套評五項：整體好看、比例、配色、風格符合、願不願意穿。1很不符合／3普通／5很符合；看不出來選無法判斷。</li><li>選較喜歡的版本，標記規則選錯、資料不足、缺件、個人偏好或無法判斷，說明哪件想怎麼改。</li></ol><p>只有正式會議的前後選用衣物不同，其餘五組相同，可選差不多，不要因標成修改後就提高分數。照片拼排不是試穿。</p></section><section id="return"><h2>回交方式</h2><p>按「匯出評分JSON」，將 <code>T09-ratings-代號-包ID.json</code> 交回專案負責人。每人各交一份，可先交部分，未填維持待評；載入同包與自己的JSON可續填。</p><p><strong>照片包不公開。</strong>此頁不提供照片包下載，勿將照片包附到公開Issue或GitHub；只需回交評分JSON。</p></section><nav><a href="評分與回交說明.md" download>下載簡短評分說明</a><a href="../../aesthetic-review.html">開啟線上評分工具</a><a href="https://github.com/EricbobXD/school.clothing_ai_chose/issues/11">新版Issue #11交件指示</a><a href="status.json">不含照片的準備狀態</a></nav><p>離線展示、匯出續填與手機尺寸格式檢查已完成；尚無本批人工評分驗收。推薦規則未調整，模型維持v7，不切分、不重訓。</p></html>''','utf-8')
 cards=''.join(f'<article data-task="{x["id"]}" data-priority="{x["priority"]}"><small>{x["id"]} · <strong class="priority">{x["priority"]}</strong> · {x["status"]}</small><h2><a href="{x["link"]}">{x["title"]}</a></h2><p>{x["action"]}</p><p><strong>交件標準：</strong>{x["doneWhen"]}</p></article>' for x in active)
-page=f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>緊急協作專區｜衣序</title><style>{style}</style><h1>緊急協作專區</h1><p>更新：2026-12-17 · 2項當前待辦。已完成與被取代的工作撤下；資料研究暫緩。</p><nav><a href="../">返回衣序</a><a href="verification-queue.md">交件步驟</a><a href="audit-20261217/index.html">整理依據與暫緩事項</a></nav><div class="legend" aria-label="優先級說明"><span class="p0">P0：網站阻斷／資料遺失（目前未列）</span><span class="p1">P1：目前可接手的實測</span><span class="p2">P2：研究前置，暫緩</span></div>{cards}<p>新Issues與回交已核對，沒有新增的人工驗收結果。網站維持v7；不切分、不跑模型、不重訓。</p></html>'
+page=f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>緊急協作專區｜衣序</title><style>{style}</style><h1>緊急協作專區</h1><p>更新：2026-12-17 · 2項當前待辦。已完成與被取代的工作撤下；資料研究暫緩。</p><nav><a href="../">返回衣序</a><a href="verification-queue.md">交件步驟</a><a href="audit-20261217/index.html">整理依據與暫緩事項</a></nav><div class="legend" aria-label="優先級說明"><span class="p0">P0：網站阻斷／資料遺失（目前未列）</span><span class="p1">P1：目前可接手的實測</span><span class="p2">P2：研究前置，暫緩</span></div>{cards}<p>Issue #13已收到iPhone實機觀察：鏡頭3次未完成、新增辨識2次失敗；本批修正後仍待同裝置複測，尚未通過驗收。網站維持v7；不切分、不跑模型、不重訓。</p></html>'
 (P/'index.html').write_text(page,'utf-8')
 (P/'issue11/review.html').write_text('<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>舊評分入口已被取代</title><style>'+style+'</style><a href="../index.html">← 當前待辦</a><h1>舊無實照評分入口已被取代</h1><p>不再要求補做原24組或沿用舊6組評分。原始結果、54欄評分與驗收紀錄仍保留。</p><p><a href="../../aesthetic-review.html">開啟真實衣櫥美感對照</a> · <a href="original-human-ratings.json">原始人工評分</a> · <a href="index.html">歷史驗收紀錄</a></p></html>','utf-8')
 rows=''.join(f'<tr><td>{x["id"]} · {x["priority"]}</td><td>{x["title"]}：{x["remaining"]}</td><td>{x["resumeWhen"]}</td></tr>' for x in deferred)

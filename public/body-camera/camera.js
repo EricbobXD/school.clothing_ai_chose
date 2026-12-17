@@ -3,12 +3,14 @@ import {drawPose} from './overlay.mjs?v=1';
 const $=id=>document.getElementById(id),video=$('video'),overlay=$('overlay');
 const analysisAvailable=Boolean(globalThis.Worker&&globalThis.OffscreenCanvas&&globalThis.createImageBitmap&&globalThis.WebAssembly);
 let worker=null,serial=0,pending=new Map(),stream=null,running=false,previewing=false,generation=0,result=null,samples=[];
-let lastPoints=[];
+let lastPoints=[],analysisTimer=null,lastReason='尚未取得可用畫面';
+function incomplete(reason){generation++;running=false;release();samples=[];progress(0);$('start').disabled=!analysisAvailable;$('start').textContent='重新檢查';status('本次分析未完成',reason+' 鏡頭已關閉；調整後按「重新檢查」，或返回個人設定手動選擇比例偏好。','error');}
+
 const clothing=()=>document.querySelector('input[name=clothing]:checked').value;
 function status(title,detail='',kind=''){$('status-title').textContent=title;$('status-detail').textContent=detail;$('status-box').className='status '+kind;}
 function progress(n){$('progress').value=n;$('count').textContent=`${n} / 6`;}
 function release(){
- document.body.dataset.analysisState='idle';
+ clearTimeout(analysisTimer);analysisTimer=null;document.body.dataset.analysisState='idle';
  stream?.getTracks().forEach(t=>t.stop());stream=null;video.srcObject=null;
  if(worker)worker.terminate();worker=null;
  for(const item of pending.values()){clearTimeout(item.timer);item.reject(new Error('本次分析已停止。'));}pending.clear();
@@ -72,11 +74,12 @@ async function frame(run){
   canvas.width=Math.round(video.videoWidth*scale);canvas.height=Math.round(video.videoHeight*scale);canvas.getContext('2d').drawImage(video,0,0,canvas.width,canvas.height);
   const bitmap=await createImageBitmap(canvas);if(!running||run!==generation){bitmap.close();return;}
   const data=await call('frame',{bitmap,clothing:clothing()},[bitmap]);if(!running||run!==generation)return;
+  lastReason=data.message||'尚未取得穩定輪廓';
   if(data.status==='sample'){
    samples.push(data);samples=samples.slice(-6);
    if(samples.length===6){const final=summarize(samples);if(final.status==='complete'){finish(final);return;}samples=[];status('請保持穩定',final.message,'error');}
    else status('保持這個姿態',data.message);
-  }else {samples=[];status('請調整畫面',data.message,'error');}
+  }else {samples=[];status('請調整畫面',data.message+' 需連續6張穩定畫面；60秒仍未完成會停止，可調整後重試。','error');}
   points(data.points);progress(samples.length);setTimeout(()=>frame(run),650);
  }catch(error){if(!running||run!==generation)return;running=false;release();samples=[];progress(0);$('start').disabled=false;status('本次分析未完成',error.message,'error');}
 }
@@ -90,7 +93,8 @@ async function start(){
   await init();if(!running||run!==generation)return;
   status('正在開啟鏡頭','允許後，請退至全身完整入鏡。');
   if(!await openCamera(run)||!running||run!==generation)return;
-  $('guide').hidden=true;$('camera-state').textContent='僅在此瀏覽器處理';frame(run);
+  $('guide').hidden=true;$('camera-state').textContent='僅在此瀏覽器處理';lastReason='尚未取得可用畫面';
+  analysisTimer=setTimeout(()=>{if(running&&run===generation)incomplete('60秒內尚未收集到連續6張穩定畫面。最近原因：'+lastReason);},60000);frame(run);
  }catch(error){
   if(run!==generation)return;running=false;release();$('start').disabled=false;
   status('無法開始分析',cameraError(error),'error');
