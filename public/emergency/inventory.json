@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 3335,
-    "sha256": "703fbfa3500cd03f167b709aba4ed9102a425d74cb5aa0d2c2a0bdd6c32400cf"
+    "bytes": 3394,
+    "sha256": "cb8eaf32f4c9339992e66980b7bf49dd3e0c79df8b6c6c6435d9f89d345a1c33"
   },
   {
     "path": "questions.html",
@@ -16,13 +16,13 @@
   },
   {
     "path": "README.md",
-    "bytes": 1194,
-    "sha256": "072d23f50c2d79e1470ea041bb064fb3cbd546f303322805ef5793d8ad851407"
+    "bytes": 1204,
+    "sha256": "5ac0eae1d1831c57e37d13de7875921c97e0983fcc96d874e417c0c3758f4d62"
   },
   {
     "path": "verification-queue.md",
-    "bytes": 1452,
-    "sha256": "3d16a4a842faf73b13e4d39e017c2d4653bc6a68b62b86d5c62127dce6017281"
+    "bytes": 1520,
+    "sha256": "952805c58c336a9da19fef5f57817c0768b31859ec529fb58a3a1ac7a3429f91"
   },
   {
     "path": "audit-20261217/index.html",
@@ -41,8 +41,8 @@
   },
   {
     "path": "audit-20261217/queue.json",
-    "bytes": 5574,
-    "sha256": "f31d481c36652bc19e24f613327170a737d52a777164e459ef9f6c2c1fb91802"
+    "bytes": 5633,
+    "sha256": "10ee3240b28570c664827cc868157db9f16ae2e81969f78193adcb8ed2bb5f34"
   },
   {
     "path": "device-acceptance/cases.json",
@@ -521,18 +521,33 @@
   },
   {
     "path": "T09/index.html",
-    "bytes": 3545,
-    "sha256": "93a5aeb902d1b6e0a8dbb5f802fecfc72ac779e64ad23ee22c44be244afc9e10"
+    "bytes": 4292,
+    "sha256": "ce4334f09075ac7e3a05b10ebab92baa0c259dd2a7c7f62bd04ca705084dd3b7"
   },
   {
-    "path": "T09/status.json",
+    "path": "T09/previous-six-case-guide.md",
+    "bytes": 1820,
+    "sha256": "5ca2dc7970f2d972314a89999f694aa2ee54a8fe6cfd12e0ffed49935372acf0"
+  },
+  {
+    "path": "T09/previous-six-case-status.json",
     "bytes": 3350,
     "sha256": "f9bc7ee141bb48e1f7bc820c0d8fe606c1b149d5f8b01276faed3db94970e3b1"
   },
   {
+    "path": "T09/previous-six-case.html",
+    "bytes": 3659,
+    "sha256": "304cc39a9b0a342826a893c7883de4b16ae6f0df8e283ad9db6a01f5c1bfc4f4"
+  },
+  {
+    "path": "T09/status.json",
+    "bytes": 2807,
+    "sha256": "91bd5189584531c5268cb69660b5b2a43ff878d2d713c1b90b805a7624a8e2fa"
+  },
+  {
     "path": "T09/評分與回交說明.md",
-    "bytes": 1820,
-    "sha256": "5ca2dc7970f2d972314a89999f694aa2ee54a8fe6cfd12e0ffed49935372acf0"
+    "bytes": 1649,
+    "sha256": "2d237d9f0bb98656f7ab1fe27f9426cdaeeb2966bcaddbcf336d10511c2bee4b"
   },
   {
     "path": "updates-20261213/candidate-evidence-63.json",

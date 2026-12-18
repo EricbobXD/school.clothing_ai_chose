@@ -1,0 +1,109 @@
+{
+  "task": "T09",
+  "priority": "P1",
+  "preparedDate": "2026-12-17",
+  "status": "package-ready-awaiting-human-ratings",
+  "packageId": "T09-7f0647c895b23c7f7ca031a7",
+  "packagePrepared": true,
+  "wardrobeCount": 101,
+  "sourceBackupDate": "2026-12-05",
+  "caseCount": 6,
+  "proposalCount": 24,
+  "fixedItems": 0,
+  "cases": [
+    {
+      "id": "1",
+      "title": "日常輕鬆",
+      "sameSelections": true
+    },
+    {
+      "id": "2",
+      "title": "朋友聚會",
+      "sameSelections": true
+    },
+    {
+      "id": "3",
+      "title": "正式會議",
+      "sameSelections": false
+    },
+    {
+      "id": "4",
+      "title": "戶外活動",
+      "sameSelections": true
+    },
+    {
+      "id": "5",
+      "title": "寒冷通勤",
+      "sameSelections": true
+    },
+    {
+      "id": "6",
+      "title": "亮眼派對",
+      "sameSelections": true
+    }
+  ],
+  "versions": {
+    "before": "rules-v4",
+    "after": "rules-v5"
+  },
+  "distribution": {
+    "privateOnly": true,
+    "publicPackageAvailable": false,
+    "requestFrom": "專案負責人",
+    "instructions": "私下取得照片包，勿將照片包附到公開Issue。"
+  },
+  "returnFormat": "T09-ratings-代號-包ID.json",
+  "returnTo": "交回專案負責人，可分批；不要回傳照片包到公開Issue。",
+  "humanScoresPrefilled": false,
+  "humanAcceptanceComplete": false,
+  "validation": {
+    "automatedOnly": true,
+    "offlineChecked": true,
+    "photoPresentationCount": 80,
+    "partialExportResumes": true,
+    "unratedCasesStayPending": true,
+    "mobileOverflow": false
+  },
+  "recommendationRulesModified": false,
+  "modelExecuted": false,
+  "splitWritten": false,
+  "trainingStarted": false,
+  "currentIssueUrl": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/11",
+  "currentNoticeUrl": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/11#issuecomment-7781378338",
+  "issueNoticePublishedAt": "2026-12-16T18:28:27.547Z",
+  "latestIssueReviewCheck": {
+    "task": "T09",
+    "status": "no-current-rating-return",
+    "scope": "Issue #11 public body and all comments, including attachments",
+    "checkedAt": "2026-12-16T18:47:53.674Z",
+    "issueUrl": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/11",
+    "issueUpdatedAt": "2026-12-16T18:28:26Z",
+    "expectedPackageId": "T09-7f0647c895b23c7f7ca031a7",
+    "commentCount": 2,
+    "messages": [
+      {
+        "id": 7617066739,
+        "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/11#issuecomment-7617066739",
+        "kind": "historical-synthetic-rating"
+      },
+      {
+        "id": 7781378338,
+        "url": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/11#issuecomment-7781378338",
+        "kind": "maintainer-current-package-notice"
+      }
+    ],
+    "newRatingAttachments": 0,
+    "currentPackageReturns": 0,
+    "acceptedNewRatings": 0,
+    "ratingCompleteness": null,
+    "problemAttribution": null,
+    "reason": "只有舊模擬評分與維護者交件通知，尚無新版JSON可核對包ID、完整度與歸因；不以缺少回交計算平均分數。",
+    "doNotCountNoticeAsRating": true,
+    "doNotReuseHistoricalScores": true,
+    "photosPublished": false,
+    "recommendationRulesModified": false,
+    "modelExecuted": false,
+    "splitWritten": false,
+    "trainingStarted": false
+  }
+}

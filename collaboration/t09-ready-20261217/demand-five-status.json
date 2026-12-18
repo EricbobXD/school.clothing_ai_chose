@@ -1,0 +1,95 @@
+{
+  "task": "T09",
+  "priority": "P1",
+  "preparedDate": "2026-12-18",
+  "status": "package-ready-awaiting-human-ratings",
+  "packageId": "demand-aesthetic-5-71a528e5253f",
+  "packagePrepared": true,
+  "appVersion": "1.11.1",
+  "wardrobeCount": 101,
+  "sourceBackupDate": "2026-12-05",
+  "caseCount": 5,
+  "proposalCount": 20,
+  "comparison": "same-rules-different-applied-conditions",
+  "cases": [
+    {
+      "id": "D1",
+      "title": "聚餐改正式會議",
+      "reviewPriority": "P1"
+    },
+    {
+      "id": "D2",
+      "title": "通勤改戶外",
+      "reviewPriority": "P2"
+    },
+    {
+      "id": "D3",
+      "title": "約會改街頭",
+      "reviewPriority": "P1"
+    },
+    {
+      "id": "D4",
+      "title": "派對限制",
+      "reviewPriority": "P1"
+    },
+    {
+      "id": "D5",
+      "title": "未知主題改婚宴",
+      "reviewPriority": "P1"
+    }
+  ],
+  "criteria": [
+    "整體美感",
+    "配色",
+    "比例",
+    "場合符合",
+    "風格符合",
+    "願意穿"
+  ],
+  "causes": [
+    "推薦規則待查",
+    "標籤不足",
+    "衣櫥缺件",
+    "個人偏好",
+    "沒有明顯問題",
+    "無法判斷"
+  ],
+  "pairDifferenceScale": "1幾乎相同／3有些差異／5明顯不同；差異不等於更好看",
+  "distribution": {
+    "privateOnly": true,
+    "publicPackageAvailable": false,
+    "requestFrom": "專案負責人",
+    "privatePackageName": "demand-aesthetic-five-20261218-private.zip",
+    "privatePackageSha256": "33a69f931f4512ca691536025fec9bd181f02fe29c91a9e5fdcc86c9be0fe353",
+    "instructions": "透過既有隊內私訊向專案負責人索取，核對包ID後解壓，開啟index.html；catalog.html可查看101件候選。不要公開照片包。"
+  },
+  "returnFormat": "demand-aesthetic-5-71a528e5253f-ratings-代號.json",
+  "returnPurpose": "yixu-demand-aesthetic-ratings",
+  "returnTo": "私下交回專案負責人；每人各一份，可先交一組。只交評分JSON，不交照片包。",
+  "humanScoresPrefilled": false,
+  "humanAcceptanceComplete": false,
+  "currentPackageReturnAcceptance": "pending",
+  "previousSixCase": {
+    "packageId": "T09-7f0647c895b23c7f7ca031a7",
+    "currentTask": false,
+    "historyUrl": "previous-six-case.html",
+    "statusUrl": "previous-six-case-status.json",
+    "note": "保留舊六組證據；舊Issue查核與舊評分不能當本五組回交。"
+  },
+  "validation": {
+    "automatedOnly": true,
+    "offline": true,
+    "httpRequests": 0,
+    "photoHashesMatch": true,
+    "partialExport": true,
+    "draftResumes": true,
+    "wrongPackageRejected": true,
+    "photosExcludedFromRatings": true,
+    "mobileOverflow": false
+  },
+  "recommendationRulesModified": false,
+  "modelExecuted": false,
+  "splitWritten": false,
+  "trainingStarted": false,
+  "languageModelAdded": false
+}
