@@ -26,5 +26,13 @@
   "humanAcceptanceComplete": false,
   "reason": "只有1.9.1原始受阻回報；尚無修正後實機觀察。自動測試不能代替實機複測。",
   "trainingStarted": false,
-  "modelExecuted": false
+  "modelExecuted": false,
+  "retestInstructions": {
+    "commentUrl": "https://github.com/EricbobXD/school.clothing_ai_chose/issues/13#issuecomment-7812280839",
+    "version": "1.11.1",
+    "checkedAt": "2026-12-20T20:01:28.957Z",
+    "humanAcceptanceComplete": false,
+    "batchId": "T07-IOS-R2-1.11.1",
+    "noticeIsNotRetest": true
+  }
 }
