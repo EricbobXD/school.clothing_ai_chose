@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T06:57:31.458556Z",
+  "updatedAt": "2026-12-28T07:48:22.139424Z",
   "schedule": {
     "timezone": "Asia/Taipei",
     "description": "每週一09:00；平台排程可能延遲"
@@ -12,9 +12,9 @@
       "category": "穿搭",
       "home": "https://www.fashionbeans.com/",
       "feed": "https://www.fashionbeans.com/feed/",
-      "lastAttemptAt": "2026-12-21T06:57:31.458556Z",
+      "lastAttemptAt": "2026-12-28T07:48:22.139424Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T06:57:31.458556Z",
+      "lastSuccessAt": "2026-12-28T07:48:22.139424Z",
       "error": null
     },
     {
@@ -23,9 +23,9 @@
       "category": "時尚",
       "home": "https://www.vogue.com/fashion",
       "feed": "https://www.vogue.com/feed/rss",
-      "lastAttemptAt": "2026-12-21T06:57:31.458556Z",
+      "lastAttemptAt": "2026-12-28T07:48:22.139424Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T06:57:31.458556Z",
+      "lastSuccessAt": "2026-12-28T07:48:22.139424Z",
       "error": null
     },
     {
@@ -34,93 +34,66 @@
       "category": "天氣",
       "home": "https://www.cwa.gov.tw/V8/C/",
       "feed": "https://www.cwa.gov.tw/rss/Data/cwa_warning.xml",
-      "lastAttemptAt": "2026-12-21T06:57:31.458556Z",
+      "lastAttemptAt": "2026-12-28T07:48:22.139424Z",
       "status": "ok",
-      "lastSuccessAt": "2026-12-21T06:57:31.458556Z",
+      "lastSuccessAt": "2026-12-28T07:48:22.139424Z",
       "error": null
     }
   ],
   "items": [
     {
-      "id": "fecc54308e0a7395",
-      "title": "By Malene Birger Pre-Fall 2027",
-      "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger",
-      "sourceId": "vogue",
-      "source": "Vogue",
-      "category": "時尚",
-      "publishedAt": "2026-12-21T06:56:02Z"
-    },
-    {
-      "id": "0bf2e3cc7c4198b8",
-      "title": "My First Job in Fashion: Manolo Blahnik",
-      "url": "https://www.vogue.com/article/my-first-job-in-fashion-manolo-blahnik",
-      "sourceId": "vogue",
-      "source": "Vogue",
-      "category": "時尚",
-      "publishedAt": "2026-12-21T05:30:00Z"
-    },
-    {
-      "id": "782f8a2d1d0851c5",
-      "title": "12/21 10:37 發布低溫特報",
-      "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W28.html?T=202612211037",
+      "id": "004dc6d8e8654583",
+      "title": "12/28 10:27 發布陸上強風特報",
+      "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612281027",
       "sourceId": "cwa",
       "source": "中央氣象署",
       "category": "天氣",
-      "publishedAt": "2026-12-21T02:37:00Z"
+      "publishedAt": "2026-12-28T02:27:00Z"
     },
     {
-      "id": "fec23323ad465432",
-      "title": "12/21 10:29 發布陸上強風特報",
-      "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W25.html?T=202612211029",
-      "sourceId": "cwa",
-      "source": "中央氣象署",
-      "category": "天氣",
-      "publishedAt": "2026-12-21T02:29:00Z"
+      "id": "06d4e41f428d63c3",
+      "title": "20 Most Comfortable Shoes For Men In 2026",
+      "url": "https://www.fashionbeans.com/article/most-comfortable-shoes/",
+      "sourceId": "fashionbeans",
+      "source": "FashionBeans",
+      "category": "穿搭",
+      "publishedAt": "2026-12-27T13:06:40Z"
     },
     {
-      "id": "49d6a364bdbdbce5",
-      "title": "12/21 05:30 發布長浪即時訊息",
-      "url": "https://www.cwa.gov.tw/V8/C/P/Warning/W37.html?T=202612210530",
-      "sourceId": "cwa",
-      "source": "中央氣象署",
-      "category": "天氣",
-      "publishedAt": "2026-12-20T21:30:00Z"
-    },
-    {
-      "id": "bf281ae142c02347",
-      "title": "The Best Dressed Stars of the Week Went Fabulously Festive",
-      "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-zendaya-anya-taylor-joy-rihanna",
+      "id": "dd39c4bac330400d",
+      "title": "Discover the Best Dresses for Every December Occasion",
+      "url": "https://www.vogue.com/article/dresses",
       "sourceId": "vogue",
       "source": "Vogue",
       "category": "時尚",
-      "publishedAt": "2026-12-20T15:59:38Z"
+      "publishedAt": "2026-12-27T13:00:00Z"
     },
     {
-      "id": "d3c69e8881d17ff5",
-      "title": "8 Best Jeans For Older Men To Keep Your Legs Young In 2026",
-      "url": "https://www.fashionbeans.com/article/best-jeans-for-older-men/",
+      "id": "8b1d15988180bd95",
+      "title": "The Velvet Opera Coat Trend Is Taking Over This Winter—8 Ways to Style It",
+      "url": "https://www.vogue.com/article/velvet-opera-coat-trend",
+      "sourceId": "vogue",
+      "source": "Vogue",
+      "category": "時尚",
+      "publishedAt": "2026-12-27T11:00:00Z"
+    },
+    {
+      "id": "5951de1b7e69aec9",
+      "title": "10 Best Shirt Stays For Men In 2026",
+      "url": "https://www.fashionbeans.com/article/best-shirt-stays/",
       "sourceId": "fashionbeans",
       "source": "FashionBeans",
       "category": "穿搭",
-      "publishedAt": "2026-12-19T10:22:06Z"
+      "publishedAt": "2026-12-27T06:00:29Z"
     },
     {
-      "id": "59343a55492bdf66",
-      "title": "7 Streetwear Trends To Get Hyped About This Season",
-      "url": "https://www.fashionbeans.com/article/autumn-winter-streetwear-trends-men/",
+      "id": "3e93d5a727e29d41",
+      "title": "The Best Hairstyles For Men With Thick Hair",
+      "url": "https://www.fashionbeans.com/article/thick-hair-styles-men/",
       "sourceId": "fashionbeans",
       "source": "FashionBeans",
       "category": "穿搭",
-      "publishedAt": "2026-12-19T09:00:30Z"
-    },
-    {
-      "id": "b86c4157d33441f9",
-      "title": "Dress Code: Suitsupply",
-      "url": "https://www.fashionbeans.com/article/suitsupply/",
-      "sourceId": "fashionbeans",
-      "source": "FashionBeans",
-      "category": "穿搭",
-      "publishedAt": "2026-12-18T18:01:25Z"
+      "publishedAt": "2026-12-26T17:01:32Z"
     }
   ]
 }
